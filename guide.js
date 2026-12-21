@@ -101,7 +101,7 @@
   H.A.terms = () => {
     const back = H.noticeCb ? 'noticeShow' : (H.afterAcct ? 'acctCancel' : 'closeModal');
     H.modal(`<h3>📜 Điều khoản & quyền riêng tư</h3><ol class="terms">
-      <li><b>Mục đích:</b> M-学汉语 là app học tiếng Trung miễn phí, dùng cho việc học cá nhân.</li>
+      <li><b>Mục đích:</b> M-学汉语 là app học tiếng Trung miễn phí, dùng cho việc học cá nhân. App tự mở thêm từ vựng và mẫu câu mới theo từng đợt (khoảng 7 ngày một đợt). Từ mới được hiện pinyin trong 3 ngày đầu để làm quen, sau đó pinyin theo cài đặt của bạn.</li>
       <li><b>Dữ liệu lưu trên máy bạn:</b> tiến trình học (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên tài khoản bạn tự nhập. App không thu thập, không bán và không gửi đi thông tin cá nhân nào khác.</li>
       <li><b>Ghi âm:</b> chỉ xử lý tức thời trên máy để chấm thanh điệu, không lưu và không gửi đi.</li>
       <li><b>Bảng xếp hạng:</b> khi bạn đồng ý điều khoản và tạo tài khoản, app tự gửi lên máy chủ đúng 3 thông tin: tên tài khoản, XP tuần này và một mã ngẫu nhiên. Mọi người dùng tài khoản đều thấy tên và XP của nhau, nên hãy dùng tên không tiết lộ thông tin cá nhân. Bạn có thể bấm “Rời bảng” trong tab Cá nhân bất cứ lúc nào để xoá khỏi máy chủ.</li>

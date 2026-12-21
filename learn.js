@@ -39,7 +39,7 @@
         <div class="quick-row">${PHRASES.map((p, i) => `<button class="quick-btn" data-act="phrase" data-i="${i}">${p.ico} ${esc(p.label)}</button>`).join('')}</div></div>`;
     UNITS.forEach((u, ui) => {
       const ls = LES.filter(l => l.u === u), dn = ls.filter(isDone).length;
-      h += `<div class="unit-banner" style="--c:${u.color}"><div><h2>Chặng ${ui + 1}: ${esc(u.title)}</h2><p>${esc(u.sub)} • ${u.words.length} từ, ${u.sents.length} câu</p></div><div class="ub-r"><span>${dn}/${ls.length}</span><b>${u.ico}</b></div></div><div class="path">`;
+      h += `<div class="unit-banner" style="--c:${u.color}"><div><h2>Chặng ${ui + 1}: ${esc(u.title)}</h2><p>${esc(u.sub)} • ${u.words.length} từ, ${u.sents.length} câu${u.isNew ? ' • <b>🆕 Mới, pinyin luôn hiện đến ' + new Date(u.until - 864e5).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + '</b>' : ''}</p></div><div class="ub-r"><span>${dn}/${ls.length}</span><b>${u.ico}</b></div></div><div class="path">`;
       ls.forEach(l => {
         const off = [0, -34, -52, -34, 0, 34, 52, 34][l.idx % 8];
         const st = isDone(l) ? 'done' : (unlocked(l) ? (l === cur ? 'current' : 'open') : 'locked');

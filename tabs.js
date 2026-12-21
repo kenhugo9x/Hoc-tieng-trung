@@ -304,6 +304,6 @@
     H.syncTop(); H.go('learn');
     H.welcome = welcome;
     setInterval(H.syncTop, 30000);
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) H.syncTop(); });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) { H.syncTop(); if (FRESH_INFO.next && Date.now() >= FRESH_INFO.next && document.querySelector('#ov.hidden')) { H.save(); location.reload(); } } });
   });
 })();

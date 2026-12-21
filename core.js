@@ -99,7 +99,7 @@
     if (!S.set.tone) return esc(py);
     return esc(py).replace(SYL, m => '<span class="t' + toneOf(m) + '">' + m + '</span>');
   };
-  H.py = py => S.set.py ? H.pyH(py) : '';
+  H.py = py => (S.set.py || FRESH_PY.has(py)) ? H.pyH(py) : '';   // từ mới: ép hiện pinyin vài ngày đầu
 
   /* ---------- Âm thanh ---------- */
   let AC = null;
@@ -229,7 +229,7 @@
     const subBad = sub.filter(w => !['connguoi','kill'].includes(w));
     return subBad.some(w => sq.includes(w));
   };
-  H.VER = 'v2.5.2';
+  H.VER = 'v2.6.0';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;
