@@ -477,6 +477,8 @@
         return;
       }
       say(html + '<br><button class="btn" data-act="recSay">🔊 Nghe mẫu</button> <button class="btn" data-act="playRec">▶️ Nghe lại bạn</button> <button class="btn" data-act="rec">🔁 Ghi lại</button>');
+      const lb = $('#lbtn');   // câu luyện nói trong bài học: đọc đạt thì nút đổi thành TIẾP TỤC
+      if (lb && lb.textContent === 'BỎ QUA' && gg && gg.ok && gg.verdict !== 'retry') { lb.textContent = 'TIẾP TỤC'; const f = $('#lf'); if (f) f.className = 'ov-foot correct'; }
     };
     const sc = H.syls(pyOfTarget(H.micT)).length;
     let n = sc ? Math.min(8, Math.max(3, Math.ceil(1.5 + sc * 0.8))) : 4;
