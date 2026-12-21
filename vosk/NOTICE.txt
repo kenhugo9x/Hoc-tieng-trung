@@ -1,0 +1,4 @@
+Các thành phần dùng cho tính năng "Chấm đúng chữ" (chạy hoàn toàn trên máy người dùng):
+- vosk-browser (Apache-2.0) – https://github.com/ccoreilly/vosk-browser
+- vosk-model-small-cn-0.3 (Apache-2.0) – Alpha Cephei Inc., https://alphacephei.com/vosk/models
+- pinyin-pro (MIT) – https://github.com/zh-lx/pinyin-pro

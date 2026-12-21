@@ -1,7 +1,7 @@
 /* Service worker: chạy offline. Tăng VERSION khi cập nhật file để máy người dùng tải bản mới. */
-const VERSION = 'hanyu-v2.0.15';
+const VERSION = 'hanyu-v2.1.0';
 const RUNTIME = 'hanyu-runtime-v1';
-const CORE = ['./', 'index.html', 'style.css', 'data.js', 'core.js', 'tone.js', 'learn.js', 'tabs.js', 'manifest.webmanifest',
+const CORE = ['./', 'index.html', 'style.css', 'data.js', 'core.js', 'tone.js', 'asr.js', 'learn.js', 'tabs.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
@@ -20,6 +20,8 @@ self.addEventListener('fetch', e => {
       .catch(() => caches.match('index.html')));
     return;
   }
+  // Mô hình nhận giọng (vosk/): chỉ lấy từ cache do app tự tải, không tự cập nhật ngầm
+  if (url.origin === self.location.origin && /\/vosk\//.test(url.pathname)) { e.respondWith(caches.match(req).then(hit => hit || fetch(req))); return; }
   // File cùng nguồn + dữ liệu nét chữ từ jsDelivr: dùng cache ngay, cập nhật ngầm
   const sameOrigin = url.origin === self.location.origin;
   const hw = url.hostname === 'cdn.jsdelivr.net' && /hanzi-writer/.test(url.pathname);

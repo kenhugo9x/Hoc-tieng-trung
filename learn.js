@@ -417,17 +417,27 @@
   H.A.playRec = () => { if (H.lastRec) { const a = new Audio(H.lastRec); a.play().catch(() => { }); } };
   H.A.recSay = () => H.speak(H.micT || '', 0.8);
   const pyOfTarget = zh => H.pyOf(zh) || ((H.SENTS.find(s => s.zh === zh) || {}).py) || '';
-  const renderGrade = g => {
+  const renderGrade = (g, asr) => {
     if (!g.ok) return g.reason === 'nopy' ? '🎙️ Đã ghi âm (câu này chưa có pinyin để chấm).' : '🤫 Chưa nghe rõ giọng bạn. Hãy đọc to hơn, gần micro hơn rồi ghi lại.';
-    const head = { good: '🌟 Chuẩn rồi!', near: '👍 Gần chuẩn – đạt!', retry: '🔁 Chưa đúng thanh điệu, thử lại nhé.' }[g.verdict];
-    H.sfx(g.verdict === 'retry' ? 'err' : 'ok');
-    const rows = g.rows.map(r => {
-      const sy = H.pyH(r.sy);
-      if (r.skip || r.score >= 1) return '<span class="t0">' + sy + ' ✅</span>';
-      const mark = r.score >= 0.6 ? '🟡' : '❌';
-      return mark + ' ' + sy + ': cần <b>' + H.tone.TNAME[r.want] + '</b>' + (r.got ? ', bạn đọc giống thanh ' + r.got : '');
+    const r = asr && asr.r, lvl = r ? (r.score >= 0.75 ? 'good' : r.score >= 0.45 ? 'near' : 'bad') : null;
+    let verdict = g.verdict; if (verdict === 'good' && lvl === 'bad') verdict = 'near';
+    const head = { good: '🌟 Chuẩn rồi!', near: '👍 Gần chuẩn – đạt!', retry: '🔁 Chưa đúng thanh điệu, thử lại nhé.' }[verdict];
+    H.sfx(verdict === 'retry' ? 'err' : 'ok');
+    let line = '';
+    if (asr) {
+      if (asr.err) line = '<span class="muted small">⚠️ Chưa nhận chữ được trên máy này (chỉ chấm thanh điệu).</span><br>';
+      else if (!r) line = '🗣️ Máy chưa nhận ra chữ nào – hãy đọc to, rõ hơn.<br>';
+      else if (lvl === 'good') line = '🗣️ Nghe được “' + esc(r.said) + '” – <b>đúng chữ</b> ✅<br>';
+      else if (lvl === 'near') line = '🗣️ Nghe được “' + esc(r.said) + '” – <b>gần đúng chữ</b> 🟡<br>';
+      else line = '🗣️ Nghe giống “' + esc(r.said) + '” (' + esc(r.saidPy) + ') – hơi khác từ cần đọc ❌<br>';
+    }
+    const rows = g.rows.map(x => {
+      const sy = H.pyH(x.sy);
+      if (x.skip || x.score >= 1) return '<span class="t0">' + sy + ' ✅</span>';
+      const mark = x.score >= 0.6 ? '🟡' : '❌';
+      return mark + ' ' + sy + ': cần <b>' + H.tone.TNAME[x.want] + '</b>' + (x.got ? ', bạn đọc giống thanh ' + x.got : '');
     });
-    return '<b>' + head + '</b><br>' + rows.join('<br>') + '<br><span class="muted small">Chấm theo thanh điệu (không kiểm tra từng âm).</span>';
+    return '<b>' + head + '</b><br>' + line + rows.join('<br>') + '<br><span class="muted small">' + (asr && !asr.err ? 'Chấm chữ theo cách đọc + thanh điệu.' : 'Chấm theo thanh điệu (không kiểm tra từng âm).') + '</span>';
   };
   H.A.rec = async el => {
     const out = $('#micOut') || {};
@@ -450,7 +460,13 @@
         const AC = window.AudioContext || window.webkitAudioContext, ac = new AC();
         const buf = await ac.decodeAudioData(await blob.arrayBuffer()); try { ac.close(); } catch (e) { }
         const py = pyOfTarget(H.micT);
-        html = renderGrade(py ? H.tone.grade(buf, py) : { ok: false, reason: 'nopy' });
+        const g = py ? H.tone.grade(buf, py) : { ok: false, reason: 'nopy' };
+        let asr = null;
+        if (g.ok && S.set.asr && H.asr) {
+          say('⏳ Đang nhận chữ...');
+          try { const txt = await H.asr.recognize(buf); asr = { r: H.asr.score(txt, py) }; } catch (e) { asr = { err: true }; }
+        }
+        html = renderGrade(g, asr);
       } catch (e) { html = '🎙️ Đã ghi âm nhưng chưa chấm được trên máy này. Hãy nghe lại và so với giọng mẫu.'; }
       say(html + '<br><button class="btn" data-act="recSay">🔊 Nghe mẫu</button> <button class="btn" data-act="playRec">▶️ Nghe lại bạn</button> <button class="btn" data-act="rec">🔁 Ghi lại</button>');
     };
