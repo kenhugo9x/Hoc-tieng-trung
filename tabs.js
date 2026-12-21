@@ -166,7 +166,7 @@
         <div class="two"><button class="btn btn-outline" data-act="export">⬇️ Sao lưu</button><button class="btn btn-outline" data-act="import">⬆️ Khôi phục</button></div>
         <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="reset">🗑️ Đặt lại toàn bộ tiến độ</button>
         <input type="file" id="impFile" accept="application/json,.json" hidden></div>
-      <p class="muted small center">Hán Ngữ Hybrid • học offline • v2.0.6</p>`;
+      <p class="muted small center">Hán Ngữ Hybrid • học offline • v2.0.7</p>`;
   };
   Object.assign(H.A, {
     goal: el => { S.goal = +el.dataset.g; H.save(); H.views.me(); },
