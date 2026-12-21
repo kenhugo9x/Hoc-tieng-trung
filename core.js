@@ -229,7 +229,7 @@
     const subBad = sub.filter(w => !['connguoi','kill'].includes(w));
     return subBad.some(w => sq.includes(w));
   };
-  H.VER = 'v2.6.0';
+  H.VER = 'v2.7.0';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;

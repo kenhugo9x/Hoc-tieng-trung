@@ -418,7 +418,7 @@
   H.A.selfno = () => { H.toast('Nghe lại rồi đọc thêm lần nữa nhé 💪'); };
   H.A.playRec = () => { if (H.lastRec) { const a = new Audio(H.lastRec); a.play().catch(() => { }); } };
   H.A.recSay = () => H.speak(H.micT || '', 0.8);
-  const pyOfTarget = zh => H.pyOf(zh) || ((H.SENTS.find(s => s.zh === zh) || {}).py) || '';
+  const pyOfTarget = zh => H.pyOf(zh) || (H.TPY && H.TPY[zh]) || ((H.SENTS.find(s => s.zh === zh) || {}).py) || '';
   const renderGrade = (g, asr) => {
     if (!g.ok) return g.reason === 'nopy' ? '🎙️ Đã ghi âm (câu này chưa có pinyin để chấm).' : '🤫 Chưa nghe rõ giọng bạn. Hãy đọc to hơn, gần micro hơn rồi ghi lại.';
     const r = asr && asr.r, lvl = r ? (r.score >= 0.75 ? 'good' : r.score >= 0.45 ? 'near' : 'bad') : null;
@@ -452,17 +452,17 @@
     const chunks = [], mr = new MediaRecorder(st);
     mr.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
     mr.onstop = async () => {
-      st.getTracks().forEach(t => t.stop());
+      const t0 = Date.now(); st.getTracks().forEach(t => t.stop());
       if (H.lastRec) URL.revokeObjectURL(H.lastRec);
       const blob = new Blob(chunks, { type: mr.mimeType || 'audio/webm' });
       H.lastRec = URL.createObjectURL(blob);
       say('⏳ Đang chấm...');
-      let html;
+      let html, gg = null;
       try {
         const AC = window.AudioContext || window.webkitAudioContext, ac = new AC();
         const buf = await ac.decodeAudioData(await blob.arrayBuffer()); try { ac.close(); } catch (e) { }
         const py = pyOfTarget(H.micT);
-        const g = py ? H.tone.grade(buf, py) : { ok: false, reason: 'nopy' };
+        const g = py ? H.tone.grade(buf, py) : { ok: false, reason: 'nopy' }; gg = g;
         let asr = null;
         if (g.ok && S.set.asr && H.asr) {
           say('⏳ Đang nhận chữ...');
@@ -470,6 +470,12 @@
         }
         html = renderGrade(g, asr);
       } catch (e) { html = '🎙️ Đã ghi âm nhưng chưa chấm được trên máy này. Hãy nghe lại và so với giọng mẫu.'; }
+      if (H.sqHook && $('#sqCard')) {   // luyện nói: chờ vài giây rồi hiện kết quả + giải thích ngữ pháp
+        let w = H.sqHook.pad - (Date.now() - t0);
+        while (w > 0 && $('#sqCard')) { say('⏳ Đang phân tích thanh điệu… ' + Math.ceil(w / 1000) + 's'); await new Promise(r => setTimeout(r, Math.min(1000, w))); w = H.sqHook.pad - (Date.now() - t0); }
+        if ($('#sqCard')) return H.sqHook.done(html, gg);
+        return;
+      }
       say(html + '<br><button class="btn" data-act="recSay">🔊 Nghe mẫu</button> <button class="btn" data-act="playRec">▶️ Nghe lại bạn</button> <button class="btn" data-act="rec">🔁 Ghi lại</button>');
     };
     const sc = H.syls(pyOfTarget(H.micT)).length;
@@ -508,6 +514,7 @@
     const card = (ico, t, d, act, extra = '') => `<button class="list-btn" data-act="${act}"><span class="lb-ico">${ico}</span><div><b>${t}</b><small>${d}</small></div>${extra}</button>`;
     $('#tab-practice').innerHTML = `<h2 class="h2">🎯 Luyện tập</h2>
       ${card('🧠', 'Ôn tập thông minh (SRS)', due ? `${due} từ đến hạn • ${lr} từ đã học` : (lr ? `Đã ôn xong hôm nay! • ${lr} từ đã học` : 'Học bài từ vựng đầu tiên để bắt đầu'), 'review', due ? `<span class="badge">${due}</span>` : '')}
+      ${card('🗣️', 'Luyện nói theo chủ đề', `${H.SQ_COUNT ? H.SQ_COUNT() : 0} câu hỏi: app hỏi, bạn nói, app chấm & giải thích ngữ pháp`, 'sqMenu')}
       ${card('💬', 'Hội thoại WeChat', `${DIALOGS.length} kịch bản: quán ăn, sếp, công xưởng, hỏi đường…`, 'dialogMenu')}
       ${card('🎮', 'Ghép cặp thần tốc', 'Ghép chữ Hán với nghĩa càng nhanh càng tốt', 'openMatch')}
       ${card('🎧', 'Luyện nghe', 'Nghe từ và câu, chọn/ghép đáp án', 'listenGame')}
