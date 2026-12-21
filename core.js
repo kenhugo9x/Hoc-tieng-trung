@@ -198,7 +198,7 @@
   };
 
   /* ---------- PWA: service worker & cài đặt ---------- */
-  H.VER = 'v2.0.10';
+  H.VER = 'v2.0.11';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;
@@ -235,6 +235,7 @@
           const nw = reg.installing;
           if (nw) nw.addEventListener('statechange', () => { if (nw.state === 'installed' && navigator.serviceWorker.controller) H.markUpdate(); });
         });
+        reg.update().catch(() => { }); setInterval(() => reg.update().catch(() => { }), 120000);
         document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => { }); });
       }).catch(() => { });
     });
