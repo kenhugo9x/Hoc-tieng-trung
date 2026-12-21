@@ -141,7 +141,8 @@
       const it = q.it;
       b.innerHTML = `<h3 class="q-h">${it.sent ? 'Câu mới' : 'Từ mới'}</h3><div class="intro"><div class="intro-ico">${it.ico}</div>
         <div class="zh font-zh ${it.sent ? 'md' : 'xl'}">${esc(it.zh)}</div><div class="py">${H.pyH(it.py)}</div><div class="vi">${esc(it.vi)}</div>
-        <div class="row"><button class="btn btn-out" data-act="say" data-t="${esc(it.zh)}">🔊 Nghe</button><button class="btn btn-out" data-act="say" data-t="${esc(it.zh)}" data-r="0.55">🐢 Chậm</button></div></div>`;
+        <div class="row"><button class="btn btn-out" data-act="say" data-t="${esc(it.zh)}">🔊 Nghe</button><button class="btn btn-out" data-act="say" data-t="${esc(it.zh)}" data-r="0.55">🐢 Chậm</button></div>
+        <button class="btn btn-secondary" data-act="mic" data-t="${esc(it.zh)}">🎤 Đọc theo</button><div id="micOut" class="muted small">Bấm 🎤 và đọc to để kiểm tra phát âm</div></div>`;
     } else if (q.t === 'pickvi') {
       b.innerHTML = `<h3 class="q-h">Từ này nghĩa là gì?</h3><div class="prompt"><div class="zh font-zh lg">${esc(q.w.zh)}</div><div class="py">${H.py(q.w.py)}</div>${spkBtn(q.w.zh)}</div>
         <div class="opts">${q.opts.map((o, i) => `<button class="opt ${optCls(i, o.zh === q.w.zh)}" data-act="sel" data-i="${i}">${esc(o.vi)}</button>`).join('')}</div>`;

@@ -122,14 +122,24 @@
   let voice = null, warned = false;
   const loadVoices = () => { try { const vs = speechSynthesis.getVoices(); voice = vs.find(v => /^zh[-_]CN/i.test(v.lang)) || vs.find(v => /^zh/i.test(v.lang)) || null; } catch (e) { } };
   if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+  let spTimer = null;
   H.speak = (t, rate) => {
     if (!('speechSynthesis' in window)) { H.toast('Thiết bị chưa hỗ trợ đọc giọng nói.'); return; }
     try {
+      clearTimeout(spTimer);
       speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(t);
-      u.lang = 'zh-CN'; if (voice) u.voice = voice; u.rate = rate || S.set.rate;
-      speechSynthesis.speak(u);
-      if (!voice && !warned && speechSynthesis.getVoices().length) { warned = true; H.toast('⚠️ Máy chưa có giọng tiếng Trung. Hãy cài “Chinese (Mandarin)” trong cài đặt Text-to-speech.'); }
+      // Chrome Android hay bỏ mất lệnh speak() gọi ngay sau cancel(): chờ một nhịp ngắn
+      spTimer = setTimeout(() => {
+        try {
+          if (!voice) loadVoices();
+          const u = new SpeechSynthesisUtterance(t);
+          u.lang = 'zh-CN'; if (voice) u.voice = voice; u.rate = rate || S.set.rate;
+          window.__utt = u; // giữ tham chiếu để không bị dọn rác giữa chừng
+          speechSynthesis.resume();
+          speechSynthesis.speak(u);
+          if (!voice && !warned && speechSynthesis.getVoices().length) { warned = true; H.toast('⚠️ Máy chưa có giọng tiếng Trung. Hãy cài “Chinese (Mandarin)” trong cài đặt Text-to-speech.'); }
+        } catch (e) { }
+      }, 120);
     } catch (e) { }
   };
 
