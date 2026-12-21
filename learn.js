@@ -434,17 +434,21 @@
     const strip = s => s.replace(/[，。？！、,.?!\s]/g, '');
     let got = false;
     try {
-      const rec = recNow = new SR(); rec.lang = 'zh-CN'; rec.interimResults = false; rec.maxAlternatives = 3;
+      const rec = recNow = new SR(); rec.lang = 'zh-CN'; rec.interimResults = true; rec.maxAlternatives = 3;
       let stage = 'chưa bắt đầu', tmo = null;
       const fin = () => clearTimeout(tmo);
       say('🎤 Đang nghe... hãy đọc to');
       rec.onstart = () => { stage = 'đã mở dịch vụ'; };
       rec.onaudiostart = () => { stage = 'đã mở micro'; };
+      rec.onspeechend = () => { stage = 'đã nói xong, chờ Google trả kết quả'; setTimeout(() => { if (!got) { got = true; fin(); try { rec.abort(); } catch (e) { } say('🤔 Chưa nhận ra bạn đọc gì. Thử đọc to, rõ và chậm hơn nhé!<br><button class="btn" data-act="selfok">✅ Mình đọc tốt</button> <button class="btn" data-act="selfno">🔁 Cần luyện thêm</button>'); } }, 4000); };
+      rec.onnomatch = () => { got = true; fin(); say('🤔 Chưa nhận ra từ này. Thử đọc rõ hơn nhé!'); };
       rec.onspeechstart = () => { stage = 'đã nghe thấy tiếng'; say('🗣️ Đang nhận dạng...'); };
       tmo = setTimeout(() => { if (!got) { got = true; try { rec.abort(); } catch (e) { } say('⏱️ Không có kết quả (dừng ở bước: ' + stage + '). Máy có thể chưa có gói giọng tiếng Trung của Google.<br><button class="btn" data-act="selfok">✅ Mình đọc tốt</button> <button class="btn" data-act="selfno">🔁 Cần luyện thêm</button>'); } }, 9000);
       rec.onresult = e => {
+        const last = e.results[e.results.length - 1];
+        if (!last.isFinal) { say('🗣️ Nghe được: “' + esc((last[0].transcript || '').trim()) + '” ...'); return; }
         got = true; fin();
-        const alts = Array.from(e.results[0]).map(r => (r.transcript || '').trim());
+        const alts = Array.from(last).map(r => (r.transcript || '').trim());
         const said = alts[0] || '';
         const ok = alts.some(a => strip(a) && (strip(a).includes(strip(target)) || (strip(target).includes(strip(a)) && strip(a).length > 1)));
         say(ok ? '✅ Tuyệt vời! Bạn đọc: ' + esc(said) : '🔁 Nghe được: “' + esc(said) + '” – thử lại nhé!');
