@@ -416,6 +416,19 @@
   H.A.selfno = () => { H.toast('Nghe lại rồi đọc thêm lần nữa nhé 💪'); };
   H.A.playRec = () => { if (H.lastRec) { const a = new Audio(H.lastRec); a.play().catch(() => { }); } };
   H.A.recSay = () => H.speak(H.micT || '', 0.8);
+  const pyOfTarget = zh => H.pyOf(zh) || ((H.SENTS.find(s => s.zh === zh) || {}).py) || '';
+  const renderGrade = g => {
+    if (!g.ok) return g.reason === 'nopy' ? '🎙️ Đã ghi âm (câu này chưa có pinyin để chấm).' : '🤫 Chưa nghe rõ giọng bạn. Hãy đọc to hơn, gần micro hơn rồi ghi lại.';
+    const head = { good: '🌟 Chuẩn rồi!', near: '👍 Gần chuẩn – đạt!', retry: '🔁 Chưa đúng thanh điệu, thử lại nhé.' }[g.verdict];
+    H.sfx(g.verdict === 'retry' ? 'err' : 'ok');
+    const rows = g.rows.map(r => {
+      const sy = H.pyH(r.sy);
+      if (r.skip || r.score >= 1) return '<span class="t0">' + sy + ' ✅</span>';
+      const mark = r.score >= 0.6 ? '🟡' : '❌';
+      return mark + ' ' + sy + ': cần <b>' + H.tone.TNAME[r.want] + '</b>' + (r.got ? ', bạn đọc giống thanh ' + r.got : '');
+    });
+    return '<b>' + head + '</b><br>' + rows.join('<br>') + '<br><span class="muted small">Chấm theo thanh điệu (không kiểm tra từng âm).</span>';
+  };
   H.A.rec = async el => {
     const out = $('#micOut') || {};
     const say = h => { if ('innerHTML' in out) out.innerHTML = h; };
@@ -427,16 +440,24 @@
     catch (e) { return say('🚫 Chưa có quyền micro. Vào Cài đặt → Ứng dụng → Chrome → Quyền → Micro → Cho phép.'); }
     const chunks = [], mr = new MediaRecorder(st);
     mr.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
-    mr.onstop = () => {
+    mr.onstop = async () => {
       st.getTracks().forEach(t => t.stop());
       if (H.lastRec) URL.revokeObjectURL(H.lastRec);
-      H.lastRec = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/webm' }));
-      say('✅ Đã ghi âm. So sánh giọng mẫu và giọng bạn:<br>' +
-        '<button class="btn" data-act="recSay">🔊 Nghe mẫu</button> <button class="btn" data-act="playRec">▶️ Nghe lại bạn</button><br>' +
-        '<button class="btn" data-act="rec">🔁 Ghi lại</button> <button class="btn" data-act="selfok">✅ Đọc tốt</button> <button class="btn" data-act="selfno">💪 Cần luyện thêm</button>');
-      H.A.playRec();
+      const blob = new Blob(chunks, { type: mr.mimeType || 'audio/webm' });
+      H.lastRec = URL.createObjectURL(blob);
+      say('⏳ Đang chấm...');
+      let html;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext, ac = new AC();
+        const buf = await ac.decodeAudioData(await blob.arrayBuffer()); try { ac.close(); } catch (e) { }
+        const py = pyOfTarget(H.micT);
+        html = renderGrade(py ? H.tone.grade(buf, py) : { ok: false, reason: 'nopy' });
+      } catch (e) { html = '🎙️ Đã ghi âm nhưng chưa chấm được trên máy này. Hãy nghe lại và so với giọng mẫu.'; }
+      say(html + '<br><button class="btn" data-act="recSay">🔊 Nghe mẫu</button> <button class="btn" data-act="playRec">▶️ Nghe lại bạn</button> <button class="btn" data-act="rec">🔁 Ghi lại</button>');
     };
-    let n = 4; say('🔴 Đang ghi âm... hãy đọc to (' + n + 's)');
+    const sc = H.syls(pyOfTarget(H.micT)).length;
+    let n = sc ? Math.min(8, Math.max(3, Math.ceil(1.5 + sc * 0.8))) : 4;
+    say('🔴 Đang ghi âm... hãy đọc to (' + n + 's)');
     mr.start();
     const iv = setInterval(() => { n--; if (n > 0) say('🔴 Đang ghi âm... hãy đọc to (' + n + 's)'); else { clearInterval(iv); if (mr.state !== 'inactive') mr.stop(); } }, 1000);
   };

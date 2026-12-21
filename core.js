@@ -90,6 +90,7 @@
   const TN = { 1: /[āēīōūǖ]/, 2: /[áéíóúǘ]/, 3: /[ǎěǐǒǔǚ]/, 4: /[àèìòùǜ]/ };
   const toneOf = s => { for (const t of [1, 2, 3, 4]) if (TN[t].test(s)) return t; return 0; };
   H.toneOf = toneOf;
+  H.syls = p => (p || '').match(SYL) || [];
   H.pyH = py => {
     if (!py) return '';
     if (!S.set.tone) return esc(py);
@@ -198,7 +199,7 @@
   };
 
   /* ---------- PWA: service worker & cài đặt ---------- */
-  H.VER = 'v2.0.12';
+  H.VER = 'v2.0.13';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;

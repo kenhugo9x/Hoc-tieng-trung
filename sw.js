@@ -1,7 +1,7 @@
 /* Service worker: chạy offline. Tăng VERSION khi cập nhật file để máy người dùng tải bản mới. */
-const VERSION = 'hanyu-v2.0.12';
+const VERSION = 'hanyu-v2.0.13';
 const RUNTIME = 'hanyu-runtime-v1';
-const CORE = ['./', 'index.html', 'style.css', 'data.js', 'core.js', 'learn.js', 'tabs.js', 'manifest.webmanifest',
+const CORE = ['./', 'index.html', 'style.css', 'data.js', 'core.js', 'tone.js', 'learn.js', 'tabs.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
