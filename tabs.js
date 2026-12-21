@@ -160,6 +160,7 @@
       <div class="card"><h3>Cài đặt</h3>
         ${tg('py', 'Hiện Pinyin', 'Tắt để luyện đọc chữ Hán thật')}${tg('tone', 'Màu theo thanh điệu', 'Thanh 1 đỏ • 2 cam • 3 xanh lá • 4 xanh dương')}
         ${tg('sfx', 'Âm thanh hiệu ứng')}${tg('dark', 'Chế độ tối')}
+        <label class="tgl locked-on" aria-disabled="true"><div><b>🎤 Chấm giọng bằng ghi âm</b><small>Luôn bật • không thể tắt</small></div><input type="checkbox" checked disabled><span class="sw"></span></label>
         <label class="tgl col"><div><b>Tốc độ đọc: <span id="rateV">${S.set.rate.toFixed(2)}x</span></b></div><input type="range" min="0.5" max="1.2" step="0.05" value="${S.set.rate}" data-set="rate"></label>
         <button class="btn btn-outline btn-full" data-act="say" data-t="你好！欢迎学习中文。">🔊 Thử giọng đọc</button></div>
       <div class="card"><h3>Ứng dụng & dữ liệu</h3>
