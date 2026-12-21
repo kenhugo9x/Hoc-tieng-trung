@@ -163,10 +163,11 @@
         <button class="btn btn-outline btn-full" data-act="say" data-t="你好！欢迎学习中文。">🔊 Thử giọng đọc</button></div>
       <div class="card"><h3>Ứng dụng & dữ liệu</h3>
         <button class="btn btn-secondary btn-full" data-act="install">📲 ${H.isStandalone() ? 'Đã cài trên thiết bị này' : H.deferred ? 'Cài app ra màn hình chính' : 'Hướng dẫn cài app'}</button>
+        <button class="btn ${H.upd.ready ? 'btn-upd' : 'btn-outline'} btn-full" data-act="chkUpd">${H.upd.ready ? '🔴 Cập nhật phiên bản mới' : '🔄 Kiểm tra cập nhật'}</button>
         <div class="two"><button class="btn btn-outline" data-act="export">⬇️ Sao lưu</button><button class="btn btn-outline" data-act="import">⬆️ Khôi phục</button></div>
         <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="reset">🗑️ Đặt lại toàn bộ tiến độ</button>
         <input type="file" id="impFile" accept="application/json,.json" hidden></div>
-      <p class="muted small center">Hán Ngữ Hybrid • học offline • v2.0.7</p>`;
+      <p class="muted small center">Hán Ngữ Hybrid • học offline • ${H.VER}</p>`;
   };
   Object.assign(H.A, {
     goal: el => { S.goal = +el.dataset.g; H.save(); H.views.me(); },

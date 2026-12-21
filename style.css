@@ -259,3 +259,7 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .pad-guide { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 110px; font-weight: 900; color: rgba(148,163,184,.3); pointer-events: none; white-space: nowrap; overflow: hidden; }
 .pad-guide.off { display: none; }
 .rv-card { min-height: 0; }
+
+#navUpd { position: absolute; top: 2px; right: 22%; color: var(--danger); font-size: 14px; line-height: 1; }
+#navUpd.hidden { display: none; }
+.btn-upd { background: var(--danger) !important; color: #fff !important; border-color: var(--danger) !important; }

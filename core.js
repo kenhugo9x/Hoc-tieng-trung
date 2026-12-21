@@ -198,13 +198,44 @@
   };
 
   /* ---------- PWA: service worker & cài đặt ---------- */
+  H.VER = 'v2.0.8';
+  H.upd = { ready: false, shown: false, reg: null };
+  H.markUpdate = () => {
+    if (H.upd.ready) return;
+    H.upd.ready = true;
+    const d = $('#navUpd'); if (d) d.classList.remove('hidden');
+    if (H.tab === 'me' && H.views.me) H.views.me();
+    const tryShow = () => {
+      if (H.upd.shown) return;
+      if (H.ovOpen() || !$('#modal').classList.contains('hidden')) return setTimeout(tryShow, 4000); // đang học → đợi
+      H.upd.shown = true;
+      H.modal('<h3>🔄 Có bản cập nhật mới</h3><p class="muted">Đã có phiên bản mới của app. Cập nhật ngay để dùng tính năng và sửa lỗi mới nhất. Tiến độ học của bạn được giữ nguyên.</p>' +
+        '<button class="btn btn-primary btn-full" data-act="doUpdate">CẬP NHẬT NGAY</button>' +
+        '<button class="btn btn-outline btn-full" data-act="closeModal" style="margin-top:8px">ĐỂ SAU</button>' +
+        '<p class="muted small center" style="margin-top:8px">Cập nhật sau: vào tab <b>Cá nhân</b> → <b>Cập nhật phiên bản</b>.</p>');
+    };
+    tryShow();
+  };
+  H.A.doUpdate = () => { H.save(); location.reload(); };
+  H.A.chkUpd = () => {
+    if (H.upd.ready) return H.A.doUpdate();
+    if (!H.upd.reg) return H.toast('Chưa kiểm tra được (cần mở app qua https).');
+    H.toast('🔍 Đang kiểm tra...');
+    H.upd.reg.update().catch(() => { });
+    setTimeout(() => { if (!H.upd.ready) H.toast('✅ Bạn đang dùng bản mới nhất (' + H.VER + ')'); }, 3500);
+  };
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    const hadCtl = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadCtl) H.markUpdate(); });
     window.addEventListener('load', () => {
       navigator.serviceWorker.register('./sw.js').then(reg => {
+        H.upd.reg = reg;
+        if (reg.waiting && navigator.serviceWorker.controller) H.markUpdate();
         reg.addEventListener('updatefound', () => {
           const nw = reg.installing;
-          if (nw) nw.addEventListener('statechange', () => { if (nw.state === 'installed' && navigator.serviceWorker.controller) H.toast('🔄 Có phiên bản mới – mở lại app để cập nhật.'); });
+          if (nw) nw.addEventListener('statechange', () => { if (nw.state === 'installed' && navigator.serviceWorker.controller) H.markUpdate(); });
         });
+        document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => { }); });
       }).catch(() => { });
     });
   }
