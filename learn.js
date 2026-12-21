@@ -142,7 +142,7 @@
       b.innerHTML = `<h3 class="q-h">${it.sent ? 'Câu mới' : 'Từ mới'}</h3><div class="intro"><div class="intro-ico">${it.ico}</div>
         <div class="zh font-zh ${it.sent ? 'md' : 'xl'}">${esc(it.zh)}</div><div class="py">${H.pyH(it.py)}</div><div class="vi">${esc(it.vi)}</div>
         <div class="row"><button class="btn btn-out" data-act="say" data-t="${esc(it.zh)}">🔊 Nghe</button><button class="btn btn-out" data-act="say" data-t="${esc(it.zh)}" data-r="0.55">🐢 Chậm</button></div>
-        <button class="btn btn-secondary" data-act="mic" data-t="${esc(it.zh)}">🎤 Đọc theo</button><div id="micOut" class="muted small">Bấm 🎤 và đọc to để kiểm tra phát âm</div></div>`;
+        <button class="btn btn-secondary" data-act="mic" data-t="${esc(it.zh)}">🎤 Đọc theo</button> <button class="btn btn-out" data-act="rec" data-t="${esc(it.zh)}">🎙️ Ghi âm</button><div id="micOut" class="muted small">Bấm 🎤 và đọc to để kiểm tra phát âm</div></div>`;
     } else if (q.t === 'pickvi') {
       b.innerHTML = `<h3 class="q-h">Từ này nghĩa là gì?</h3><div class="prompt"><div class="zh font-zh lg">${esc(q.w.zh)}</div><div class="py">${H.py(q.w.py)}</div>${spkBtn(q.w.zh)}</div>
         <div class="opts">${q.opts.map((o, i) => `<button class="opt ${optCls(i, o.zh === q.w.zh)}" data-act="sel" data-i="${i}">${esc(o.vi)}</button>`).join('')}</div>`;
@@ -167,7 +167,7 @@
         () => { L.bad++; S.bad++; });
     } else if (q.t === 'speak') {
       b.innerHTML = `<h3 class="q-h">Luyện nói – đọc to câu sau</h3><div class="speak-card"><div class="zh font-zh md">${esc(q.s.zh)}</div><div class="py">${H.pyH(q.s.py)}</div><div class="vi">${esc(q.s.vi)}</div>
-        <button class="btn btn-secondary mic" data-act="mic" data-t="${esc(q.s.zh)}">🎤</button><div id="micOut" class="muted">Bấm micro và đọc câu trên (cần Chrome/Edge/Safari)</div>
+        <button class="btn btn-secondary mic" data-act="mic" data-t="${esc(q.s.zh)}">🎤</button><button class="btn btn-out mic" data-act="rec" data-t="${esc(q.s.zh)}">🎙️</button><div id="micOut" class="muted">Bấm micro và đọc câu trên (cần Chrome/Edge/Safari)</div>
         <button class="btn btn-out" data-act="say" data-t="${esc(q.s.zh)}">🔊 Nghe mẫu</button></div>`;
     }
   }
@@ -336,7 +336,7 @@
     $('#rp').style.width = Math.round(R.i / R.q.length * 100) + '%';
     const ex = H.SENTS.find(s => s.zh.includes(w.zh));
     const pad = `<div class="pad-wrap"><div class="pad-guide font-zh ${c.mode === 'zh' ? '' : 'off'}">${esc(w.zh)}</div><canvas id="rpad"></canvas></div>
-      <div class="row"><button class="btn btn-out" data-act="padClear">🔄 Xoá nét</button><button class="btn btn-secondary" data-act="mic" data-t="${esc(w.zh)}">🎤 Đọc</button></div><div id="micOut" class="muted small"></div>`;
+      <div class="row"><button class="btn btn-out" data-act="padClear">🔄 Xoá nét</button><button class="btn btn-secondary" data-act="mic" data-t="${esc(w.zh)}">🎤 Đọc</button><button class="btn btn-out" data-act="rec" data-t="${esc(w.zh)}">🎙️ Ghi âm</button></div><div id="micOut" class="muted small"></div>`;
     const front = c.mode === 'zh'
       ? `<div class="zh font-zh xl">${esc(w.zh)}</div><div class="py">${H.py(w.py)}</div><button class="spk" data-act="say" data-t="${esc(w.zh)}">🔊</button><div class="muted">Nghĩa là gì? Có thể chép lại chữ vào khung dưới ✍️</div>${pad}`
       : `<div class="intro-ico">${w.ico}</div><div class="vi-big">${esc(w.vi)}</div><div class="muted">✍️ Viết chữ Hán vào khung (hoặc 🎤 đọc to), rồi bấm Hiện đáp án</div>${pad}`;
@@ -414,13 +414,39 @@
   /* ---------- Mic ---------- */
   H.A.selfok = () => { H.sfx('ok'); H.toast('Tốt lắm! 👍'); };
   H.A.selfno = () => { H.toast('Nghe lại rồi đọc thêm lần nữa nhé 💪'); };
+  H.A.playRec = () => { if (H.lastRec) { const a = new Audio(H.lastRec); a.play().catch(() => { }); } };
+  H.A.recSay = () => H.speak(H.micT || '', 0.8);
+  H.A.rec = async el => {
+    const out = $('#micOut') || {};
+    const say = h => { if ('innerHTML' in out) out.innerHTML = h; };
+    if (el && el.dataset && el.dataset.t) H.micT = el.dataset.t;
+    if (!window.MediaRecorder || !navigator.mediaDevices) return say('⚠️ Máy/trình duyệt này không hỗ trợ ghi âm.');
+    try { if (recNow) recNow.abort(); } catch (e) { }
+    let st;
+    try { st = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+    catch (e) { return say('🚫 Chưa có quyền micro. Vào Cài đặt → Ứng dụng → Chrome → Quyền → Micro → Cho phép.'); }
+    const chunks = [], mr = new MediaRecorder(st);
+    mr.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+    mr.onstop = () => {
+      st.getTracks().forEach(t => t.stop());
+      if (H.lastRec) URL.revokeObjectURL(H.lastRec);
+      H.lastRec = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/webm' }));
+      say('✅ Đã ghi âm. So sánh giọng mẫu và giọng bạn:<br>' +
+        '<button class="btn" data-act="recSay">🔊 Nghe mẫu</button> <button class="btn" data-act="playRec">▶️ Nghe lại bạn</button><br>' +
+        '<button class="btn" data-act="rec">🔁 Ghi lại</button> <button class="btn" data-act="selfok">✅ Đọc tốt</button> <button class="btn" data-act="selfno">💪 Cần luyện thêm</button>');
+      H.A.playRec();
+    };
+    let n = 4; say('🔴 Đang ghi âm... hãy đọc to (' + n + 's)');
+    mr.start();
+    const iv = setInterval(() => { n--; if (n > 0) say('🔴 Đang ghi âm... hãy đọc to (' + n + 's)'); else { clearInterval(iv); if (mr.state !== 'inactive') mr.stop(); } }, 1000);
+  };
   let recNow = null;
   H.A.mic = async el => {
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
     const out = $('#micOut') || {};
     const say = (h) => { if ('innerHTML' in out) out.innerHTML = h; };
     if (!SR) return say('⚠️ Trình duyệt/app này không hỗ trợ nhận giọng nói. Hãy mở bằng <b>Chrome</b>.');
-    const target = el.dataset.t;
+    const target = el.dataset.t; H.micT = target;
     try { if (recNow) recNow.abort(); } catch (e) { }
     // Xin quyền micro rõ ràng trước (app đã cài ra màn hình chính hay bị thiếu bước này)
     try {
@@ -440,10 +466,10 @@
       say('🎤 Đang nghe... hãy đọc to');
       rec.onstart = () => { stage = 'đã mở dịch vụ'; };
       rec.onaudiostart = () => { stage = 'đã mở micro'; };
-      rec.onspeechend = () => { stage = 'đã nói xong, chờ Google trả kết quả'; setTimeout(() => { if (!got) { got = true; fin(); try { rec.abort(); } catch (e) { } say('🤔 Chưa nhận ra bạn đọc gì. Thử đọc to, rõ và chậm hơn nhé!<br><button class="btn" data-act="selfok">✅ Mình đọc tốt</button> <button class="btn" data-act="selfno">🔁 Cần luyện thêm</button>'); } }, 4000); };
+      rec.onspeechend = () => { stage = 'đã nói xong, chờ Google trả kết quả'; setTimeout(() => { if (!got) { got = true; fin(); try { rec.abort(); } catch (e) { } say('🤔 Chưa nhận ra bạn đọc gì. Thử đọc to, rõ và chậm hơn nhé!<br><button class="btn" data-act="rec">🎙️ Ghi âm so sánh</button> <br><button class="btn" data-act="rec">🎙️ Ghi âm so sánh</button><br><button class="btn" data-act="selfok">✅ Mình đọc tốt</button> <button class="btn" data-act="selfno">🔁 Cần luyện thêm</button>'); } }, 4000); };
       rec.onnomatch = () => { got = true; fin(); say('🤔 Chưa nhận ra từ này. Thử đọc rõ hơn nhé!'); };
       rec.onspeechstart = () => { stage = 'đã nghe thấy tiếng'; say('🗣️ Đang nhận dạng...'); };
-      tmo = setTimeout(() => { if (!got) { got = true; try { rec.abort(); } catch (e) { } say('⏱️ Không có kết quả (dừng ở bước: ' + stage + '). Máy có thể chưa có gói giọng tiếng Trung của Google.<br><button class="btn" data-act="selfok">✅ Mình đọc tốt</button> <button class="btn" data-act="selfno">🔁 Cần luyện thêm</button>'); } }, 9000);
+      tmo = setTimeout(() => { if (!got) { got = true; try { rec.abort(); } catch (e) { } say('⏱️ Không có kết quả (dừng ở bước: ' + stage + '). Máy có thể chưa có gói giọng tiếng Trung của Google.<br><button class="btn" data-act="rec">🎙️ Ghi âm so sánh</button> <br><button class="btn" data-act="rec">🎙️ Ghi âm so sánh</button><br><button class="btn" data-act="selfok">✅ Mình đọc tốt</button> <button class="btn" data-act="selfno">🔁 Cần luyện thêm</button>'); } }, 9000);
       rec.onresult = e => {
         const last = e.results[e.results.length - 1];
         if (!last.isFinal) { say('🗣️ Nghe được: “' + esc((last[0].transcript || '').trim()) + '” ...'); return; }

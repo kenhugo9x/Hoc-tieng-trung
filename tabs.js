@@ -40,7 +40,7 @@
       const w = H.WMAP.get(el.dataset.z); if (!w) return;
       const ex = H.SENTS.filter(s => s.t.includes(w.zh) || s.zh.includes(w.zh)).slice(0, 3);
       H.modal(`<div class="detail"><div class="intro-ico">${w.ico}</div><div class="zh font-zh xl">${esc(w.zh)}</div><div class="py">${H.pyH(w.py)}</div><div class="vi">${esc(w.vi)}</div>
-        <div class="row"><button class="btn btn-secondary" data-act="say" data-t="${esc(w.zh)}">🔊 Nghe</button><button class="btn btn-out" data-act="say" data-t="${esc(w.zh)}" data-r="0.55">🐢 Chậm</button><button class="btn btn-out" data-act="mic" data-t="${esc(w.zh)}">🎤 Đọc thử</button></div>
+        <div class="row"><button class="btn btn-secondary" data-act="say" data-t="${esc(w.zh)}">🔊 Nghe</button><button class="btn btn-out" data-act="say" data-t="${esc(w.zh)}" data-r="0.55">🐢 Chậm</button><button class="btn btn-out" data-act="mic" data-t="${esc(w.zh)}">🎤 Đọc thử</button><button class="btn btn-out" data-act="rec" data-t="${esc(w.zh)}">🎙️ Ghi âm</button></div>
         <div id="micOut" class="muted"></div>
         ${ex.length ? '<h4>Ví dụ</h4>' + ex.map(s => `<div class="ex"><span class="font-zh">${esc(s.zh)}</span> <button class="mini" data-act="say" data-t="${esc(s.zh)}">🔊</button><br>${H.pyH(s.py)}<br><i>${esc(s.vi)}</i></div>`).join('') : ''}
         <button class="btn btn-primary btn-full" style="margin-top:12px" data-act="closeModal">ĐÓNG</button></div>`);
