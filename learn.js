@@ -335,9 +335,11 @@
     const c = R.q[R.i], w = c.w;
     $('#rp').style.width = Math.round(R.i / R.q.length * 100) + '%';
     const ex = H.SENTS.find(s => s.zh.includes(w.zh));
+    const pad = `<div class="pad-wrap"><div class="pad-guide font-zh ${c.mode === 'zh' ? '' : 'off'}">${esc(w.zh)}</div><canvas id="rpad"></canvas></div>
+      <div class="row"><button class="btn btn-out" data-act="padClear">🔄 Xoá nét</button><button class="btn btn-secondary" data-act="mic" data-t="${esc(w.zh)}">🎤 Đọc</button></div><div id="micOut" class="muted small"></div>`;
     const front = c.mode === 'zh'
-      ? `<div class="zh font-zh xl">${esc(w.zh)}</div><div class="py">${H.py(w.py)}</div><button class="spk" data-act="say" data-t="${esc(w.zh)}">🔊</button><div class="muted">Từ này nghĩa là gì?</div>`
-      : `<div class="intro-ico">${w.ico}</div><div class="vi-big">${esc(w.vi)}</div><div class="muted">Nhớ lại chữ Hán + cách đọc</div>`;
+      ? `<div class="zh font-zh xl">${esc(w.zh)}</div><div class="py">${H.py(w.py)}</div><button class="spk" data-act="say" data-t="${esc(w.zh)}">🔊</button><div class="muted">Nghĩa là gì? Có thể chép lại chữ vào khung dưới ✍️</div>${pad}`
+      : `<div class="intro-ico">${w.ico}</div><div class="vi-big">${esc(w.vi)}</div><div class="muted">✍️ Viết chữ Hán vào khung (hoặc 🎤 đọc to), rồi bấm Hiện đáp án</div>${pad}`;
     const back = `<div class="rv-back"><div class="zh font-zh xl">${esc(w.zh)}</div><div class="py">${H.pyH(w.py)}</div><div class="vi">${w.ico} ${esc(w.vi)}</div>
       ${ex ? `<div class="ex"><span class="font-zh">${esc(ex.zh)}</span><br>${H.pyH(ex.py)}<br><i>${esc(ex.vi)}</i></div>` : ''}
       <button class="btn btn-out" data-act="say" data-t="${esc(w.zh)}">🔊 Nghe</button></div>`;
@@ -345,8 +347,23 @@
     $('#rf').innerHTML = R.flip
       ? `<div class="grade"><button class="g0" data-act="grade" data-g="0">😵<small>Quên</small></button><button class="g1" data-act="grade" data-g="1">😕<small>Khó</small></button><button class="g2" data-act="grade" data-g="2">🙂<small>Nhớ</small></button><button class="g3" data-act="grade" data-g="3">🤩<small>Dễ</small></button></div>`
       : `<button class="btn btn-primary btn-full" data-act="flip">HIỆN ĐÁP ÁN</button>`;
+    if (!R.flip) initPad($('#rpad'));
     if (!R.flip && c.mode === 'zh') H.speak(w.zh);
   }
+  function initPad(cv) {
+    if (!cv) return;
+    const wrap = cv.parentElement, W = wrap.clientWidth || 300, Ht = 170, dpr = window.devicePixelRatio || 1;
+    cv.width = W * dpr; cv.height = Ht * dpr; cv.style.width = W + 'px'; cv.style.height = Ht + 'px';
+    const ctx = cv.getContext('2d'); ctx.scale(dpr, dpr); ctx.lineWidth = 8; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.strokeStyle = document.body.classList.contains('dark') ? '#F8FAFC' : '#1E293B';
+    let on = false, last = null;
+    const pos = e => { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+    cv.onpointerdown = e => { on = true; last = pos(e); cv.setPointerCapture(e.pointerId); ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(last.x + .1, last.y + .1); ctx.stroke(); e.preventDefault(); };
+    cv.onpointermove = e => { if (!on) return; const p = pos(e); ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(p.x, p.y); ctx.stroke(); last = p; e.preventDefault(); };
+    cv.onpointerup = cv.onpointercancel = () => { on = false; };
+    H._padClear = () => ctx.clearRect(0, 0, W, Ht);
+  }
+  H.A.padClear = () => H._padClear && H._padClear();
   H.A.flip = () => { R.flip = true; drawReview(); H.speak(R.q[R.i].w.zh); };
   H.A.grade = el => {
     const g = +el.dataset.g, c = R.q[R.i];

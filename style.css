@@ -253,3 +253,9 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .detail { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; } .detail .py { font-size: 20px; } .detail .vi { font-size: 17px; color: var(--text); }
 .toast { position: fixed; top: 20px; left: 50%; transform: translateX(-50%); background: #0F172A; color: #fff; padding: 10px 18px; border-radius: 18px; font-size: 13px; font-weight: 700; z-index: 200; box-shadow: 0 10px 25px rgba(0, 0, 0, .25); max-width: 90vw; text-align: center; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+.pad-wrap { position: relative; width: 100%; height: 170px; border: 2px dashed #94A3B8; border-radius: 16px; background: var(--surface2); overflow: hidden; touch-action: none; }
+.pad-wrap canvas { position: absolute; inset: 0; touch-action: none; cursor: crosshair; }
+.pad-guide { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 110px; font-weight: 900; color: rgba(148,163,184,.3); pointer-events: none; white-space: nowrap; overflow: hidden; }
+.pad-guide.off { display: none; }
+.rv-card { min-height: 0; }
