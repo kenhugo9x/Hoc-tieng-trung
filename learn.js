@@ -19,7 +19,7 @@
   });
   LES.forEach((l, i) => l.idx = i);
   const isDone = l => S.done[l.id] != null;
-  const unlocked = l => l.idx === 0 || isDone(l) || isDone(LES[l.idx - 1]);
+  const unlocked = l => isDone(l) || ((l.idx === 0 || isDone(LES[l.idx - 1])) && (H.full() || l.idx < H.TRIAL));
   const currentLesson = () => LES.find(l => !isDone(l));
   H.LES = LES;
 
@@ -33,6 +33,7 @@
         <div class="goal-row"><span>Mục tiêu hôm nay</span><span style="color:var(--secondary)">${S.dailyXp} / ${S.goal} XP</span></div>
         <div class="goal-track"><div class="goal-fill" style="width:${pct}%"></div></div></div></div>
       <div class="panda-box" data-act="tip"><div class="panda-emoji">🐼</div><div class="panda-text">${esc(rnd(TIPS))}</div></div>
+      ${H.full() ? '' : '<div class="trial-bar">🎁 Bạn đang ở chế độ <b>trải nghiệm</b> (chỉ ' + H.TRIAL + ' bài đầu). Tạo tài khoản và đồng ý điều khoản để học đầy đủ.<button class="btn btn-primary btn-sm" data-act="trialUp">Tạo tài khoản</button></div>'}
       ${cur ? `<button class="btn btn-primary btn-full cta" data-act="lesson" data-id="${cur.id}">▶ Tiếp tục: ${esc(cur.u.title)} • ${esc(cur.title)}</button>` : '<div class="panda-box"><div class="panda-emoji">🏆</div><div class="panda-text">Bạn đã hoàn thành toàn bộ lộ trình! Hãy ôn tập SRS mỗi ngày để nhớ lâu nhé.</div></div>'}
       <div class="quick-box"><div class="quick-title">⚡ Phản xạ nhanh <small>chạm để nghe</small></div>
         <div class="quick-row">${PHRASES.map((p, i) => `<button class="quick-btn" data-act="phrase" data-i="${i}">${p.ico} ${esc(p.label)}</button>`).join('')}</div></div>`;
@@ -57,6 +58,7 @@
   H.A.lesson = el => {
     const l = LES.find(x => x.id === el.dataset.id);
     if (!l) return;
+    if (!H.full() && l.idx >= H.TRIAL && !isDone(l)) return H.A.trialUp(true);
     if (!unlocked(l)) return H.toast('🔒 Hãy hoàn thành bài trước đó nhé!');
     H.tickHearts();
     if (S.hearts <= 0) return heartsOut();

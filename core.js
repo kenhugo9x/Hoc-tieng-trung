@@ -25,7 +25,7 @@
   const KEY = 'hanyu_hybrid_v2';
   const DEF = () => ({
     xp: 0, dailyXp: 0, day: '', goal: 50, streak: 0, best: 0, last: '', hearts: 5, heartTs: 0, gems: 50,
-    done: {}, srs: {}, hard: [], days: [], lessons: 0, ok: 0, bad: 0, welcomed: false, tourDone: false, acct: null, lb: { on: false, id: '', cache: null, at: 0, del: '' }, acctAsked: false,
+    done: {}, srs: {}, hard: [], days: [], lessons: 0, ok: 0, bad: 0, welcomed: false, tourDone: false, acct: null, terms: null, lb: { on: false, id: '', cache: null, at: 0, del: '' }, acctAsked: false,
     set: { py: true, tone: true, sfx: true, dark: false, rate: 0.9, rec: true, asr: false, asrIn: false }
   });
   function load() {
@@ -37,6 +37,9 @@
     return d;
   }
   const S = H.S = load();
+  if (S.acct && !S.terms) S.terms = { ok: true, at: Date.now(), legacy: 1 };   // tài khoản có từ trước: coi như đã đồng ý
+  H.full = () => !!(S.acct && S.terms && S.terms.ok);   // học đầy đủ khi đã tạo tài khoản và đồng ý điều khoản
+  H.TRIAL = 2;                                           // số bài được học thử khi chưa có tài khoản
   H.save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } H.syncTop(); };
   H.replaceState = obj => { Object.keys(S).forEach(k => delete S[k]); Object.assign(S, DEF(), obj || {}); S.set = Object.assign(DEF().set, (obj && obj.set) || {}); H.save(); };
 
@@ -208,7 +211,7 @@
   };
 
   /* ---------- PWA: service worker & cài đặt ---------- */
-  H.VER = 'v2.4.0';
+  H.VER = 'v2.5.0';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;

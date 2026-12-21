@@ -73,6 +73,7 @@
   };
   H.gate = () => {
     H.afterAcct = next;
+    if (!(S.terms && S.terms.ok)) return H.notice(() => H.gate());
     H.modal(`<div class="center"><img src="icons/logo-96.png" width="72" height="72" alt="" style="border-radius:18px"><h3>Chào mừng đến với M-学汉语</h3>
       <p class="muted small">Tạo tài khoản offline để giữ tiến độ học. Tài khoản lưu ngay trên máy này, <b>không cần mạng, không cần mật khẩu</b>. Khi đổi điện thoại (Android hay iPhone đều được), hãy <b>lưu mã/file tài khoản ở máy cũ</b> rồi đăng nhập lại trên máy mới để <b>không mất dữ liệu cũ</b>.</p>
       <input id="acctName" class="search" maxlength="30" placeholder="Nhập tên của bạn" autocomplete="off">
@@ -81,9 +82,24 @@
       <button class="btn btn-out btn-full" data-act="acctLater">Để sau</button>
       <button class="termsbtn" data-act="terms">🔒 Điều khoản sử dụng &amp; quyền riêng tư <small>(bấm để đọc)</small></button></div>`);
   };
+  /* Thông báo ngắn trước điều khoản: Đồng ý (học đầy đủ) hoặc Bỏ qua (chỉ trải nghiệm) */
+  H.notice = cb => {
+    H.noticeCb = cb;
+    H.modal(`<div class="center"><div style="font-size:42px">📜</div><h3>Vui lòng xem điều khoản</h3>
+      <p class="muted small">Trước khi tạo tài khoản, hãy xem <b>Điều khoản sử dụng & quyền riêng tư</b> (ngắn gọn, 7 ý). Đồng ý để học đầy đủ. Nếu bỏ qua, bạn chỉ được <b>trải nghiệm ${H.TRIAL} bài đầu</b>.</p>
+      <button class="btn btn-out btn-full" data-act="terms">📜 Xem điều khoản</button>
+      <button class="btn btn-primary btn-full" data-act="noticeOk">✅ TÔI ĐỒNG Ý</button>
+      <button class="btn btn-out btn-full" data-act="noticeSkip">Bỏ qua (chỉ trải nghiệm)</button></div>`);
+  };
+  Object.assign(H.A, {
+    noticeShow: () => H.notice(H.noticeCb),
+    noticeOk: () => { S.terms = { ok: true, at: Date.now() }; H.save(); const f = H.noticeCb; H.noticeCb = null; H.closeModal(); f && f(); },
+    noticeSkip: () => { H.noticeCb = null; H._pn = ''; H.closeModal(); if (H.afterAcct) H.A.acctLater(); },
+    trialUp: soft => { if (soft === true) H.toast('🔒 Chế độ trải nghiệm chỉ gồm ' + H.TRIAL + ' bài đầu'); S.acctAsked = false; H.save(); H.gate(); }
+  });
   H.A.acctLater = () => { S.acctAsked = true; H.save(); H.closeModal(); next(); };
   H.A.terms = () => {
-    const back = H.afterAcct ? 'acctCancel' : 'closeModal';
+    const back = H.noticeCb ? 'noticeShow' : (H.afterAcct ? 'acctCancel' : 'closeModal');
     H.modal(`<h3>📜 Điều khoản & quyền riêng tư</h3><ol class="terms">
       <li><b>Mục đích:</b> M-学汉语 là app học tiếng Trung miễn phí, dùng cho việc học cá nhân.</li>
       <li><b>Dữ liệu lưu trên máy bạn:</b> tiến trình học (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên tài khoản bạn tự nhập. App không thu thập, không bán và không gửi đi thông tin cá nhân nào khác.</li>
@@ -94,5 +110,8 @@
       <li><b>Nhà phát triển:</b> Nguyễn Mùa (AI-Assisted Development). Tiếp tục sử dụng nghĩa là bạn đồng ý với các điều khoản này.</li></ol>
       <button class="btn btn-primary btn-full" data-act="${back}">ĐÃ HIỂU</button>`);
   };
-  window.addEventListener('load', () => hideSplash(() => { if (!S.acct && !S.acctAsked) H.gate(); else next(); }));
+  const start = () => { if (!S.acct && !S.acctAsked) { S.terms && S.terms.ok ? H.gate() : H.firstNotice(); } else next(); };
+  /* lần đầu: thông báo điều khoản → đồng ý thì sang tạo tài khoản, bỏ qua thì vào chế độ trải nghiệm */
+  H.firstNotice = () => { H.afterAcct = next; H.notice(() => H.gate()); };
+  window.addEventListener('load', () => hideSplash(start));
 })();

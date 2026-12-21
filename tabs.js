@@ -208,7 +208,7 @@
       if (!d || typeof d !== 'object' || !('xp' in d)) throw 0;
       const nm = (j.name || (d.acct && d.acct.name) || (S.acct && S.acct.name) || 'Người học').toString().slice(0, 30);
       const acct = Object.assign({}, d.acct || {}, { name: nm, saved: Date.now() });
-      H.replaceState(Object.assign({}, d, { acct, welcomed: true }));
+      H.replaceState(Object.assign({}, d, { acct, welcomed: true, terms: d.terms && d.terms.ok ? d.terms : { ok: true, at: Date.now(), login: 1 } }));
       H.closeModal(); H.rerender(); H.toast('✅ Đăng nhập thành công, đã khôi phục dữ liệu của ' + nm);
       if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.go('learn'); f(); } else H.go('me');
       return true;
@@ -216,10 +216,12 @@
   }
   Object.assign(H.A, {
     acctNew: () => {
-      const v = (($('#acctName') || {}).value || '').trim();
+      const v = ((($('#acctName') || {}).value) || H._pn || '').trim();
       if (v.length < 2) return H.toast('Hãy nhập tên (ít nhất 2 ký tự)');
+      if (!(S.terms && S.terms.ok)) { H._pn = v; return H.notice(() => H.A.acctNew()); }
+      H._pn = '';
       S.acct = { name: v.slice(0, 30), id: Math.random().toString(36).slice(2, 10), created: Date.now(), saved: 0 }; H.save();
-      if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.closeModal(); H.toast('🎉 Đã tạo tài khoản ' + S.acct.name); return f(); }
+      if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.closeModal(); H.rerender(); H.toast('🎉 Đã tạo tài khoản ' + S.acct.name); return f(); }
       H.views.me();
       H.modal(`<div class="center"><div style="font-size:46px">🎉</div><h3>Đã tạo tài khoản “${esc(S.acct.name)}”</h3><p class="muted">Từ giờ tiến độ gắn với tài khoản này. Nhớ bấm <b>Lưu tài khoản</b> (file hoặc mã) trước khi đổi điện thoại, rồi đăng nhập lại trên máy mới. App chỉ lưu tiến trình học tập trên máy bạn.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button></div>`);
     },
@@ -241,7 +243,7 @@
       }
       H.views.me(); H.toast(ok ? '📋 Đã sao chép mã. Hãy dán vào Ghi chú hoặc gửi cho chính bạn' : '⚠️ Không sao chép được, hãy dùng “Lưu thành file”');
     },
-    acctLogin: () => H.modal(`<h3>🔑 Đăng nhập tài khoản</h3><p class="muted small">Dữ liệu hiện có trên máy này sẽ được thay bằng dữ liệu của tài khoản bạn đăng nhập.</p>
+    acctLogin: () => H.modal(`<h3>🔑 Đăng nhập tài khoản</h3><p class="muted small">Dữ liệu hiện có trên máy này sẽ được thay bằng dữ liệu của tài khoản bạn đăng nhập. Đăng nhập nghĩa là bạn đồng ý với <a href="#" data-act="terms">điều khoản sử dụng</a>.</p>
       <textarea id="acctCodeIn" class="search" rows="4" placeholder="Dán mã tài khoản (bắt đầu bằng MHX1.)" style="height:auto"></textarea>
       <button class="btn btn-secondary btn-full" data-act="acctLoginCode">Đăng nhập bằng mã</button>
       <button class="btn btn-outline btn-full" data-act="import">📁 Chọn file tài khoản</button>
