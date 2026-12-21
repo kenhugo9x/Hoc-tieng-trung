@@ -287,3 +287,5 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .movebox { margin: 10px 0 0; background: rgba(2,132,199,.08); border-radius: 12px; padding: 8px 12px; font-size: 13px; text-align: left; } .movebox summary { font-weight: 800; cursor: pointer; } .movebox ol { margin: 8px 0 2px; padding-left: 18px; line-height: 1.45; }
 .tgl.locked-on { opacity: .5; cursor: not-allowed; pointer-events: none; }
 .stylus-tip { font-size: 12.5px; color: var(--muted); text-align: center; margin: 0 4px 12px; line-height: 1.4; }
+.termsbtn { display: block; width: 100%; margin: 10px 0 0; padding: 10px 12px; border: 2px solid var(--border); border-radius: 14px; background: var(--surface2, #F1F5F9); color: var(--text, inherit); font: inherit; font-size: 13px; font-weight: 800; text-align: center; cursor: pointer; } .termsbtn small { font-weight: 600; opacity: .7; }
+.terms { text-align: left; font-size: 13px; line-height: 1.45; padding-left: 20px; margin: 8px 0 14px; } .terms li { margin-bottom: 7px; }

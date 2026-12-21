@@ -156,7 +156,7 @@
         <div class="stat"><b>${S.lessons}</b><span>✅ Bài đã xong</span></div><div class="stat"><b>${S.best}</b><span>🏅 Chuỗi dài nhất</span></div></div>
       <div class="card"><h3>Tuần này</h3><div class="week">${week}</div></div>
       <div class="card"><h3>Mục tiêu mỗi ngày</h3><div class="chip-row">${[20, 50, 100, 150].map(g => `<button class="chip ${S.goal === g ? 'active' : ''}" data-act="goal" data-g="${g}">${g} XP${g === 20 ? ' • nhẹ' : g === 50 ? ' • vừa' : g === 100 ? ' • chăm' : ' • cao'}</button>`).join('')}</div></div>
-      <div class="card"><h3>🏆 Giải đấu tuần <small>đối thủ máy, chạy offline</small></h3>${leaderboard().map((r, i) => `<div class="rank-item ${r.me ? 'me' : ''}"><div><b>${i + 1}.</b> ${r.me ? '🐼' : '🎓'} ${esc(r.n)}</div><b style="color:#0284C7">${r.xp} XP</b></div>`).join('')}</div>
+      <div class="card" id="lbCard">${H.lb && H.lb.enabled() ? H.lb.card() : `<h3>🏆 Giải đấu tuần <small>đối thủ máy, chạy offline</small></h3>${leaderboard().map((r, i) => `<div class="rank-item ${r.me ? 'me' : ''}"><div><b>${i + 1}.</b> ${r.me ? '🐼' : '🎓'} ${esc(r.n)}</div><b style="color:#0284C7">${r.xp} XP</b></div>`).join('')}`}</div>
       <div class="card" id="acctCard">${acctCard()}</div>
       <div class="card"><h3>Cài đặt</h3>
         ${tg('py', 'Hiện Pinyin', 'Tắt để luyện đọc chữ Hán thật')}${tg('tone', 'Màu theo thanh điệu', 'Thanh 1 đỏ • 2 cam • 3 xanh lá • 4 xanh dương')}
@@ -186,7 +186,7 @@
       <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đã có tài khoản? Đăng nhập</button>
       <details class="movebox"><summary>📱 Chuyển sang điện thoại mới (Android ⇄ iPhone)</summary>
         <ol><li><b>Máy cũ:</b> bấm “Sao chép mã tài khoản” rồi dán vào Zalo/Ghi chú gửi cho chính bạn (hoặc “Lưu tài khoản thành file”).</li><li><b>Máy mới:</b> mở app, ở màn tài khoản chọn “Đã có tài khoản? Đăng nhập”, dán mã (hoặc chọn file).</li><li>Làm bước 1 <b>trước khi</b> xoá app hoặc đổi máy. Hai máy không tự đồng bộ: học thêm trên máy cũ thì phải lưu và đăng nhập lại.</li></ol></details>
-      <p class="privbox">🔒 <b>Quyền riêng tư:</b> app <b>không thu thập, không gửi đi và không lưu trữ thông tin cá nhân</b> nào của bạn. Chỉ có <b>tiến trình học tập</b> (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên bạn tự nhập, nằm ngay trên điện thoại này. Ghi âm khi luyện nói chỉ xử lý tức thời trên máy, không lưu và không gửi đi. Chỉ mục Tập viết cần mạng để tải nét chữ.</p>`;
+      <button class="termsbtn" data-act="terms">🔒 Điều khoản sử dụng &amp; quyền riêng tư <small>(bấm để đọc)</small></button>`;
     const old = !a.saved || Date.now() - a.saved > 7 * 864e5, has = S.xp > 0;
     return `<h3>🔐 Tài khoản: ${esc(a.name)}</h3>
       <p class="muted small">Tiến độ của <b>${esc(a.name)}</b> đang nằm trên máy này. App chưa tự đồng bộ giữa các máy, vì vậy <b>trước khi đổi điện thoại hoặc xoá app</b> hãy lưu tài khoản bằng file hoặc mã, rồi bấm “Đăng nhập” trên máy mới.</p>
@@ -197,7 +197,7 @@
       <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="acctOut">🚪 Đăng xuất khỏi tài khoản</button>
       <details class="movebox"><summary>📱 Chuyển sang điện thoại mới (Android ⇄ iPhone)</summary>
         <ol><li><b>Máy cũ:</b> bấm “Sao chép mã tài khoản” rồi dán vào Zalo/Ghi chú gửi cho chính bạn (hoặc “Lưu tài khoản thành file”).</li><li><b>Máy mới:</b> mở app, ở màn tài khoản chọn “Đã có tài khoản? Đăng nhập”, dán mã (hoặc chọn file).</li><li>Làm bước 1 <b>trước khi</b> xoá app hoặc đổi máy. Hai máy không tự đồng bộ: học thêm trên máy cũ thì phải lưu và đăng nhập lại.</li></ol></details>
-      <p class="privbox">🔒 <b>Quyền riêng tư:</b> app <b>không thu thập, không gửi đi và không lưu trữ thông tin cá nhân</b> nào của bạn. Chỉ có <b>tiến trình học tập</b> (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên bạn tự nhập, nằm ngay trên điện thoại này. Ghi âm khi luyện nói chỉ xử lý tức thời trên máy, không lưu và không gửi đi. Chỉ mục Tập viết cần mạng để tải nét chữ.</p>`;
+      <button class="termsbtn" data-act="terms">🔒 Điều khoản sử dụng &amp; quyền riêng tư <small>(bấm để đọc)</small></button>`;
   }
   function doImport(text) {
     let raw = (text || '').trim(), j;
@@ -221,7 +221,7 @@
       S.acct = { name: v.slice(0, 30), id: Math.random().toString(36).slice(2, 10), created: Date.now(), saved: 0 }; H.save();
       if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.closeModal(); H.toast('🎉 Đã tạo tài khoản ' + S.acct.name); return f(); }
       H.views.me();
-      H.modal(`<div class="center"><div style="font-size:46px">🎉</div><h3>Đã tạo tài khoản “${esc(S.acct.name)}”</h3><p class="muted">Từ giờ tiến độ gắn với tài khoản này. Nhớ bấm <b>Lưu tài khoản</b> (file hoặc mã) trước khi đổi điện thoại, rồi đăng nhập lại trên máy mới. App chỉ lưu tiến trình học tập trên máy bạn, không thu thập thông tin cá nhân nào khác.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button></div>`);
+      H.modal(`<div class="center"><div style="font-size:46px">🎉</div><h3>Đã tạo tài khoản “${esc(S.acct.name)}”</h3><p class="muted">Từ giờ tiến độ gắn với tài khoản này. Nhớ bấm <b>Lưu tài khoản</b> (file hoặc mã) trước khi đổi điện thoại, rồi đăng nhập lại trên máy mới. App chỉ lưu tiến trình học tập trên máy bạn.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button></div>`);
     },
     acctFile: () => {
       S.acct.saved = Date.now(); H.save();

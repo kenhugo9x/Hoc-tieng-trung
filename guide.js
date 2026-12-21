@@ -79,8 +79,20 @@
       <button class="btn btn-primary btn-full" data-act="acctNew">✨ TẠO TÀI KHOẢN</button>
       <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đã có tài khoản? Đăng nhập</button>
       <button class="btn btn-out btn-full" data-act="acctLater">Để sau</button>
-      <p class="privbox">🔒 <b>Quyền riêng tư:</b> app <b>không thu thập, không gửi đi và không lưu trữ thông tin cá nhân</b> nào của bạn. Chỉ có <b>tiến trình học tập</b> (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên bạn tự nhập, nằm ngay trên điện thoại này. Ghi âm khi luyện nói chỉ xử lý tức thời trên máy, không lưu và không gửi đi. Chỉ mục Tập viết cần mạng để tải nét chữ.</p></div>`);
+      <button class="termsbtn" data-act="terms">🔒 Điều khoản sử dụng &amp; quyền riêng tư <small>(bấm để đọc)</small></button></div>`);
   };
   H.A.acctLater = () => { S.acctAsked = true; H.save(); H.closeModal(); next(); };
+  H.A.terms = () => {
+    const back = H.afterAcct ? 'acctCancel' : 'closeModal';
+    H.modal(`<h3>📜 Điều khoản & quyền riêng tư</h3><ol class="terms">
+      <li><b>Mục đích:</b> M-学汉语 là app học tiếng Trung miễn phí, dùng cho việc học cá nhân.</li>
+      <li><b>Dữ liệu lưu trên máy bạn:</b> tiến trình học (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên tài khoản bạn tự nhập. App không thu thập, không bán và không gửi đi thông tin cá nhân nào khác.</li>
+      <li><b>Ghi âm:</b> chỉ xử lý tức thời trên máy để chấm thanh điệu, không lưu và không gửi đi.</li>
+      <li><b>Bảng xếp hạng (tuỳ chọn, mặc định tắt):</b> chỉ khi bạn bấm “Tham gia”, app gửi lên máy chủ 3 thông tin: tên tài khoản, XP tuần này và một mã ngẫu nhiên. Mọi người tham gia thấy tên và XP của nhau, nên hãy dùng tên không tiết lộ thông tin cá nhân. Bấm “Rời bảng” để xoá khỏi máy chủ.</li>
+      <li><b>Tài khoản offline:</b> không tự đồng bộ giữa các máy. Bạn tự lưu file hoặc mã; nếu mất file và xoá app thì không khôi phục được.</li>
+      <li><b>Trách nhiệm:</b> app cung cấp “nguyên trạng”. Nội dung học và điểm chấm phát âm chỉ mang tính tham khảo.</li>
+      <li><b>Nhà phát triển:</b> Nguyễn Mùa (AI-Assisted Development). Tiếp tục sử dụng nghĩa là bạn đồng ý với các điều khoản này.</li></ol>
+      <button class="btn btn-primary btn-full" data-act="${back}">ĐÃ HIỂU</button>`);
+  };
   window.addEventListener('load', () => hideSplash(() => { if (!S.acct && !S.acctAsked) H.gate(); else next(); }));
 })();
