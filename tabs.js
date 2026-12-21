@@ -158,7 +158,7 @@
       <div class="card"><h3>🏆 Giải đấu tuần <small>đối thủ máy, chạy offline</small></h3>${leaderboard().map((r, i) => `<div class="rank-item ${r.me ? 'me' : ''}"><div><b>${i + 1}.</b> ${r.me ? '🐼' : '🎓'} ${esc(r.n)}</div><b style="color:#0284C7">${r.xp} XP</b></div>`).join('')}</div>
       <div class="card"><h3>Cài đặt</h3>
         ${tg('py', 'Hiện Pinyin', 'Tắt để luyện đọc chữ Hán thật')}${tg('tone', 'Màu theo thanh điệu', 'Thanh 1 đỏ • 2 cam • 3 xanh lá • 4 xanh dương')}
-        ${tg('sfx', 'Âm thanh hiệu ứng')}${tg('rec', 'Chấm giọng bằng ghi âm', 'Bật: chấm thanh điệu ngay trên máy (khuyên dùng). Tắt: dùng nhận giọng của Google nếu máy hỗ trợ')}${tg('dark', 'Chế độ tối')}${tg('unlock', 'Mở khoá toàn bộ lộ trình', 'Nếu bạn muốn học nhảy cóc')}
+        ${tg('sfx', 'Âm thanh hiệu ứng')}${tg('dark', 'Chế độ tối')}${tg('unlock', 'Mở khoá toàn bộ lộ trình', 'Nếu bạn muốn học nhảy cóc')}
         <label class="tgl col"><div><b>Tốc độ đọc: <span id="rateV">${S.set.rate.toFixed(2)}x</span></b></div><input type="range" min="0.5" max="1.2" step="0.05" value="${S.set.rate}" data-set="rate"></label>
         <button class="btn btn-outline btn-full" data-act="say" data-t="你好！欢迎学习中文。">🔊 Thử giọng đọc</button></div>
       <div class="card"><h3>Ứng dụng & dữ liệu</h3>
