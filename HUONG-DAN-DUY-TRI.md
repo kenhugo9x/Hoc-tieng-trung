@@ -1,0 +1,90 @@
+# Hướng dẫn duy trì app M-学汉语
+
+Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy trì app, kể cả khi không còn dùng gói Claude trả phí. Toàn bộ mã nguồn nằm trong kho GitHub này, không phụ thuộc vào Claude.
+
+## 1. Thông tin chính
+- App (GitHub Pages): https://kenhugo9x.github.io/Hoc-tieng-trung/
+- Kho mã: https://github.com/kenhugo9x/hoc-tieng-trung (nhánh `main`, Pages phát hành từ nhánh này)
+- Tác giả: Nguyễn Mùa (AI-Assisted Development)
+- Bảng xếp hạng: Firebase Realtime Database, dự án `Hoc-tieng-Trung`, máy chủ Singapore
+  - Địa chỉ: `https://hoc-tieng-trung-39e9e-default-rtdb.asia-southeast1.firebasedatabase.app` (không bí mật, đã nằm trong `config.js`)
+  - Luật bảo mật (Rules): xem `HUONG-DAN-BANG-XEP-HANG.md`. Nếu mất, dán lại đoạn JSON trong đó rồi bấm Xuất bản.
+- Phiên bản hiện tại: xem `H.VER` trong `core.js` (và `VERSION` trong `sw.js`)
+
+## 2. Cấu trúc kho
+| File | Việc |
+|---|---|
+| `index.html` | Khung trang, thứ tự nạp script |
+| `data.js` | 13 chặng gốc: từ vựng, mẫu câu |
+| `newdata.js` | Nội dung mới theo tuần (đợt 1-8), tự mở theo ngày |
+| `speakq.js` | Luyện nói theo chủ đề (55 câu hỏi) |
+| `core.js` | Lõi: trạng thái, âm thanh, đọc giọng, tên bị cấm (`H.badName`), phiên bản |
+| `learn.js` | Lộ trình, bài học, ôn tập SRS, hội thoại, chấm giọng (ghi âm) |
+| `tabs.js` | Tab Từ vựng, Phát âm, Cá nhân, tài khoản offline |
+| `guide.js` | Màn hình khởi động, hướng dẫn, điều khoản |
+| `lb.js`, `config.js` | Bảng xếp hạng thật (Firebase) |
+| `tone.js` | Chấm thanh điệu offline |
+| `sw.js` | Service worker (chạy offline, cập nhật) |
+| `nhac-viec.json`, `.github/workflows/nhac-viec.yml` | Tự tạo Issue nhắc việc (GitHub gửi email cho bạn) |
+| `vosk/`, `asr.js` | Nhận dạng giọng offline, đang ẩn (không dùng) |
+
+## 3. Quy tắc phiên bản (quan trọng)
+- **Có tính năng mới hoặc sửa lỗi:** tăng `H.VER` trong `core.js` VÀ `VERSION` trong `sw.js` (ví dụ `v2.7.0` → `v2.7.1`, và `'hanyu-v2.7.1'`). Người dùng sẽ thấy thông báo cập nhật.
+- **Chỉ thêm nội dung (đợt từ mới, câu hỏi luyện nói):** KHÔNG đổi `H.VER`. Nhưng vẫn phải đổi `VERSION` trong `sw.js` để máy người dùng tải file mới (số hiển thị không đổi).
+- Thêm file mới (`.js`, ảnh...) thì phải ghi vào danh sách `CORE` trong `sw.js` và `index.html`.
+
+## 4. Lịch nội dung tự mở (7 ngày một đợt)
+Cấu hình trong `newdata.js`: `DRIP_START = '2026-12-22'`, `DRIP_DAYS = 7`, `FRESH_DAYS = 3` (từ mới ép hiện pinyin 3 ngày đầu).
+
+| Đợt | Ngày mở | Chủ đề |
+|---|---|---|
+| 1 | 22/12/2026 | Điện thoại & mạng |
+| 2 | 29/12/2026 | Ký túc xá |
+| 3 | 05/01/2027 | Lương & ngân hàng |
+| 4 | 12/01/2027 | Cơ thể & sức khỏe |
+| 5 | 19/01/2027 | Chỉ thị công việc |
+| 6 | 26/01/2027 | Mua sắm online |
+| 7 | 02/02/2027 | Lễ Tết & chúc mừng |
+| 8 | 09/02/2027 | Kết bạn & rủ đi chơi |
+
+**Sau 09/02/2027 hết nội dung soạn sẵn.** Cần thêm đợt mới (xem mục 6).
+
+## 5. Nhắc việc qua email (không cần Claude)
+- Workflow `nhac-viec.yml` chạy mỗi sáng 07:30 (giờ Việt Nam). Đúng ngày trong `nhac-viec.json` thì tạo một Issue trên GitHub, GitHub gửi email vào hộp thư gắn với tài khoản `kenhugo9x`.
+- Để chắc chắn nhận email: GitHub → Settings → Notifications → bật Email; vào kho → Watch → chọn "All activity" hoặc "Custom: Issues".
+- Muốn thêm nhắc việc: thêm một dòng vào `nhac-viec.json` (`date` dạng `YYYY-MM-DD`, `title`, `body`).
+- Chạy thử ngay: tab Actions → "Nhắc việc app" → Run workflow (chỉ tạo Issue nếu hôm nay có trong danh sách).
+- Lưu ý: GitHub tự tắt workflow có lịch nếu kho không có hoạt động trong 60 ngày. Nếu thấy hết nhắc, vào tab Actions bấm Enable.
+
+## 6. Soạn thêm nội dung (khi hết đợt 8)
+1. Mở `newdata.js`, thêm đợt mới vào cuối mảng `DRIP` (mã `n9`, `n10`...) theo đúng định dạng:
+   - Từ: `'chữ|pinyin|nghĩa Việt|emoji'` (12 từ mỗi đợt)
+   - Câu: `'chữ Hán|pinyin|nghĩa|token token'` (4 câu; ghép các token phải đúng bằng câu bỏ dấu câu)
+   - Từ không được trùng với từ đã có ở đợt/chặng khác.
+2. Mở `speakq.js`, thêm 2 dòng `sq('n9', ...)` cho đợt đó (câu hỏi, gợi ý, câu trả lời, từng từ kèm pinyin + vai trò, mẹo ngữ pháp).
+3. Đổi `VERSION` trong `sw.js` (không đổi `H.VER` nếu chỉ thêm nội dung).
+4. Chạy kiểm tra (mục 8), rồi commit và push lên `main`. Đợt sau ngày mở tự hiện.
+5. Thêm dòng nhắc việc tương ứng vào `nhac-viec.json`.
+
+## 7. Việc nên làm định kỳ
+- Xem bảng xếp hạng: Firebase → Realtime Database → Dữ liệu → nhánh `lb` → xoá mục có tên không phù hợp (bộ lọc tên không bắt hết mọi trường hợp). Thêm từ bị lọt vào `H.badName` trong `core.js`.
+- Đọc góp ý của người dùng, ghi vào danh sách việc cần làm (mục 9).
+- Điều khoản nằm trong `guide.js` (hàm `H.A.terms`). Nếu đổi cách dùng dữ liệu, phải sửa điều khoản.
+
+## 8. Kiểm tra trước khi đẩy lên
+- Cú pháp: `for f in *.js; do node --check $f; done`
+- Chạy thử trên máy: `python3 -m http.server 8000` rồi mở `http://localhost:8000`
+- Với nội dung mới: kiểm tra không có từ trùng, token ghép đúng câu, pinyin khớp (đã có cách làm trong lịch sử các lần cập nhật).
+- Sau khi push, chờ 1-2 phút rồi mở app thật, bấm "Cập nhật" khi thấy thông báo.
+
+## 9. Hạn chế đã biết và ý tưởng sau này
+- Điểm bảng xếp hạng do máy người dùng tự gửi nên có thể bị gian lận (chấp nhận được cho nhóm bạn bè). Muốn chặt hơn cần đăng nhập thật (Firebase Authentication).
+- Luyện nói chỉ chấm thanh điệu theo câu mẫu, không hiểu nội dung người dùng nói. Nhận dạng giọng (thư mục `vosk/`) đang ẩn vì chạy chưa ổn trên Xiaomi.
+- Tài khoản là offline, không tự đồng bộ giữa các máy; người dùng phải lưu file hoặc mã.
+- Nội dung từ vựng do AI soạn, nên nhờ người biết tiếng Trung rà soát nghĩa và pinyin.
+- Ý tưởng: thêm câu hỏi luyện nói cho chặng gốc, nhắc ôn tập hằng ngày, đồng bộ nhiều máy.
+
+## 10. Lời nhắn khi nhờ Claude (hoặc AI khác) tiếp tục
+Dán nội dung sau vào cuộc trò chuyện mới:
+
+> Mình có một PWA học tiếng Trung tên "M-学汉语" (JavaScript thuần, giao diện tiếng Việt), kho GitHub kenhugo9x/hoc-tieng-trung, chạy trên GitHub Pages. Hãy đọc HUONG-DAN-DUY-TRI.md trong kho trước. Quy tắc: không bịa thông tin, hỏi lại khi thiếu dữ kiện quan trọng, chỉ lên số phiên bản khi có tính năng mới, kiểm tra trước khi kết luận. Việc hôm nay: …

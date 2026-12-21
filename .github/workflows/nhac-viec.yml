@@ -1,0 +1,25 @@
+name: Nhắc việc app M-学汉语
+# Mỗi sáng 07:30 (giờ Việt Nam) kiểm tra nhac-viec.json; đúng ngày thì tạo Issue, GitHub sẽ gửi email cho chủ kho.
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch: {}
+permissions:
+  issues: write
+  contents: read
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tạo Issue nhắc việc hôm nay
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          today=$(TZ=Asia/Ho_Chi_Minh date +%F)
+          jq -c --arg d "$today" '.[] | select(.date==$d)' nhac-viec.json | while read -r r; do
+            title=$(echo "$r" | jq -r .title); body=$(echo "$r" | jq -r .body)
+            if [ -z "$(gh issue list --state all --search "\"$title\" in:title" --json number -q '.[0].number')" ]; then
+              gh issue create --title "$title" --body "$body"
+            fi
+          done
