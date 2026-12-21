@@ -132,15 +132,6 @@
   H.A.hwquiz = () => { if (hwObj) { hwObj.quiz({ onComplete: () => { H.sfx('ok'); H.toast('✅ Viết đúng thứ tự nét! +3 XP'); H.addXp(3); } }); } };
 
   /* ---------- CÁ NHÂN ---------- */
-  const BOTS = [['Minh Anh', 38], ['Tuấn Kỹ Thuật', 30], ['Lan Hương', 24], ['Hoàng Long', 20], ['Thu Trang', 15], ['Đức Anh', 10]];
-  const hash = s => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
-  function leaderboard() {
-    const di = (new Date().getDay() + 6) % 7, frac = di + new Date().getHours() / 24;
-    const wk = (S.wk && S.wk.k) || '';
-    const rows = BOTS.map(([n, p]) => ({ n, xp: Math.round(p * (frac + 0.5) * (0.8 + (hash(n + wk) % 40) / 100)) }));
-    rows.push({ n: 'Bạn', xp: (S.wk && S.wk.xp) || 0, me: true });
-    return rows.sort((a, b) => b.xp - a.xp);
-  }
   H.views.me = function () {
     H.syncTop();
     const lvl = Math.floor(S.xp / 150) + 1, into = S.xp % 150;
@@ -156,7 +147,7 @@
         <div class="stat"><b>${S.lessons}</b><span>✅ Bài đã xong</span></div><div class="stat"><b>${S.best}</b><span>🏅 Chuỗi dài nhất</span></div></div>
       <div class="card"><h3>Tuần này</h3><div class="week">${week}</div></div>
       <div class="card"><h3>Mục tiêu mỗi ngày</h3><div class="chip-row">${[20, 50, 100, 150].map(g => `<button class="chip ${S.goal === g ? 'active' : ''}" data-act="goal" data-g="${g}">${g} XP${g === 20 ? ' • nhẹ' : g === 50 ? ' • vừa' : g === 100 ? ' • chăm' : ' • cao'}</button>`).join('')}</div></div>
-      <div class="card" id="lbCard">${H.lb && H.lb.enabled() ? H.lb.card() : `<h3>🏆 Giải đấu tuần <small>đối thủ máy, chạy offline</small></h3>${leaderboard().map((r, i) => `<div class="rank-item ${r.me ? 'me' : ''}"><div><b>${i + 1}.</b> ${r.me ? '🐼' : '🎓'} ${esc(r.n)}</div><b style="color:#0284C7">${r.xp} XP</b></div>`).join('')}`}</div>
+      <div class="card" id="lbCard">${H.lb && H.lb.enabled() ? H.lb.card() : ''}</div>
       <div class="card" id="acctCard">${acctCard()}</div>
       <div class="card"><h3>Cài đặt</h3>
         ${tg('py', 'Hiện Pinyin', 'Tắt để luyện đọc chữ Hán thật')}${tg('tone', 'Màu theo thanh điệu', 'Thanh 1 đỏ • 2 cam • 3 xanh lá • 4 xanh dương')}
@@ -209,7 +200,7 @@
       const nm = (j.name || (d.acct && d.acct.name) || (S.acct && S.acct.name) || 'Người học').toString().slice(0, 30);
       const acct = Object.assign({}, d.acct || {}, { name: nm, saved: Date.now() });
       H.replaceState(Object.assign({}, d, { acct, welcomed: true, terms: d.terms && d.terms.ok ? d.terms : { ok: true, at: Date.now(), login: 1 } }));
-      H.closeModal(); H.rerender(); H.toast('✅ Đăng nhập thành công, đã khôi phục dữ liệu của ' + nm);
+      if (H.lb) H.lb.auto(); H.closeModal(); H.rerender(); H.toast('✅ Đăng nhập thành công, đã khôi phục dữ liệu của ' + nm);
       if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.go('learn'); f(); } else H.go('me');
       return true;
     } catch (e) { H.toast('⚠️ Mã hoặc file không hợp lệ'); return false; }
@@ -220,7 +211,7 @@
       if (v.length < 2) return H.toast('Hãy nhập tên (ít nhất 2 ký tự)');
       if (!(S.terms && S.terms.ok)) { H._pn = v; return H.notice(() => H.A.acctNew()); }
       H._pn = '';
-      S.acct = { name: v.slice(0, 30), id: Math.random().toString(36).slice(2, 10), created: Date.now(), saved: 0 }; H.save();
+      S.acct = { name: v.slice(0, 30), id: Math.random().toString(36).slice(2, 10), created: Date.now(), saved: 0 }; H.save(); if (H.lb) H.lb.auto();
       if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.closeModal(); H.rerender(); H.toast('🎉 Đã tạo tài khoản ' + S.acct.name); return f(); }
       H.views.me();
       H.modal(`<div class="center"><div style="font-size:46px">🎉</div><h3>Đã tạo tài khoản “${esc(S.acct.name)}”</h3><p class="muted">Từ giờ tiến độ gắn với tài khoản này. Nhớ bấm <b>Lưu tài khoản</b> (file hoặc mã) trước khi đổi điện thoại, rồi đăng nhập lại trên máy mới. App chỉ lưu tiến trình học tập trên máy bạn.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button></div>`);

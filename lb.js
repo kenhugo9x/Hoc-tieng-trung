@@ -30,8 +30,11 @@
   }
   function card() {
     const L = mine();
+    if (!S.acct) return `<h3>🏆 Bảng xếp hạng tuần</h3>
+      <p class="muted small">Tạo tài khoản (và đồng ý điều khoản) để tự động lên bảng xếp hạng cùng những người học thật. Chỉ gửi <b>tên, XP tuần này và một mã ngẫu nhiên</b>.</p>
+      <button class="termsbtn" data-act="terms">📜 Đọc điều khoản & quyền riêng tư</button>`;
     if (!L.on) return `<h3>🏆 Bảng xếp hạng tuần</h3>
-      <p class="muted small">Thi đua cùng những người học khác ngay trong app. Đây là tính năng <b>tuỳ chọn</b>: chỉ khi bạn bấm “Tham gia”, app mới gửi lên máy chủ <b>3 thông tin</b>: tên tài khoản, số XP tuần này và một mã ngẫu nhiên. Mọi người tham gia sẽ thấy tên và XP của nhau. Bạn có thể rời bảng bất cứ lúc nào để xoá hết khỏi máy chủ.</p>
+      <p class="muted small">Bạn đang ở ngoài bảng. Tham gia để thi đua cùng người học thật: app gửi lên máy chủ <b>3 thông tin</b> (tên tài khoản, XP tuần này, mã ngẫu nhiên). Rời bảng bất cứ lúc nào để xoá khỏi máy chủ.</p>
       <button class="btn btn-secondary btn-full" data-act="lbJoin">🏆 Tham gia bảng xếp hạng</button>
       <button class="termsbtn" data-act="terms">📜 Đọc điều khoản & quyền riêng tư</button>`;
     const rows = (L.cache && L.wk === wkKey() ? L.cache : []).slice(0, 20);
@@ -45,7 +48,12 @@
       <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="lbLeave">🚪 Rời bảng xếp hạng (xoá dữ liệu của tôi)</button>`;
   }
   function draw() { const el = $('#lbCard'); if (el) el.innerHTML = card(); }
-  H.lb = { enabled: on, card, draw, sync };
+  /* tự tham gia khi vừa tạo tài khoản (người dùng đã đồng ý điều khoản) */
+  function auto() {
+    const L = mine(); if (!on() || !S.acct || !(S.terms && S.terms.ok) || L.on || L.left) return;
+    L.on = true; L.id = L.id || Array.from(crypto.getRandomValues(new Uint8Array(8))).map(b => (b % 36).toString(36)).join(''); L.del = ''; H.save(); draw(); sync();
+  }
+  H.lb = { enabled: on, card, draw, sync, auto };
 
   Object.assign(H.A, {
     lbJoin: () => {
@@ -53,10 +61,10 @@
       H.modal(`<h3>Tham gia bảng xếp hạng?</h3><p class="muted small">App sẽ gửi lên máy chủ: <b>tên “${esc(S.acct.name)}”</b>, <b>XP tuần này</b> và một <b>mã ngẫu nhiên</b>. Mọi người tham gia sẽ thấy tên và XP của bạn. Không gửi thông tin nào khác. Bạn có thể rời bảng bất cứ lúc nào để xoá khỏi máy chủ.</p>
         <button class="btn btn-secondary btn-full" data-act="lbJoinOk">ĐỒNG Ý THAM GIA</button><button class="termsbtn" data-act="terms">📜 Đọc điều khoản</button><button class="btn btn-out btn-full" data-act="closeModal">KHÔNG THAM GIA</button>`);
     },
-    lbJoinOk: () => { const L = mine(); L.on = true; L.id = L.id || Array.from(crypto.getRandomValues(new Uint8Array(8))).map(b => (b % 36).toString(36)).join(''); L.del = ''; H.save(); H.closeModal(); draw(); H.toast('🏆 Đã tham gia bảng xếp hạng'); sync(); },
+    lbJoinOk: () => { const L = mine(); L.on = true; L.left = false; L.id = L.id || Array.from(crypto.getRandomValues(new Uint8Array(8))).map(b => (b % 36).toString(36)).join(''); L.del = ''; H.save(); H.closeModal(); draw(); H.toast('🏆 Đã tham gia bảng xếp hạng'); sync(); },
     lbRefresh: () => { state = ''; sync(); H.toast('Đang làm mới…'); },
     lbLeave: () => H.modal(`<h3>Rời bảng xếp hạng?</h3><p class="muted small">Tên và điểm của bạn sẽ được xoá khỏi máy chủ. Tiến độ học trên máy của bạn vẫn giữ nguyên.</p><button class="btn btn-out btn-full" data-act="closeModal">Ở LẠI</button><button class="btn btn-danger btn-full" data-act="lbLeaveOk">RỜI BẢNG</button>`),
-    lbLeaveOk: async () => { const L = mine(); L.del = L.id; L.on = false; L.cache = null; H.save(); H.closeModal(); draw(); await flushDelete(); H.toast(L.del ? '⚠️ Chưa xoá được vì không có mạng, sẽ tự xoá khi online' : '🚪 Đã rời và xoá dữ liệu khỏi máy chủ'); }
+    lbLeaveOk: async () => { const L = mine(); L.del = L.id; L.on = false; L.left = true; L.cache = null; H.save(); H.closeModal(); draw(); await flushDelete(); H.toast(L.del ? '⚠️ Chưa xoá được vì không có mạng, sẽ tự xoá khi online' : '🚪 Đã rời và xoá dữ liệu khỏi máy chủ'); }
   });
 
   /* tự gửi điểm khi có XP mới (gộp 6 giây) và khi có mạng lại */

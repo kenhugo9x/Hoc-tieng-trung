@@ -86,7 +86,7 @@
   H.notice = cb => {
     H.noticeCb = cb;
     H.modal(`<div class="center"><div style="font-size:42px">📜</div><h3>Vui lòng xem điều khoản</h3>
-      <p class="muted small">Trước khi tạo tài khoản, hãy xem <b>Điều khoản sử dụng & quyền riêng tư</b> (ngắn gọn, 7 ý). Đồng ý để học đầy đủ. Nếu bỏ qua, bạn chỉ được <b>trải nghiệm ${H.TRIAL} bài đầu</b>.</p>
+      <p class="muted small">Trước khi tạo tài khoản, hãy xem <b>Điều khoản sử dụng & quyền riêng tư</b> (ngắn gọn, 7 ý). Đồng ý để học đầy đủ; tài khoản của bạn sẽ <b>tự tham gia bảng xếp hạng</b> (gửi tên + XP tuần, rời bảng được bất cứ lúc nào). Nếu bỏ qua, bạn chỉ được <b>trải nghiệm ${H.TRIAL} bài đầu</b>.</p>
       <button class="btn btn-out btn-full" data-act="terms">📜 Xem điều khoản</button>
       <button class="btn btn-primary btn-full" data-act="noticeOk">✅ TÔI ĐỒNG Ý</button>
       <button class="btn btn-out btn-full" data-act="noticeSkip">Bỏ qua (chỉ trải nghiệm)</button></div>`);
@@ -104,7 +104,7 @@
       <li><b>Mục đích:</b> M-学汉语 là app học tiếng Trung miễn phí, dùng cho việc học cá nhân.</li>
       <li><b>Dữ liệu lưu trên máy bạn:</b> tiến trình học (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên tài khoản bạn tự nhập. App không thu thập, không bán và không gửi đi thông tin cá nhân nào khác.</li>
       <li><b>Ghi âm:</b> chỉ xử lý tức thời trên máy để chấm thanh điệu, không lưu và không gửi đi.</li>
-      <li><b>Bảng xếp hạng (tuỳ chọn, mặc định tắt):</b> chỉ khi bạn bấm “Tham gia”, app gửi lên máy chủ 3 thông tin: tên tài khoản, XP tuần này và một mã ngẫu nhiên. Mọi người tham gia thấy tên và XP của nhau, nên hãy dùng tên không tiết lộ thông tin cá nhân. Bấm “Rời bảng” để xoá khỏi máy chủ.</li>
+      <li><b>Bảng xếp hạng:</b> khi bạn đồng ý điều khoản và tạo tài khoản, app tự gửi lên máy chủ đúng 3 thông tin: tên tài khoản, XP tuần này và một mã ngẫu nhiên. Mọi người dùng tài khoản đều thấy tên và XP của nhau, nên hãy dùng tên không tiết lộ thông tin cá nhân. Bạn có thể bấm “Rời bảng” trong tab Cá nhân bất cứ lúc nào để xoá khỏi máy chủ.</li>
       <li><b>Tài khoản offline:</b> không tự đồng bộ giữa các máy. Bạn tự lưu file hoặc mã; nếu mất file và xoá app thì không khôi phục được.</li>
       <li><b>Trách nhiệm:</b> app cung cấp “nguyên trạng”. Nội dung học và điểm chấm phát âm chỉ mang tính tham khảo.</li>
       <li><b>Nhà phát triển:</b> Nguyễn Mùa (AI-Assisted Development). Tiếp tục sử dụng nghĩa là bạn đồng ý với các điều khoản này.</li></ol>
