@@ -485,6 +485,7 @@
       rec.onerror = e => {
         got = true; fin();
         if (e.error === 'service-not-allowed' || e.error === 'language-not-supported') return toRec();
+        if (e.error === 'network') return toRec('📶 Không kết nối được máy chủ nhận giọng nói (thử bật 4G). Tạm chuyển sang ghi âm.');
         const m = { 'not-allowed': '🚫 Chưa được cấp quyền micro hoặc dịch vụ giọng nói bị chặn. Kiểm tra Cài đặt → Ứng dụng → Chrome → Quyền → Micro.',
           'service-not-allowed': '🚫 Máy chưa cho phép dịch vụ nhận giọng nói. Vào Cài đặt → Ứng dụng → Google → Quyền → Micro và bật lại.',
           'no-speech': '🤫 Không nghe thấy tiếng. Đưa micro gần hơn và đọc ngay sau khi hiện “Đang nghe”.',
