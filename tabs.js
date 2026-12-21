@@ -161,11 +161,6 @@
         ${tg('sfx', 'Âm thanh hiệu ứng')}${tg('dark', 'Chế độ tối')}${tg('unlock', 'Mở khoá toàn bộ lộ trình', 'Nếu bạn muốn học nhảy cóc')}
         <label class="tgl col"><div><b>Tốc độ đọc: <span id="rateV">${S.set.rate.toFixed(2)}x</span></b></div><input type="range" min="0.5" max="1.2" step="0.05" value="${S.set.rate}" data-set="rate"></label>
         <button class="btn btn-outline btn-full" data-act="say" data-t="你好！欢迎学习中文。">🔊 Thử giọng đọc</button></div>
-      <div class="card"><h3>🧠 Chấm đúng chữ (nâng cao)</h3>
-        <p class="muted small">Máy tự nhận ra chữ bạn đọc, chạy ngay trên điện thoại, không cần Google và dùng được khi không có mạng. Tải một lần khoảng 39 MB (nên dùng Wi-Fi).</p>
-        ${!(H.asr && H.asr.supported()) ? '<p class="muted small">⚠️ Trình duyệt này chưa hỗ trợ tính năng này.</p>' : S.set.asrIn
-          ? `${tg('asr', 'Chấm đúng chữ', 'Bật: nhận chữ khi bạn đọc. Tắt: chỉ chấm thanh điệu')}<button class="btn btn-outline btn-full" data-act="asrDel">🗑️ Xoá mô hình (giải phóng 39 MB)</button>`
-          : '<button class="btn btn-secondary btn-full" id="asrBtn" data-act="asrDl">⬇️ Tải mô hình (39 MB)</button><div id="asrProg" class="muted small"></div>'}</div>
       <div class="card"><h3>Ứng dụng & dữ liệu</h3>
         <button class="btn btn-secondary btn-full" data-act="install">📲 ${H.isStandalone() ? 'Đã cài trên thiết bị này' : H.deferred ? 'Cài app ra màn hình chính' : 'Hướng dẫn cài app'}</button>
         <button class="btn ${H.upd.ready ? 'btn-upd' : 'btn-outline'} btn-full" data-act="chkUpd">${H.upd.ready ? '🔴 Cập nhật phiên bản mới' : '🔄 Kiểm tra cập nhật'}</button>

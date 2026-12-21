@@ -1,5 +1,5 @@
 /* Service worker: chạy offline. Tăng VERSION khi cập nhật file để máy người dùng tải bản mới. */
-const VERSION = 'hanyu-v2.1.0';
+const VERSION = 'hanyu-v2.1.1';
 const RUNTIME = 'hanyu-runtime-v1';
 const CORE = ['./', 'index.html', 'style.css', 'data.js', 'core.js', 'tone.js', 'asr.js', 'learn.js', 'tabs.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
