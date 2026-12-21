@@ -412,6 +412,8 @@
   };
 
   /* ---------- Mic ---------- */
+  H.A.selfok = () => { H.sfx('ok'); H.toast('Tốt lắm! 👍'); };
+  H.A.selfno = () => { H.toast('Nghe lại rồi đọc thêm lần nữa nhé 💪'); };
   let recNow = null;
   H.A.mic = async el => {
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -433,9 +435,15 @@
     let got = false;
     try {
       const rec = recNow = new SR(); rec.lang = 'zh-CN'; rec.interimResults = false; rec.maxAlternatives = 3;
+      let stage = 'chưa bắt đầu', tmo = null;
+      const fin = () => clearTimeout(tmo);
       say('🎤 Đang nghe... hãy đọc to');
+      rec.onstart = () => { stage = 'đã mở dịch vụ'; };
+      rec.onaudiostart = () => { stage = 'đã mở micro'; };
+      rec.onspeechstart = () => { stage = 'đã nghe thấy tiếng'; say('🗣️ Đang nhận dạng...'); };
+      tmo = setTimeout(() => { if (!got) { got = true; try { rec.abort(); } catch (e) { } say('⏱️ Không có kết quả (dừng ở bước: ' + stage + '). Máy có thể chưa có gói giọng tiếng Trung của Google.<br><button class="btn" data-act="selfok">✅ Mình đọc tốt</button> <button class="btn" data-act="selfno">🔁 Cần luyện thêm</button>'); } }, 9000);
       rec.onresult = e => {
-        got = true;
+        got = true; fin();
         const alts = Array.from(e.results[0]).map(r => (r.transcript || '').trim());
         const said = alts[0] || '';
         const ok = alts.some(a => strip(a) && (strip(a).includes(strip(target)) || (strip(target).includes(strip(a)) && strip(a).length > 1)));
@@ -443,7 +451,7 @@
         H.sfx(ok ? 'ok' : 'err');
       };
       rec.onerror = e => {
-        got = true;
+        got = true; fin();
         const m = { 'not-allowed': '🚫 Chưa được cấp quyền micro hoặc dịch vụ giọng nói bị chặn. Kiểm tra Cài đặt → Ứng dụng → Chrome → Quyền → Micro.',
           'service-not-allowed': '🚫 Máy chưa cho phép dịch vụ nhận giọng nói. Vào Cài đặt → Ứng dụng → Google → Quyền → Micro và bật lại.',
           'no-speech': '🤫 Không nghe thấy tiếng. Đưa micro gần hơn và đọc ngay sau khi hiện “Đang nghe”.',
