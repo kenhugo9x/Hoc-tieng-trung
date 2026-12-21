@@ -121,10 +121,17 @@
   H.buzz = () => { try { navigator.vibrate && navigator.vibrate(60); } catch (e) { } };
 
   let voice = null, warned = false;
-  const loadVoices = () => { try { const vs = speechSynthesis.getVoices(); voice = vs.find(v => /^zh[-_]CN/i.test(v.lang)) || vs.find(v => /^zh/i.test(v.lang)) || null; } catch (e) { } };
+  const FEM = /ting.?ting|mei.?jia|xiao.?xiao|xiao.?yi|xiao.?hei|xiao.?ni|hui.?hui|yao.?yao|li.?li|yu.?shu|lili|sin.?ji|female|nữ|女|google.*(普通话|mandarin|中文)|普通话/i;
+  const MAL = /kang.?kang|yun.?xi|yun.?yang|yun.?jian|yun.?hao|danny|male(?!.*female)|男/i;
+  const loadVoices = () => { try {
+    const vs = speechSynthesis.getVoices().filter(v => /^zh/i.test(v.lang) && !/^zh[-_](HK|TW)/i.test(v.lang) || /^zh[-_](CN|Hans)/i.test(v.lang));
+    const sc = v => (/^zh[-_]CN/i.test(v.lang) ? 4 : 0) + (FEM.test(v.name) ? 8 : 0) - (MAL.test(v.name) ? 10 : 0) + (v.localService ? 1 : 0);
+    voice = vs.slice().sort((a, b) => sc(b) - sc(a))[0] || null;
+    voice && (voice._fem = FEM.test(voice.name) && !MAL.test(voice.name));
+  } catch (e) { } };
   if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
   let spTimer = null;
-  H.speak = (t, rate) => {
+  H.speak = (t, rate, clear) => {
     if (!('speechSynthesis' in window)) { H.toast('Thiết bị chưa hỗ trợ đọc giọng nói.'); return; }
     try {
       clearTimeout(spTimer);
@@ -134,7 +141,9 @@
         try {
           if (!voice) loadVoices();
           const u = new SpeechSynthesisUtterance(t);
-          u.lang = 'zh-CN'; if (voice) u.voice = voice; u.rate = rate || S.set.rate;
+          u.lang = 'zh-CN'; if (voice) u.voice = voice; u.rate = rate || S.set.rate; u.volume = 1;
+          // Phần luyện âm: ưu tiên giọng nữ, nâng cao độ nhẹ nếu máy chỉ có giọng chưa rõ giới tính
+          u.pitch = (clear && !(voice && voice._fem)) ? 1.2 : 1;
           window.__utt = u; // giữ tham chiếu để không bị dọn rác giữa chừng
           speechSynthesis.resume();
           speechSynthesis.speak(u);
@@ -162,7 +171,7 @@
     if (f) f(el, e);
   });
   Object.assign(H.A, {
-    say: el => H.speak(el.dataset.t, el.dataset.r ? parseFloat(el.dataset.r) : undefined),
+    say: el => H.speak(el.dataset.t, el.dataset.r ? parseFloat(el.dataset.r) : undefined, !!el.dataset.c),
     closeModal: () => H.closeModal(),
     togglePy: () => { S.set.py = !S.set.py; H.save(); H.rerender(); H.toast(S.set.py ? '👁️ Đã hiện Pinyin' : '🙈 Đã ẩn Pinyin – luyện đọc chữ Hán thật!'); },
     toggleDark: () => { S.set.dark = !S.set.dark; H.save(); },
@@ -199,7 +208,7 @@
   };
 
   /* ---------- PWA: service worker & cài đặt ---------- */
-  H.VER = 'v2.1.1';
+  H.VER = 'v2.1.2';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;

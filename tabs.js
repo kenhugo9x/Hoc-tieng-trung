@@ -62,14 +62,14 @@
     const list = PY(), it = list[Math.min(pySel, list.length - 1)];
     $('#hbody').innerHTML = `<div class="chip-row"><button class="chip ${pyGroup === 'i' ? 'active' : ''}" data-act="pygroup" data-k="i">Thanh mẫu (${INITIALS.length})</button><button class="chip ${pyGroup === 'f' ? 'active' : ''}" data-act="pygroup" data-k="f">Vận mẫu (${FINALS.length})</button><button class="chip ${pyGroup === 't' ? 'active' : ''}" data-act="pygroup" data-k="t">Thanh điệu</button></div>
       <div class="py-detail"><div><div class="py-big">${esc(it[0])}</div><div class="py-ex"><span class="font-zh">${esc(it[1])}</span> · ${H.pyH(it[2])}</div></div>
-        <div class="py-desc">${esc(it[3])}</div><button class="btn btn-secondary btn-sm" data-act="say" data-t="${esc(it[1])}" data-r="0.7" aria-label="Nghe">🔊</button></div>
+        <div class="py-desc">${esc(it[3])}</div><button class="btn btn-secondary btn-sm" data-act="say" data-c="1" data-t="${esc(it[1])}" data-r="0.7" aria-label="Nghe">🔊</button></div>
       <div class="pinyin-grid">${list.map((x, i) => `<button class="pinyin-card ${i === pySel ? 'active' : ''}" data-act="pysel" data-i="${i}"><div class="pinyin-sym ${pyGroup === 't' ? 't' + (i + 1 > 4 ? 0 : i + 1) : ''}">${esc(x[0])}</div><div class="pinyin-tip font-zh">${esc(x[1])}</div></button>`).join('')}</div>
       <button class="list-btn" data-act="toneGame"><span class="lb-ico">🎵</span><div><b>Luyện nghe thanh điệu</b><small>Nghe 1 âm, chọn đúng thanh 1-2-3-4</small></div></button>
       <p class="muted small">💡 Giọng đọc dùng công cụ đọc của thiết bị. Nếu không nghe được tiếng Trung, hãy cài giọng “Chinese (Mandarin)” trong cài đặt Text-to-speech.</p>`;
   }
   Object.assign(H.A, {
     pygroup: el => { pyGroup = el.dataset.k; pySel = 0; drawPinyin(); },
-    pysel: el => { pySel = +el.dataset.i; drawPinyin(); H.speak(PY()[pySel][1], 0.7); }
+    pysel: el => { pySel = +el.dataset.i; drawPinyin(); H.speak(PY()[pySel][1], 0.7, true); }
   });
 
   /* Tập viết */
