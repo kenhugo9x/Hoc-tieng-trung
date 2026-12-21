@@ -21,7 +21,7 @@
   const isDone = l => S.done[l.id] != null;
   const unlocked = l => isDone(l) || ((l.idx === 0 || isDone(LES[l.idx - 1])) && (H.full() || l.idx < H.TRIAL));
   const currentLesson = () => LES.find(l => !isDone(l));
-  H.LES = LES;
+  H.LES = LES; H._L = () => L;
 
   /* ---------- Tab HỌC ---------- */
   H.views.learn = function () {
@@ -122,7 +122,7 @@
 
   function renderQ() {
     const q = L.q[L.i];
-    L.checked = false; L.sel = null; L.built = []; L.advance = false;
+    L.checked = false; L.sel = null; L.built = []; L.advance = false; L.spOk = false;
     L.bank = q.t === 'build' ? q.bank.map(t => ({ t, used: false })) : null;
     $('#lp').style.width = Math.round(L.passed / L.need * 100) + '%';
     $('#lf').className = 'ov-foot';
@@ -180,7 +180,12 @@
   H.A.lbtn = () => {
     if (!L) return;
     const q = L.q[L.i];
-    if (['intro', 'speak'].includes(q.t)) { L.advance = true; return next(); }
+    if (q.t === 'speak') {   // câu luyện nói: chưa đọc đạt mà bỏ qua thì đưa về cuối bài để đọc lại (1 lần)
+      if (L.spOk || q.again) L.advance = true;
+      else { L.advance = false; q.again = true; L.q.push(q); H.toast('🔁 Câu này sẽ quay lại cuối bài để bạn đọc lại'); }
+      return next();
+    }
+    if (q.t === 'intro') { L.advance = true; return next(); }
     if (q.t === 'match') { if (L.checked) next(); return; }
     if (!L.checked) check(); else next();
   };
@@ -478,7 +483,7 @@
       }
       say(html + '<br><button class="btn" data-act="recSay">🔊 Nghe mẫu</button> <button class="btn" data-act="playRec">▶️ Nghe lại bạn</button> <button class="btn" data-act="rec">🔁 Ghi lại</button>');
       const lb = $('#lbtn');   // câu luyện nói trong bài học: đọc đạt thì nút đổi thành TIẾP TỤC
-      if (lb && lb.textContent === 'BỎ QUA' && gg && gg.ok && gg.verdict !== 'retry') { lb.textContent = 'TIẾP TỤC'; const f = $('#lf'); if (f) f.className = 'ov-foot correct'; }
+      if (lb && lb.textContent === 'BỎ QUA' && gg && gg.ok && gg.verdict !== 'retry') { lb.textContent = 'TIẾP TỤC'; if (L) L.spOk = true; const f = $('#lf'); if (f) f.className = 'ov-foot correct'; }
     };
     const sc = H.syls(pyOfTarget(H.micT)).length;
     let n = sc ? Math.min(8, Math.max(3, Math.ceil(1.5 + sc * 0.8))) : 4;
