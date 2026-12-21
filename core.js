@@ -25,7 +25,7 @@
   const KEY = 'hanyu_hybrid_v2';
   const DEF = () => ({
     xp: 0, dailyXp: 0, day: '', goal: 50, streak: 0, best: 0, last: '', hearts: 5, heartTs: 0, gems: 50,
-    done: {}, srs: {}, hard: [], days: [], lessons: 0, ok: 0, bad: 0, welcomed: false,
+    done: {}, srs: {}, hard: [], days: [], lessons: 0, ok: 0, bad: 0, welcomed: false, tourDone: false, acct: null, acctAsked: false,
     set: { py: true, tone: true, sfx: true, dark: false, rate: 0.9, rec: true, asr: false, asrIn: false }
   });
   function load() {
@@ -208,7 +208,7 @@
   };
 
   /* ---------- PWA: service worker & cài đặt ---------- */
-  H.VER = 'v2.1.4';
+  H.VER = 'v2.2.0';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;

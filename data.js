@@ -382,5 +382,5 @@ const TIPS = [
   'Thanh 3 hay đọc sai nhất: nhớ “xuống thấp rồi mới lên”.',
   'Câu “我没听懂” rất hữu ích khi đi làm – bấm ⚡ Phản xạ nhanh để nghe.',
   'Sai cũng không sao, câu sai sẽ được hỏi lại cuối bài.',
-  'Hãy tập viết 5 chữ mỗi ngày trong tab Chữ Hán ✍️'
+  'Hãy tập viết 5 chữ mỗi ngày trong tab Phát âm ✍️'
 ];

@@ -50,7 +50,7 @@
   /* ---------- CHỮ HÁN: PINYIN + TẬP VIẾT ---------- */
   let hSub = 'pinyin', pyGroup = 'i', pySel = 0, wIdx = 0, wMode = 'draw', hwObj = null;
   H.views.hanzi = function () {
-    $('#tab-hanzi').innerHTML = `<h2 class="h2">🈶 Chữ Hán</h2>
+    $('#tab-hanzi').innerHTML = `<h2 class="h2">🗣️ Luyện phát âm</h2>
       <div class="chip-row"><button class="chip ${hSub === 'pinyin' ? 'active' : ''}" data-act="hsub" data-k="pinyin">🗣️ Bảng Pinyin</button><button class="chip ${hSub === 'write' ? 'active' : ''}" data-act="hsub" data-k="write">✍️ Tập viết</button></div>
       <div id="hbody"></div>`;
     hSub === 'pinyin' ? drawPinyin() : drawWrite();
@@ -156,6 +156,7 @@
       <div class="card"><h3>Tuần này</h3><div class="week">${week}</div></div>
       <div class="card"><h3>Mục tiêu mỗi ngày</h3><div class="chip-row">${[20, 50, 100, 150].map(g => `<button class="chip ${S.goal === g ? 'active' : ''}" data-act="goal" data-g="${g}">${g} XP${g === 20 ? ' • nhẹ' : g === 50 ? ' • vừa' : g === 100 ? ' • chăm' : ' • cao'}</button>`).join('')}</div></div>
       <div class="card"><h3>🏆 Giải đấu tuần <small>đối thủ máy, chạy offline</small></h3>${leaderboard().map((r, i) => `<div class="rank-item ${r.me ? 'me' : ''}"><div><b>${i + 1}.</b> ${r.me ? '🐼' : '🎓'} ${esc(r.n)}</div><b style="color:#0284C7">${r.xp} XP</b></div>`).join('')}</div>
+      <div class="card" id="acctCard">${acctCard()}</div>
       <div class="card"><h3>Cài đặt</h3>
         ${tg('py', 'Hiện Pinyin', 'Tắt để luyện đọc chữ Hán thật')}${tg('tone', 'Màu theo thanh điệu', 'Thanh 1 đỏ • 2 cam • 3 xanh lá • 4 xanh dương')}
         ${tg('sfx', 'Âm thanh hiệu ứng')}${tg('dark', 'Chế độ tối')}
@@ -164,11 +165,85 @@
       <div class="card"><h3>Ứng dụng & dữ liệu</h3>
         <button class="btn btn-secondary btn-full" data-act="install">📲 ${H.isStandalone() ? 'Đã cài trên thiết bị này' : H.deferred ? 'Cài app ra màn hình chính' : 'Hướng dẫn cài app'}</button>
         <button class="btn ${H.upd.ready ? 'btn-upd' : 'btn-outline'} btn-full" data-act="chkUpd">${H.upd.ready ? '🔴 Cập nhật phiên bản mới' : '🔄 Kiểm tra cập nhật'}</button>
-        <div class="two"><button class="btn btn-outline" data-act="export">⬇️ Sao lưu</button><button class="btn btn-outline" data-act="import">⬆️ Khôi phục</button></div>
+        <button class="btn btn-outline btn-full" data-act="tourStart">❓ Xem lại hướng dẫn sử dụng</button>
         <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="reset">🗑️ Đặt lại toàn bộ tiến độ</button>
-        <input type="file" id="impFile" accept="application/json,.json" hidden></div>
+        <input type="file" id="impFile" accept="application/json,.json,text/plain,.txt" hidden></div>
       <div class="about"><img src="icons/logo-96.png" alt="M-学汉语" width="64" height="64"><b class="font-zh">M-学汉语</b><span>Học offline • ${H.VER}</span><span>Developed by Nguyễn Mùa</span><span>AI-Assisted Development</span></div>`;
   };
+
+  /* ---------- TÀI KHOẢN OFFLINE ---------- */
+  const b64e = s => btoa(unescape(encodeURIComponent(s))), b64d = s => decodeURIComponent(escape(atob(s)));
+  const pack = () => JSON.stringify({ app: 'M-学汉语', v: 1, name: S.acct && S.acct.name, data: S });
+  const fmtDate = ts => { const d = new Date(ts); return d.toLocaleDateString('vi-VN') + ' ' + d.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }); };
+  function acctCard() {
+    const a = S.acct;
+    if (!a) return `<h3>🔐 Tài khoản offline</h3>
+      <p class="muted small">Tài khoản được lưu ngay trên máy này, <b>không cần mạng, không cần mật khẩu</b>. Tạo tài khoản để khi đổi sang điện thoại mới bạn đăng nhập lại và <b>giữ nguyên XP, chuỗi ngày, bài đã học, từ đã ôn và cài đặt</b>.</p>
+      <input id="acctName" class="search" maxlength="30" placeholder="Nhập tên của bạn" autocomplete="off">
+      <button class="btn btn-secondary btn-full" data-act="acctNew">✨ Tạo tài khoản</button>
+      <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đã có tài khoản? Đăng nhập</button>`;
+    const old = !a.saved || Date.now() - a.saved > 7 * 864e5, has = S.xp > 0;
+    return `<h3>🔐 Tài khoản: ${esc(a.name)}</h3>
+      <p class="muted small">Tiến độ của <b>${esc(a.name)}</b> đang nằm trên máy này. App chưa tự đồng bộ giữa các máy, vì vậy <b>trước khi đổi điện thoại hoặc xoá app</b> hãy lưu tài khoản bằng file hoặc mã, rồi bấm “Đăng nhập” trên máy mới.</p>
+      <p class="small ${old && has ? 'warnbox' : 'muted'}">${a.saved ? '💾 Lần lưu gần nhất: ' + fmtDate(a.saved) : '⚠️ Bạn chưa lưu tài khoản lần nào.'}${old && has && a.saved ? ' (đã lâu, nên lưu lại)' : ''}</p>
+      <button class="btn btn-secondary btn-full" data-act="acctFile">⬇️ Lưu tài khoản thành file</button>
+      <button class="btn btn-outline btn-full" data-act="acctCode">📋 Sao chép mã tài khoản</button>
+      <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đăng nhập (máy mới / tài khoản khác)</button>
+      <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="acctOut">🚪 Đăng xuất khỏi tài khoản</button>`;
+  }
+  function doImport(text) {
+    let raw = (text || '').trim(), j;
+    try {
+      if (/^MHX1\./.test(raw)) raw = b64d(raw.slice(5));
+      j = JSON.parse(raw);
+      const d = j && j.app === 'M-学汉语' ? j.data : j;   // cũng nhận file sao lưu kiểu cũ
+      if (!d || typeof d !== 'object' || !('xp' in d)) throw 0;
+      const nm = (j.name || (d.acct && d.acct.name) || (S.acct && S.acct.name) || 'Người học').toString().slice(0, 30);
+      const acct = Object.assign({}, d.acct || {}, { name: nm, saved: Date.now() });
+      H.replaceState(Object.assign({}, d, { acct, welcomed: true }));
+      H.closeModal(); H.rerender(); H.toast('✅ Đăng nhập thành công, đã khôi phục dữ liệu của ' + nm);
+      if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.go('learn'); f(); } else H.go('me');
+      return true;
+    } catch (e) { H.toast('⚠️ Mã hoặc file không hợp lệ'); return false; }
+  }
+  Object.assign(H.A, {
+    acctNew: () => {
+      const v = (($('#acctName') || {}).value || '').trim();
+      if (v.length < 2) return H.toast('Hãy nhập tên (ít nhất 2 ký tự)');
+      S.acct = { name: v.slice(0, 30), id: Math.random().toString(36).slice(2, 10), created: Date.now(), saved: 0 }; H.save();
+      if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.closeModal(); H.toast('🎉 Đã tạo tài khoản ' + S.acct.name); return f(); }
+      H.views.me();
+      H.modal(`<div class="center"><div style="font-size:46px">🎉</div><h3>Đã tạo tài khoản “${esc(S.acct.name)}”</h3><p class="muted">Từ giờ tiến độ gắn với tài khoản này. Nhớ bấm <b>Lưu tài khoản</b> (file hoặc mã) trước khi đổi điện thoại, rồi đăng nhập lại trên máy mới.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button></div>`);
+    },
+    acctFile: () => {
+      S.acct.saved = Date.now(); H.save();
+      const blob = new Blob([pack()], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+      a.download = 'M-hoc-han-ngu-' + S.acct.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9]+/g, '-') + '-' + H.dayStr() + '.json';
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      H.views.me(); H.toast('⬇️ Đã lưu file tài khoản. Hãy giữ file này (Zalo, Drive, email…)');
+    },
+    acctCode: async () => {
+      S.acct.saved = Date.now(); H.save();
+      const code = 'MHX1.' + b64e(pack());
+      let ok = false;
+      try { await navigator.clipboard.writeText(code); ok = true; } catch (e) {
+        const t = document.createElement('textarea'); t.value = code; t.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(t); t.select();
+        try { ok = document.execCommand('copy'); } catch (x) { } t.remove();
+      }
+      H.views.me(); H.toast(ok ? '📋 Đã sao chép mã. Hãy dán vào Ghi chú hoặc gửi cho chính bạn' : '⚠️ Không sao chép được, hãy dùng “Lưu thành file”');
+    },
+    acctLogin: () => H.modal(`<h3>🔑 Đăng nhập tài khoản</h3><p class="muted small">Dữ liệu hiện có trên máy này sẽ được thay bằng dữ liệu của tài khoản bạn đăng nhập.</p>
+      <textarea id="acctCodeIn" class="search" rows="4" placeholder="Dán mã tài khoản (bắt đầu bằng MHX1.)" style="height:auto"></textarea>
+      <button class="btn btn-secondary btn-full" data-act="acctLoginCode">Đăng nhập bằng mã</button>
+      <button class="btn btn-outline btn-full" data-act="import">📁 Chọn file tài khoản</button>
+      <button class="btn btn-out btn-full" data-act="acctCancel">HUỶ</button>`),
+    acctCancel: () => { H.closeModal(); if (H.gate && H.afterAcct) H.gate(); },
+    acctLoginCode: () => { const v = ($('#acctCodeIn') || {}).value; if (!v || !v.trim()) return H.toast('Hãy dán mã tài khoản'); doImport(v); },
+    acctOut: () => H.modal(`<h3>Đăng xuất?</h3><p class="muted">Tài khoản sẽ được gỡ khỏi máy này và <b>tiến độ trên máy cũng bị xoá</b>. Hãy chắc chắn bạn đã lưu tài khoản (file hoặc mã).</p><button class="btn btn-out btn-full" data-act="closeModal">Ở LẠI</button><button class="btn btn-danger btn-full" data-act="acctOutOk">ĐĂNG XUẤT</button>`),
+    acctOutOk: () => { H.replaceState(null); S.welcomed = true; S.tourDone = true; H.save(); H.closeModal(); H.go('learn'); H.toast('🚪 Đã đăng xuất'); },
+    import: () => $('#impFile').click()
+  });
   Object.assign(H.A, {
     asrDl: async () => {
       const b = $('#asrBtn'), p = $('#asrProg'); if (b) b.disabled = true;
@@ -201,7 +276,7 @@
     const el = e.target;
     if (el.id === 'impFile' && el.files[0]) {
       const r = new FileReader();
-      r.onload = () => { try { const j = JSON.parse(r.result); if (typeof j !== 'object' || !('xp' in j)) throw 0; H.replaceState(j); H.toast('✅ Đã khôi phục tiến độ'); H.rerender(); } catch (x) { H.toast('⚠️ File sao lưu không hợp lệ'); } };
+      r.onload = () => { doImport(r.result); };
       r.readAsText(el.files[0]); el.value = '';
     }
     const k = el.dataset && el.dataset.set;
@@ -224,7 +299,7 @@
 
   window.addEventListener('load', () => {
     H.syncTop(); H.go('learn');
-    if (!S.welcomed) welcome();
+    H.welcome = welcome;
     setInterval(H.syncTop, 30000);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) H.syncTop(); });
   });

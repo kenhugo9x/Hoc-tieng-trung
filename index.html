@@ -16,6 +16,8 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div id="splash"><img src="icons/icon-512.png" alt="M-学汉语" width="180" height="180"><b class="font-zh">M-学汉语</b><span>Vững đạo tâm – Bội thu vượng</span><small>Developed by Nguyễn Mùa<br>AI-Assisted Development</small></div>
+  <script>setTimeout(function(){var s=document.getElementById('splash');if(s)s.remove()},6000)</script>
   <div class="app">
     <header class="top-bar">
       <div class="brand"><img src="icons/logo-96.png" alt="M-学汉语" width="30" height="30"><span class="font-zh">M-学汉语</span></div>
@@ -40,7 +42,7 @@
       <button class="nav-item active" data-tab="learn" data-act="go"><span class="ico">🗺️</span>Học</button>
       <button class="nav-item" data-tab="practice" data-act="go"><span class="ico">🎯</span>Ôn tập<span id="navDue" class="hidden"></span></button>
       <button class="nav-item" data-tab="vocab" data-act="go"><span class="ico">📚</span>Từ vựng</button>
-      <button class="nav-item" data-tab="hanzi" data-act="go"><span class="ico">🈶</span>Chữ Hán</button>
+      <button class="nav-item" data-tab="hanzi" data-act="go"><span class="ico">🗣️</span>Phát âm</button>
       <button class="nav-item" data-tab="me" data-act="go"><span class="ico">👤</span>Cá nhân<span id="navUpd" class="hidden">●</span></button>
     </nav>
 
@@ -55,5 +57,6 @@
   <script src="asr.js"></script>
   <script src="learn.js"></script>
   <script src="tabs.js"></script>
+  <script src="guide.js"></script>
 </body>
 </html>

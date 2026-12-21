@@ -269,3 +269,17 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .btn-upd { background: var(--danger) !important; color: #fff !important; border-color: var(--danger) !important; }
 @media (max-width: 380px) { .brand span { font-size: 11px; } .brand img { width: 24px; height: 24px; } .stat-group { gap: 4px; } }
 @media (max-width: 340px) { .brand span { display: none; } }
+/* splash */
+#splash { position: fixed; inset: 0; z-index: 300; background: radial-gradient(circle at 50% 35%, #0f5a50 0%, #07302b 70%); color: #F6D56B; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; transition: opacity .45s; }
+#splash.out { opacity: 0; pointer-events: none; }
+#splash img { border-radius: 36px; box-shadow: 0 10px 40px rgba(0, 0, 0, .5); animation: spPop .7s ease-out both; }
+#splash b { font-size: 26px; margin-top: 10px; letter-spacing: 1px; } #splash span { font-size: 13px; opacity: .9; } #splash small { margin-top: 22px; font-size: 11px; opacity: .7; line-height: 1.5; color: #e9f5f2; }
+@keyframes spPop { from { transform: scale(.6); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+/* tour */
+.tour { position: absolute; inset: 0; z-index: 120; }
+.tour-hl { position: absolute; border-radius: 16px; box-shadow: 0 0 0 9999px rgba(15, 23, 42, .68); border: 3px solid #FFD54A; pointer-events: none; transition: all .25s; }
+.tour-card { position: absolute; left: 14px; right: 14px; max-width: 380px; margin: 0 auto; background: var(--surface, #fff); color: var(--text, #1f2937); border-radius: 20px; padding: 16px 16px 14px; box-shadow: 0 14px 40px rgba(0, 0, 0, .4); }
+.tour-card h3 { margin: 2px 0 6px; font-size: 17px; } .tour-card p { margin: 0 0 12px; font-size: 14px; line-height: 1.45; }
+.tour-n { font-size: 11px; font-weight: 800; opacity: .55; } .tour-btns { display: flex; justify-content: space-between; gap: 8px; }
+.tour-btns .btn { width: auto; min-width: 96px; }
+.warnbox { background: #FEF3C7; color: #92400E; border-radius: 10px; padding: 8px 10px; font-weight: 700; }
