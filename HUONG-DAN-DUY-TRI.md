@@ -4,7 +4,7 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 
 ## 1. Thông tin chính
 - App (GitHub Pages): https://kenhugo9x.github.io/Hoc-tieng-trung/
-- Kho mã: https://github.com/kenhugo9x/hoc-tieng-trung (nhánh `main`, Pages phát hành từ nhánh này)
+- Kho mã: https://github.com/kenhugo9x/Hoc-tieng-Trung (nhánh `main`, Pages phát hành từ nhánh này)
 - Tác giả: Nguyễn Mùa (AI-Assisted Development)
 - Bảng xếp hạng: Firebase Realtime Database, dự án `Hoc-tieng-Trung`, máy chủ Singapore
   - Địa chỉ: `https://hoc-tieng-trung-39e9e-default-rtdb.asia-southeast1.firebasedatabase.app` (không bí mật, đã nằm trong `config.js`)
@@ -87,4 +87,4 @@ Cấu hình trong `newdata.js`: `DRIP_START = '2026-12-22'`, `DRIP_DAYS = 7`, `F
 ## 10. Lời nhắn khi nhờ Claude (hoặc AI khác) tiếp tục
 Dán nội dung sau vào cuộc trò chuyện mới:
 
-> Mình có một PWA học tiếng Trung tên "M-学汉语" (JavaScript thuần, giao diện tiếng Việt), kho GitHub kenhugo9x/hoc-tieng-trung, chạy trên GitHub Pages. Hãy đọc HUONG-DAN-DUY-TRI.md trong kho trước. Quy tắc: không bịa thông tin, hỏi lại khi thiếu dữ kiện quan trọng, chỉ lên số phiên bản khi có tính năng mới, kiểm tra trước khi kết luận. Việc hôm nay: …
+> Mình có một PWA học tiếng Trung tên "M-学汉语" (JavaScript thuần, giao diện tiếng Việt), kho GitHub kenhugo9x/Hoc-tieng-Trung, chạy trên GitHub Pages. Hãy đọc HUONG-DAN-DUY-TRI.md trong kho trước. Quy tắc: không bịa thông tin, hỏi lại khi thiếu dữ kiện quan trọng, chỉ lên số phiên bản khi có tính năng mới, kiểm tra trước khi kết luận. Việc hôm nay: …
