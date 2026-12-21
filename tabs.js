@@ -76,7 +76,7 @@
   const loadHW = () => new Promise((res, rej) => {
     if (window.HanziWriter) return res();
     const s = document.createElement('script');
-    s.src = 'https://cdn.jsdelivr.net/npm/hanzi-writer@3.5.0/dist/hanzi-writer.min.js';
+    s.src = 'hanzi/hanzi-writer.min.js';
     s.onload = res; s.onerror = rej; document.head.appendChild(s);
   });
   function drawWrite() {
@@ -85,6 +85,7 @@
       <div class="w-info"><div class="font-zh w-big">${c[0]}</div><div><div class="w-py">${H.pyH(c[1])} • <b>${esc(c[2])}</b></div><div class="muted">${esc(c[3])} • ${c[4]} nét</div></div></div>
       <div class="chip-row"><button class="chip ${wMode === 'draw' ? 'active' : ''}" data-act="wmode" data-k="draw">✏️ Chép tay</button><button class="chip ${wMode === 'stroke' ? 'active' : ''}" data-act="wmode" data-k="stroke">✨ Thứ tự nét</button></div>
       <div class="canvas-wrap" id="cw"></div>
+      <div class="stylus-tip">✍️ <b>Mẹo:</b> dùng bút cảm ứng (stylus) để viết sẽ đẹp và chính xác hơn. Không có bút thì dùng ngón tay vẫn được.</div>
       <div class="w-btns" id="wbtns"></div>
       <div class="hint">💡 <b>Chiết tự:</b> ${esc(c[5])}</div>`;
     hwObj = null;
@@ -120,11 +121,11 @@
       await loadHW();
       if (wMode !== 'stroke' || CHARS[wIdx] !== c) return;
       const size = cw.clientWidth || 300;
-      hwObj = HanziWriter.create('hw', c[0], { width: size - 6, height: size - 6, padding: 14, showOutline: true, strokeAnimationSpeed: 1, delayBetweenStrokes: 250, strokeColor: document.body.classList.contains('dark') ? '#F8FAFC' : '#1E293B', outlineColor: '#CBD5E1', radicalColor: '#1FA99A', onLoadCharDataError: () => { const m = $('#hwmsg'); if (m) m.textContent = '⚠️ Chưa tải được dữ liệu nét. Hãy bật mạng 1 lần cho chữ này (sau đó dùng offline).'; } , onLoadCharDataSuccess: () => { const m = $('#hwmsg'); if (m) m.remove(); } });
+      hwObj = HanziWriter.create('hw', c[0], { charDataLoader: (ch, ok, bad) => fetch('hanzi/' + ch.codePointAt(0).toString(16) + '.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(ok).catch(bad), width: size - 6, height: size - 6, padding: 14, showOutline: true, strokeAnimationSpeed: 1, delayBetweenStrokes: 250, strokeColor: document.body.classList.contains('dark') ? '#F8FAFC' : '#1E293B', outlineColor: '#CBD5E1', radicalColor: '#1FA99A', onLoadCharDataError: () => { const m = $('#hwmsg'); if (m) m.textContent = '⚠️ Chưa tải được dữ liệu nét. Hãy bật mạng 1 lần cho chữ này (sau đó dùng offline).'; } , onLoadCharDataSuccess: () => { const m = $('#hwmsg'); if (m) m.remove(); } });
       $('#wbtns').innerHTML = `<button class="btn btn-secondary" data-act="hwplay">▶ Xem nét</button><button class="btn btn-primary" data-act="hwquiz">✍️ Tập theo nét</button><button class="btn btn-outline" data-act="say" data-t="${c[0]}" data-r="0.8">🔊</button>`;
       hwObj.animateCharacter();
     } catch (e) {
-      const m = $('#hwmsg'); if (m) m.textContent = '⚠️ Cần kết nối mạng lần đầu để tải hoạt ảnh nét chữ. Bạn vẫn có thể dùng chế độ ✏️ Chép tay offline.';
+      const m = $('#hwmsg'); if (m) m.textContent = '⚠️ Chưa tải được hoạt ảnh nét chữ. Hãy thử lại sau, bạn vẫn có thể dùng chế độ ✏️ Chép tay.';
     }
   }
   H.A.hwplay = () => { if (hwObj) { hwObj.cancelQuiz(); hwObj.showCharacter(); hwObj.animateCharacter(); } };

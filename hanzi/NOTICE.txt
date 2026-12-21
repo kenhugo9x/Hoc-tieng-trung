@@ -1,0 +1,2 @@
+hanzi-writer 3.5.0 (MIT License, (c) David Chanin) và hanzi-writer-data 2.0.1.
+Dữ liệu nét chữ (hanzi/*.json) dựa trên Make Me a Hanzi (Arphic Public License, xem LICENSE-Arphic-Public-License.txt).

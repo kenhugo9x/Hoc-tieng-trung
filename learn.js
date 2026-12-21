@@ -339,7 +339,7 @@
       <div class="row"><button class="btn btn-out" data-act="padClear">🔄 Xoá nét</button><button class="btn btn-secondary" data-act="mic" data-t="${esc(w.zh)}">🎤 Đọc</button></div><div id="micOut" class="muted small"></div>`;
     const front = c.mode === 'zh'
       ? `<div class="zh font-zh xl">${esc(w.zh)}</div><div class="py">${H.py(w.py)}</div><button class="spk" data-act="say" data-t="${esc(w.zh)}">🔊</button><div class="muted">Nghĩa là gì? Có thể chép lại chữ vào khung dưới ✍️</div>${pad}`
-      : `<div class="intro-ico">${w.ico}</div><div class="vi-big">${esc(w.vi)}</div><div class="muted">✍️ Viết chữ Hán vào khung (hoặc 🎤 đọc to), rồi bấm Hiện đáp án</div>${pad}`;
+      : `<div class="intro-ico">${w.ico}</div><div class="vi-big">${esc(w.vi)}</div><div class="muted">✍️ Viết chữ Hán vào khung, dùng bút cảm ứng sẽ đẹp hơn (hoặc 🎤 đọc to), rồi bấm Hiện đáp án</div>${pad}`;
     const back = `<div class="rv-back"><div class="zh font-zh xl">${esc(w.zh)}</div><div class="py">${H.pyH(w.py)}</div><div class="vi">${w.ico} ${esc(w.vi)}</div>
       ${ex ? `<div class="ex"><span class="font-zh">${esc(ex.zh)}</span><br>${H.pyH(ex.py)}<br><i>${esc(ex.vi)}</i></div>` : ''}
       <button class="btn btn-out" data-act="say" data-t="${esc(w.zh)}">🔊 Nghe</button></div>`;
