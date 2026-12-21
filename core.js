@@ -211,7 +211,25 @@
   };
 
   /* ---------- PWA: service worker & cài đặt ---------- */
-  H.VER = 'v2.5.1';
+  /* ---- Bộ lọc tên: chặn từ thô tục (Việt / Anh / Trung), link, số điện thoại ---- */
+  H.badName = function (raw) {
+    const s0 = String(raw || '').normalize('NFKC');
+    const zh = ['操你','肏','草泥马','艹你','妈的','他妈','你妈','妈逼','傻逼','傻比','煞笔','沙比','逼','屌','鸡巴','鸡8','婊','贱人','贱货','滚蛋','去死','狗屎','王八','混蛋','日你','做爱','强奸','色情','白痴','脑残','弱智','畜生','杂种','狗东西','奸','淫','嫖','娘炮','死全家','习包子'];
+    if (zh.some(w => s0.includes(w))) return true;
+    if (/https?:|www\.|\.(com|net|org|vn|cn|xyz|info|me)\b|@|t\.me|zalo|facebook|tiktok/i.test(s0) || /\d[\d\s.\-]{7,}\d/.test(s0)) return true;
+    let t = s0.toLowerCase().replace(/đ/g, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    t = t.replace(/[0]/g, 'o').replace(/[1!|]/g, 'i').replace(/3/g, 'e').replace(/[4@]/g, 'a').replace(/[5$]/g, 's').replace(/7/g, 't').replace(/8/g, 'b').replace(/9/g, 'g').replace(/ph(?=uck)/g, 'f');
+    const toks = t.split(/[^a-z]+/).filter(Boolean).map(w => w.replace(/(.)\1+/g, '$1'));
+    const sq = t.replace(/[^a-z]/g, '').replace(/(.)\1+/g, '$1');
+    const tokBad = ['dit','deo','lon','cac','buoi','dm','dmm','dcm','dcmm','dkm','vcl','vcc','clm','cmm','cml','dml','vl','cl','dmcs','sex','ass','cum','tit','tits','anal','dick','cock','fag','rape','nazi','wtf','stfu','cnm','nmsl','tmd','nmd','wdnmd','sb','nima','jiba','shabi','cho','dm','du','lol','porn'].filter(w => !['cho','du','lol','vl','cl','sb'].includes(w));
+    tokBad.push('vlon','vlol');
+    if (toks.some(w => tokBad.includes(w))) return true;
+    for (let i = 0; i + 1 < toks.length; i++) if ((toks[i] === 'du' || toks[i] === 'dit') && ['ma', 'me', 'may', 'con', 'bo'].includes(toks[i + 1])) return true;
+    const sub = ['ditme','ditmay','ditcon','dumay','dume','conditme','memay','conmemay','lonmay','cailon','vailon','concac','cailol','concho','thangcho','occho','sucvat','khonnan','thangngu','connguoi','condiem','conchode','dcmm','dkm','fuck','fuk','fck','shit','bitch','cunt','pussy','whore','slut','nigger','nigga','asshole','bastard','hitler','porn','penis','vagina','dickhead','motherfuck','caonima','shabi','tamade','nimabi','cnm','nmsl','wdnmd','xxx','nigg','retard','kill'];
+    const subBad = sub.filter(w => !['connguoi','kill'].includes(w));
+    return subBad.some(w => sq.includes(w));
+  };
+  H.VER = 'v2.5.2';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;

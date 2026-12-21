@@ -12,6 +12,7 @@
 
   async function sync() {
     const L = mine(); if (!on() || !L.on || busy) return;
+    if (H.badName(S.acct && S.acct.name)) { state = 'bad'; return draw(); }
     if (!navigator.onLine) { state = 'off'; return draw(); }
     busy = true;
     try {
@@ -41,7 +42,7 @@
     const youIn = rows.some(r => r.id === L.id);
     const list = rows.map((r, i) => `<div class="rank-item ${r.id === L.id ? 'me' : ''}"><div><b>${i + 1}.</b> ${r.id === L.id ? '🐼' : '🎓'} ${esc(r.n)}${r.id === L.id ? ' (bạn)' : ''}</div><b style="color:#0284C7">${r.xp} XP</b></div>`).join('')
       || '<p class="muted small center">Đang tải bảng xếp hạng…</p>';
-    const note = state === 'off' ? '📴 Đang offline, hiển thị lần cập nhật gần nhất. Điểm của bạn sẽ tự gửi khi có mạng.' : state === 'err' ? '⚠️ Chưa kết nối được máy chủ, sẽ tự thử lại.' : (L.at ? '🕒 Cập nhật lúc ' + hm(L.at) : '');
+    const note = state === 'off' ? '📴 Đang offline, hiển thị lần cập nhật gần nhất. Điểm của bạn sẽ tự gửi khi có mạng.' : state === 'bad' ? '⛔ Tên tài khoản chưa phù hợp nên không hiển thị trên bảng.' : state === 'err' ? '⚠️ Chưa kết nối được máy chủ, sẽ tự thử lại.' : (L.at ? '🕒 Cập nhật lúc ' + hm(L.at) : '');
     return `<h3>🏆 Bảng xếp hạng tuần <small>người học thật</small></h3>${list}${!youIn && rows.length ? `<div class="rank-item me"><div>🐼 ${esc(S.acct ? S.acct.name : 'Bạn')} (bạn)</div><b style="color:#0284C7">${S.wk.xp || 0} XP</b></div>` : ''}
       <p class="muted small center" id="lbNote">${note}</p>
       <div class="two"><button class="btn btn-outline" data-act="lbRefresh">🔄 Làm mới</button><button class="btn btn-outline" data-act="terms">📜 Điều khoản</button></div>

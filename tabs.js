@@ -198,6 +198,7 @@
       const d = j && j.app === 'M-学汉语' ? j.data : j;   // cũng nhận file sao lưu kiểu cũ
       if (!d || typeof d !== 'object' || !('xp' in d)) throw 0;
       const nm = (j.name || (d.acct && d.acct.name) || (S.acct && S.acct.name) || 'Người học').toString().slice(0, 30);
+      if (H.badName(nm)) { H.toast('⚠️ Tên trong tài khoản này chưa phù hợp, hãy đổi tên ở máy cũ rồi lưu lại'); return false; }
       const acct = Object.assign({}, d.acct || {}, { name: nm, saved: Date.now() });
       H.replaceState(Object.assign({}, d, { acct, welcomed: true, terms: d.terms && d.terms.ok ? d.terms : { ok: true, at: Date.now(), login: 1 } }));
       if (H.lb) H.lb.auto(); H.closeModal(); H.rerender(); H.toast('✅ Đăng nhập thành công, đã khôi phục dữ liệu của ' + nm);
@@ -209,6 +210,7 @@
     acctNew: () => {
       const v = ((($('#acctName') || {}).value) || H._pn || '').trim();
       if (v.length < 2) return H.toast('Hãy nhập tên (ít nhất 2 ký tự)');
+      if (H.badName(v)) { H._pn = ''; return H.toast('⚠️ Tên chưa phù hợp. Hãy chọn tên khác (không thô tục, không link/số điện thoại)'); }
       if (!(S.terms && S.terms.ok)) { H._pn = v; return H.notice(() => H.A.acctNew()); }
       H._pn = '';
       S.acct = { name: v.slice(0, 30), id: Math.random().toString(36).slice(2, 10), created: Date.now(), saved: 0 }; H.save(); if (H.lb) H.lb.auto();
