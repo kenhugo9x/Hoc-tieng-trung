@@ -283,3 +283,5 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .tour-n { font-size: 11px; font-weight: 800; opacity: .55; } .tour-btns { display: flex; justify-content: space-between; gap: 8px; }
 .tour-btns .btn { width: auto; min-width: 96px; }
 .warnbox { background: #FEF3C7; color: #92400E; border-radius: 10px; padding: 8px 10px; font-weight: 700; }
+.privbox { background: #E8F7EE; color: #14532D; border-radius: 12px; padding: 10px 12px; font-size: 12px; line-height: 1.45; text-align: left; margin: 10px 0 0; }
+.movebox { margin: 10px 0 0; background: rgba(2,132,199,.08); border-radius: 12px; padding: 8px 12px; font-size: 13px; text-align: left; } .movebox summary { font-weight: 800; cursor: pointer; } .movebox ol { margin: 8px 0 2px; padding-left: 18px; line-height: 1.45; }

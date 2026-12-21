@@ -181,7 +181,10 @@
       <p class="muted small">Tài khoản được lưu ngay trên máy này, <b>không cần mạng, không cần mật khẩu</b>. Tạo tài khoản để khi đổi sang điện thoại mới bạn đăng nhập lại và <b>giữ nguyên XP, chuỗi ngày, bài đã học, từ đã ôn và cài đặt</b>.</p>
       <input id="acctName" class="search" maxlength="30" placeholder="Nhập tên của bạn" autocomplete="off">
       <button class="btn btn-secondary btn-full" data-act="acctNew">✨ Tạo tài khoản</button>
-      <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đã có tài khoản? Đăng nhập</button>`;
+      <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đã có tài khoản? Đăng nhập</button>
+      <details class="movebox"><summary>📱 Chuyển sang điện thoại mới (Android ⇄ iPhone)</summary>
+        <ol><li><b>Máy cũ:</b> bấm “Sao chép mã tài khoản” rồi dán vào Zalo/Ghi chú gửi cho chính bạn (hoặc “Lưu tài khoản thành file”).</li><li><b>Máy mới:</b> mở app, ở màn tài khoản chọn “Đã có tài khoản? Đăng nhập”, dán mã (hoặc chọn file).</li><li>Làm bước 1 <b>trước khi</b> xoá app hoặc đổi máy. Hai máy không tự đồng bộ: học thêm trên máy cũ thì phải lưu và đăng nhập lại.</li></ol></details>
+      <p class="privbox">🔒 <b>Quyền riêng tư:</b> app <b>không thu thập, không gửi đi và không lưu trữ thông tin cá nhân</b> nào của bạn. Chỉ có <b>tiến trình học tập</b> (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên bạn tự nhập, nằm ngay trên điện thoại này. Ghi âm khi luyện nói chỉ xử lý tức thời trên máy, không lưu và không gửi đi. Chỉ mục Tập viết cần mạng để tải nét chữ.</p>`;
     const old = !a.saved || Date.now() - a.saved > 7 * 864e5, has = S.xp > 0;
     return `<h3>🔐 Tài khoản: ${esc(a.name)}</h3>
       <p class="muted small">Tiến độ của <b>${esc(a.name)}</b> đang nằm trên máy này. App chưa tự đồng bộ giữa các máy, vì vậy <b>trước khi đổi điện thoại hoặc xoá app</b> hãy lưu tài khoản bằng file hoặc mã, rồi bấm “Đăng nhập” trên máy mới.</p>
@@ -189,7 +192,10 @@
       <button class="btn btn-secondary btn-full" data-act="acctFile">⬇️ Lưu tài khoản thành file</button>
       <button class="btn btn-outline btn-full" data-act="acctCode">📋 Sao chép mã tài khoản</button>
       <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đăng nhập (máy mới / tài khoản khác)</button>
-      <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="acctOut">🚪 Đăng xuất khỏi tài khoản</button>`;
+      <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="acctOut">🚪 Đăng xuất khỏi tài khoản</button>
+      <details class="movebox"><summary>📱 Chuyển sang điện thoại mới (Android ⇄ iPhone)</summary>
+        <ol><li><b>Máy cũ:</b> bấm “Sao chép mã tài khoản” rồi dán vào Zalo/Ghi chú gửi cho chính bạn (hoặc “Lưu tài khoản thành file”).</li><li><b>Máy mới:</b> mở app, ở màn tài khoản chọn “Đã có tài khoản? Đăng nhập”, dán mã (hoặc chọn file).</li><li>Làm bước 1 <b>trước khi</b> xoá app hoặc đổi máy. Hai máy không tự đồng bộ: học thêm trên máy cũ thì phải lưu và đăng nhập lại.</li></ol></details>
+      <p class="privbox">🔒 <b>Quyền riêng tư:</b> app <b>không thu thập, không gửi đi và không lưu trữ thông tin cá nhân</b> nào của bạn. Chỉ có <b>tiến trình học tập</b> (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên bạn tự nhập, nằm ngay trên điện thoại này. Ghi âm khi luyện nói chỉ xử lý tức thời trên máy, không lưu và không gửi đi. Chỉ mục Tập viết cần mạng để tải nét chữ.</p>`;
   }
   function doImport(text) {
     let raw = (text || '').trim(), j;
@@ -213,7 +219,7 @@
       S.acct = { name: v.slice(0, 30), id: Math.random().toString(36).slice(2, 10), created: Date.now(), saved: 0 }; H.save();
       if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.closeModal(); H.toast('🎉 Đã tạo tài khoản ' + S.acct.name); return f(); }
       H.views.me();
-      H.modal(`<div class="center"><div style="font-size:46px">🎉</div><h3>Đã tạo tài khoản “${esc(S.acct.name)}”</h3><p class="muted">Từ giờ tiến độ gắn với tài khoản này. Nhớ bấm <b>Lưu tài khoản</b> (file hoặc mã) trước khi đổi điện thoại, rồi đăng nhập lại trên máy mới.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button></div>`);
+      H.modal(`<div class="center"><div style="font-size:46px">🎉</div><h3>Đã tạo tài khoản “${esc(S.acct.name)}”</h3><p class="muted">Từ giờ tiến độ gắn với tài khoản này. Nhớ bấm <b>Lưu tài khoản</b> (file hoặc mã) trước khi đổi điện thoại, rồi đăng nhập lại trên máy mới. App chỉ lưu tiến trình học tập trên máy bạn, không thu thập thông tin cá nhân nào khác.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button></div>`);
     },
     acctFile: () => {
       S.acct.saved = Date.now(); H.save();

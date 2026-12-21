@@ -19,7 +19,7 @@
     { tab: 'me', sel: '.nav-item[data-tab=me]', t: '👤 Cá nhân & cài đặt', x: 'Xem tiến độ, đặt mục tiêu mỗi ngày, chỉnh tốc độ đọc, kiểm tra cập nhật và quản lý tài khoản.' },
     { tab: 'learn', sel: '.top-bar .pybtn', t: 'Bật/tắt Pinyin', x: 'Nút “Py” ở góc trên: tắt pinyin để luyện đọc chữ Hán thật, bật lại khi cần. Cũng có trong Cá nhân → Cài đặt.' },
     { tab: 'learn', sel: '.top-bar [data-act=toggleDark]', t: '🌙 Sáng / tối', x: 'Đổi giữa giao diện sáng và tối cho dễ nhìn.' },
-    { tab: 'me', sel: '#acctCard', t: '🔐 Tài khoản offline', x: 'Tạo tài khoản để giữ tiến độ. Khi đổi sang điện thoại mới, hãy lưu tài khoản (file hoặc mã) rồi đăng nhập lại trên máy mới để không mất dữ liệu cũ.' }
+    { tab: 'me', sel: '#acctCard', t: '🔐 Tài khoản offline', x: 'Tạo tài khoản để giữ tiến độ. Trước khi đổi sang điện thoại mới (Android hay iPhone đều được), hãy lưu tài khoản bằng mã hoặc file, rồi đăng nhập lại trên máy mới. Hai máy không tự đồng bộ. Lưu ý: app chỉ lưu tiến trình học tập trên máy bạn, không thu thập thông tin cá nhân.' }
   ];
   let i = 0, el = null;
   const place = () => {
@@ -74,11 +74,12 @@
   H.gate = () => {
     H.afterAcct = next;
     H.modal(`<div class="center"><img src="icons/logo-96.png" width="72" height="72" alt="" style="border-radius:18px"><h3>Chào mừng đến với M-学汉语</h3>
-      <p class="muted small">Tạo tài khoản offline để giữ tiến độ học. Tài khoản lưu ngay trên máy này, <b>không cần mạng, không cần mật khẩu</b>. Khi đổi điện thoại, bạn đăng nhập lại bằng file hoặc mã tài khoản để <b>không mất dữ liệu cũ</b>.</p>
+      <p class="muted small">Tạo tài khoản offline để giữ tiến độ học. Tài khoản lưu ngay trên máy này, <b>không cần mạng, không cần mật khẩu</b>. Khi đổi điện thoại (Android hay iPhone đều được), hãy <b>lưu mã/file tài khoản ở máy cũ</b> rồi đăng nhập lại trên máy mới để <b>không mất dữ liệu cũ</b>.</p>
       <input id="acctName" class="search" maxlength="30" placeholder="Nhập tên của bạn" autocomplete="off">
       <button class="btn btn-primary btn-full" data-act="acctNew">✨ TẠO TÀI KHOẢN</button>
       <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đã có tài khoản? Đăng nhập</button>
-      <button class="btn btn-out btn-full" data-act="acctLater">Để sau</button></div>`);
+      <button class="btn btn-out btn-full" data-act="acctLater">Để sau</button>
+      <p class="privbox">🔒 <b>Quyền riêng tư:</b> app <b>không thu thập, không gửi đi và không lưu trữ thông tin cá nhân</b> nào của bạn. Chỉ có <b>tiến trình học tập</b> (XP, chuỗi ngày, bài đã học, từ đã ôn, cài đặt) và tên bạn tự nhập, nằm ngay trên điện thoại này. Ghi âm khi luyện nói chỉ xử lý tức thời trên máy, không lưu và không gửi đi. Chỉ mục Tập viết cần mạng để tải nét chữ.</p></div>`);
   };
   H.A.acctLater = () => { S.acctAsked = true; H.save(); H.closeModal(); next(); };
   window.addEventListener('load', () => hideSplash(() => { if (!S.acct && !S.acctAsked) H.gate(); else next(); }));
