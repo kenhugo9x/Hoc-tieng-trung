@@ -88,3 +88,7 @@ Cấu hình trong `newdata.js`: `DRIP_START = '2026-12-22'`, `DRIP_DAYS = 7`, `F
 Dán nội dung sau vào cuộc trò chuyện mới:
 
 > Mình có một PWA học tiếng Trung tên "M-学汉语" (JavaScript thuần, giao diện tiếng Việt), kho GitHub kenhugo9x/Hoc-tieng-Trung, chạy trên GitHub Pages. Hãy đọc HUONG-DAN-DUY-TRI.md trong kho trước. Quy tắc: không bịa thông tin, hỏi lại khi thiếu dữ kiện quan trọng, chỉ lên số phiên bản khi có tính năng mới, kiểm tra trước khi kết luận. Việc hôm nay: …
+
+## 11. Ghi chú về thanh hệ thống trên Android (v2.7.1)
+- Một số máy Xiaomi/HyperOS vẽ app dưới thanh trạng thái và thanh điều hướng mà không báo kích thước. Hàm `H.insets` trong `core.js` tự phát hiện và chừa chỗ (34px trên, 42px dưới) qua biến CSS `--sat`/`--sab`. Máy nào báo đúng kích thước thì dùng số máy báo.
+- `manifest.webmanifest` dùng `display: standalone` (không dùng fullscreen, vì Xiaomi vẫn hiện thanh hệ thống và gây che khuất).

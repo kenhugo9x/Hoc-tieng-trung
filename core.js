@@ -229,7 +229,27 @@
     const subBad = sub.filter(w => !['connguoi','kill'].includes(w));
     return subBad.some(w => sq.includes(w));
   };
-  H.VER = 'v2.7.0';
+  /* ---- Co giãn theo từng máy: tránh bị thanh trạng thái / thanh điều hướng che ---- */
+  H.insets = (t, b, pwa, android, full) => {   // t,b: inset hệ thống báo về; full: cửa sổ cao bằng cả màn hình (app vẽ dưới thanh hệ thống)
+    let ft = 0, fb = 0;
+    if (pwa && android && full) { if (t < 1) ft = 34; if (b < 1) fb = 42; }   // máy che mà không báo inset: dự phòng theo cỡ thanh thường gặp
+    return { t: Math.max(t, ft), b: Math.max(b, fb) };
+  };
+  const fit = () => {
+    try {
+      const p = document.createElement('div');
+      p.style.cssText = 'position:fixed;top:0;left:0;visibility:hidden;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)';
+      document.body.appendChild(p); const cs = getComputedStyle(p), t = parseFloat(cs.paddingTop) || 0, b = parseFloat(cs.paddingBottom) || 0; p.remove();
+      const pwa = matchMedia('(display-mode: fullscreen)').matches || matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+      const full = Math.abs((screen.height || 0) - window.innerHeight) <= 2;
+      const r = H.insets(t, b, pwa, /Android/i.test(navigator.userAgent), full), st = document.documentElement.style;
+      st.setProperty('--sat', r.t + 'px'); st.setProperty('--sab', r.b + 'px');
+    } catch (e) { }
+  };
+  window.addEventListener('resize', fit); window.addEventListener('orientationchange', () => setTimeout(fit, 300));
+  if (document.body) fit(); else document.addEventListener('DOMContentLoaded', fit);
+  setTimeout(fit, 600);
+  H.VER = 'v2.7.1';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;
