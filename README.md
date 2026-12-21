@@ -1,4 +1,6 @@
-# Hán Ngữ Hybrid – App học tiếng Trung (PWA)
+# M-学汉语 – App học tiếng Trung (PWA)
+
+Developed by Nguyễn Mùa · AI-Assisted Development
 
 Kiểu Duolingo (lộ trình, tim, chuỗi ngày, bài ngắn) + Hello Chinese (pinyin màu thanh điệu, SRS, hội thoại, tập viết).
 

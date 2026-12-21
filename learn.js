@@ -19,7 +19,7 @@
   });
   LES.forEach((l, i) => l.idx = i);
   const isDone = l => S.done[l.id] != null;
-  const unlocked = l => S.set.unlock || l.idx === 0 || isDone(l) || isDone(LES[l.idx - 1]);
+  const unlocked = l => l.idx === 0 || isDone(l) || isDone(LES[l.idx - 1]);
   const currentLesson = () => LES.find(l => !isDone(l));
   H.LES = LES;
 

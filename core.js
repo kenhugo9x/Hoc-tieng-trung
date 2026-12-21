@@ -26,7 +26,7 @@
   const DEF = () => ({
     xp: 0, dailyXp: 0, day: '', goal: 50, streak: 0, best: 0, last: '', hearts: 5, heartTs: 0, gems: 50,
     done: {}, srs: {}, hard: [], days: [], lessons: 0, ok: 0, bad: 0, welcomed: false,
-    set: { py: true, tone: true, sfx: true, dark: false, rate: 0.9, unlock: false, rec: true, asr: false, asrIn: false }
+    set: { py: true, tone: true, sfx: true, dark: false, rate: 0.9, rec: true, asr: false, asrIn: false }
   });
   function load() {
     const d = DEF();
@@ -208,7 +208,7 @@
   };
 
   /* ---------- PWA: service worker & cài đặt ---------- */
-  H.VER = 'v2.1.3';
+  H.VER = 'v2.1.4';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;

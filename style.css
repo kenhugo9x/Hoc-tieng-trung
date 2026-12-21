@@ -34,6 +34,10 @@ button { font-family: inherit; color: inherit; }
 /* ---------- Header ---------- */
 .top-bar { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: calc(10px + env(safe-area-inset-top)) 12px 10px; background: var(--surface); border-bottom: 2px solid var(--border); flex-shrink: 0; }
 .brand { display: flex; align-items: center; gap: 6px; font-weight: 800; font-size: 13.5px; white-space: nowrap; }
+.brand img { border-radius: 8px; display: block; }
+.about { display: flex; flex-direction: column; align-items: center; gap: 2px; margin: 18px 0 8px; font-size: 12px; color: var(--muted, #6b7a90); text-align: center; }
+.about img { border-radius: 14px; margin-bottom: 4px; }
+.about b { font-size: 16px; color: var(--text, inherit); }
 .stat-group { display: flex; align-items: center; gap: 5px; }
 .pill { display: inline-flex; align-items: center; gap: 3px; font-weight: 800; font-size: 12.5px; padding: 4px 8px; border-radius: 999px; background: var(--surface2); border: 1.5px solid var(--border); white-space: nowrap; }
 .pill.streak { color: #EA580C; background: #FFF7ED; border-color: #FED7AA; }
@@ -56,7 +60,7 @@ body.dark .pill.streak, body.dark .pill.hearts, body.dark .pill.gems { backgroun
 .pybtn { white-space: nowrap; height: 30px; min-width: 0; padding: 0 8px; font-size: 11px; border-radius: 10px; color: var(--secondary); font-weight: 800; border: 2px solid var(--border); background: var(--surface); cursor: pointer; }
 .btn-full { width: 100%; padding: 14px; font-size: 14px; text-transform: uppercase; letter-spacing: .4px; }
 .top-bar .btn-sm { height: 30px; min-width: 30px; font-size: 13px; }
-@media (max-width: 480px) { .brand span:last-child { display: none; } }
+@media (max-width: 480px) { .brand { font-size: 12px; gap: 4px; } .brand img { width: 26px; height: 26px; } }
 
 .main { flex: 1; overflow-y: auto; padding: 14px 14px 22px; background: linear-gradient(180deg, var(--bg2) 0%, var(--bg) 100%); overscroll-behavior: contain; }
 .h2 { font-size: 18px; font-weight: 800; margin: 0 0 10px; } .h2 small, .h3 small { font-size: 11px; color: var(--muted); font-weight: 700; }
@@ -263,3 +267,5 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 #navUpd { position: absolute; top: 2px; right: 22%; color: var(--danger); font-size: 14px; line-height: 1; }
 #navUpd.hidden { display: none; }
 .btn-upd { background: var(--danger) !important; color: #fff !important; border-color: var(--danger) !important; }
+@media (max-width: 380px) { .brand span { font-size: 11px; } .brand img { width: 24px; height: 24px; } .stat-group { gap: 4px; } }
+@media (max-width: 340px) { .brand span { display: none; } }
