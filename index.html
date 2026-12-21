@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hán Ngữ Hybrid – Học tiếng Trung</title>
+  <meta name="description" content="Học tiếng Trung cho người Việt: lộ trình kiểu Duolingo + ôn tập SRS, pinyin, tập viết, hội thoại. Dùng được offline.">
+  <meta name="theme-color" content="#1FA99A">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Học Tiếng Trung">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top-bar">
+      <div class="brand"><span style="font-size:20px">🇨🇳</span><span>Tiếng Trung</span></div>
+      <div class="stat-group">
+        <div class="pill streak" title="Chuỗi ngày học">🔥 <span id="hStreak">0</span></div>
+        <div class="pill hearts" title="Tim (hồi 1 tim / 10 phút)">❤️ <span id="hHearts">5</span></div>
+        <div class="pill gems" title="Kim cương">💎 <span id="hGems">0</span></div>
+        <button class="pybtn" data-act="togglePy" title="Bật/Tắt Pinyin toàn app"></button>
+        <button class="btn btn-out btn-sm" data-act="toggleDark" title="Sáng/Tối"><span id="hDark">🌙</span></button>
+      </div>
+    </header>
+
+    <main class="main" id="main">
+      <section id="tab-learn"></section>
+      <section id="tab-practice" class="hidden"></section>
+      <section id="tab-vocab" class="hidden"></section>
+      <section id="tab-hanzi" class="hidden"></section>
+      <section id="tab-me" class="hidden"></section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Điều hướng chính">
+      <button class="nav-item active" data-tab="learn" data-act="go"><span class="ico">🗺️</span>Học</button>
+      <button class="nav-item" data-tab="practice" data-act="go"><span class="ico">🎯</span>Ôn tập<span id="navDue" class="hidden"></span></button>
+      <button class="nav-item" data-tab="vocab" data-act="go"><span class="ico">📚</span>Từ vựng</button>
+      <button class="nav-item" data-tab="hanzi" data-act="go"><span class="ico">🈶</span>Chữ Hán</button>
+      <button class="nav-item" data-tab="me" data-act="go"><span class="ico">👤</span>Cá nhân</button>
+    </nav>
+
+    <div id="ov" class="ov hidden"></div>
+    <div id="modal" class="modal hidden"></div>
+  </div>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="core.js"></script>
+  <script src="learn.js"></script>
+  <script src="tabs.js"></script>
+</body>
+</html>

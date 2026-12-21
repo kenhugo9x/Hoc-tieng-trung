@@ -1,0 +1,214 @@
+/* ===== LÕI ỨNG DỤNG: trạng thái, tiện ích, âm thanh, pinyin, điều hướng ===== */
+(function () {
+  'use strict';
+  const H = window.H = { views: {} };
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const rnd = a => a[Math.floor(Math.random() * a.length)];
+  const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase();
+  const dayStr = (off = 0) => { const d = new Date(); d.setDate(d.getDate() + off); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+  Object.assign(H, { $, $$, esc, rnd, shuffle, norm, dayStr });
+
+  /* ---------- Dữ liệu dẫn xuất ---------- */
+  H.WORDS = []; H.SENTS = [];
+  UNITS.forEach(u => {
+    u.words.forEach(w => { w.u = u.id; H.WORDS.push(w); });
+    u.sents.forEach(s => { s.u = u.id; H.SENTS.push(s); });
+  });
+  H.WMAP = new Map(H.WORDS.map(w => [w.zh, w]));
+  H.UMAP = new Map(UNITS.map(u => [u.id, u]));
+  H.pyOf = t => (H.WMAP.get(t) || {}).py || EXTRA_PY[t] || '';
+
+  /* ---------- Trạng thái (localStorage) ---------- */
+  const KEY = 'hanyu_hybrid_v2';
+  const DEF = () => ({
+    xp: 0, dailyXp: 0, day: '', goal: 50, streak: 0, best: 0, last: '', hearts: 5, heartTs: 0, gems: 50,
+    done: {}, srs: {}, hard: [], days: [], lessons: 0, ok: 0, bad: 0, welcomed: false,
+    set: { py: true, tone: true, sfx: true, dark: false, rate: 0.9, unlock: false }
+  });
+  function load() {
+    const d = DEF();
+    try {
+      const j = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (j && typeof j === 'object') { Object.assign(d, j); d.set = Object.assign(DEF().set, j.set || {}); }
+    } catch (e) { }
+    return d;
+  }
+  const S = H.S = load();
+  H.save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } H.syncTop(); };
+  H.replaceState = obj => { Object.keys(S).forEach(k => delete S[k]); Object.assign(S, DEF(), obj || {}); S.set = Object.assign(DEF().set, (obj && obj.set) || {}); H.save(); };
+
+  function rollDay() {
+    const t = dayStr();
+    if (S.day !== t) { S.day = t; S.dailyXp = 0; }
+    if (S.last && S.last !== t && S.last !== dayStr(-1) && S.streak > 0) S.streak = 0;
+    const wk = dayStr(-((new Date().getDay() + 6) % 7));
+    if (!S.wk || S.wk.k !== wk) S.wk = { k: wk, xp: 0 };
+  }
+  function markActive() {
+    const t = dayStr();
+    if (S.last !== t) { S.streak = (S.last === dayStr(-1)) ? S.streak + 1 : 1; S.best = Math.max(S.best, S.streak); S.last = t; }
+    if (!S.days.includes(t)) { S.days.push(t); S.days = S.days.slice(-90); }
+  }
+  H.addXp = n => {
+    rollDay();
+    const before = S.dailyXp;
+    S.xp += n; S.dailyXp += n; S.wk.xp += n; markActive();
+    if (before < S.goal && S.dailyXp >= S.goal) { S.gems += 10; H.toast('🎯 Đạt mục tiêu hôm nay! +10 💎'); }
+    H.save();
+  };
+
+  /* ---------- Tim (hồi 1 tim / 10 phút) ---------- */
+  const HEART_MS = 10 * 60 * 1000;
+  H.tickHearts = () => {
+    if (S.hearts >= 5) { S.heartTs = 0; return; }
+    if (!S.heartTs) S.heartTs = Date.now();
+    const n = Math.floor((Date.now() - S.heartTs) / HEART_MS);
+    if (n > 0) { S.hearts = Math.min(5, S.hearts + n); S.heartTs = S.hearts >= 5 ? 0 : S.heartTs + n * HEART_MS; }
+  };
+  H.loseHeart = () => { H.tickHearts(); S.hearts = Math.max(0, S.hearts - 1); if (!S.heartTs) S.heartTs = Date.now(); H.save(); };
+  H.heartEta = () => { H.tickHearts(); if (S.hearts >= 5) return 0; return Math.max(1, Math.ceil((HEART_MS - (Date.now() - S.heartTs)) / 60000)); };
+
+  /* ---------- SRS (Leitner) ---------- */
+  const DAYS = [0, 1, 2, 4, 8, 16, 32, 60];
+  H.srsAdd = zh => { if (!S.srs[zh]) S.srs[zh] = { b: 0, due: Date.now(), n: 0 }; };
+  H.srsGrade = (zh, g) => { // g: 0 quên, 1 khó, 2 nhớ, 3 dễ
+    const c = S.srs[zh] || (S.srs[zh] = { b: 0, due: Date.now(), n: 0 });
+    c.n++;
+    if (g === 0) { c.b = 0; c.due = Date.now() + 5 * 60000; }
+    else if (g === 1) { c.due = Date.now() + Math.max(0.5, DAYS[c.b] * 0.5) * 86400000; }
+    else { c.b = Math.min(DAYS.length - 1, c.b + (g === 2 ? 1 : 2)); c.due = Date.now() + DAYS[c.b] * 86400000; }
+  };
+  H.learned = () => H.WORDS.filter(w => S.srs[w.zh]);
+  H.due = () => H.learned().filter(w => S.srs[w.zh].due <= Date.now()).sort((a, b) => S.srs[a.zh].due - S.srs[b.zh].due);
+
+  /* ---------- Pinyin màu thanh điệu ---------- */
+  const V = 'aeiouüāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ';
+  const SYL = new RegExp('(?:[zcs]h|[bpmfdtnlgkhjqxrzcsyw])?[' + V + ']+(?:ng|n|r)?(?![' + V + '])', 'gi');
+  const TN = { 1: /[āēīōūǖ]/, 2: /[áéíóúǘ]/, 3: /[ǎěǐǒǔǚ]/, 4: /[àèìòùǜ]/ };
+  const toneOf = s => { for (const t of [1, 2, 3, 4]) if (TN[t].test(s)) return t; return 0; };
+  H.toneOf = toneOf;
+  H.pyH = py => {
+    if (!py) return '';
+    if (!S.set.tone) return esc(py);
+    return esc(py).replace(SYL, m => '<span class="t' + toneOf(m) + '">' + m + '</span>');
+  };
+  H.py = py => S.set.py ? H.pyH(py) : '';
+
+  /* ---------- Âm thanh ---------- */
+  let AC = null;
+  H.sfx = kind => {
+    if (!S.set.sfx) return;
+    try {
+      AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+      if (AC.state === 'suspended') AC.resume();
+      const now = AC.currentTime;
+      const seq = kind === 'ok' ? [[523, 0], [659, .09]] : kind === 'err' ? [[220, 0], [165, .12]] : kind === 'win' ? [[523, 0], [659, .1], [784, .2], [1047, .3]] : [[640, 0]];
+      seq.forEach(([f, t]) => {
+        const o = AC.createOscillator(), g = AC.createGain();
+        o.type = kind === 'err' ? 'sawtooth' : 'sine'; o.frequency.value = f;
+        o.connect(g); g.connect(AC.destination);
+        g.gain.setValueAtTime(0.001, now + t);
+        g.gain.exponentialRampToValueAtTime(kind === 'err' ? 0.07 : 0.12, now + t + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.001, now + t + 0.24);
+        o.start(now + t); o.stop(now + t + 0.26);
+      });
+    } catch (e) { }
+  };
+  H.buzz = () => { try { navigator.vibrate && navigator.vibrate(60); } catch (e) { } };
+
+  let voice = null, warned = false;
+  const loadVoices = () => { try { const vs = speechSynthesis.getVoices(); voice = vs.find(v => /^zh[-_]CN/i.test(v.lang)) || vs.find(v => /^zh/i.test(v.lang)) || null; } catch (e) { } };
+  if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+  H.speak = (t, rate) => {
+    if (!('speechSynthesis' in window)) { H.toast('Thiết bị chưa hỗ trợ đọc giọng nói.'); return; }
+    try {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(t);
+      u.lang = 'zh-CN'; if (voice) u.voice = voice; u.rate = rate || S.set.rate;
+      speechSynthesis.speak(u);
+      if (!voice && !warned && speechSynthesis.getVoices().length) { warned = true; H.toast('⚠️ Máy chưa có giọng tiếng Trung. Hãy cài “Chinese (Mandarin)” trong cài đặt Text-to-speech.'); }
+    } catch (e) { }
+  };
+
+  /* ---------- Toast & modal ---------- */
+  let tt = null;
+  H.toast = msg => { const el = $('#toast'); el.textContent = msg; el.classList.remove('hidden'); clearTimeout(tt); tt = setTimeout(() => el.classList.add('hidden'), 2600); };
+  H.modal = (html) => { const m = $('#modal'); m.innerHTML = '<div class="modal-card">' + html + '</div>'; m.classList.remove('hidden'); };
+  H.closeModal = () => { $('#modal').classList.add('hidden'); $('#modal').innerHTML = ''; };
+  H.showOv = html => { const o = $('#ov'); o.innerHTML = html; o.classList.remove('hidden'); };
+  H.hideOv = () => { const o = $('#ov'); o.classList.add('hidden'); o.innerHTML = ''; };
+  H.ovOpen = () => !$('#ov').classList.contains('hidden');
+
+  /* ---------- Actions (ủy quyền sự kiện click) ---------- */
+  H.A = {};
+  document.addEventListener('click', e => {
+    const el = e.target.closest('[data-act]');
+    if (!el) return;
+    const f = H.A[el.dataset.act];
+    if (f) f(el, e);
+  });
+  Object.assign(H.A, {
+    say: el => H.speak(el.dataset.t, el.dataset.r ? parseFloat(el.dataset.r) : undefined),
+    closeModal: () => H.closeModal(),
+    togglePy: () => { S.set.py = !S.set.py; H.save(); H.rerender(); H.toast(S.set.py ? '👁️ Đã hiện Pinyin' : '🙈 Đã ẩn Pinyin – luyện đọc chữ Hán thật!'); },
+    toggleDark: () => { S.set.dark = !S.set.dark; H.save(); },
+    go: el => H.go(el.dataset.tab)
+  });
+
+  /* ---------- Header ---------- */
+  H.syncTop = () => {
+    const set = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v; };
+    H.tickHearts(); rollDay();
+    set('hStreak', S.streak); set('hHearts', S.hearts); set('hGems', S.gems); set('hXp', S.xp);
+    document.body.classList.toggle('dark', !!S.set.dark);
+    const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = S.set.dark ? '#0F172A' : '#1FA99A';
+    set('hDark', S.set.dark ? '☀️' : '🌙');
+    $$('.pybtn').forEach(b => b.textContent = 'Py: ' + (S.set.py ? 'BẬT' : 'TẮT'));
+    const due = H.due().length, bd = $('#navDue');
+    if (bd) { bd.textContent = due > 99 ? '99+' : due; bd.classList.toggle('hidden', !due); }
+    const lh = document.getElementById('lh'); if (lh) lh.textContent = S.hearts;
+  };
+
+  /* ---------- Điều hướng ---------- */
+  H.tab = 'learn';
+  H.go = (t, keepScroll) => {
+    H.tab = t;
+    $$('#main > section').forEach(s => s.classList.toggle('hidden', s.id !== 'tab-' + t));
+    $$('.nav-item').forEach(b => b.classList.toggle('active', b.dataset.tab === t));
+    if (H.views[t]) H.views[t]();
+    if (!keepScroll) $('#main').scrollTop = 0;
+  };
+  H.rerender = () => {
+    if (H.views[H.tab]) H.views[H.tab]();
+    if (H.refreshOv) H.refreshOv();
+    H.syncTop();
+  };
+
+  /* ---------- PWA: service worker & cài đặt ---------- */
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').then(reg => {
+        reg.addEventListener('updatefound', () => {
+          const nw = reg.installing;
+          if (nw) nw.addEventListener('statechange', () => { if (nw.state === 'installed' && navigator.serviceWorker.controller) H.toast('🔄 Có phiên bản mới – mở lại app để cập nhật.'); });
+        });
+      }).catch(() => { });
+    });
+  }
+  H.deferred = null;
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); H.deferred = e; if (H.tab === 'me') H.views.me(); });
+  window.addEventListener('appinstalled', () => { H.deferred = null; H.toast('✅ Đã cài app!'); });
+  H.isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  H.install = async () => {
+    if (H.isStandalone()) return H.toast('Bạn đang dùng bản đã cài rồi 👍');
+    if (H.deferred) { H.deferred.prompt(); try { await H.deferred.userChoice; } catch (e) { } H.deferred = null; H.views.me(); return; }
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+    H.modal('<h3>📲 Cài app ra màn hình chính</h3><p class="muted">' + (ios
+      ? 'Trên iPhone/iPad: mở bằng <b>Safari</b> → bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) → chọn <b>“Thêm vào Màn hình chính”</b>.'
+      : 'Trên Android/Chrome: bấm menu <b>⋮</b> → <b>“Cài đặt ứng dụng”</b> hoặc <b>“Thêm vào màn hình chính”</b>.<br>Lưu ý: app phải được mở qua địa chỉ <b>https://</b> (hoặc localhost) thì mới cài được.') +
+      '</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button>');
+  };
+})();
