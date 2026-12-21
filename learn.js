@@ -412,23 +412,50 @@
   };
 
   /* ---------- Mic ---------- */
-  H.A.mic = el => {
+  let recNow = null;
+  H.A.mic = async el => {
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    if (!SR) return H.toast('Trình duyệt chưa hỗ trợ nhận giọng nói. Hãy dùng Chrome/Edge/Safari mới.');
-    const target = el.dataset.t, out = $('#micOut') || { };
+    const out = $('#micOut') || {};
+    const say = (h) => { if ('innerHTML' in out) out.innerHTML = h; };
+    if (!SR) return say('⚠️ Trình duyệt/app này không hỗ trợ nhận giọng nói. Hãy mở bằng <b>Chrome</b>.');
+    const target = el.dataset.t;
+    try { if (recNow) recNow.abort(); } catch (e) { }
+    // Xin quyền micro rõ ràng trước (app đã cài ra màn hình chính hay bị thiếu bước này)
     try {
-      const rec = new SR(); rec.lang = 'zh-CN'; rec.interimResults = false;
-      out.textContent = '🎤 Đang nghe...';
+      if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+        const st = await navigator.mediaDevices.getUserMedia({ audio: true });
+        st.getTracks().forEach(t => t.stop());
+      }
+    } catch (e) {
+      return say('🚫 Chưa có quyền micro. Vào <b>Cài đặt điện thoại → Ứng dụng → Chrome (hoặc app này) → Quyền → Micro → Cho phép</b>, rồi thử lại.');
+    }
+    const strip = s => s.replace(/[，。？！、,.?!\s]/g, '');
+    let got = false;
+    try {
+      const rec = recNow = new SR(); rec.lang = 'zh-CN'; rec.interimResults = false; rec.maxAlternatives = 3;
+      say('🎤 Đang nghe... hãy đọc to');
       rec.onresult = e => {
-        const said = (e.results[0][0].transcript || '').trim();
-        const strip = s => s.replace(/[，。？！、,.?!\s]/g, '');
-        const ok = strip(said).includes(strip(target)) || strip(target).includes(strip(said)) && strip(said).length > 1;
-        out.innerHTML = ok ? '✅ Tuyệt vời! Bạn đọc: ' + esc(said) : '🔁 Nghe được: “' + esc(said) + '” – thử lại nhé!';
+        got = true;
+        const alts = Array.from(e.results[0]).map(r => (r.transcript || '').trim());
+        const said = alts[0] || '';
+        const ok = alts.some(a => strip(a) && (strip(a).includes(strip(target)) || (strip(target).includes(strip(a)) && strip(a).length > 1)));
+        say(ok ? '✅ Tuyệt vời! Bạn đọc: ' + esc(said) : '🔁 Nghe được: “' + esc(said) + '” – thử lại nhé!');
         H.sfx(ok ? 'ok' : 'err');
       };
-      rec.onerror = () => { out.textContent = '⚠️ Không nghe rõ hoặc chưa cấp quyền micro. Thử lại nhé!'; };
+      rec.onerror = e => {
+        got = true;
+        const m = { 'not-allowed': '🚫 Chưa được cấp quyền micro hoặc dịch vụ giọng nói bị chặn. Kiểm tra Cài đặt → Ứng dụng → Chrome → Quyền → Micro.',
+          'service-not-allowed': '🚫 Máy chưa cho phép dịch vụ nhận giọng nói. Vào Cài đặt → Ứng dụng → Google → Quyền → Micro và bật lại.',
+          'no-speech': '🤫 Không nghe thấy tiếng. Đưa micro gần hơn và đọc ngay sau khi hiện “Đang nghe”.',
+          'network': '📶 Nhận giọng nói cần có mạng. Hãy bật Wi-Fi/4G rồi thử lại.',
+          'language-not-supported': '🈲 Máy chưa hỗ trợ nhận giọng tiếng Trung (zh-CN). Cập nhật app Google hoặc cài gói giọng Trung.',
+          'audio-capture': '🎙️ Không mở được micro (có thể app khác đang dùng micro).',
+          'aborted': '' };
+        say(m[e.error] !== undefined ? m[e.error] : '⚠️ Lỗi nhận giọng nói: ' + esc(e.error));
+      };
+      rec.onend = () => { if (!got) say('🤫 Chưa nghe thấy gì. Bấm 🎤 và đọc ngay nhé!'); recNow = null; };
       rec.start();
-    } catch (e) { H.toast('⚠️ Không thể mở micro.'); }
+    } catch (e) { say('⚠️ Không thể mở micro: ' + esc(e.message || e)); }
   };
 
   /* ---------- Phiên luyện tập nhanh ---------- */
