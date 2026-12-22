@@ -522,6 +522,7 @@
     $('#tab-practice').innerHTML = `<h2 class="h2">🎯 Luyện tập</h2>
       ${card('🧠', 'Ôn tập thông minh (SRS)', due ? `${due} từ đến hạn • ${lr} từ đã học` : (lr ? `Đã ôn xong hôm nay! • ${lr} từ đã học` : 'Học bài từ vựng đầu tiên để bắt đầu'), 'review', due ? `<span class="badge">${due}</span>` : '')}
       ${card('🗣️', 'Luyện nói theo chủ đề', `${H.SQ_COUNT ? H.SQ_COUNT() : 0} câu hỏi: app hỏi, bạn nói, app chấm & giải thích ngữ pháp`, 'sqMenu')}
+      ${card('🔀', 'Phân biệt từ đồng âm', `${H.HOM_COUNT ? H.HOM_COUNT() : 0} chữ dễ nhầm: 配/陪, 检/减, 再/在...`, 'homStart')}
       ${card('💬', 'Hội thoại WeChat', `${DIALOGS.length} kịch bản: quán ăn, sếp, công xưởng, hỏi đường…`, 'dialogMenu')}
       ${card('🎮', 'Ghép cặp thần tốc', 'Ghép chữ Hán với nghĩa càng nhanh càng tốt', 'openMatch')}
       ${card('🎧', 'Luyện nghe', 'Nghe từ và câu, chọn/ghép đáp án', 'listenGame')}
