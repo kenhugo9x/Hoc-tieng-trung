@@ -92,3 +92,14 @@ Dán nội dung sau vào cuộc trò chuyện mới:
 ## 11. Ghi chú về thanh hệ thống trên Android (v2.7.1)
 - Một số máy Xiaomi/HyperOS vẽ app dưới thanh trạng thái và thanh điều hướng mà không báo kích thước. Hàm `H.insets` trong `core.js` tự phát hiện và chừa chỗ (34px trên, 42px dưới) qua biến CSS `--sat`/`--sab`. Máy nào báo đúng kích thước thì dùng số máy báo.
 - `manifest.webmanifest` dùng `display: standalone` (không dùng fullscreen, vì Xiaomi vẫn hiện thanh hệ thống và gây che khuất).
+
+## 12. Thêm từ vựng từ PDF HanziType hằng tuần (không đổi số phiên bản)
+
+Cuối tuần gửi file PDF "HanziType Studio – Tổng Hợp Cập Nhật ..." cho Claude. Claude sẽ:
+1. Đọc PDF (`pdftotext -layout`), tách từ (chủ đề, chữ Hán, pinyin, nghĩa) và câu ghép (chữ Hán, pinyin, nghĩa).
+2. Bỏ từ trùng với từ đã có (WMAP khóa theo chữ Hán), cắt câu thành token, thêm pinyin từ lẻ vào `EXTRA_PY` trong `newdata.js`.
+3. Thêm mỗi đợt PDF thành một mục `n9, n10, ...` ở cuối `DRIP` (mỗi mục mở sau 7 ngày kể từ mục trước).
+4. Kiểm tra: không trùng từ, token ghép lại đúng câu, mọi token có pinyin; chỉ đổi tên cache `VERSION` trong `sw.js`, KHÔNG đổi `H.VER`.
+5. Thêm ngày nhắc vào `nhac-viec.json`, rồi commit và đẩy lên.
+
+Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ: 确认, 打扫, 充电, 聚会) và 47 câu thành n9–n16, mở từ 2027-02-16, mỗi 7 ngày. Nhóm từ đồng âm (6 nhóm) chưa có tính năng trong app nên chưa thêm.
