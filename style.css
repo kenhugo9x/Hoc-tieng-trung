@@ -301,3 +301,14 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .sq-t { display: inline-flex; flex-direction: column; align-items: center; background: var(--surface); border: 2px solid var(--border); border-radius: 12px; padding: 4px 8px; font-size: 17px; }
 .sq-t small { font-size: 10.5px; color: var(--muted); font-weight: 700; } .sq-plus { color: var(--muted); font-weight: 800; }
 .sq-tip { background: var(--surface); border-left: 4px solid var(--gold); border-radius: 8px; padding: 8px 10px; font-size: 14px; margin: 8px 0; }
+
+/* ===== Máy tính / laptop: phóng to khung app cho dễ nhìn (điện thoại không bị ảnh hưởng) ===== */
+@media (min-width: 900px) and (min-height: 700px) and (pointer: fine) {
+  .app { zoom: 1.3; max-width: 520px; height: calc(94vh / 1.3); }
+}
+@media (min-width: 1200px) and (min-height: 880px) and (pointer: fine) {
+  .app { zoom: 1.6; max-width: 560px; height: calc(94vh / 1.6); }
+}
+@media (min-width: 1600px) and (min-height: 1040px) and (pointer: fine) {
+  .app { zoom: 1.9; max-width: 600px; height: calc(94vh / 1.9); }
+}
