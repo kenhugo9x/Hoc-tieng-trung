@@ -300,10 +300,26 @@
   H.A.wgoal = el => { S.goal = +el.dataset.g; $$('#modal .chip').forEach(c => c.classList.toggle('active', c === el)); };
   H.A.wstart = () => { S.welcomed = true; H.save(); H.closeModal(); H.views.learn(); };
 
+  /* Thông báo khi có từ/câu mới được mở (đợt drip) kể từ lần người dùng xem gần nhất */
+  H.newContent = () => {
+    const S = H.S, ids = UNITS.filter(u => u.rel).map(u => u.id);
+    if (!S.seenDrip) { S.seenDrip = ids; H.save(); return; }       // lần đầu: ghi nhận, không báo
+    const fresh = UNITS.filter(u => u.rel && !S.seenDrip.includes(u.id));
+    if (!fresh.length) return;
+    const busy = !(S.welcomed && S.tourDone && S.terms && S.terms.ok) || !$('#modal').classList.contains('hidden') || !document.querySelector('#ov.hidden');
+    if (busy) return;
+    const w = fresh.reduce((n, u) => n + u.words.length, 0), c = fresh.reduce((n, u) => n + u.sents.length, 0);
+    S.seenDrip = ids; H.save();
+    H.modal(`<div class="center"><div style="font-size:44px">🎉</div><h3>Có nội dung mới!</h3>
+      <p>Đã cập nhật <b>${w} từ</b> và <b>${c} câu</b> mới.</p>
+      <button class="btn btn-primary btn-full" data-act="closeModal">OK</button></div>`);
+  };
+
   window.addEventListener('load', () => {
     H.syncTop(); H.go('learn');
     H.welcome = welcome;
     setInterval(H.syncTop, 30000);
+    setTimeout(H.newContent, 2500); setTimeout(H.newContent, 8000);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) { H.syncTop(); if (FRESH_INFO.next && Date.now() >= FRESH_INFO.next && document.querySelector('#ov.hidden')) { H.save(); location.reload(); } } });
   });
 })();
