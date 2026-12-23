@@ -9,7 +9,14 @@
     ['检|jiǎn|kiểm tra|检查', '减|jiǎn|giảm bớt|减少'],
     ['事|shì|sự việc|事情', '是|shì|là|是不是', '室|shì|phòng|办公室'],
     ['制|zhì|chế tạo|制造', '治|zhì|xử lý, đồ gá|治具'],
-    ['再|zài|lại (sắp tới)|再见', '在|zài|ở, đang|在家']
+    ['再|zài|lại (sắp tới)|再见', '在|zài|ở, đang|在家'],
+    ['订|dìng|đặt (hàng)|订单', '定|dìng|cố định, định|固定'],
+    ['线|xiàn|dây, chuyền|流水线', '现|xiàn|hiện tại|现在'],
+    ['班|bān|ca làm, lớp|夜班', '般|bān|loại, kiểu|一般', '搬|bān|dọn, chuyển|搬家'],
+    ['货|huò|hàng hóa|货物', '或|huò|hoặc|或者'],
+    ['间|jiān|gian, khoảng|房间', '监|jiān|giám sát|监督'],
+    ['做|zuò|làm|做完', '坐|zuò|ngồi|坐车', '座|zuò|chỗ ngồi|座位'],
+    ['利|lì|lợi|福利', '力|lì|sức lực|努力', '历|lì|lịch|日历']
   ].map(g => g.map(s => { const [z, p, v, e] = s.split('|'); return { z, p, v, e }; }));
   let G = null;
   H.HOM_COUNT = () => HOM.reduce((n, g) => n + g.length, 0);

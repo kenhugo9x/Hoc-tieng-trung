@@ -107,4 +107,5 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
 ## 13. Lịch mở nội dung (cập nhật 23/12/2026)
 - Mỗi tuần mới, lúc **0h thứ Hai** (giờ máy người dùng), app tự mở thêm **2 đợt** (`DRIP_PER_WEEK = 2` trong `newdata.js`; tăng số này để mở nhiều từ hơn mỗi tuần).
 - Tuần 0 là tuần bắt đầu thứ Hai 21/12/2026 (đợt 1 và 2). Đợt 3–4 mở 28/12, ... đợt 15–16 mở 08/02/2027. Pinyin của từ mới vẫn hiện 3 ngày đầu.
-- Nội dung soạn sẵn (n1–n16) hết vào 08/02/2027; nhắc việc trên GitHub báo trước ngày 25/01/2027.
+- Nội dung soạn sẵn (n1–n24) mở hết vào 08/03/2027 (đợt 23–24); nhắc việc trên GitHub báo trước ngày 22/02/2027.
+- Đợt n17–n24 do Claude soạn thêm theo 3 mục như PDF (Đời sống / Công ty / Công xưởng), kèm 7 nhóm chữ đồng âm mới trong hom.js.
