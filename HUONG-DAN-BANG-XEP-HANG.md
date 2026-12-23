@@ -52,3 +52,6 @@ Chỉ khi người dùng bấm **Tham gia**: tên tài khoản, XP tuần này, 
 2. Dán lại bộ quy tắc mới ở trên (có thêm nhánh `ban`) và bấm **Publish**.
 3. Trong app, vào tab **Cá nhân**, bấm nhanh 7 lần vào dòng “Học offline • vX.Y.Z” ở cuối trang, nhập mã quản trị. Mã chỉ lưu trên máy đó, không nằm trong file xuất tài khoản.
 4. Ở bảng xếp hạng sẽ có nút 🗑 cạnh mỗi tên. Bấm để gỡ tên đó khỏi bảng của mọi người; người bị gỡ sẽ không gửi điểm lên được nữa. Bấm **Thoát** để tắt chế độ quản trị.
+
+## Trường `b` và tab lọc (v2.9.0)
+Mỗi dòng `lb/<tuần>/<id>` có thêm trường tuỳ chọn `b` (NEW, HSK_1_3, HSK_4_6, HSK_7_9). Luật hiện tại không giới hạn trường phụ nên không cần sửa luật. Nút admin "Dọn tên 0 XP" chỉ ghi vào `/ban` như xoá từng tên.

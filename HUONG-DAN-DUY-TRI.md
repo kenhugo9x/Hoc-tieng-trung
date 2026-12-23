@@ -109,3 +109,12 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
 - Tuần 0 là tuần bắt đầu thứ Hai 21/12/2026 (đợt 1 và 2). Đợt 3–4 mở 28/12, ... đợt 15–16 mở 08/02/2027. Pinyin của từ mới vẫn hiện 3 ngày đầu.
 - Nội dung soạn sẵn (n1–n24) mở hết vào 08/03/2027 (đợt 23–24); nhắc việc trên GitHub báo trước ngày 22/02/2027.
 - Đợt n17–n24 do Claude soạn thêm theo 3 mục như PDF (Đời sống / Công ty / Công xưởng), kèm 7 nhóm chữ đồng âm mới trong hom.js.
+
+## 14. Trình độ, hồ sơ, sao lưu (v2.9.0)
+- **Bài test trình độ 10 câu** (level.js): thay popup 5 mức. Có nút "Tôi chưa học gì" và "Giữ bậc cũ & bỏ qua". Tài khoản cũ (placementVersion < 2) được hỏi 1 lần khi mở app; bỏ qua cũng không hỏi lại. Làm lại ở Cá nhân → Trình độ. Không động tới xp, tiến độ, bài đã học. Hằng số `REQUIRED_PLACEMENT_VERSION = 2` (đổi thành 3 nếu muốn hỏi lại tất cả).
+- **Nhãn HSK ước lượng** (learn.js, hàm `hskOf`): u1–u6 → HSK1, u7–u13 → HSK2, n1–n8 → HSK3, n9 trở đi → HSK4. Chỉnh theo thực tế nếu cần. Nhóm chưa có bài hiển thị "Đang cập nhật" (không tạo bài giả). Mốc mềm sau mỗi 15 bài trong từng nhóm.
+- **Bảng xếp hạng** có tab Tổng / Mới bắt đầu / HSK 1–3 / 4–6 / 7–9. Mỗi dòng có thêm trường `b` (levelBand); người cũ chưa có `b` chỉ hiện ở tab Tổng. Không cần đổi luật Firebase.
+- **Admin**: vẫn dùng khóa bí mật, thêm nút "Dọn tên 0 XP" (xác nhận 2 bước, bỏ qua chính mình). Danh sách `/ban` chính là tombstone, máy khác tự lọc.
+- **Sao lưu**: mã MHX1 hiện trong hộp thoại có nút sao chép; popup nhắc lưu mã nếu `backup_code_saved` chưa là `true`. Khôi phục tự bỏ khoảng trắng (không đổi chữ hoa vì mã base64 phân biệt hoa/thường).
+- **Hồ sơ**: đổi tên (qua `validateDisplayName`) và ảnh đại diện (emoji hoặc ảnh tự tải nén 128×128, ≤10 KB, chỉ lưu trên máy, không nằm trong mã sao lưu).
+- **Hỗ trợ & Góp ý**: FAQ offline và thư tới `nguyenmua199x@gmail.com` với tiêu đề cố định `[App Tiếng Trung - Góp ý] - <loại> - UID:<mã ẩn danh>`.

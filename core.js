@@ -26,6 +26,8 @@
   const DEF = () => ({
     xp: 0, dailyXp: 0, day: '', goal: 50, streak: 0, best: 0, last: '', hearts: 5, heartTs: 0, gems: 50,
     done: {}, srs: {}, hard: [], days: [], lessons: 0, ok: 0, bad: 0, welcomed: false, tourDone: false, acct: null, terms: null, lb: { on: false, id: '', cache: null, at: 0, del: '' }, acctAsked: false,
+    levelBand: '', recommendedBand: '', unlockedMilestones: [], placementScore: 0, placementVersion: 0, needsPlacementTest: false, placementResetAt: 0, onboardingCompleted: false, updatedAt: 0,
+    role: 'user', deletedAt: null, deletedReason: null, avatarType: null, avatarValue: '', avatarUpdatedAt: 0, displayNameUpdatedAt: 0,
     set: { py: true, tone: true, sfx: true, dark: false, rate: 0.9, rec: true, asr: false, asrIn: false }
   });
   function load() {
@@ -257,7 +259,7 @@
   window.addEventListener('resize', fit); window.addEventListener('orientationchange', () => setTimeout(fit, 300));
   if (document.body) fit(); else document.addEventListener('DOMContentLoaded', fit);
   setTimeout(fit, 600);
-  H.VER = 'v2.8.0';
+  H.VER = 'v2.9.0';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;

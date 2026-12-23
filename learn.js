@@ -18,7 +18,26 @@
     LES.push({ id: u.id + '-t', u, kind: 't', title: 'Kiểm tra', ico: '🏆' });
   });
   LES.forEach((l, i) => l.idx = i);
+  /* Nhãn HSK ước lượng cho nội dung có sẵn (không bịa nội dung cho bậc chưa có). Mốc mềm sau mỗi 15 bài trong từng nhóm. */
+  H.LESSONS_PER_HSK_MILESTONE = 15;
+  const hskOf = u => /^u[1-6]$/.test(u.id) ? 1 : /^u\d+$/.test(u.id) ? 2 : /^n[1-8]$/.test(u.id) ? 3 : 4;
+  const bandOf = h => h <= 3 ? 'HSK_1_3' : h <= 6 ? 'HSK_4_6' : 'HSK_7_9';
+  const BANDS = [['HSK_1_3', 'HSK 1–3'], ['HSK_4_6', 'HSK 4–6'], ['HSK_7_9', 'HSK 7–9']];
+  const bcount = {};
+  UNITS.forEach(u => { u.hskEstimate = 'HSK' + hskOf(u); u.levelBand = bandOf(hskOf(u)); u.sourceType = 'community_collected'; });
+  LES.forEach(l => { l.hskEstimate = l.u.hskEstimate; l.levelBand = l.u.levelBand; l.sourceType = 'community_collected'; bcount[l.levelBand] = (bcount[l.levelBand] || 0) + 1; l.bandOrd = bcount[l.levelBand]; });
   const isDone = l => S.done[l.id] != null;
+  H.bandStats = () => BANDS.map(([k, t]) => {
+    const ls = LES.filter(l => l.levelBand === k), d = ls.filter(isDone).length, M = H.LESSONS_PER_HSK_MILESTONE;
+    return { k, t, done: d, actualCount: ls.length, isPartialPool: ls.length < 3 * M, milestones: Math.floor(d / M) };
+  });
+  const bandCard = () => {
+    const st = H.bandStats(), got = [].concat.apply([], st.map(b => Array.from({ length: b.milestones }, (_, i) => b.k + ':' + (i + 1))));
+    if (JSON.stringify(got) !== JSON.stringify(S.unlockedMilestones || [])) { S.unlockedMilestones = got; S.updatedAt = Date.now(); H.save(); }
+    return `<div class="card"><h3>Tiến độ theo bậc <small>(HSK ước lượng)</small></h3>${st.map(b => `<div style="margin:8px 0"><div class="goal-row"><span>${b.t}</span><span>${b.actualCount ? b.done + ' / ' + b.actualCount + ' bài' : 'Đang cập nhật'}</span></div>
+      <div class="goal-track"><div class="goal-fill" style="width:${b.actualCount ? Math.round(b.done / b.actualCount * 100) : 0}%"></div></div>
+      <div class="muted small">${b.actualCount ? '🏁 Mốc ' + b.milestones + ' (mỗi ' + H.LESSONS_PER_HSK_MILESTONE + ' bài)' + (b.isPartialPool ? ' • đang cập nhật thêm' : '') : 'Chưa có nội dung bậc này, sẽ được bổ sung dần'}</div></div>`).join('')}</div>`;
+  };
   const unlocked = l => isDone(l) || ((l.idx === 0 || isDone(LES[l.idx - 1])) && (H.full() || l.idx < H.TRIAL));
   const currentLesson = () => LES.find(l => !isDone(l));
   H.LES = LES; H._L = () => L;
@@ -36,11 +55,12 @@
       ${H.full() ? '' : '<div class="trial-bar">🎁 Bạn đang ở chế độ <b>trải nghiệm</b> (chỉ ' + H.TRIAL + ' bài đầu). Tạo tài khoản và đồng ý điều khoản để học đầy đủ.<button class="btn btn-primary btn-sm" data-act="trialUp">Tạo tài khoản</button></div>'}
       ${cur ? `<button class="btn btn-primary btn-full cta" data-act="lesson" data-id="${cur.id}">▶ Tiếp tục: ${esc(cur.u.title)} • ${esc(cur.title)}</button>` : '<div class="panda-box"><div class="panda-emoji">🏆</div><div class="panda-text">Bạn đã hoàn thành toàn bộ lộ trình! Hãy ôn tập SRS mỗi ngày để nhớ lâu nhé.</div></div>'}
       ${H.levelBanner ? H.levelBanner() : ''}
+      ${bandCard()}
       <div class="quick-box"><div class="quick-title">⚡ Phản xạ nhanh <small>chạm để nghe</small></div>
         <div class="quick-row">${PHRASES.map((p, i) => `<button class="quick-btn" data-act="phrase" data-i="${i}">${p.ico} ${esc(p.label)}</button>`).join('')}</div></div>`;
     UNITS.forEach((u, ui) => {
       const ls = LES.filter(l => l.u === u), dn = ls.filter(isDone).length;
-      h += `<div class="unit-banner" id="unit-${u.id}" style="--c:${u.color}"><div><h2>Chặng ${ui + 1}: ${esc(u.title)}</h2><p>${esc(u.sub)} • ${u.words.length} từ, ${u.sents.length} câu${u.isNew ? ' • <b>🆕 Mới, pinyin luôn hiện đến ' + new Date(u.until - 864e5).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + '</b>' : ''}</p></div><div class="ub-r"><span>${dn}/${ls.length}</span><b>${u.ico}</b></div></div><div class="path">`;
+      h += `<div class="unit-banner" id="unit-${u.id}" style="--c:${u.color}"><div><h2>Chặng ${ui + 1}: ${esc(u.title)}</h2><p>${esc(u.sub)} • <b>${u.hskEstimate}</b> (ước lượng) • ${u.words.length} từ, ${u.sents.length} câu${u.isNew ? ' • <b>🆕 Mới, pinyin luôn hiện đến ' + new Date(u.until - 864e5).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + '</b>' : ''}</p></div><div class="ub-r"><span>${dn}/${ls.length}</span><b>${u.ico}</b></div></div><div class="path">`;
       ls.forEach(l => {
         const off = [0, -34, -52, -34, 0, 34, 52, 34][l.idx % 8];
         const st = isDone(l) ? 'done' : (unlocked(l) ? (l === cur ? 'current' : 'open') : 'locked');
@@ -48,6 +68,7 @@
           ${st === 'current' ? '<div class="start-tip">BẮT ĐẦU</div>' : ''}
           <button class="node ${st} ${l.kind === 't' ? 'test' : ''}" data-act="lesson" data-id="${l.id}" aria-label="${esc(u.title + ' ' + l.title)}">${st === 'done' ? '✅' : st === 'locked' ? '🔒' : l.ico}</button>
           <div class="node-label">${esc(l.title)}</div></div>`;
+        if (l.bandOrd % H.LESSONS_PER_HSK_MILESTONE === 0) h += `<div class="muted small center" style="margin:6px 0">🏁 Mốc ${l.bandOrd} bài (${BANDS.find(b => b[0] === l.levelBand)[1]})</div>`;
       });
       h += '</div>';
     });

@@ -140,14 +140,14 @@
     const week = [6, 5, 4, 3, 2, 1, 0].map(o => { const d = new Date(); d.setDate(d.getDate() - o); const k = H.dayStr(-o); return `<div class="wd ${S.days.includes(k) ? 'on' : ''} ${o === 0 ? 'today' : ''}"><span>${wd[d.getDay()]}</span><i>${S.days.includes(k) ? '🔥' : '·'}</i></div>`; }).join('');
     const tg = (k, label, sub) => `<label class="tgl"><div><b>${label}</b>${sub ? `<small>${sub}</small>` : ''}</div><input type="checkbox" data-set="${k}" ${S.set[k] ? 'checked' : ''}><span class="sw"></span></label>`;
     $('#tab-me').innerHTML = `
-      <div class="profile"><div class="avatar">🐼</div><h2>Người học chăm chỉ</h2><p>Cấp ${lvl} • ${into}/150 XP để lên cấp</p><div class="goal-track"><div class="goal-fill" style="width:${Math.round(into / 150 * 100)}%"></div></div></div>
+      <div class="profile"><div class="avatar" data-act="profEdit" style="cursor:pointer">${H.avatarHTML ? H.avatarHTML() : '🐼'}</div><h2>${S.acct ? esc(S.acct.name) : 'Người học chăm chỉ'}</h2><p>Cấp ${lvl} • ${into}/150 XP để lên cấp</p><div class="goal-track"><div class="goal-fill" style="width:${Math.round(into / 150 * 100)}%"></div></div></div>
       <div class="stat-grid">
         <div class="stat"><b style="color:#EA580C">${S.streak}</b><span>🔥 Chuỗi ngày</span></div><div class="stat"><b style="color:#0284C7">${S.xp}</b><span>💎 Tổng XP</span></div>
         <div class="stat"><b>${lr}<small>/${H.WORDS.length}</small></b><span>📚 Từ đã học</span></div><div class="stat"><b>${acc}%</b><span>🎯 Chính xác</span></div>
         <div class="stat"><b>${S.lessons}</b><span>✅ Bài đã xong</span></div><div class="stat"><b>${S.best}</b><span>🏅 Chuỗi dài nhất</span></div></div>
       <div class="card"><h3>Tuần này</h3><div class="week">${week}</div></div>
       <div class="card"><h3>Mục tiêu mỗi ngày</h3><div class="chip-row">${[20, 50, 100, 150].map(g => `<button class="chip ${S.goal === g ? 'active' : ''}" data-act="goal" data-g="${g}">${g} XP${g === 20 ? ' • nhẹ' : g === 50 ? ' • vừa' : g === 100 ? ' • chăm' : ' • cao'}</button>`).join('')}</div></div>
-      ${H.levelCard ? H.levelCard() : ''}
+      ${H.profileCard ? H.profileCard() : ''}${H.levelCard ? H.levelCard() : ''}
       <div class="card" id="lbCard">${H.lb && H.lb.enabled() ? H.lb.card() : ''}</div>
       <div class="card" id="acctCard">${acctCard()}</div>
       <div class="card"><h3>Cài đặt</h3>
@@ -160,6 +160,7 @@
         <button class="btn btn-secondary btn-full" data-act="install">📲 ${H.isStandalone() ? 'Đã cài trên thiết bị này' : H.deferred ? 'Cài app ra màn hình chính' : 'Hướng dẫn cài app'}</button>
         <button class="btn ${H.upd.ready ? 'btn-upd' : 'btn-outline'} btn-full" data-act="chkUpd">${H.upd.ready ? '🔴 Cập nhật phiên bản mới' : '🔄 Kiểm tra cập nhật'}</button>
         <button class="btn btn-outline btn-full" data-act="tourStart">❓ Xem lại hướng dẫn sử dụng</button>
+        <button class="btn btn-outline btn-full" data-act="supOpen">💬 Hỗ trợ &amp; Góp ý</button>
         <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="reset">🗑️ Đặt lại toàn bộ tiến độ</button>
         <input type="file" id="impFile" accept="application/json,.json,text/plain,.txt" hidden></div>
       <div class="about"><img src="icons/logo-96.png" alt="M-学汉语" width="64" height="64"><b class="font-zh">M-学汉语</b><span data-act="admTap">Học offline • ${H.VER}</span><span>Developed by Nguyễn Mùa</span><span>AI-Assisted Development</span></div>`;
@@ -194,7 +195,7 @@
   function doImport(text) {
     let raw = (text || '').trim(), j;
     try {
-      if (/^MHX1\./.test(raw)) raw = b64d(raw.slice(5));
+      if (/^mhx1\./i.test(raw.replace(/\s+/g, ''))) raw = b64d(raw.replace(/\s+/g, '').slice(5));   // mã base64 phân biệt hoa/thường nên chỉ bỏ khoảng trắng, không đổi chữ hoa
       j = JSON.parse(raw);
       const d = j && j.app === 'M-学汉语' ? j.data : j;   // cũng nhận file sao lưu kiểu cũ
       if (!d || typeof d !== 'object' || !('xp' in d)) throw 0;
@@ -202,6 +203,7 @@
       if (H.badName(nm)) { H.toast('⚠️ Tên trong tài khoản này chưa phù hợp, hãy đổi tên ở máy cũ rồi lưu lại'); return false; }
       const acct = Object.assign({}, d.acct || {}, { name: nm, saved: Date.now() });
       H.replaceState(Object.assign({}, d, { acct, welcomed: true, terms: d.terms && d.terms.ok ? d.terms : { ok: true, at: Date.now(), login: 1 } }));
+      try { localStorage.setItem('backup_code_saved', 'true'); } catch (e) { }
       if (H.lb) H.lb.auto(); H.closeModal(); H.rerender(); H.toast('✅ Đăng nhập thành công, đã khôi phục dữ liệu của ' + nm);
       if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.go('learn'); f(); } else H.go('me');
       return true;
@@ -225,18 +227,30 @@
       const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
       a.download = 'M-hoc-han-ngu-' + S.acct.name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Za-z0-9]+/g, '-') + '-' + H.dayStr() + '.json';
       document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      try { localStorage.setItem('backup_code_saved', 'true'); } catch (e) { }
       H.views.me(); H.toast('⬇️ Đã lưu file tài khoản. Hãy giữ file này (Zalo, Drive, email…)');
     },
-    acctCode: async () => {
+    acctCode: () => {
       S.acct.saved = Date.now(); H.save();
-      const code = 'MHX1.' + b64e(pack());
-      let ok = false;
-      try { await navigator.clipboard.writeText(code); ok = true; } catch (e) {
-        const t = document.createElement('textarea'); t.value = code; t.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(t); t.select();
-        try { ok = document.execCommand('copy'); } catch (x) { } t.remove();
-      }
-      H.views.me(); H.toast(ok ? '📋 Đã sao chép mã. Hãy dán vào Ghi chú hoặc gửi cho chính bạn' : '⚠️ Không sao chép được, hãy dùng “Lưu thành file”');
+      const code = 'MHX1.' + b64e(pack()); H._bk = code;
+      H.views.me();
+      H.modal(`<h3>💾 Mã sao lưu tài khoản</h3>
+        <p class="small"><b>${esc(S.acct.name)}</b> • Sao lưu lúc ${fmtDate(S.acct.saved)}</p>
+        <textarea id="bkCode" class="search" readonly rows="5" style="height:auto;font-size:15px;font-weight:700;word-break:break-all">${esc(code)}</textarea>
+        <button class="btn btn-secondary btn-full" id="bkCopyBtn" data-act="bkCopy">📋 Sao chép mã</button>
+        <button class="btn btn-primary btn-full" data-act="bkDone">✅ Tôi đã lưu</button>
+        <p class="muted small center">Dán mã vào Ghi chú/Zalo gửi cho chính bạn. Xem lại mã bất cứ lúc nào ở mục Tài khoản trong Cá nhân.</p>`);
     },
+    bkCopy: async () => {
+      const code = H._bk || ''; let ok = false;
+      try { await navigator.clipboard.writeText(code); ok = true; } catch (e) {
+        const t = $('#bkCode'); if (t) { t.select(); try { ok = document.execCommand('copy'); } catch (x) { } }
+      }
+      const b = $('#bkCopyBtn');
+      if (ok) { try { localStorage.setItem('backup_code_saved', 'true'); } catch (e) { } if (b) b.textContent = '✅ Đã sao chép!'; }
+      else H.toast('⚠️ Không sao chép được, hãy giữ lâu vào ô mã để chọn và sao chép');
+    },
+    bkDone: () => { try { localStorage.setItem('backup_code_saved', 'true'); } catch (e) { } H._bk = ''; H.closeModal(); H.toast('✅ Đã ghi nhận bạn đã lưu mã'); },
     acctLogin: () => H.modal(`<h3>🔑 Đăng nhập tài khoản</h3><p class="muted small">Dữ liệu hiện có trên máy này sẽ được thay bằng dữ liệu của tài khoản bạn đăng nhập. Đăng nhập nghĩa là bạn đồng ý với <a href="#" data-act="terms">điều khoản sử dụng</a>.</p>
       <textarea id="acctCodeIn" class="search" rows="4" placeholder="Dán mã tài khoản (bắt đầu bằng MHX1.)" style="height:auto"></textarea>
       <button class="btn btn-secondary btn-full" data-act="acctLoginCode">Đăng nhập bằng mã</button>
@@ -320,7 +334,7 @@
     H.syncTop(); H.go('learn');
     H.welcome = welcome;
     setInterval(H.syncTop, 30000);
-    setTimeout(H.newContent, 2500); setTimeout(H.newContent, 8000);
+    setTimeout(H.openingChecks, 1800); setTimeout(H.openingChecks, 9000);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) { H.syncTop(); if (FRESH_INFO.next && Date.now() >= FRESH_INFO.next && document.querySelector('#ov.hidden')) { H.save(); location.reload(); } } });
   });
 })();
