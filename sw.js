@@ -1,5 +1,5 @@
 /* Service worker: chạy offline. Tăng VERSION khi cập nhật file để máy người dùng tải bản mới. */
-const VERSION = 'hanyu-v2.9.0';
+const VERSION = 'hanyu-v2.9.1';
 const RUNTIME = 'hanyu-runtime-v1';
 const CORE = ['./', 'index.html', 'style.css', 'data.js', 'newdata.js', 'core.js', 'tone.js', 'asr.js', 'learn.js', 'speakq.js', 'hom.js', 'level.js', 'profile.js', 'tabs.js', 'guide.js', 'config.js', 'lb.js', 'hanzi/hanzi-writer.min.js', 'hanzi/4e00.json', 'hanzi/4e8c.json', 'hanzi/4e09.json', 'hanzi/5341.json', 'hanzi/4eba.json', 'hanzi/5927.json', 'hanzi/5c0f.json', 'hanzi/5c71.json', 'hanzi/6c34.json', 'hanzi/706b.json', 'hanzi/6728.json', 'hanzi/53e3.json', 'hanzi/65e5.json', 'hanzi/6708.json', 'hanzi/4e2d.json', 'hanzi/5de5.json', 'hanzi/5382.json', 'hanzi/7535.json', 'hanzi/95e8.json', 'hanzi/5973.json', 'hanzi/5b50.json', 'hanzi/597d.json', 'hanzi/4f11.json', 'hanzi/660e.json', 'hanzi/6797.json', 'hanzi/5bb6.json', 'hanzi/4e0a.json', 'hanzi/4e0b.json', 'hanzi/738b.json', 'hanzi/7530.json', 'hanzi/8f66.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'icons/logo-96.png'];

@@ -236,15 +236,18 @@
       H.views.me();
       H.modal(`<h3>💾 Mã sao lưu tài khoản</h3>
         <p class="small"><b>${esc(S.acct.name)}</b> • Sao lưu lúc ${fmtDate(S.acct.saved)}</p>
-        <textarea id="bkCode" class="search" readonly rows="5" style="height:auto;font-size:15px;font-weight:700;word-break:break-all">${esc(code)}</textarea>
+        <div id="bkCode" style="font:600 13px/1.45 monospace;word-break:break-all;max-height:4.4em;overflow:hidden;padding:8px 10px;border:2px dashed var(--border);border-radius:12px;user-select:all">${esc(code)}</div>
+        <button class="btn btn-out btn-sm" id="bkMoreBtn" data-act="bkMore" style="margin:6px 0">Xem đầy đủ</button>
         <button class="btn btn-secondary btn-full" id="bkCopyBtn" data-act="bkCopy">📋 Sao chép mã</button>
         <button class="btn btn-primary btn-full" data-act="bkDone">✅ Tôi đã lưu</button>
-        <p class="muted small center">Dán mã vào Ghi chú/Zalo gửi cho chính bạn. Xem lại mã bất cứ lúc nào ở mục Tài khoản trong Cá nhân.</p>`);
+        <p class="muted small center">Chỉ lưu tiến độ học &amp; tên hiển thị, không lấy thông tin cá nhân.</p>`);
     },
+    bkMore: () => { const c = $('#bkCode'), b = $('#bkMoreBtn'), open = c.style.maxHeight === 'none'; c.style.maxHeight = open ? '4.4em' : 'none'; b.textContent = open ? 'Xem đầy đủ' : 'Thu gọn'; },
     bkCopy: async () => {
       const code = H._bk || ''; let ok = false;
       try { await navigator.clipboard.writeText(code); ok = true; } catch (e) {
-        const t = $('#bkCode'); if (t) { t.select(); try { ok = document.execCommand('copy'); } catch (x) { } }
+        const t = document.createElement('textarea'); t.value = code; t.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(t); t.select();
+        try { ok = document.execCommand('copy'); } catch (x) { } t.remove();
       }
       const b = $('#bkCopyBtn');
       if (ok) { try { localStorage.setItem('backup_code_saved', 'true'); } catch (e) { } if (b) b.textContent = '✅ Đã sao chép!'; }
