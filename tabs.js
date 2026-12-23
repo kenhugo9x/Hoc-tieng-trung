@@ -140,14 +140,14 @@
     const week = [6, 5, 4, 3, 2, 1, 0].map(o => { const d = new Date(); d.setDate(d.getDate() - o); const k = H.dayStr(-o); return `<div class="wd ${S.days.includes(k) ? 'on' : ''} ${o === 0 ? 'today' : ''}"><span>${wd[d.getDay()]}</span><i>${S.days.includes(k) ? '🔥' : '·'}</i></div>`; }).join('');
     const tg = (k, label, sub) => `<label class="tgl"><div><b>${label}</b>${sub ? `<small>${sub}</small>` : ''}</div><input type="checkbox" data-set="${k}" ${S.set[k] ? 'checked' : ''}><span class="sw"></span></label>`;
     $('#tab-me').innerHTML = `
-      <div class="profile"><div class="avatar-wrap"><div class="avatar" data-act="profEdit" style="cursor:pointer">${H.avatarHTML ? H.avatarHTML() : '🐼'}</div><button class="avatar-edit" data-act="profEdit" aria-label="Đổi ảnh đại diện" title="Đổi ảnh đại diện">📷</button></div><h2>${S.acct ? esc(S.acct.name) : 'Người học chăm chỉ'}</h2><p>Cấp ${lvl} • ${into}/150 XP để lên cấp</p><div class="goal-track"><div class="goal-fill" style="width:${Math.round(into / 150 * 100)}%"></div></div></div>
+      <div class="profile"><div class="avatar-wrap"><div class="avatar" data-act="profEdit" style="cursor:pointer">${H.avatarHTML ? H.avatarHTML() : '🐼'}</div><button class="avatar-edit" data-act="profEdit" aria-label="Đổi ảnh đại diện" title="Đổi ảnh đại diện">📷</button></div><h2>${S.acct ? esc(S.acct.name) : 'Người học chăm chỉ'}${S.acct ? ' <button class="name-edit" data-act="profEdit" aria-label="Đổi tên và ảnh" title="Đổi tên &amp; ảnh">✏️</button>' : ''}</h2><p>Cấp ${lvl} • ${into}/150 XP để lên cấp</p><div class="goal-track"><div class="goal-fill" style="width:${Math.round(into / 150 * 100)}%"></div></div></div>
       <div class="stat-grid">
         <div class="stat"><b style="color:#EA580C">${S.streak}</b><span>🔥 Chuỗi ngày</span></div><div class="stat"><b style="color:#0284C7">${S.xp}</b><span>💎 Tổng XP</span></div>
         <div class="stat"><b>${lr}<small>/${H.WORDS.length}</small></b><span>📚 Từ đã học</span></div><div class="stat"><b>${acc}%</b><span>🎯 Chính xác</span></div>
         <div class="stat"><b>${S.lessons}</b><span>✅ Bài đã xong</span></div><div class="stat"><b>${S.best}</b><span>🏅 Chuỗi dài nhất</span></div></div>
       <div class="card"><h3>Tuần này</h3><div class="week">${week}</div></div>
       <div class="card"><h3>Mục tiêu mỗi ngày</h3><div class="chip-row">${[20, 50, 100, 150].map(g => `<button class="chip ${S.goal === g ? 'active' : ''}" data-act="goal" data-g="${g}">${g} XP${g === 20 ? ' • nhẹ' : g === 50 ? ' • vừa' : g === 100 ? ' • chăm' : ' • cao'}</button>`).join('')}</div></div>
-      ${H.profileCard ? H.profileCard() : ''}${H.levelCard ? H.levelCard() : ''}
+      ${H.levelCard ? H.levelCard() : ''}
       <div class="card" id="lbCard">${H.lb && H.lb.enabled() ? H.lb.card() : ''}</div>
       <div class="card" id="acctCard">${acctCard()}</div>
       <div class="card"><h3>Cài đặt</h3>
