@@ -128,7 +128,7 @@
     $('#lf').className = 'ov-foot';
     $('#lfb').className = 'fb hidden';
     const btn = $('#lbtn');
-    btn.disabled = !['intro', 'speak'].includes(q.t); btn.textContent = q.t === 'speak' ? 'BỎ QUA' : q.t === 'intro' ? 'TIẾP TỤC' : 'KIỂM TRA';
+    btn.disabled = !['intro', 'speak'].includes(q.t); btn.textContent = ['speak', 'intro'].includes(q.t) ? 'BỎ QUA' : 'KIỂM TRA';
     $('#lb').scrollTop = 0;
     drawQ();
     if (q.t === 'intro') H.speak(q.it.zh);
@@ -180,12 +180,11 @@
   H.A.lbtn = () => {
     if (!L) return;
     const q = L.q[L.i];
-    if (q.t === 'speak') {   // câu luyện nói: chưa đọc đạt mà bỏ qua thì đưa về cuối bài để đọc lại (1 lần)
+    if (q.t === 'speak' || q.t === 'intro') {   // từ/câu mới + câu luyện nói: chưa đọc đạt mà bỏ qua thì đưa về cuối bài để đọc lại (1 lần)
       if (L.spOk || q.again) L.advance = true;
-      else { L.advance = false; q.again = true; L.q.push(q); H.toast('🔁 Câu này sẽ quay lại cuối bài để bạn đọc lại'); }
+      else { L.advance = false; q.again = true; L.q.push(q); H.toast('🔁 Chưa đọc đạt — sẽ quay lại cuối bài để bạn đọc lại'); }
       return next();
     }
-    if (q.t === 'intro') { L.advance = true; return next(); }
     if (q.t === 'match') { if (L.checked) next(); return; }
     if (!L.checked) check(); else next();
   };
