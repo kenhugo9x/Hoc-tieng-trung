@@ -118,3 +118,9 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
 - **Sao lưu**: mã MHX1 hiện trong hộp thoại có nút sao chép; popup nhắc lưu mã nếu `backup_code_saved` chưa là `true`. Khôi phục tự bỏ khoảng trắng (không đổi chữ hoa vì mã base64 phân biệt hoa/thường).
 - **Hồ sơ**: đổi tên (qua `validateDisplayName`) và ảnh đại diện (emoji hoặc ảnh tự tải nén 128×128, ≤10 KB, chỉ lưu trên máy, không nằm trong mã sao lưu).
 - **Hỗ trợ & Góp ý**: FAQ offline và thư tới `nguyenmua199x@gmail.com` với tiêu đề cố định `[App Tiếng Trung - Góp ý] - <loại> - UID:<mã ẩn danh>`.
+
+## 15. Tạm tắt lịch mở theo tuần (23/12/2026)
+- `DRIP_ON = false` trong `newdata.js`: tất cả đợt n1–n24 mở ngay, không còn mở theo 0h thứ Hai, không còn ép hiện pinyin 3 ngày đầu. Đặt `DRIP_ON = true` để quay lại lịch cũ (2 đợt mỗi tuần từ `DRIP_START`).
+- Bậc HSK 4–6 tự có bài khi n9–n24 mở (nhãn HSK ước lượng trong learn.js). HSK 7–9 chưa có nội dung nên hiện "Đang cập nhật".
+- Đợt mới thêm sau này (n25…) cũng mở ngay khi nạp, người dùng thấy popup số từ và câu mới.
+- Đã bỏ các nhắc việc hằng tuần trong `nhac-viec.json` vì không còn lịch mở.

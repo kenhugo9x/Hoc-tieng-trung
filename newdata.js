@@ -3,6 +3,7 @@
  * Cập nhật sau này: chỉ cần thêm đợt mới vào DRIP bên dưới (và tăng phiên bản app).
  * Định dạng như data.js: từ "chữ|pinyin|nghĩa|emoji", câu "chữ Hán|pinyin|nghĩa|token token ...". */
 const DRIP_START = '2026-12-21';   // THỨ HAI đầu tiên (0h): tuần 0. Mỗi tuần mới (0h thứ Hai) mở thêm DRIP_PER_WEEK đợt
+const DRIP_ON = false;   // false = mở TOÀN BỘ đợt có sẵn ngay (không khóa theo tuần). Bật true để quay lại lịch 0h thứ Hai
 const DRIP_DAYS = 7, FRESH_DAYS = 3, DRIP_PER_WEEK = 2;   // tăng DRIP_PER_WEEK để mở nhiều từ hơn mỗi tuần
 const DRIP = [
   { id: 'n1', title: 'Điện thoại & mạng', sub: 'Số máy, WeChat, sóng, sạc pin', ico: '📱', color: '#0EA5E9', words: [
@@ -294,7 +295,8 @@ const FRESH_PY = new Set(), FRESH_INFO = { next: 0 };
   const oldPy = new Set(); UNITS.forEach(u => { u.words.forEach(w => oldPy.add(w.py)); u.sents.forEach(s => oldPy.add(s.py)); });
   const ev = [];
   DRIP.forEach((c, i) => {
-    const rel = new Date(y, m - 1, d + Math.floor(i / DRIP_PER_WEEK) * DRIP_DAYS).getTime(), until = new Date(y, m - 1, d + Math.floor(i / DRIP_PER_WEEK) * DRIP_DAYS + FRESH_DAYS).getTime();
+    const wk = DRIP_ON ? Math.floor(i / DRIP_PER_WEEK) : 0, fresh = DRIP_ON ? FRESH_DAYS : 0;
+    const rel = new Date(y, m - 1, d + wk * DRIP_DAYS).getTime(), until = new Date(y, m - 1, d + wk * DRIP_DAYS + fresh).getTime();
     if (rel > now) { ev.push(rel); return; }
     const u = unit(c.id, c.title, c.sub, c.ico, c.color, c.words, c.sents);
     u.rel = rel; u.until = until; u.isNew = until > now;
