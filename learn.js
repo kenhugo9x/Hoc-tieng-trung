@@ -35,11 +35,12 @@
       <div class="panda-box" data-act="tip"><div class="panda-emoji">🐼</div><div class="panda-text">${esc(rnd(TIPS))}</div></div>
       ${H.full() ? '' : '<div class="trial-bar">🎁 Bạn đang ở chế độ <b>trải nghiệm</b> (chỉ ' + H.TRIAL + ' bài đầu). Tạo tài khoản và đồng ý điều khoản để học đầy đủ.<button class="btn btn-primary btn-sm" data-act="trialUp">Tạo tài khoản</button></div>'}
       ${cur ? `<button class="btn btn-primary btn-full cta" data-act="lesson" data-id="${cur.id}">▶ Tiếp tục: ${esc(cur.u.title)} • ${esc(cur.title)}</button>` : '<div class="panda-box"><div class="panda-emoji">🏆</div><div class="panda-text">Bạn đã hoàn thành toàn bộ lộ trình! Hãy ôn tập SRS mỗi ngày để nhớ lâu nhé.</div></div>'}
+      ${H.levelBanner ? H.levelBanner() : ''}
       <div class="quick-box"><div class="quick-title">⚡ Phản xạ nhanh <small>chạm để nghe</small></div>
         <div class="quick-row">${PHRASES.map((p, i) => `<button class="quick-btn" data-act="phrase" data-i="${i}">${p.ico} ${esc(p.label)}</button>`).join('')}</div></div>`;
     UNITS.forEach((u, ui) => {
       const ls = LES.filter(l => l.u === u), dn = ls.filter(isDone).length;
-      h += `<div class="unit-banner" style="--c:${u.color}"><div><h2>Chặng ${ui + 1}: ${esc(u.title)}</h2><p>${esc(u.sub)} • ${u.words.length} từ, ${u.sents.length} câu${u.isNew ? ' • <b>🆕 Mới, pinyin luôn hiện đến ' + new Date(u.until - 864e5).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + '</b>' : ''}</p></div><div class="ub-r"><span>${dn}/${ls.length}</span><b>${u.ico}</b></div></div><div class="path">`;
+      h += `<div class="unit-banner" id="unit-${u.id}" style="--c:${u.color}"><div><h2>Chặng ${ui + 1}: ${esc(u.title)}</h2><p>${esc(u.sub)} • ${u.words.length} từ, ${u.sents.length} câu${u.isNew ? ' • <b>🆕 Mới, pinyin luôn hiện đến ' + new Date(u.until - 864e5).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + '</b>' : ''}</p></div><div class="ub-r"><span>${dn}/${ls.length}</span><b>${u.ico}</b></div></div><div class="path">`;
       ls.forEach(l => {
         const off = [0, -34, -52, -34, 0, 34, 52, 34][l.idx % 8];
         const st = isDone(l) ? 'done' : (unlocked(l) ? (l === cur ? 'current' : 'open') : 'locked');

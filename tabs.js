@@ -147,6 +147,7 @@
         <div class="stat"><b>${S.lessons}</b><span>✅ Bài đã xong</span></div><div class="stat"><b>${S.best}</b><span>🏅 Chuỗi dài nhất</span></div></div>
       <div class="card"><h3>Tuần này</h3><div class="week">${week}</div></div>
       <div class="card"><h3>Mục tiêu mỗi ngày</h3><div class="chip-row">${[20, 50, 100, 150].map(g => `<button class="chip ${S.goal === g ? 'active' : ''}" data-act="goal" data-g="${g}">${g} XP${g === 20 ? ' • nhẹ' : g === 50 ? ' • vừa' : g === 100 ? ' • chăm' : ' • cao'}</button>`).join('')}</div></div>
+      ${H.levelCard ? H.levelCard() : ''}
       <div class="card" id="lbCard">${H.lb && H.lb.enabled() ? H.lb.card() : ''}</div>
       <div class="card" id="acctCard">${acctCard()}</div>
       <div class="card"><h3>Cài đặt</h3>

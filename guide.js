@@ -43,7 +43,7 @@
     el.querySelector('[data-tour=skip]').style.visibility = last ? 'hidden' : 'visible';
     setTimeout(place, 120);
   };
-  const end = () => { if (el) { el.remove(); el = null; } S.tourDone = true; H.save(); H.go('learn'); };
+  const end = () => { if (el) { el.remove(); el = null; } S.tourDone = true; H.save(); H.go('learn'); if (H.afterTour) { const f = H.afterTour; H.afterTour = null; f(); } };
   H.tour = {
     start() {
       if (el) return; i = 0;
@@ -68,7 +68,7 @@
   /* ---------- Trình tự mở app: splash → tài khoản → chào mừng → hướng dẫn ---------- */
   const next = () => {
     H.afterAcct = null;
-    if (!S.welcomed) return H.welcome();     // chọn mục tiêu, rồi wstart sẽ mở hướng dẫn
+    if (!S.welcomed) return S.level ? H.welcome() : H.levelPick(true);     // chọn trình độ → chọn mục tiêu → hướng dẫn
     if (!S.tourDone) H.tour.start();
   };
   H.gate = () => {
