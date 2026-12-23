@@ -322,6 +322,6 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 
 /* Nút máy ảnh ở góc dưới phải avatar */
 .avatar-wrap { position: relative; display: inline-block; line-height: 1; }
-.avatar-edit { position: absolute; right: -6px; bottom: -4px; width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 3px solid var(--surface, #fff); background: var(--secondary, #1CB0F6); font-size: 16px; line-height: 1; display: grid; place-items: center; cursor: pointer; box-shadow: 0 2px 6px rgba(0, 0, 0, .25); }
+.avatar-edit { position: absolute; right: -6px; bottom: -4px; width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 3px solid var(--mint); background: var(--secondary, #1CB0F6); font-size: 16px; line-height: 1; display: grid; place-items: center; cursor: pointer; box-shadow: 0 2px 6px rgba(0, 0, 0, .25); }
 .avatar-edit:active { transform: scale(.92); }
 .name-edit { border: 0; background: transparent; font-size: 15px; padding: 4px 6px; margin-left: 2px; cursor: pointer; vertical-align: middle; }
