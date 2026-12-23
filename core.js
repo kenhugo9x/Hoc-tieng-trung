@@ -40,7 +40,15 @@
   if (S.acct && !S.terms) S.terms = { ok: true, at: Date.now(), legacy: 1 };   // tài khoản có từ trước: coi như đã đồng ý
   H.full = () => !!(S.acct && S.terms && S.terms.ok);   // học đầy đủ khi đã tạo tài khoản và đồng ý điều khoản
   H.TRIAL = 2;                                           // số bài được học thử khi chưa có tài khoản
-  H.save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { } H.syncTop(); };
+  /* Sao lưu thêm vào IndexedDB + xin lưu trữ bền: nếu trình duyệt lỡ xoá localStorage thì tự khôi phục (không phải tạo tên/xem hướng dẫn lại) */
+  const idb = (m, v) => new Promise(res => { try { const r = indexedDB.open('hanyu_bk', 1); r.onupgradeneeded = () => r.result.createObjectStore('s'); r.onerror = () => res(null); r.onsuccess = () => { try { const st = r.result.transaction('s', m === 'get' ? 'readonly' : 'readwrite').objectStore('s'); const q = m === 'get' ? st.get('S') : st.put(v, 'S'); q.onsuccess = () => res(q.result); q.onerror = () => res(null); } catch (e) { res(null); } }; } catch (e) { res(null); } });
+  let bkT = null;
+  H.save = () => { let js = ''; try { js = JSON.stringify(S); localStorage.setItem(KEY, js); } catch (e) { } clearTimeout(bkT); bkT = setTimeout(() => { if (js) idb('put', js); }, 1500); H.syncTop(); };
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) { }
+  try {
+    if (!localStorage.getItem(KEY)) idb('get').then(v => { if (v && !sessionStorage.getItem('hanyu_rst')) { sessionStorage.setItem('hanyu_rst', '1'); localStorage.setItem(KEY, v); location.reload(); } });
+    else idb('put', localStorage.getItem(KEY));
+  } catch (e) { }
   H.replaceState = obj => { Object.keys(S).forEach(k => delete S[k]); Object.assign(S, DEF(), obj || {}); S.set = Object.assign(DEF().set, (obj && obj.set) || {}); H.save(); };
 
   function rollDay() {

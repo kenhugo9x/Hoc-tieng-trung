@@ -15,6 +15,13 @@ App chỉ hiện bảng xếp hạng thật khi `config.js` có địa chỉ má
   "rules": {
     ".read": false,
     ".write": false,
+    "ban": {
+      ".read": true,
+      "$id": {
+        ".write": "newData.isString() && newData.val() === root.child('adminkey').val()",
+        ".validate": "newData.isString()"
+      }
+    },
     "lb": {
       "$week": {
         ".read": true,
@@ -39,3 +46,9 @@ Chỉ khi người dùng bấm **Tham gia**: tên tài khoản, XP tuần này, 
 - Điểm tính trên máy người dùng nên ai rành kỹ thuật có thể tự đặt điểm cao (quy tắc chỉ chặn số vô lý trên 20000 XP/tuần).
 - Dữ liệu các tuần cũ vẫn nằm lại trên máy chủ, rất nhỏ. Có thể xoá tay nhánh `lb` cũ trong tab Data.
 - Gói miễn phí Spark của Firebase đủ cho vài trăm đến vài nghìn người dùng nhẹ.
+
+## Quản trị viên xoá tên rác (chỉ máy của chủ app)
+1. Trong Firebase, tab **Data**, bấm dấu **+** ở nút gốc, thêm nhánh tên `adminkey` với giá trị là **mã quản trị bí mật do bạn tự đặt** (chữ và số, dài từ 10 ký tự; không gửi cho ai, kể cả Claude). Quy tắc ở trên không cho ai đọc nhánh này.
+2. Dán lại bộ quy tắc mới ở trên (có thêm nhánh `ban`) và bấm **Publish**.
+3. Trong app, vào tab **Cá nhân**, bấm nhanh 7 lần vào dòng “Học offline • vX.Y.Z” ở cuối trang, nhập mã quản trị. Mã chỉ lưu trên máy đó, không nằm trong file xuất tài khoản.
+4. Ở bảng xếp hạng sẽ có nút 🗑 cạnh mỗi tên. Bấm để gỡ tên đó khỏi bảng của mọi người; người bị gỡ sẽ không gửi điểm lên được nữa. Bấm **Thoát** để tắt chế độ quản trị.

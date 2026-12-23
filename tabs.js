@@ -161,7 +161,7 @@
         <button class="btn btn-outline btn-full" data-act="tourStart">❓ Xem lại hướng dẫn sử dụng</button>
         <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="reset">🗑️ Đặt lại toàn bộ tiến độ</button>
         <input type="file" id="impFile" accept="application/json,.json,text/plain,.txt" hidden></div>
-      <div class="about"><img src="icons/logo-96.png" alt="M-学汉语" width="64" height="64"><b class="font-zh">M-学汉语</b><span>Học offline • ${H.VER}</span><span>Developed by Nguyễn Mùa</span><span>AI-Assisted Development</span></div>`;
+      <div class="about"><img src="icons/logo-96.png" alt="M-学汉语" width="64" height="64"><b class="font-zh">M-学汉语</b><span data-act="admTap">Học offline • ${H.VER}</span><span>Developed by Nguyễn Mùa</span><span>AI-Assisted Development</span></div>`;
   };
 
   /* ---------- TÀI KHOẢN OFFLINE ---------- */
