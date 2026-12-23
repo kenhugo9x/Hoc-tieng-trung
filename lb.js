@@ -11,6 +11,9 @@
   const ADM = 'hanyu_adm';
   const admKey = () => { try { return localStorage.getItem(ADM) || ''; } catch (e) { return ''; } };
   let bans = new Set();
+  let admOn = false, admTm = null;   // công cụ quản trị chỉ hiện khi vừa bật (7 lần chạm), tự ẩn sau 3 phút
+  const admShow = () => admOn && !!admKey();
+  const admArm = on_ => { admOn = on_; clearTimeout(admTm); if (on_) admTm = setTimeout(() => { admOn = false; draw(); }, 180000); };
   let busy = false, state = '';   // state: '', 'off' (không có mạng), 'err'
 
   async function sync() {
@@ -45,11 +48,11 @@
       <button class="termsbtn" data-act="terms">📜 Đọc điều khoản & quyền riêng tư</button>`;
     const rows = (L.cache && L.wk === wkKey() ? L.cache : []).slice(0, 20);
     const youIn = rows.some(r => r.id === L.id);
-    const list = rows.map((r, i) => `<div class="rank-item ${r.id === L.id ? 'me' : ''}"><div><b>${i + 1}.</b> ${r.id === L.id ? '🐼' : '🎓'} ${esc(r.n)}${r.id === L.id ? ' (bạn)' : ''}${admKey() ? ` <button class="btn btn-out btn-sm" data-act="admDel" data-id="${esc(r.id)}" data-n="${esc(r.n)}">🗑</button>` : ''}</div><b style="color:#0284C7">${r.xp} XP</b></div>`).join('')
+    const list = rows.map((r, i) => `<div class="rank-item ${r.id === L.id ? 'me' : ''}"><div><b>${i + 1}.</b> ${r.id === L.id ? '🐼' : '🎓'} ${esc(r.n)}${r.id === L.id ? ' (bạn)' : ''}${admShow() ? ` <button class="btn btn-out btn-sm" data-act="admDel" data-id="${esc(r.id)}" data-n="${esc(r.n)}">🗑</button>` : ''}</div><b style="color:#0284C7">${r.xp} XP</b></div>`).join('')
       || '<p class="muted small center">Đang tải bảng xếp hạng…</p>';
     const note = state === 'off' ? '📴 Đang offline, hiển thị lần cập nhật gần nhất. Điểm của bạn sẽ tự gửi khi có mạng.' : state === 'ban' ? '⛔ Tên của bạn đã bị quản trị viên gỡ khỏi bảng xếp hạng. Hãy đổi tên phù hợp hơn rồi liên hệ quản trị viên.' : state === 'bad' ? '⛔ Tên tài khoản chưa phù hợp nên không hiển thị trên bảng.' : state === 'err' ? '⚠️ Chưa kết nối được máy chủ, sẽ tự thử lại.' : (L.at ? '🕒 Cập nhật lúc ' + hm(L.at) : '');
     return `<h3>🏆 Bảng xếp hạng tuần <small>người học thật</small></h3>${list}${!youIn && rows.length ? `<div class="rank-item me"><div>🐼 ${esc(S.acct ? S.acct.name : 'Bạn')} (bạn)</div><b style="color:#0284C7">${S.wk.xp || 0} XP</b></div>` : ''}
-      <p class="muted small center" id="lbNote">${note}</p>${admKey() ? '<p class="small center" style="color:#B45309">👑 Chế độ quản trị: bấm 🗑 để xoá tên rác. <a href="#" data-act="admOut">Thoát</a></p>' : ''}
+      <p class="muted small center" id="lbNote">${note}</p>${admShow() ? '<p class="small center" style="color:#B45309">👑 Chế độ quản trị (tự ẩn sau 3 phút): bấm 🗑 để xoá tên rác. <button class="btn btn-out btn-sm" data-act="admHide">Ẩn</button> <button class="btn btn-out btn-sm" data-act="admOut">Đăng xuất</button></p>' : ''}
       <div class="two"><button class="btn btn-outline" data-act="lbRefresh">🔄 Làm mới</button><button class="btn btn-outline" data-act="terms">📜 Điều khoản</button></div>
       <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="lbLeave">🚪 Rời bảng xếp hạng (xoá dữ liệu của tôi)</button>`;
   }
@@ -63,13 +66,14 @@
 
   let admN = 0, admT = 0;
   Object.assign(H.A, {
-    admTap: () => { const n = Date.now(); admN = n - admT < 1500 ? admN + 1 : 1; admT = n; if (admN >= 7) { admN = 0; if (admKey()) return H.toast('👑 Đang ở chế độ quản trị'); H.modal('<h3>👑 Quản trị</h3><p class="muted small">Nhập mã quản trị (chỉ chủ app biết).</p><input id="admIn" type="password" class="search" autocomplete="off" placeholder="Mã quản trị"><button class="btn btn-primary btn-full" style="margin-top:10px" data-act="admOk">ĐĂNG NHẬP</button><button class="btn btn-out btn-full" style="margin-top:8px" data-act="closeModal">HUỶ</button>'); } },
+    admTap: () => { const n = Date.now(); admN = n - admT < 1500 ? admN + 1 : 1; admT = n; if (admN >= 7) { admN = 0; if (admKey()) { admArm(!admOn); draw(); return H.toast(admOn ? '👑 Đã hiện công cụ quản trị (tự ẩn sau 3 phút)' : 'Đã ẩn công cụ quản trị'); } H.modal('<h3>👑 Quản trị</h3><p class="muted small">Nhập mã quản trị (chỉ chủ app biết).</p><input id="admIn" type="password" class="search" autocomplete="off" placeholder="Mã quản trị"><button class="btn btn-primary btn-full" style="margin-top:10px" data-act="admOk">ĐĂNG NHẬP</button><button class="btn btn-out btn-full" style="margin-top:8px" data-act="closeModal">HUỶ</button>'); } },
     admOk: async () => {
       const k = ($('#admIn') || {}).value || ''; if (!k || !on()) return;
-      try { const r = await tmo(URL_ + '/ban/_ok.json', { method: 'PUT', body: JSON.stringify(k) }); if (!r.ok) throw 0; localStorage.setItem(ADM, k); H.closeModal(); draw(); H.toast('👑 Đã vào chế độ quản trị'); }
+      try { const r = await tmo(URL_ + '/ban/_ok.json', { method: 'PUT', body: JSON.stringify(k) }); if (!r.ok) throw 0; localStorage.setItem(ADM, k); admArm(true); H.closeModal(); draw(); H.toast('👑 Đã vào chế độ quản trị'); }
       catch (e) { H.toast('❌ Sai mã, hoặc máy chủ chưa cài quyền quản trị'); }
     },
-    admOut: () => { try { localStorage.removeItem(ADM); } catch (e) { } draw(); H.toast('Đã thoát chế độ quản trị'); },
+    admHide: () => { admArm(false); draw(); },
+    admOut: () => { try { localStorage.removeItem(ADM); } catch (e) { } admArm(false); draw(); H.toast('Đã thoát chế độ quản trị'); },
     admDel: el => H.modal(`<h3>Xoá khỏi bảng?</h3><p class="muted small">Tên “<b>${esc(el.dataset.n)}</b>” sẽ bị gỡ khỏi bảng xếp hạng của mọi người và không gửi điểm lên được nữa.</p><button class="btn btn-primary btn-full" data-act="admDelOk" data-id="${esc(el.dataset.id)}">XOÁ TÊN NÀY</button><button class="btn btn-out btn-full" style="margin-top:8px" data-act="closeModal">HUỶ</button>`),
     admDelOk: async el => {
       const id = el.dataset.id, k = admKey(); if (!k || !id) return; H.closeModal();
