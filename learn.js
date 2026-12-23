@@ -62,7 +62,11 @@
     if (!unlocked(l)) return H.toast('🔒 Hãy hoàn thành bài trước đó nhé!');
     H.tickHearts();
     if (S.hearts <= 0) return heartsOut();
-    startSession({ title: l.u.title + ' • ' + l.title, qs: genLesson(l), def: l });
+    const rs = (S.resume || {})[l.id];
+    if (rs && rs.q && rs.i > 0 && rs.i < rs.q.length) {   // đang học dở: học tiếp từ chỗ đã dừng
+      startSession({ title: l.u.title + ' • ' + l.title, qs: rs.q, def: l, resume: rs });
+      H.toast('▶️ Học tiếp từ câu ' + (rs.i + 1) + '/' + rs.q.length);
+    } else startSession({ title: l.u.title + ' • ' + l.title, qs: genLesson(l), def: l });
   };
 
   /* ---------- Sinh câu hỏi ---------- */
@@ -107,7 +111,8 @@
   let L = null;
   function startSession(o) {
     L = Object.assign({ i: 0, passed: 0, bad: 0, t0: Date.now(), checked: false, sel: null, built: [], bank: null, advance: false, out: false }, o);
-    L.q = o.qs.slice(); L.need = o.qs.length;
+    L.q = o.qs.slice(); L.need = o.qs.length; L.weak = new Set();
+    if (o.resume) { const r = o.resume; L.need = r.need; L.i = r.i; L.passed = r.passed; L.bad = r.bad; L.weak = new Set(r.weak || []); L.t0 = Date.now() - (r.el || 0); }
     ovMode = 'lesson';
     H.showOv(`<div class="ov-head"><button class="btn btn-out btn-sm" data-act="quit" aria-label="Thoát">✕</button>
       <div class="progress"><i id="lp"></i></div><button class="btn btn-out pybtn" data-act="togglePy"></button>
@@ -181,6 +186,7 @@
     if (!L) return;
     const q = L.q[L.i];
     if (q.t === 'speak' || q.t === 'intro') {   // từ/câu mới + câu luyện nói: chưa đọc đạt mà bỏ qua thì đưa về cuối bài để đọc lại (1 lần)
+      if (q.t === 'intro') { if (L.spOk) L.weak.delete(q.it.zh); else L.weak.add(q.it.zh); }
       if (L.spOk || q.again) L.advance = true;
       else { L.advance = false; q.again = true; L.q.push(q); H.toast('🔁 Chưa đọc đạt — sẽ quay lại cuối bài để bạn đọc lại'); }
       return next();
@@ -223,12 +229,16 @@
     if (L.advance) L.passed++;
     if (L.out) { ovMode = null; H.hideOv(); return heartsOut(); }
     L.i++;
-    if (L.i >= L.q.length) finishSession(); else renderQ();
+    if (L.i >= L.q.length) finishSession(); else { saveResume(); renderQ(); }
+  }
+  function saveResume() {   // lưu tiến độ bài đang học để thoát ra vào lại không phải học từ đầu
+    if (!L || !L.def || L.practice) return;
+    try { S.resume = S.resume || {}; S.resume[L.def.id] = { q: JSON.parse(JSON.stringify(L.q)), i: L.i, passed: L.passed, bad: L.bad, need: L.need, weak: [...L.weak], el: Date.now() - L.t0 }; H.save(); } catch (e) { }
   }
 
   H.A.quit = () => {
     if (ovMode === 'lesson' && L && L.i > 0) {
-      H.modal('<h3>Thoát bài học?</h3><p class="muted">Tiến độ của bài này sẽ không được lưu.</p><button class="btn btn-primary btn-full" data-act="closeModal">Ở LẠI HỌC</button><button class="btn btn-out btn-full" style="margin-top:8px" data-act="quitNow">THOÁT</button>');
+      H.modal('<h3>Thoát bài học?</h3><p class="muted">Tiến độ được lưu, lần sau bạn học tiếp từ chỗ này.</p><button class="btn btn-primary btn-full" data-act="closeModal">Ở LẠI HỌC</button><button class="btn btn-out btn-full" style="margin-top:8px" data-act="quitNow">THOÁT</button>');
     } else H.A.quitNow();
   };
   H.A.quitNow = () => { H.closeModal(); stopMatchTimer(); ovMode = null; H.hideOv(); H.rerender(); };
@@ -254,8 +264,9 @@
       S.done[L.def.id] = Math.max(S.done[L.def.id] || 0, acc);
       S.lessons++;
       const gem = first ? (L.bad === 0 ? 8 : 4) : 1; S.gems += gem;
-      (L.def.kind === 'w' ? L.def.words : L.def.kind === 't' ? L.def.u.words : []).forEach(w => H.srsAdd(w.zh));
-      sub = `+${gem} 💎` + (L.def.kind === 't' ? ' • Hoàn thành chặng!' : '') + (L.def.kind === 'w' ? ' • Từ mới đã thêm vào Ôn tập' : '');
+      if (S.resume) delete S.resume[L.def.id];
+      let weakN = 0; L.weak.forEach(zh => { if (H.WMAP.has(zh)) { H.srsAdd(zh); weakN++; } });   // chỉ đưa vào Ôn tập những từ chưa đọc đạt
+      sub = `+${gem} 💎` + (L.def.kind === 't' ? ' • Hoàn thành chặng!' : '') + (weakN ? ` • ${weakN} từ chưa đọc đạt đã thêm vào Ôn tập` : '');
     } else xp = L.xpFn ? L.xpFn(acc, L.bad) : 8;
     H.addXp(xp);
     showFinish({ xp, acc, time, sub, title: L.bad === 0 ? 'Hoàn hảo! 🌟' : 'Hoàn thành!' });
