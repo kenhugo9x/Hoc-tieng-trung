@@ -103,3 +103,8 @@ Cuối tuần gửi file PDF "HanziType Studio – Tổng Hợp Cập Nhật ...
 5. Thêm ngày nhắc vào `nhac-viec.json`, rồi commit và đẩy lên.
 
 Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ: 确认, 打扫, 充电, 聚会) và 47 câu thành n9–n16, mở từ 2027-02-16, mỗi 7 ngày. Nhóm từ đồng âm (6 nhóm) chưa có tính năng trong app nên chưa thêm.
+
+## 13. Lịch mở nội dung (cập nhật 23/12/2026)
+- Mỗi tuần mới, lúc **0h thứ Hai** (giờ máy người dùng), app tự mở thêm **2 đợt** (`DRIP_PER_WEEK = 2` trong `newdata.js`; tăng số này để mở nhiều từ hơn mỗi tuần).
+- Tuần 0 là tuần bắt đầu thứ Hai 21/12/2026 (đợt 1 và 2). Đợt 3–4 mở 28/12, ... đợt 15–16 mở 08/02/2027. Pinyin của từ mới vẫn hiện 3 ngày đầu.
+- Nội dung soạn sẵn (n1–n16) hết vào 08/02/2027; nhắc việc trên GitHub báo trước ngày 25/01/2027.

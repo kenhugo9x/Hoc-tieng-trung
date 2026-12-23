@@ -1,77 +1,42 @@
 [
  {
-  "date": "2026-12-29",
-  "title": "Hôm nay app mở đợt 2: Ký túc xá",
-  "body": "Đợt 2 tự mở theo lịch, không cần làm gì. Hãy mở app kiểm tra chặng mới đã xuất hiện, xem góp ý của bạn bè và bảng xếp hạng (Firebase, tab Dữ liệu, nhánh lb) có tên lạ không."
+  "date": "2026-12-28",
+  "title": "Thứ Hai: app mở đợt 3 và 4 (Lương & ngân hàng; Cơ thể & sức khỏe)",
+  "body": "0h sáng nay app tự mở thêm 2 đợt từ vựng và câu. Kiểm tra nhanh app và bảng xếp hạng; cuối tuần gửi PDF mới nếu cần thêm nội dung."
  },
  {
-  "date": "2027-01-05",
-  "title": "Hôm nay app mở đợt 3: Lương & ngân hàng",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
+  "date": "2027-01-04",
+  "title": "Thứ Hai: app mở đợt 5 và 6 (Chỉ thị công việc; Mua sắm online)",
+  "body": "0h sáng nay app tự mở thêm 2 đợt từ vựng và câu. Kiểm tra nhanh app và bảng xếp hạng; cuối tuần gửi PDF mới nếu cần thêm nội dung."
  },
  {
-  "date": "2027-01-12",
-  "title": "Hôm nay app mở đợt 4: Cơ thể & sức khỏe",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
+  "date": "2027-01-11",
+  "title": "Thứ Hai: app mở đợt 7 và 8 (Lễ Tết & chúc mừng; Kết bạn & rủ đi chơi)",
+  "body": "0h sáng nay app tự mở thêm 2 đợt từ vựng và câu. Kiểm tra nhanh app và bảng xếp hạng; cuối tuần gửi PDF mới nếu cần thêm nội dung."
  },
  {
-  "date": "2027-01-19",
-  "title": "Hôm nay app mở đợt 5: Chỉ thị công việc",
-  "body": "Tự mở theo lịch. Nên bắt đầu nhờ Claude soạn thêm các đợt tiếp theo (xem HUONG-DAN-DUY-TRI.md, mục Soạn thêm nội dung)."
+  "date": "2027-01-18",
+  "title": "Thứ Hai: app mở đợt 9 và 10 (Công việc & đời sống 05–06/12; Công việc & đời sống 07–09/12)",
+  "body": "0h sáng nay app tự mở thêm 2 đợt từ vựng và câu. Kiểm tra nhanh app và bảng xếp hạng; cuối tuần gửi PDF mới nếu cần thêm nội dung."
  },
  {
-  "date": "2027-01-26",
-  "title": "Hôm nay app mở đợt 6: Mua sắm online, còn 2 đợt nữa là hết nội dung",
-  "body": "Nội dung soạn sẵn chỉ còn đến đợt 8 (mở ngày 09/02/2027). Hãy soạn thêm các đợt mới trong vòng 2 tuần tới và đẩy lên GitHub để app không bị hết bài. Cách làm: HUONG-DAN-DUY-TRI.md."
+  "date": "2027-01-25",
+  "title": "Thứ Hai: app mở đợt 11 và 12 (Công việc & đời sống 09–11/12; Công việc & đời sống 12–14/12)",
+  "body": "0h sáng nay app tự mở thêm 2 đợt từ vựng và câu. Kiểm tra nhanh app và bảng xếp hạng; cuối tuần gửi PDF mới nếu cần thêm nội dung."
  },
  {
-  "date": "2027-02-02",
-  "title": "Hôm nay app mở đợt 7: Lễ Tết & chúc mừng",
-  "body": "Tự mở theo lịch. Còn đúng 1 đợt nữa (09/02/2027). Nếu chưa soạn thêm nội dung thì làm ngay."
+  "date": "2027-01-25",
+  "title": "Còn 2 tuần là hết nội dung soạn sẵn",
+  "body": "Mỗi tuần app mở 2 đợt; nội dung hiện có (n1–n16) mở hết ngày 08/02/2027. Hãy gửi thêm PDF HanziType hoặc nhờ Claude soạn thêm đợt mới và đẩy lên GitHub. Cách làm: HUONG-DAN-DUY-TRI.md."
  },
  {
-  "date": "2027-02-09",
-  "title": "Hôm nay app mở đợt 8, đợt cuối của nội dung soạn sẵn",
-  "body": "Sau hôm nay app sẽ không còn nội dung mới tự mở. Cần soạn thêm đợt 9 trở đi (xem HUONG-DAN-DUY-TRI.md). Cũng nên xem lại góp ý của người dùng để quyết định tính năng mới."
+  "date": "2027-02-01",
+  "title": "Thứ Hai: app mở đợt 13 và 14 (Công việc & đời sống 14–16/12; Công việc & đời sống 16–18/12)",
+  "body": "0h sáng nay app tự mở thêm 2 đợt từ vựng và câu. Kiểm tra nhanh app và bảng xếp hạng; cuối tuần gửi PDF mới nếu cần thêm nội dung."
  },
  {
-  "date": "2027-02-16",
-  "title": "Hôm nay app mở đợt 9 (từ PDF HanziType)",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
- },
- {
-  "date": "2027-02-23",
-  "title": "Hôm nay app mở đợt 10 (từ PDF HanziType)",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
- },
- {
-  "date": "2027-03-02",
-  "title": "Hôm nay app mở đợt 11 (từ PDF HanziType)",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
- },
- {
-  "date": "2027-03-09",
-  "title": "Hôm nay app mở đợt 12 (từ PDF HanziType)",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
- },
- {
-  "date": "2027-03-16",
-  "title": "Hôm nay app mở đợt 13 (từ PDF HanziType)",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
- },
- {
-  "date": "2027-03-23",
-  "title": "Hôm nay app mở đợt 14 (từ PDF HanziType)",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
- },
- {
-  "date": "2027-03-30",
-  "title": "Hôm nay app mở đợt 15 (từ PDF HanziType)",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
- },
- {
-  "date": "2027-04-06",
-  "title": "Hôm nay app mở đợt 16 (từ PDF HanziType)",
-  "body": "Tự mở theo lịch. Kiểm tra nhanh app và bảng xếp hạng."
+  "date": "2027-02-08",
+  "title": "Thứ Hai: app mở đợt 15 và 16 (Công việc & đời sống 19–21/12; Công việc & đời sống 20–22/12)",
+  "body": "0h sáng nay app tự mở thêm 2 đợt từ vựng và câu. Kiểm tra nhanh app và bảng xếp hạng; cuối tuần gửi PDF mới nếu cần thêm nội dung."
  }
 ]

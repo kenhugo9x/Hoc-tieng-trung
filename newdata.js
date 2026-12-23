@@ -2,8 +2,8 @@
  * Mỗi "đợt" mở sau 7 ngày. Từ mới được ép HIỆN pinyin 3 ngày đầu, sau đó pinyin theo cài đặt của người dùng.
  * Cập nhật sau này: chỉ cần thêm đợt mới vào DRIP bên dưới (và tăng phiên bản app).
  * Định dạng như data.js: từ "chữ|pinyin|nghĩa|emoji", câu "chữ Hán|pinyin|nghĩa|token token ...". */
-const DRIP_START = '2026-12-22';   // đợt 1 mở ngày này, các đợt sau cách nhau DRIP_DAYS ngày
-const DRIP_DAYS = 7, FRESH_DAYS = 3;
+const DRIP_START = '2026-12-21';   // THỨ HAI đầu tiên (0h): tuần 0. Mỗi tuần mới (0h thứ Hai) mở thêm DRIP_PER_WEEK đợt
+const DRIP_DAYS = 7, FRESH_DAYS = 3, DRIP_PER_WEEK = 2;   // tăng DRIP_PER_WEEK để mở nhiều từ hơn mỗi tuần
 const DRIP = [
   { id: 'n1', title: 'Điện thoại & mạng', sub: 'Số máy, WeChat, sóng, sạc pin', ico: '📱', color: '#0EA5E9', words: [
     '流量|liúliàng|Dữ liệu di động|📊', '视频|shìpín|Video|🎥', '网络|wǎngluò|Mạng|🌐', '密码|mìmǎ|Mật khẩu|🔑', '充电|chōngdiàn|Sạc pin|🔋', '电话|diànhuà|Điện thoại / cuộc gọi|☎️',
@@ -207,7 +207,7 @@ const FRESH_PY = new Set(), FRESH_INFO = { next: 0 };
   const oldPy = new Set(); UNITS.forEach(u => { u.words.forEach(w => oldPy.add(w.py)); u.sents.forEach(s => oldPy.add(s.py)); });
   const ev = [];
   DRIP.forEach((c, i) => {
-    const rel = new Date(y, m - 1, d + i * DRIP_DAYS).getTime(), until = new Date(y, m - 1, d + i * DRIP_DAYS + FRESH_DAYS).getTime();
+    const rel = new Date(y, m - 1, d + Math.floor(i / DRIP_PER_WEEK) * DRIP_DAYS).getTime(), until = new Date(y, m - 1, d + Math.floor(i / DRIP_PER_WEEK) * DRIP_DAYS + FRESH_DAYS).getTime();
     if (rel > now) { ev.push(rel); return; }
     const u = unit(c.id, c.title, c.sub, c.ico, c.color, c.words, c.sents);
     u.rel = rel; u.until = until; u.isNew = until > now;
