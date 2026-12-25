@@ -124,9 +124,9 @@
   const qDraw = () => {
     const it = Q.items[Q.i]; if (!it) return qEnd(); Q.locked = false;
     H.showOv(ovHead(Q.title, `<div class="progress" style="max-width:110px"><i style="width:${Math.round(Q.i / Q.items.length * 100)}%"></i></div><span class="muted small">${Q.i + 1}/${Q.items.length}</span>`) +
-      `<div class="ov-body"><h3 style="white-space:pre-line">${esc(it.q)}</h3>
+      `<div class="ov-body ie-qb"><h3 style="white-space:pre-line">${esc(it.q)}</h3>
         ${it.say ? `<button class="btn btn-outline btn-sm" data-act="ie_say" data-t="${esc(it.say)}">🔊 Nghe</button>` : ''}
-        <div style="display:grid;gap:10px;margin-top:12px">${it.o.map((o, i) => `<button class="opt ${it.big ? 'font-zh' : ''}" style="${it.big ? 'font-size:24px;text-align:center' : 'text-align:left'}" data-act="ie_qpick" data-i="${i}">${it.big ? '/' + esc(o) + '/' : esc(o)}</button>`).join('')}</div><div id="ieFb"></div></div>`);
+        <div style="display:grid;gap:10px;margin-top:12px">${it.o.map((o, i) => `<button class="opt ${it.big ? 'font-zh' : ''}" style="${it.big ? 'font-size:20px;text-align:center' : 'text-align:left'}" data-act="ie_qpick" data-i="${i}">${it.big ? '/' + esc(o) + '/' : esc(o)}</button>`).join('')}</div><div id="ieFb"></div></div>`);
     if (it.say && Q.id === 'ipa') setTimeout(() => speak(it.say, 'en-GB', 0.9), 250);
   };
   const qEnd = () => {
@@ -159,7 +159,7 @@
     const tx = ls && PP.sub ? `<div class="card"><h3>📝 Transcript <button class="btn btn-out btn-sm" data-act="ie_tx">${PP.tx ? 'Ẩn' : 'Hiện'}</button></h3>${PP.tx ? '<p class="small">' + esc(it.text) + '</p>' : ''}</div>` : '';
     let res = '';
     if (PP.sub) { const n = it.qs.filter((q, i) => okAns(q, PP.ans[i])).length, pct = Math.round(n / it.qs.length * 100); res = `<div class="card" style="text-align:center"><h3>Kết quả: ${n}/${it.qs.length} (${pct}%)</h3><p class="muted small">${pct >= 60 ? '✅ Đã hoàn thành hoạt động. Ước lượng thô: ' + (ls ? 'Listening' : 'Reading') + ' ≈ band ' + (Math.round((2 + pct / 100 * 6.5) * 2) / 2) + ' (chỉ mang tính tham khảo).' : 'Cần đạt 60% để tính hoàn thành. Câu sai đã lưu ở mục Lỗi sai.'}</p></div>`; }
-    H.showOv(ovHead((ls ? '🎧 ' : '📰 ') + it.title) + `<div class="ov-body">${ctl}${tx}${it.qs.map((q, i) => qHTML(q, i)).join('')}${res}
+    H.showOv(ovHead((ls ? '🎧 ' : '📰 ') + it.title) + `<div class="ov-body ie-qb">${ctl}${tx}${it.qs.map((q, i) => qHTML(q, i)).join('')}${res}
       ${PP.sub ? '<button class="btn btn-primary btn-full" data-act="ie_close">XONG</button>' : '<button class="btn btn-primary btn-full" data-act="ie_submit">NỘP BÀI</button>'}</div>`);
   };
   const paperOpen = (si, id, kind) => { PP = { si, id, kind, item: find(si, id), ans: {}, sub: false, tx: ST.transcript, accent: find(si, id).accent || ST.accent, rate: ST.rate > 1.2 ? 1 : ST.rate }; paperDraw(); };
