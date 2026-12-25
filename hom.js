@@ -16,7 +16,12 @@
     ['货|huò|hàng hóa|货物', '或|huò|hoặc|或者'],
     ['间|jiān|gian, khoảng|房间', '监|jiān|giám sát|监督'],
     ['做|zuò|làm|做完', '坐|zuò|ngồi|坐车', '座|zuò|chỗ ngồi|座位'],
-    ['利|lì|lợi|福利', '力|lì|sức lực|努力', '历|lì|lịch|日历']
+    ['利|lì|lợi|福利', '力|lì|sức lực|努力', '历|lì|lịch|日历'],
+    ['站|zhàn|trạm, ga, đứng|火车站', '占|zhàn|chiếm chỗ|占地方'],
+    ['票|piào|vé, hóa đơn|车票', '漂|piào|đẹp (trong 漂亮)|漂亮'],
+    ['改|gǎi|sửa đổi (thanh 3)|修改', '盖|gài|đóng dấu, đậy (thanh 4)|盖章'],
+    ['全|quán|toàn bộ|全检', '权|quán|quyền hạn|权限'],
+    ['修|xiū|sửa chữa|返修', '秀|xiù|xuất sắc, trình diễn|优秀']
   ].map(g => g.map(s => { const [z, p, v, e] = s.split('|'); return { z, p, v, e }; }));
   let G = null;
   H.HOM_COUNT = () => HOM.reduce((n, g) => n + g.length, 0);
