@@ -80,15 +80,12 @@
   H.ieDraw = draw;
 
   const bandBar = (si) => { const a = doneN(si), t = idsOf(si).length; return `<div class="goal-track"><div class="goal-fill" style="width:${Math.round(a / t * 100)}%"></div></div><div class="muted small">${a}/${t} hoạt động • mở chặng sau khi đạt ${needN(si)}</div>`; };
+  const oneLine = t => { const i = t.indexOf('.'); return i > 0 ? t.slice(0, i + 1) : t; };
   function vHome() {
-    const cur = D[P.cur || 0];
-    return `<div class="card ie-hero"><h3>🎓 IELTS • học song song với Tiếng Trung</h3>
-      <p class="small">Bạn vào thẳng <b>${esc(D[0].name)}</b>, không cần bài kiểm tra xếp lớp. Chặng đang học: <b>${esc(cur.name)}</b> (${esc(cur.band)}).</p>
-      <button class="btn btn-primary btn-full" data-act="ie_stage" data-i="${P.cur || 0}">▶ Vào ${esc(cur.name)}</button></div>` +
-      D.map((s, i) => { const un = unlocked(i); return `<div class="card ie-stage ${un ? '' : 'locked'}" style="border-color:${un ? s.color : 'var(--border)'}">
-        <div class="ie-stage-h"><span style="font-size:26px">${s.ico}</span><div style="flex:1"><b>${esc(s.name)}</b><div class="muted small">Band ${esc(s.band)}</div></div>${un ? '' : '<span title="Đang khóa">🔒</span>'}</div>
-        <p class="small muted" style="margin:6px 0">${esc(s.goal)}</p>${bandBar(i)}
-        ${un ? `<button class="btn btn-outline btn-full" data-act="ie_stage" data-i="${i}">Mở chặng</button>` : '<p class="small muted">Hoàn thành ' + needN(i - 1) + ' hoạt động của chặng trước, hoặc bật “Mở khóa tất cả” trong Cài đặt IELTS.</p>'}</div>`; }).join('');
+    return D.map((s, i) => { const un = unlocked(i), cur = (P.cur || 0) === i; return `<div class="card ie-stage ${un ? '' : 'locked'}" style="border-color:${un ? s.color : 'var(--border)'}">
+        <div class="ie-stage-h"><span style="font-size:${un ? 26 : 20}px">${s.ico}</span><div style="flex:1"><b>${esc(s.name)}</b>${cur && un ? ' <span class="okpill">Đang học</span>' : ''}<div class="muted small">Band ${esc(s.band)} • ${esc(oneLine(s.goal))}</div></div>${un ? '' : '<span title="Đang khóa">🔒</span>'}</div>
+        ${bandBar(i)}
+        ${un ? `<button class="btn ${cur ? 'btn-primary' : 'btn-outline'} btn-full" data-act="ie_stage" data-i="${i}">${cur ? '▶ Học tiếp' : 'Mở chặng'}</button>` : `<button class="ie-lockbtn" data-act="ie_stage" data-i="${i}">🔒 Chặng khóa — chạm để xem cách mở</button>`}</div>`; }).join('');
   }
   const actsOf = si => {
     const s = D[si], a = [];
@@ -287,7 +284,7 @@
   Object.assign(H.A, {
     course: el => setCourse(el.dataset.k), ie_course: el => setCourse(el.dataset.k),
     ie_tab: el => { view = el.dataset.k; draw(); const m = $('#ieMain'); if (m) m.scrollTop = 0; },
-    ie_stage: el => { vStage = +el.dataset.i; if (!unlocked(vStage)) return H.toast('🔒 Chặng này đang khóa'); P.cur = vStage; saveP(); view = 'stage'; draw(); },
+    ie_stage: el => { vStage = +el.dataset.i; if (!unlocked(vStage)) return H.modal('<h3>🔒 ' + esc(D[vStage].name) + '</h3><p class="small">Hoàn thành ' + needN(vStage - 1) + ' hoạt động của chặng trước (hiện ' + doneN(vStage - 1) + '/' + needN(vStage - 1) + '), hoặc bật “Mở khóa tất cả” trong Cài đặt IELTS.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button>'); P.cur = vStage; saveP(); view = 'stage'; draw(); },
     ie_close: close,
     ie_say: el => speak(el.dataset.t, el.dataset.a, el.dataset.r ? +el.dataset.r : undefined),
     ie_open: el => {

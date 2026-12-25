@@ -56,8 +56,8 @@
       ${cur ? `<button class="btn btn-primary btn-full cta" data-act="lesson" data-id="${cur.id}">▶ Tiếp tục: ${esc(cur.u.title)} • ${esc(cur.title)}</button>` : '<div class="panda-box"><div class="panda-emoji">🏆</div><div class="panda-text">Bạn đã hoàn thành toàn bộ lộ trình! Hãy ôn tập SRS mỗi ngày để nhớ lâu nhé.</div></div>'}</div>
       ${H.levelBanner ? H.levelBanner() : ''}
       ${bandCard()}
-      <div class="quick-box"><div class="quick-title">⚡ Phản xạ nhanh <small>chạm để nghe</small></div>
-        <div class="quick-row">${PHRASES.map((p, i) => `<button class="quick-btn" data-act="phrase" data-i="${i}">${p.ico} ${esc(p.label)}</button>`).join('')}</div></div>`;
+      <details class="quick-box"><summary class="quick-title">⚡ Phản xạ nhanh <small>chạm để nghe</small></summary>
+        <div class="quick-row">${PHRASES.map((p, i) => `<button class="quick-btn" data-act="phrase" data-i="${i}">${p.ico} ${esc(p.label)}</button>`).join('')}</div></details>`;
     UNITS.forEach((u, ui) => {
       const ls = LES.filter(l => l.u === u), dn = ls.filter(isDone).length;
       h += `<div class="unit-banner" id="unit-${u.id}" style="--c:${u.color}"><div><h2>Chặng ${ui + 1}: ${esc(u.title)}</h2><p>${esc(u.sub)} • <b>${u.hskEstimate}</b> (ước lượng) • ${u.words.length} từ, ${u.sents.length} câu${u.isNew ? ' • <b>🆕 Mới, pinyin luôn hiện đến ' + new Date(u.until - 864e5).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + '</b>' : ''}</p></div><div class="ub-r"><span>${dn}/${ls.length}</span><b>${u.ico}</b></div></div><div class="path">`;
