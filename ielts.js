@@ -109,11 +109,29 @@
   const ovHead = (title, extra) => `<div class="ov-head"><button class="btn btn-out btn-sm" data-act="ie_close">✕</button><b style="flex:1">${esc(title)}</b>${extra || ''}</div>`;
   const close = () => { tmClear(); stopSpeak(); H.hideOv(); Q = null; PP = null; draw(); };
 
+  /* ---------- Hướng dẫn IPA cho người mới ---------- */
+  const IP = window.IELTS_IPA || { groups: [], sym: {} };
+  const pairBtns = (w, i) => `<span class="ie-pw"><b>${esc(w)}</b> <button class="btn btn-out btn-sm" data-act="ie_say" data-t="${esc(w)}" data-r="0.7" title="Chậm 0.7x">🐢</button><button class="btn btn-out btn-sm" data-act="ie_say" data-t="${esc(w)}" data-r="1" title="Thường 1.0x">🔊</button></span>`;
+  const ipaHint = (s, wrong) => { const x = IP.sym[s]; if (!x) return ''; return `<div class="ie-hint ${wrong ? 'wrong' : ''}"><b>/${esc(s)}/</b> ${wrong ? '— mẹo để sửa:' : '— ghi nhớ:'}<div class="small">🇻🇳 ${esc(x.vi)}</div><div class="small">👄 ${esc(x.mouth)}</div><div class="small">↔️ Dễ nhầm: ${pairBtns(x.pair[0])} / ${pairBtns(x.pair[1])}</div></div>`; };
+  const ipaGuide = si => {
+    const ex = {}; D[0].ipa.forEach(x => { ex[x[0]] = x[1]; });
+    H.showOv(ovHead('🔤 Bảng phiên âm IPA') + `<div class="ov-body ie-qb">
+      <details class="card"><summary><b>📘 Hướng dẫn nhanh cho người mới</b></summary>
+        <ul class="small"><li><b>IPA giống Pinyin của tiếng Trung:</b> là “bảng chữ cái ghi cách đọc”. Mỗi ký hiệu luôn chỉ MỘT âm, nằm giữa hai gạch như /iː/. Biết IPA là đọc được mọi từ trong từ điển.</li>
+        <li><b>Dấu <code>ː</code> = kéo dài âm.</b> /iː/ đọc dài (sheep), /ɪ/ đọc ngắn (ship) — giống thanh điệu: dài hay ngắn làm đổi nghĩa.</li>
+        <li><b>Dấu <code>ˈ</code> = nhấn trọng âm</b>, đứng TRƯỚC âm tiết cần đọc mạnh và cao hơn: /ˈwɔːtə/ → “WÔ-tờ”, không phải “wô-TƠ”.</li>
+        <li>Mẹo tiếng Việt chỉ là <b>gần đúng</b>; hãy nghe mẫu rồi nhại lại. Nút 🐢 đọc chậm 0.7x, nút 🔊 đọc thường 1.0x.</li></ul></details>
+      <button class="btn btn-primary btn-full" data-act="ie_ipa_start" data-i="${si}">▶ LUYỆN 12 CÂU NGHE – CHỌN ÂM</button>
+      ${IP.groups.map(g => `<h4 style="margin:14px 0 6px">${esc(g[0])}</h4>` + g[1].map(s => { const x = IP.sym[s], w = ex[s]; return `<div class="card ie-ipa"><div class="ie-ipa-h"><span class="ie-sym">/${esc(s)}/</span><span style="flex:1"><b>${esc(w || x.pair[0])}</b></span>${pairBtns(w || x.pair[0])}</div>
+        <div class="small">🇻🇳 ${esc(x.vi)}</div><div class="small">👄 ${esc(x.mouth)}</div><div class="small">↔️ Dễ nhầm: ${pairBtns(x.pair[0])} / ${pairBtns(x.pair[1])}</div></div>`; }).join('')).join('')}
+      <button class="btn btn-primary btn-full" data-act="ie_ipa_start" data-i="${si}">▶ LUYỆN 12 CÂU NGHE – CHỌN ÂM</button></div>`);
+  };
+
   /* ---------- Quiz từng bước (IPA / SVO / Từ vựng) ---------- */
   let Q = null;
   const qItems = (si, id) => {
     const s = D[si];
-    if (id === 'ipa') return shuf(s.ipa).slice(0, 12).map(x => ({ q: 'Từ “' + x[1] + '” chứa âm nào?', say: x[1], o: shuf([x[0]].concat(shuf(s.ipa.filter(y => y[0] !== x[0]).map(y => y[0])).slice(0, 3))), a: x[0], ex: 'Nghe lại: ' + x[1] + ' → /' + x[0] + '/', big: 1 }));
+    if (id === 'ipa') return shuf(s.ipa).slice(0, 12).map(x => ({ q: 'Từ “' + x[1] + '” chứa âm nào?', say: x[1], o: shuf([x[0]].concat(shuf(s.ipa.filter(y => y[0] !== x[0]).map(y => y[0])).slice(0, 3))), a: x[0], ex: 'Nghe lại: ' + x[1] + ' → /' + x[0] + '/', big: 1, sym: x[0] }));
     if (id === 'svo') return shuf(s.svo).map(x => { const wrong = []; let g = 0; while (wrong.length < 2 && g++ < 40) { const w = shuf(x.w).join(' '), c = w.charAt(0).toUpperCase() + w.slice(1) + '.'; if (c !== x.a && wrong.indexOf(c) < 0) wrong.push(c); } return { q: 'Các từ: ' + shuf(x.w).join(' / ') + '\nChọn câu đúng trật tự:', o: shuf([x.a].concat(wrong)), a: x.a, ex: x.a + ' = ' + x.vi, say: x.a }; });
     return shuf(s.vocab).slice(0, 8).map(x => { const pool = shuf(s.vocab.filter(y => y.w !== x.w).map(y => y.vi)).slice(0, 2); return { q: 'Nghĩa của “' + x.w + '” /' + x.p + '/ là gì?', say: x.w, o: shuf([x.vi].concat(pool)), a: x.vi, ex: x.ex, word: x }; });
   };
@@ -122,8 +140,8 @@
     const it = Q.items[Q.i]; if (!it) return qEnd(); Q.locked = false;
     H.showOv(ovHead(Q.title, `<div class="progress" style="max-width:110px"><i style="width:${Math.round(Q.i / Q.items.length * 100)}%"></i></div><span class="muted small">${Q.i + 1}/${Q.items.length}</span>`) +
       `<div class="ov-body ie-qb"><h3 style="white-space:pre-line">${esc(it.q)}</h3>
-        ${it.say ? `<button class="btn btn-outline btn-sm" data-act="ie_say" data-t="${esc(it.say)}">🔊 Nghe</button>` : ''}
-        <div style="display:grid;gap:10px;margin-top:12px">${it.o.map((o, i) => `<button class="opt ${it.big ? 'font-zh' : ''}" style="${it.big ? 'font-size:20px;text-align:center' : 'text-align:left'}" data-act="ie_qpick" data-i="${i}">${it.big ? '/' + esc(o) + '/' : esc(o)}</button>`).join('')}</div><div id="ieFb"></div></div>`);
+        ${it.say && it.sym ? `<div class="two" style="margin:6px 0 0"><button class="btn btn-outline btn-sm" data-act="ie_say" data-t="${esc(it.say)}" data-r="1">🔊 Nghe thường</button><button class="btn btn-outline btn-sm" data-act="ie_say" data-t="${esc(it.say)}" data-r="0.7">🐢 Nghe chậm</button></div>` : it.say ? `<button class="btn btn-outline btn-sm" data-act="ie_say" data-t="${esc(it.say)}">🔊 Nghe</button>` : ''}
+        <div style="display:grid;gap:10px;margin-top:12px">${it.o.map((o, i) => `<button class="opt ${it.big ? 'font-zh' : ''}" style="${it.big ? 'font-size:20px;text-align:center' : 'text-align:left'}" data-act="ie_qpick" data-i="${i}">${it.big ? '/' + esc(o) + '/' : esc(o)}</button>`).join('')}</div><div id="ieHint"></div><div id="ieFb"></div></div>`);
     if (it.say && Q.id === 'ipa') setTimeout(() => speak(it.say, 'en-GB', 0.9), 250);
   };
   const qEnd = () => {
@@ -289,15 +307,17 @@
     ie_say: el => speak(el.dataset.t, el.dataset.a, el.dataset.r ? +el.dataset.r : undefined),
     ie_open: el => {
       const si = +el.dataset.i, id = el.dataset.id; vStage = si;
-      if (id === 'ipa') qStart(si, id, '🔤 Bảng phiên âm IPA'); else if (id === 'svo') qStart(si, id, '🧩 Câu SVO'); else if (id === 'v') qStart(si, id, '📖 Từ vựng');
+      if (id === 'ipa') ipaGuide(si); else if (id === 'svo') qStart(si, id, '🧩 Câu SVO'); else if (id === 'v') qStart(si, id, '📖 Từ vựng');
       else if (id.charAt(0) === 'l') paperOpen(si, id, 'l'); else if (id.charAt(0) === 'r') paperOpen(si, id, 'r'); else if (id.charAt(0) === 'w') writeOpen(si, id); else speakOpen(si, id);
     },
     ie_qpick: el => {
       if (!Q || Q.locked) return; Q.locked = true; const it = Q.items[Q.i], v = it.o[+el.dataset.i], ok = v === it.a;
       el.classList.add(ok ? 'ok' : 'bad'); document.querySelectorAll('[data-act=ie_qpick]').forEach(b => { if (it.o[+b.dataset.i] === it.a) b.classList.add('ok'); });
       if (ok) Q.ok++; else addMis(Q.si, Q.id === 'ipa' ? 'IPA' : Q.id === 'svo' ? 'SVO' : 'Từ vựng', it.q.replace(/\n/g, ' '), v, it.a);
+      if (it.sym) $('#ieHint').innerHTML = ipaHint(it.sym, !ok);
       $('#ieFb').innerHTML = `<div class="small ${ok ? 'okc' : 'badc'}" style="margin-top:10px">${ok ? '✅ Chính xác!' : '❌ Chưa đúng.'} ${esc(it.ex || '')}</div>${it.word ? `<button class="btn btn-out btn-sm" data-act="ie_save" data-w="${esc(it.word.w)}" data-p="${esc(it.word.p)}" data-vi="${esc(it.word.vi)}" data-ex="${esc(it.word.ex)}">${saved(it.word.w) ? '⭐ Đã lưu' : '☆ Lưu từ'}</button>` : ''}<button class="btn btn-primary btn-full" data-act="ie_qnext" style="margin-top:10px">TIẾP TỤC</button>`;
     },
+    ie_ipa_start: el => qStart(+el.dataset.i, 'ipa', '🔤 Bảng phiên âm IPA'),
     ie_qnext: () => { if (Q) { Q.i++; qDraw(); } },
     ie_pick: el => {
       if (!PP || PP.sub) return; const n = +el.dataset.n, q = PP.item.qs[n], v = q.t === 'mcq' ? +el.dataset.v : el.dataset.v; PP.ans[n] = v;

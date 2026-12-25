@@ -192,3 +192,35 @@ window.IELTS_DATA = { stages: [
     ]
   }
 ] };
+
+/* ===== Hướng dẫn IPA cho người mới (Stage 0). Khóa = ký hiệu IPA trong stages[0].ipa =====
+ * vi: mẹo đọc gần giống âm tiếng Việt (chỉ gần đúng) • mouth: cách đặt miệng/lưỡi • pair: cặp từ dễ nhầm. */
+window.IELTS_IPA = {
+  groups: [['Nguyên âm đơn', ['iː', 'ɪ', 'e', 'æ', 'ɑː', 'ʌ', 'ɒ', 'ɔː', 'ʊ', 'uː', 'ə', 'ɜː']], ['Nguyên âm đôi (trượt từ âm này sang âm kia)', ['eɪ', 'aɪ', 'ɔɪ', 'aʊ', 'əʊ']], ['Phụ âm khó với người Việt', ['θ', 'ð', 'ʃ', 'ʒ', 'tʃ', 'dʒ', 'ŋ']]],
+  sym: {
+    'iː': { vi: 'Như “i” kéo dài: “iiii”.', mouth: 'Kéo môi sang hai bên như đang cười, lưỡi nâng cao, đọc dài.', pair: ['sheep', 'ship'] },
+    'ɪ': { vi: 'Như “i” ngắn và nhẹ, hơi lai “ê”.', mouth: 'Môi thả lỏng, không kéo căng; đọc ngắn và nhanh.', pair: ['ship', 'sheep'] },
+    'e': { vi: 'Như “e” trong “em”.', mouth: 'Mở miệng vừa phải, lưỡi ở giữa, hàm hạ nhẹ.', pair: ['bed', 'bad'] },
+    'æ': { vi: 'Giữa “a” và “e”, như “e” đọc bẹt ra.', mouth: 'Mở miệng rộng, hàm dưới hạ thấp, môi kéo ngang.', pair: ['cat', 'cut'] },
+    'ɑː': { vi: 'Như “a” kéo dài, như khi bác sĩ bảo “há miệng, aaa”.', mouth: 'Mở miệng to, lưỡi hạ thấp và lùi về sau, đọc dài.', pair: ['park', 'pack'] },
+    'ʌ': { vi: 'Gần “ă” ngắn, hơi giống “â”.', mouth: 'Miệng mở nhẹ, lưỡi thả lỏng ở giữa, đọc ngắn gọn.', pair: ['cup', 'cap'] },
+    'ɒ': { vi: 'Như “o” ngắn, miệng tròn (giọng Anh).', mouth: 'Môi tròn nhẹ, hàm hạ thấp, lưỡi lùi về sau.', pair: ['hot', 'hat'] },
+    'ɔː': { vi: 'Như “o” kéo dài: “ooo”.', mouth: 'Môi tròn rõ, lưỡi hơi lùi và cao hơn /ɒ/, đọc dài.', pair: ['caught', 'cot'] },
+    'ʊ': { vi: 'Như “u” ngắn, nhẹ, hơi giống “ư” bật nhanh.', mouth: 'Môi tròn nhẹ và thả lỏng, không chu ra.', pair: ['book', 'boot'] },
+    'uː': { vi: 'Như “u” kéo dài: “uuu”.', mouth: 'Chu môi tròn về phía trước, lưỡi nâng cao phía sau, đọc dài.', pair: ['food', 'foot'] },
+    'ə': { vi: 'Như “ơ” rất nhẹ và yếu, gần như nuốt âm.', mouth: 'Thả lỏng hoàn toàn miệng và lưỡi, đọc nhanh; thường nằm ở âm tiết không nhấn.', pair: ['again', 'gain'] },
+    'ɜː': { vi: 'Như “ơ” kéo dài, nhưng môi không tròn.', mouth: 'Môi thả lỏng, lưỡi ở giữa, giữ âm dài (khác “ơ” Việt vì hơi cuộn ở giọng Mỹ).', pair: ['bird', 'bored'] },
+    'eɪ': { vi: 'Như “ê-i” nối liền: “ây”.', mouth: 'Bắt đầu miệng mở vừa như “e”, rồi khép dần về “i”.', pair: ['late', 'light'] },
+    'aɪ': { vi: 'Như “ai” trong tiếng Việt.', mouth: 'Mở miệng to như “a”, rồi khép nhanh về “i”.', pair: ['my', 'may'] },
+    'ɔɪ': { vi: 'Như “ôi” trong tiếng Việt.', mouth: 'Môi tròn như “o”, rồi kéo ngang về “i”.', pair: ['boy', 'buy'] },
+    'aʊ': { vi: 'Như “ao” trong tiếng Việt.', mouth: 'Mở miệng to như “a”, rồi tròn môi dần về “u”.', pair: ['now', 'no'] },
+    'əʊ': { vi: 'Như “âu” (ơ nhẹ rồi u).', mouth: 'Bắt đầu thả lỏng như “ơ”, rồi tròn môi dần về “u”.', pair: ['low', 'law'] },
+    'θ': { vi: 'Gần “th” nhẹ hoặc “x” nhưng lưỡi đặt khác (không có trong tiếng Việt).', mouth: 'Thè nhẹ đầu lưỡi giữa 2 hàm răng, thổi gió ra, dây thanh KHÔNG rung.', pair: ['think', 'sink'] },
+    'ð': { vi: 'Gần “đ” hoặc “d” nhưng lưỡi nằm giữa răng.', mouth: 'Thè nhẹ lưỡi giữa 2 răng giống /θ/ nhưng dây thanh RUNG (đặt tay lên cổ thấy rung).', pair: ['then', 'den'] },
+    'ʃ': { vi: 'Như “s” nặng hoặc “xì” có chu môi (như “suỵt”).', mouth: 'Chu môi nhẹ, nâng lưỡi sát vòm miệng, thổi hơi liên tục.', pair: ['she', 'see'] },
+    'ʒ': { vi: 'Như “gi” nhẹ, hơi rung.', mouth: 'Đặt miệng giống /ʃ/ nhưng dây thanh rung; âm này ít gặp ở đầu từ.', pair: ['vision', 'fission'] },
+    'tʃ': { vi: 'Như “ch” trong “chào”.', mouth: 'Lưỡi chạm vòm miệng rồi bật ra kèm một luồng gió.', pair: ['chair', 'share'] },
+    'dʒ': { vi: 'Như “gi”/“ch” nhưng rung dây thanh.', mouth: 'Giống /tʃ/ nhưng thêm rung ở cổ họng.', pair: ['job', 'chop'] },
+    'ŋ': { vi: 'Như “ng” ở cuối chữ “sang”, “vâng”.', mouth: 'Gốc lưỡi chạm vòm mềm, hơi thoát qua mũi; KHÔNG bật thêm âm “g”.', pair: ['sing', 'sin'] }
+  }
+};
