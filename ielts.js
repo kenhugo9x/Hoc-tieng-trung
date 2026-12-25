@@ -226,7 +226,7 @@
   }
 
   /* ---------- Gia sư (đổi vai theo Stage, có fallback offline) ---------- */
-  const NOTE = ['🌱 Cô nhắc: học chậm mà chắc, mỗi ngày 10 phút là đủ.', '🌿 Thầy nhắc: luyện đủ 4 kỹ năng, ưu tiên câu đơn đúng ngữ pháp trước.', '🌳 Coach nhắc: luôn kiểm tra thì và từ nối trước khi nộp bài.', '🌲 Coach nhắc: bám 4 tiêu chí chấm và viết lại câu theo cách “nâng band”.', '🏔️ Examiner nhắc: chọn từ chính xác hơn là từ “khó”; tránh học thuộc mẫu.'];
+  const NOTE = ['🌱 Gia sư nhắc: học chậm mà chắc, mỗi ngày 10 phút là đủ.', '🌿 Thầy nhắc: luyện đủ 4 kỹ năng, ưu tiên câu đơn đúng ngữ pháp trước.', '🌳 Coach nhắc: luôn kiểm tra thì và từ nối trước khi nộp bài.', '🌲 Coach nhắc: bám 4 tiêu chí chấm và viết lại câu theo cách “nâng band”.', '🏔️ Examiner nhắc: chọn từ chính xác hơn là từ “khó”; tránh học thuộc mẫu.'];
   const nextAct = () => { const si = P.cur || 0, a = actsOf(si).filter(x => !isDone(si, x.id))[0]; return a ? 'Hoạt động nên làm tiếp: “' + a.t + '” (Stage ' + si + ').' : 'Bạn đã làm hết hoạt động ở Stage ' + si + ' — hãy sang chặng tiếp theo hoặc ôn mục Lỗi sai.'; };
   const RULES = [
     [/xin chào|^hi\b|hello/, () => 'Chào bạn! Hãy hỏi mình về IPA, Task 1, Task 2, True/False/Not Given, Listening, Speaking, từ vựng hoặc ngữ pháp nhé.'],

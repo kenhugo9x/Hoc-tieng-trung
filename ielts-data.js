@@ -6,7 +6,7 @@ window.IELTS_DATA = { stages: [
   {
     id: 0, name: 'Stage 0 — Newbie', band: '< 3.5', ico: '🌱', color: '#22C55E',
     goal: 'Đọc được bảng phiên âm IPA, nắm từ sống còn và đặt câu SVO đơn giản.',
-    role: { name: 'Cô giáo Mầm Non', style: 'Giải thích bằng tiếng Việt, từng bước rất nhỏ, luôn có ví dụ ngắn.' },
+    role: { name: 'Gia sư Nền tảng', style: 'Giải thích bằng tiếng Việt, từng bước rất nhỏ, luôn có ví dụ ngắn.' },
     ipa: [
       ['iː', 'sheep'], ['ɪ', 'ship'], ['e', 'bed'], ['æ', 'cat'], ['ɑː', 'car'], ['ʌ', 'cup'], ['ɒ', 'hot'], ['ɔː', 'door'],
       ['ʊ', 'book'], ['uː', 'food'], ['ə', 'about'], ['ɜː', 'bird'], ['eɪ', 'day'], ['aɪ', 'my'], ['ɔɪ', 'boy'], ['aʊ', 'now'],

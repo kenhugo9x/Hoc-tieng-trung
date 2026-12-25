@@ -365,3 +365,15 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .ie-qb > div[style*="grid"] { gap: 7px !important; margin-top: 8px !important; }
 #ieFb { position: sticky; bottom: 0; background: var(--bg); padding: 6px 0 4px; z-index: 2; } #ieFb .btn { margin-top: 6px !important; padding-top: 9px; padding-bottom: 9px; }
 .ie-qb .ie-q { padding: 9px; margin-bottom: 8px; gap: 6px; }
+
+/* ---- Sửa layout v3.0.x: mép trên, header IELTS, chip Phản xạ nhanh, đệm cuộn đáy ---- */
+html { background: #FFFFFF; } html:has(body.dark) { background: #1E293B; }
+@media (max-width: 480px) { body, body.dark { background: var(--surface); } }
+.top-bar { background: var(--surface); }
+.app.ie-on .brand { min-width: 0; overflow: hidden; } .app.ie-on .brand span { overflow: hidden; text-overflow: ellipsis; }
+.app.ie-on .top-bar { gap: 12px; padding-left: 14px; padding-right: 14px; }
+.app.ie-on .stat-group { gap: 10px; flex-shrink: 0; } .app.ie-on .ie-pill { white-space: nowrap; padding: 5px 12px; }
+.app.ie-on .brand { flex: 1; font-size: 13px; }
+.quick-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 6px; overflow: visible; padding-bottom: 0; }
+.quick-btn { white-space: normal; text-align: center; min-height: 34px; padding: 6px 8px; display: flex; align-items: center; justify-content: center; line-height: 1.25; }
+.main, .ie-main { padding-bottom: calc(72px + var(--sab, 0px)); scroll-padding-bottom: 80px; }

@@ -197,7 +197,7 @@
     H.tickHearts(); rollDay();
     set('hStreak', S.streak); set('hHearts', S.hearts); set('hGems', S.gems); set('hXp', S.xp);
     document.body.classList.toggle('dark', !!S.set.dark);
-    const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = S.set.dark ? '#0F172A' : '#1FA99A';
+    const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = S.set.dark ? '#1E293B' : '#FFFFFF';   // trùng màu header để không còn viền lệch màu ở mép trên
     set('hDark', S.set.dark ? '☀️' : '🌙');
     $$('.pybtn').forEach(b => b.textContent = 'Py: ' + (S.set.py ? 'BẬT' : 'TẮT'));
     const due = H.due().length, bd = $('#navDue');
