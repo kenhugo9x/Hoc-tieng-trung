@@ -124,3 +124,14 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
 - Bậc HSK 4–6 tự có bài khi n9–n24 mở (nhãn HSK ước lượng trong learn.js). HSK 7–9 chưa có nội dung nên hiện "Đang cập nhật".
 - Đợt mới thêm sau này (n25…) cũng mở ngay khi nạp, người dùng thấy popup số từ và câu mới.
 - Đã bỏ các nhắc việc hằng tuần trong `nhac-viec.json` vì không còn lịch mở.
+
+
+## 16. Module IELTS (v3.0.0)
+
+- File mới: `ielts-data.js` (dữ liệu offline 5 chặng Stage 0 → Stage 4), `ielts.js` (giao diện + logic). Không sửa `data.js`, `newdata.js`, các hàm Tiếng Trung.
+- Chuyển khóa: thanh `[Tiếng Trung | IELTS]` dưới header, state `activeCourse` ('zh' | 'ielts', mặc định 'zh') lưu ở localStorage riêng.
+- localStorage riêng của IELTS: `ielts_progress`, `ielts_mistakes`, `ielts_vocab_saved`, `ielts_settings`. KHÔNG nằm trong file/mã sao lưu MHX1 của Tiếng Trung.
+- Vào thẳng Stage 0, không có bài xếp lớp. Mở chặng sau khi xong ≥70% hoạt động chặng trước; nút "Mở khóa tất cả" ở Cài đặt IELTS.
+- Thêm nội dung: thêm phần tử vào `vocab/listening/reading/writing/speaking` của chặng trong `ielts-data.js` (id duy nhất trong chặng: l1, l2, r1, w1, s1…). Sau khi sửa nhớ tăng tên cache trong `sw.js`.
+- Gia sư là bộ quy tắc offline (chưa có AI trực tuyến). Có hook `H.ieltsTutor.ask(question, ctx)` trả về Promise<string> nếu sau này nối AI thật; lỗi hoặc quá 6 giây thì dùng câu trả lời offline.
+- Chấm Writing chỉ là ước lượng tự động (đếm từ, từ nối, đa dạng từ vựng, cấu trúc câu), có ghi chú trong giao diện.

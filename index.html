@@ -24,11 +24,17 @@
       <div class="stat-group">
         <div class="pill streak" title="Chuỗi ngày học">🔥 <span id="hStreak">0</span></div>
         <div class="pill hearts" title="Tim (hồi 1 tim / 10 phút)">❤️ <span id="hHearts">5</span></div>
+        <div class="pill ie-pill" id="hIe">🎓 Stage 0</div>
         <div class="pill gems" title="Kim cương">💎 <span id="hGems">0</span></div>
         <button class="pybtn" data-act="togglePy" title="Bật/Tắt Pinyin toàn app"></button>
         <button class="btn btn-out btn-sm" data-act="toggleDark" title="Sáng/Tối"><span id="hDark">🌙</span></button>
       </div>
     </header>
+
+    <div class="course-bar" id="courseBar" role="tablist" aria-label="Chọn khóa học">
+      <button class="course-btn active" data-act="course" data-k="zh" data-course="zh">🇨🇳 Tiếng Trung</button>
+      <button class="course-btn" data-act="course" data-k="ielts" data-course="ielts">🇬🇧 IELTS</button>
+    </div>
 
     <main class="main" id="main">
       <section id="tab-learn"></section>
@@ -37,6 +43,8 @@
       <section id="tab-hanzi" class="hidden"></section>
       <section id="tab-me" class="hidden"></section>
     </main>
+
+    <section id="ielts" class="ielts hidden" aria-label="Khóa học IELTS"></section>
 
     <nav class="bottom-nav" aria-label="Điều hướng chính">
       <button class="nav-item active" data-tab="learn" data-act="go"><span class="ico">🗺️</span>Học</button>
@@ -65,5 +73,7 @@
   <script src="config.js"></script>
   <script src="lb.js"></script>
   <script src="guide.js"></script>
+  <script src="ielts-data.js"></script>
+  <script src="ielts.js"></script>
 </body>
 </html>

@@ -1,0 +1,194 @@
+/* ===== DỮ LIỆU IELTS OFFLINE (5 chặng, độc lập với dữ liệu Tiếng Trung) =====
+ * Không đụng tới data.js / newdata.js. Nội dung do Claude soạn, IPA mang tính tham khảo (giọng Anh-Anh).
+ * Câu hỏi: t = 'mcq' (o = lựa chọn, a = chỉ số đúng) | 'gap' (a = chuỗi hoặc mảng đáp án chấp nhận) | 'tfng' (a = 'T' | 'F' | 'NG').
+ * Mỗi chặng: vocab, listening[], reading[], writing[], speaking[]; chặng 0 có thêm ipa[] và svo[]. */
+window.IELTS_DATA = { stages: [
+  {
+    id: 0, name: 'Stage 0 — Newbie', band: '< 3.5', ico: '🌱', color: '#22C55E',
+    goal: 'Đọc được bảng phiên âm IPA, nắm từ sống còn và đặt câu SVO đơn giản.',
+    role: { name: 'Cô giáo Mầm Non', style: 'Giải thích bằng tiếng Việt, từng bước rất nhỏ, luôn có ví dụ ngắn.' },
+    ipa: [
+      ['iː', 'sheep'], ['ɪ', 'ship'], ['e', 'bed'], ['æ', 'cat'], ['ɑː', 'car'], ['ʌ', 'cup'], ['ɒ', 'hot'], ['ɔː', 'door'],
+      ['ʊ', 'book'], ['uː', 'food'], ['ə', 'about'], ['ɜː', 'bird'], ['eɪ', 'day'], ['aɪ', 'my'], ['ɔɪ', 'boy'], ['aʊ', 'now'],
+      ['əʊ', 'go'], ['θ', 'think'], ['ð', 'this'], ['ʃ', 'she'], ['ʒ', 'vision'], ['tʃ', 'chair'], ['dʒ', 'job'], ['ŋ', 'sing']
+    ],
+    svo: [
+      { w: ['I', 'like', 'tea'], a: 'I like tea.', vi: 'Tôi thích trà.' },
+      { w: ['She', 'drinks', 'water'], a: 'She drinks water.', vi: 'Cô ấy uống nước.' },
+      { w: ['We', 'eat', 'rice'], a: 'We eat rice.', vi: 'Chúng tôi ăn cơm.' },
+      { w: ['He', 'plays', 'football'], a: 'He plays football.', vi: 'Anh ấy chơi bóng đá.' },
+      { w: ['They', 'study', 'English'], a: 'They study English.', vi: 'Họ học tiếng Anh.' },
+      { w: ['My', 'mother', 'cooks', 'dinner'], a: 'My mother cooks dinner.', vi: 'Mẹ tôi nấu bữa tối.' },
+      { w: ['I', 'have', 'a', 'brother'], a: 'I have a brother.', vi: 'Tôi có một anh/em trai.' },
+      { w: ['You', 'need', 'help'], a: 'You need help.', vi: 'Bạn cần giúp đỡ.' }
+    ],
+    vocab: [
+      { w: 'hello', p: 'həˈləʊ', vi: 'xin chào', ex: 'Hello, my name is Anna.' }, { w: 'thank you', p: 'ˈθæŋk juː', vi: 'cảm ơn', ex: 'Thank you very much.' },
+      { w: 'please', p: 'pliːz', vi: 'làm ơn', ex: 'Water, please.' }, { w: 'sorry', p: 'ˈsɒri', vi: 'xin lỗi', ex: 'Sorry, I am late.' },
+      { w: 'help', p: 'help', vi: 'giúp đỡ', ex: 'Can you help me?' }, { w: 'water', p: 'ˈwɔːtə', vi: 'nước', ex: 'I drink water every day.' },
+      { w: 'food', p: 'fuːd', vi: 'đồ ăn', ex: 'The food is good.' }, { w: 'toilet', p: 'ˈtɔɪlət', vi: 'nhà vệ sinh', ex: 'Where is the toilet?' },
+      { w: 'where', p: 'weə', vi: 'ở đâu', ex: 'Where do you live?' }, { w: 'how much', p: 'haʊ ˈmʌtʃ', vi: 'bao nhiêu (giá)', ex: 'How much is this?' },
+      { w: 'name', p: 'neɪm', vi: 'tên', ex: 'My name is Linh.' }, { w: 'friend', p: 'frend', vi: 'bạn bè', ex: 'He is my friend.' },
+      { w: 'family', p: 'ˈfæməli', vi: 'gia đình', ex: 'I love my family.' }, { w: 'work', p: 'wɜːk', vi: 'làm việc, công việc', ex: 'I work in a bank.' },
+      { w: 'school', p: 'skuːl', vi: 'trường học', ex: 'The school is big.' }, { w: 'eat', p: 'iːt', vi: 'ăn', ex: 'We eat rice.' },
+      { w: 'drink', p: 'drɪŋk', vi: 'uống', ex: 'I drink tea.' }, { w: 'want', p: 'wɒnt', vi: 'muốn', ex: 'I want a coffee.' },
+      { w: 'need', p: 'niːd', vi: 'cần', ex: 'I need help.' }, { w: 'like', p: 'laɪk', vi: 'thích', ex: 'I like music.' },
+      { w: 'go', p: 'gəʊ', vi: 'đi', ex: 'I go to school.' }, { w: 'live', p: 'lɪv', vi: 'sống, ở', ex: 'I live in Hanoi.' }
+    ],
+    listening: [
+      { id: 'l1', title: 'Tom giới thiệu bản thân', accent: 'en-GB', text: 'Hello. My name is Tom. I am from England. I live in London. I like tea and football.',
+        qs: [{ t: 'mcq', q: 'Where is Tom from?', o: ['England', 'America', 'China'], a: 0 }, { t: 'gap', q: 'I live in ___.', a: 'London' }, { t: 'gap', q: 'Tom likes tea and ___.', a: 'football' }, { t: 'mcq', q: 'What is his name?', o: ['Tim', 'Tom', 'Ted'], a: 1 }] },
+      { id: 'l2', title: 'Hỏi nhà vệ sinh', accent: 'en-US', text: 'Excuse me. Where is the toilet, please? It is on the second floor. Thank you very much. You are welcome.',
+        qs: [{ t: 'mcq', q: 'Where is the toilet?', o: ['First floor', 'Second floor', 'Third floor'], a: 1 }, { t: 'gap', q: 'It is on the ___ floor.', a: 'second' }, { t: 'gap', q: 'Thank you very ___.', a: 'much' }] }
+    ],
+    reading: [
+      { id: 'r1', title: 'My family', text: 'My name is Linh. I am twenty years old. I am from Vietnam. I live in Hanoi with my family. I have a mother, a father and one brother. My brother is a student. My father works in a bank. I like English. I study English every evening.',
+        gloss: { student: 'học sinh, sinh viên', bank: 'ngân hàng', evening: 'buổi tối', study: 'học', brother: 'anh/em trai', family: 'gia đình', father: 'bố', mother: 'mẹ', every: 'mỗi' },
+        qs: [{ t: 'tfng', q: 'Linh is twenty years old.', a: 'T' }, { t: 'tfng', q: 'Linh lives in Ho Chi Minh City.', a: 'F' }, { t: 'tfng', q: 'Linh has a sister.', a: 'F' }, { t: 'tfng', q: 'Linh’s mother works in a bank.', a: 'NG' }, { t: 'mcq', q: 'When does Linh study English?', o: ['In the morning', 'In the afternoon', 'In the evening'], a: 2 }] }
+    ],
+    writing: [
+      { id: 'w1', task: 1, title: 'Task 1 nhập môn: Giới thiệu bản thân', prompt: 'Introduce yourself in 3–5 sentences: your name, age, country and family.', min: 30, minutes: 10, kw: ['my name', 'i am', 'i live', 'family'] },
+      { id: 'w2', task: 2, title: 'Task 2 nhập môn: Món ăn yêu thích', prompt: 'Write 3–5 sentences about your favourite food. Say what it is and why you like it.', min: 30, minutes: 10, kw: ['favourite', 'because', 'like', 'eat'] }
+    ],
+    speaking: [
+      { id: 's1', p1: ['What is your name?', 'Where are you from?', 'Do you work or study?', 'What food do you like?', 'Do you have a big family?'],
+        cue: { topic: 'Describe your best friend.', points: ['Who is he or she?', 'How old is he or she?', 'What do you do together?'] }, p3: ['Do you like making new friends?', 'Is family important to you?'], prep: 30, talk: 60 }
+    ]
+  },
+  {
+    id: 1, name: 'Stage 1 — Elementary', band: '3.5 – 4.5', ico: '🌿', color: '#14B8A6',
+    goal: 'Nói và viết về cuộc sống hằng ngày bằng thì hiện tại, quá khứ đơn và câu ghép đơn giản.',
+    role: { name: 'Thầy Nền Tảng', style: 'Giải thích ngắn gọn, song ngữ Anh–Việt, sửa lỗi ngữ pháp cơ bản.' },
+    vocab: [
+      { w: 'usually', p: 'ˈjuːʒuəli', vi: 'thường thường', ex: 'I usually get up at six.' }, { w: 'routine', p: 'ruːˈtiːn', vi: 'thói quen hằng ngày', ex: 'My morning routine is simple.' },
+      { w: 'weekend', p: 'ˌwiːkˈend', vi: 'cuối tuần', ex: 'We relax at the weekend.' }, { w: 'hobby', p: 'ˈhɒbi', vi: 'sở thích', ex: 'My hobby is cooking.' },
+      { w: 'neighbour', p: 'ˈneɪbə', vi: 'hàng xóm', ex: 'My neighbour is very kind.' }, { w: 'weather', p: 'ˈweðə', vi: 'thời tiết', ex: 'The weather is hot today.' },
+      { w: 'expensive', p: 'ɪkˈspensɪv', vi: 'đắt', ex: 'This phone is expensive.' }, { w: 'cheap', p: 'tʃiːp', vi: 'rẻ', ex: 'The tickets are cheap.' },
+      { w: 'crowded', p: 'ˈkraʊdɪd', vi: 'đông đúc', ex: 'The bus is crowded.' }, { w: 'quiet', p: 'ˈkwaɪət', vi: 'yên tĩnh', ex: 'My street is quiet.' },
+      { w: 'travel', p: 'ˈtrævl', vi: 'đi du lịch', ex: 'I like to travel by train.' }, { w: 'ticket', p: 'ˈtɪkɪt', vi: 'vé', ex: 'I need a ticket.' },
+      { w: 'appointment', p: 'əˈpɔɪntmənt', vi: 'cuộc hẹn', ex: 'I have an appointment at ten.' }, { w: 'borrow', p: 'ˈbɒrəʊ', vi: 'mượn', ex: 'Can I borrow your pen?' },
+      { w: 'schedule', p: 'ˈʃedjuːl', vi: 'lịch trình', ex: 'My schedule is busy.' }
+    ],
+    listening: [
+      { id: 'l1', title: 'Lời nhắn rủ đi ăn', accent: 'en-US', text: 'Hi Sara, it is Mike. Are you free on Saturday? There is a new Italian restaurant near the station. It opens at six o’clock. The pizza is cheap but the restaurant is usually crowded, so let us meet at five thirty. Call me back.',
+        qs: [{ t: 'mcq', q: 'Which day does Mike suggest?', o: ['Friday', 'Saturday', 'Sunday'], a: 1 }, { t: 'mcq', q: 'What is the restaurant like?', o: ['Expensive and quiet', 'Cheap but crowded', 'Far from the station'], a: 1 }, { t: 'gap', q: 'It opens at ___ o’clock.', a: ['six', '6'] }, { t: 'gap', q: 'Let us meet at five ___.', a: ['thirty', '30'] }] },
+      { id: 'l2', title: 'Đặt lịch khám', accent: 'en-GB', text: 'Good morning. I would like to book an appointment with Doctor Brown. I have a bad cough. Is Tuesday at ten possible? Sorry, ten is full. How about Wednesday at two fifteen? That is fine. My name is Peter Walsh.',
+        qs: [{ t: 'mcq', q: 'What is the patient’s problem?', o: ['A headache', 'A cough', 'A broken arm'], a: 1 }, { t: 'mcq', q: 'The final appointment is…', o: ['Tuesday at ten', 'Wednesday at two fifteen', 'Wednesday at ten'], a: 1 }, { t: 'gap', q: 'Doctor ___', a: 'Brown' }, { t: 'gap', q: 'Patient’s surname: ___', a: 'Walsh' }] }
+    ],
+    reading: [
+      { id: 'r1', title: 'Weekend routines', text: 'Many people in the city work from Monday to Friday, so the weekend is very important for them. On Saturday morning, Ben usually goes to the market to buy fresh vegetables. In the afternoon he plays football with his neighbours in the park. On Sunday, he stays at home. He cleans his flat, cooks a big lunch and calls his grandmother. Ben does not like going out on Sunday evening because the streets are crowded and noisy. He prefers watching a film at home. Last weekend, however, he visited a museum with his sister, and he enjoyed it a lot.',
+        gloss: { vegetables: 'rau củ', neighbours: 'hàng xóm', flat: 'căn hộ', grandmother: 'bà', crowded: 'đông đúc', noisy: 'ồn ào', prefers: 'thích hơn', museum: 'bảo tàng', enjoyed: 'thích thú', market: 'chợ', fresh: 'tươi' },
+        qs: [{ t: 'tfng', q: 'Ben plays football on Saturday afternoon.', a: 'T' }, { t: 'tfng', q: 'Ben cooks lunch on Sunday.', a: 'T' }, { t: 'tfng', q: 'Ben likes going out on Sunday evening.', a: 'F' }, { t: 'tfng', q: 'Ben’s grandmother lives with him.', a: 'NG' }, { t: 'mcq', q: 'What did Ben do last weekend?', o: ['He stayed at home', 'He visited a museum', 'He played football'], a: 1 }] }
+    ],
+    writing: [
+      { id: 'w1', task: 1, title: 'Task 1: Mô tả bảng số liệu', prompt: 'The table shows how many hours per week men and women spend on three free-time activities. Summarise the information in at least 60 words.', data: ['Activity | Men | Women', 'Watching TV | 10 | 8', 'Reading | 3 | 6', 'Sports | 5 | 3'], min: 60, minutes: 15, kw: ['men', 'women', 'than', 'while', 'hours'] },
+      { id: 'w2', task: 2, title: 'Task 2: Thành phố hay thị trấn', prompt: 'Some people like to live in a big city. Others prefer a small town. Which do you prefer? Give reasons. Write at least 80 words.', min: 80, minutes: 20, kw: ['because', 'prefer', 'city', 'town'] }
+    ],
+    speaking: [
+      { id: 's1', p1: ['Tell me about your hometown.', 'What do you usually do at the weekend?', 'Do you like cooking?', 'What is the weather like in your city?', 'Do you prefer buses or taxis?'],
+        cue: { topic: 'Describe a place you like to visit.', points: ['Where it is', 'How often you go there', 'What you do there', 'Why you like it'] }, p3: ['Why do people like visiting parks?', 'Are cities too crowded today?'], prep: 45, talk: 90 }
+    ]
+  },
+  {
+    id: 2, name: 'Stage 2 — Intermediate', band: '5.0 – 5.5', ico: '🌳', color: '#0EA5E9',
+    goal: 'Mô tả biểu đồ, nêu ý kiến có lý do và nghe/đọc thông tin chi tiết.',
+    role: { name: 'Coach Ngữ Pháp', style: 'Giải thích bằng tiếng Việt xen thuật ngữ IELTS, chỉ ra lỗi và đưa câu sửa mẫu.' },
+    vocab: [
+      { w: 'significant', p: 'sɪɡˈnɪfɪkənt', vi: 'đáng kể', ex: 'There was a significant rise in prices.' }, { w: 'increase', p: 'ɪnˈkriːs', vi: 'tăng', ex: 'Sales increased by 20 per cent.' },
+      { w: 'decrease', p: 'dɪˈkriːs', vi: 'giảm', ex: 'The number of users decreased.' }, { w: 'environment', p: 'ɪnˈvaɪrənmənt', vi: 'môi trường', ex: 'We must protect the environment.' },
+      { w: 'advantage', p: 'ədˈvɑːntɪdʒ', vi: 'lợi thế', ex: 'Cycling has many advantages.' }, { w: 'disadvantage', p: 'ˌdɪsədˈvɑːntɪdʒ', vi: 'bất lợi', ex: 'One disadvantage is the cost.' },
+      { w: 'opportunity', p: 'ˌɒpəˈtjuːnəti', vi: 'cơ hội', ex: 'It is a great opportunity to learn.' }, { w: 'public transport', p: 'ˌpʌblɪk ˈtrænspɔːt', vi: 'giao thông công cộng', ex: 'Public transport is cheap here.' },
+      { w: 'pollution', p: 'pəˈluːʃn', vi: 'ô nhiễm', ex: 'Traffic causes air pollution.' }, { w: 'tend to', p: 'ˈtend tuː', vi: 'có xu hướng', ex: 'Young people tend to use apps.' },
+      { w: 'suffer from', p: 'ˈsʌfə frɒm', vi: 'chịu đựng, bị', ex: 'Many cities suffer from noise.' }, { w: 'according to', p: 'əˈkɔːdɪŋ tuː', vi: 'theo như', ex: 'According to the report, prices rose.' },
+      { w: 'benefit', p: 'ˈbenɪfɪt', vi: 'lợi ích', ex: 'Exercise has health benefits.' }, { w: 'majority', p: 'məˈdʒɒrəti', vi: 'đa số', ex: 'The majority of students agreed.' },
+      { w: 'fluctuate', p: 'ˈflʌktʃueɪt', vi: 'dao động', ex: 'Prices fluctuate during the year.' }
+    ],
+    listening: [
+      { id: 'l1', title: 'Thông tin bảo tàng', accent: 'en-GB', text: 'Welcome to the City Museum. The museum is open every day except Monday, from nine thirty to five. Tickets cost eight pounds for adults and four pounds for students, but on Fridays entry is free after three o’clock. Guided tours start at eleven and two, and they last about forty-five minutes. Please note that photography is not allowed in the Egyptian gallery.',
+        qs: [{ t: 'gap', q: 'The museum is closed on ___.', a: 'Monday' }, { t: 'mcq', q: 'How much is a student ticket?', o: ['£4', '£8', '£12'], a: 0 }, { t: 'mcq', q: 'On Fridays entry is free after…', o: ['two o’clock', 'three o’clock', 'five o’clock'], a: 1 }, { t: 'gap', q: 'Tours last about ___ minutes.', a: ['forty-five', 'forty five', '45'] }] },
+      { id: 'l2', title: 'Bài nói về tái chế', accent: 'en-US', text: 'Today I want to talk about recycling in our city. Ten years ago, only fifteen percent of household waste was recycled. Now the figure is around forty-five percent. The main reason is the free collection of plastic and paper. However, glass is still a problem, because many residents do not have special bins. The council plans to provide them next year.',
+        qs: [{ t: 'gap', q: 'Today around ___ percent is recycled.', a: ['forty-five', 'forty five', '45'] }, { t: 'mcq', q: 'What is the main reason for the improvement?', o: ['Free collection', 'Fines for rubbish', 'School lessons'], a: 0 }, { t: 'mcq', q: 'Which material is still a problem?', o: ['Paper', 'Plastic', 'Glass'], a: 2 }, { t: 'mcq', q: 'When will the council provide bins?', o: ['This month', 'Next year', 'In ten years'], a: 1 }] }
+    ],
+    reading: [
+      { id: 'r1', title: 'The rise of cycling', text: 'In the past twenty years, cycling has become one of the fastest-growing forms of transport in many European cities. In 2000, only five per cent of commuters in the city of Aldport rode a bike to work. By 2020 the figure had reached thirty per cent. Several factors explain this change. First, the city built more than two hundred kilometres of protected bike lanes, which made cycling safer. Second, petrol prices rose sharply, so many people looked for a cheaper way to travel. Third, employers began to offer showers and secure parking for staff. Not everyone is happy, however. Some drivers complain that bike lanes take space from cars and increase traffic jams. Local shops, on the other hand, report that cyclists visit more often than drivers, even though they spend less on each visit. City officials say they will continue to invest in cycling because it reduces pollution and improves public health.',
+        gloss: { commuters: 'người đi làm hằng ngày', factors: 'yếu tố', protected: 'được bảo vệ', sharply: 'mạnh, đột ngột', employers: 'nhà tuyển dụng', secure: 'an toàn', complain: 'phàn nàn', invest: 'đầu tư', reduces: 'giảm', public: 'công cộng', figure: 'con số', traffic: 'giao thông' },
+        qs: [{ t: 'tfng', q: 'Thirty per cent of commuters in Aldport cycled in 2020.', a: 'T' }, { t: 'tfng', q: 'The city built fewer than two hundred kilometres of bike lanes.', a: 'F' }, { t: 'tfng', q: 'Employers offered free bicycles to staff.', a: 'F' }, { t: 'tfng', q: 'Cyclists spend more money per visit than drivers.', a: 'F' }, { t: 'tfng', q: 'The mayor plans to run for election again.', a: 'NG' }, { t: 'mcq', q: 'Why will officials keep investing in cycling?', o: ['It is cheaper than roads', 'It reduces pollution and improves health', 'It attracts tourists'], a: 1 }] }
+    ],
+    writing: [
+      { id: 'w1', task: 1, title: 'Task 1: Biểu đồ đường', prompt: 'The table shows the percentage of people who cycle to work in one city. Summarise the information by selecting and reporting the main features. Write at least 100 words.', data: ['Year | Cyclists (%)', '2000 | 5', '2005 | 8', '2010 | 15', '2015 | 22', '2020 | 30'], min: 100, minutes: 20, kw: ['increased', 'from', 'to', 'per cent', 'steadily'] },
+      { id: 'w2', task: 2, title: 'Task 2: Giao thông công cộng miễn phí', prompt: 'Some people think public transport should be free for everyone. To what extent do you agree or disagree? Give reasons and examples. Write at least 150 words.', min: 150, minutes: 25, kw: ['agree', 'because', 'for example', 'however', 'public transport'] }
+    ],
+    speaking: [
+      { id: 's1', p1: ['What kind of transport do you use every day?', 'Do you enjoy shopping online?', 'How do you usually spend your evenings?', 'Is it easy to find a job in your town?', 'What did you study at school?'],
+        cue: { topic: 'Describe a journey you enjoyed.', points: ['Where you went', 'Who you travelled with', 'How you travelled', 'Why you enjoyed it'] }, p3: ['How has transport changed in your country?', 'Should governments spend more on public transport?'], prep: 60, talk: 120 }
+    ]
+  },
+  {
+    id: 3, name: 'Stage 3 — Upper-Intermediate', band: '6.0 – 7.0', ico: '🌲', color: '#8B5CF6',
+    goal: 'Lập luận hai chiều, dùng từ vựng học thuật và câu phức đúng mục tiêu Band 6.5–7.',
+    role: { name: 'Examiner Coach', style: 'Nói chủ yếu bằng tiếng Anh đơn giản, bám 4 tiêu chí chấm của IELTS, đưa câu nâng band.' },
+    vocab: [
+      { w: 'mitigate', p: 'ˈmɪtɪɡeɪt', vi: 'giảm nhẹ', ex: 'Trees help mitigate the effects of heat.' }, { w: 'sustainable', p: 'səˈsteɪnəbl', vi: 'bền vững', ex: 'We need sustainable energy.' },
+      { w: 'consequently', p: 'ˈkɒnsɪkwəntli', vi: 'do đó', ex: 'Consequently, sales fell.' }, { w: 'contribute to', p: 'kənˈtrɪbjuːt tuː', vi: 'góp phần vào', ex: 'Sugar contributes to obesity.' },
+      { w: 'undermine', p: 'ˌʌndəˈmaɪn', vi: 'làm suy yếu', ex: 'Cheating undermines trust.' }, { w: 'controversial', p: 'ˌkɒntrəˈvɜːʃl', vi: 'gây tranh cãi', ex: 'It is a controversial law.' },
+      { w: 'foster', p: 'ˈfɒstə', vi: 'thúc đẩy, nuôi dưỡng', ex: 'Schools should foster creativity.' }, { w: 'deteriorate', p: 'dɪˈtɪəriəreɪt', vi: 'xấu đi', ex: 'Air quality has deteriorated.' },
+      { w: 'widespread', p: 'ˈwaɪdspred', vi: 'phổ biến rộng', ex: 'Smartphone use is widespread.' }, { w: 'outweigh', p: 'ˌaʊtˈweɪ', vi: 'nặng hơn, vượt trội hơn', ex: 'The benefits outweigh the costs.' },
+      { w: 'implement', p: 'ˈɪmplɪment', vi: 'triển khai', ex: 'The plan was implemented in 2022.' }, { w: 'tackle', p: 'ˈtækl', vi: 'giải quyết', ex: 'Governments must tackle poverty.' },
+      { w: 'resilient', p: 'rɪˈzɪliənt', vi: 'kiên cường, phục hồi nhanh', ex: 'Children are often resilient.' }, { w: 'inevitable', p: 'ɪnˈevɪtəbl', vi: 'không thể tránh', ex: 'Change is inevitable.' },
+      { w: 'a double-edged sword', p: 'ə ˌdʌbl edʒd ˈsɔːd', vi: 'con dao hai lưỡi', ex: 'Social media is a double-edged sword.' }
+    ],
+    listening: [
+      { id: 'l1', title: 'Thảo luận nhóm về nhà ở', accent: 'en-GB', text: 'Anna: So, for our urban planning project, should we compare housing costs or transport links? Ben: I think transport is more interesting. Housing data is widely available, but nobody has really examined how commuting times affect wages. Anna: True, although we would need survey data, and that might take weeks. Ben: Then let us combine both. We can use the census for housing and interview about twenty commuters. Anna: Fine. I will draft the questionnaire by Thursday, and you can contact the council about the census figures.',
+        qs: [{ t: 'mcq', q: 'Why does Ben prefer transport?', o: ['Data is easy to find', 'It has been little studied', 'It is shorter'], a: 1 }, { t: 'mcq', q: 'What worries Anna about surveys?', o: ['They cost too much', 'They take a long time', 'People refuse to answer'], a: 1 }, { t: 'gap', q: 'They will interview about ___ commuters.', a: ['twenty', '20'] }, { t: 'gap', q: 'Anna will draft the questionnaire by ___.', a: 'Thursday' }] },
+      { id: 'l2', title: 'Bài giảng về giấc ngủ', accent: 'en-US', text: 'Research suggests that teenagers need around nine hours of sleep, yet surveys show that most get fewer than seven. One study followed three hundred students for two years. Those who slept less than six hours scored on average twelve percent lower in memory tests. Interestingly, simply starting school an hour later improved attendance, though it did not significantly change exam results. The researchers conclude that sleep is necessary but not sufficient for better grades.',
+        qs: [{ t: 'gap', q: 'Teenagers need around ___ hours of sleep.', a: ['nine', '9'] }, { t: 'gap', q: 'The study followed ___ students.', a: ['three hundred', '300'] }, { t: 'mcq', q: 'A later school start improved…', o: ['exam results', 'attendance', 'memory scores'], a: 1 }, { t: 'mcq', q: 'The researchers conclude that sleep is…', o: ['the only factor for grades', 'unimportant', 'necessary but not enough'], a: 2 }] }
+    ],
+    reading: [
+      { id: 'r1', title: 'Green spaces and the city', text: 'Urban planners have long argued that parks are more than decoration. A growing body of research indicates that access to green space is associated with lower stress, better physical health and stronger community ties. A decade-long study in Northbridge found that residents living within five hundred metres of a park reported fewer symptoms of anxiety than those living further away. Critics, however, point out that such studies cannot prove causation: healthier, wealthier people may simply choose to live near parks. To address this, a recent experiment converted twenty vacant lots into small gardens in one neighbourhood while leaving similar lots untouched in another. After eighteen months, residents near the new gardens reported feeling safer, and local crime fell by nine per cent. Nevertheless, the authors warn that green projects can raise property prices, which may force lower-income families to move away, undermining the very communities the projects were meant to help. They recommend that cities combine new parks with measures to keep housing affordable.',
+        gloss: { associated: 'có liên quan', anxiety: 'lo âu', causation: 'quan hệ nhân quả', vacant: 'bỏ trống', lots: 'lô đất', untouched: 'không đụng tới', affordable: 'giá phải chăng', undermining: 'làm suy yếu', neighbourhood: 'khu phố', decade: 'thập kỷ', residents: 'cư dân', measures: 'biện pháp' },
+        qs: [{ t: 'tfng', q: 'Residents near parks in Northbridge reported less anxiety.', a: 'T' }, { t: 'tfng', q: 'The authors accept that the early studies prove parks cause better health.', a: 'F' }, { t: 'tfng', q: 'The experiment lasted eighteen months.', a: 'T' }, { t: 'tfng', q: 'Crime fell by nine per cent in both neighbourhoods.', a: 'F' }, { t: 'tfng', q: 'The new gardens were paid for by private companies.', a: 'NG' }, { t: 'mcq', q: 'What risk do the authors mention?', o: ['Gardens attract crime', 'Higher property prices may displace poorer families', 'Parks are too expensive to maintain'], a: 1 }] }
+    ],
+    writing: [
+      { id: 'w1', task: 1, title: 'Task 1: So sánh nhiều quốc gia', prompt: 'The table shows the share of electricity from renewable sources in four countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.', data: ['Country | 2010 (%) | 2020 (%)', 'Norway | 96 | 98', 'Germany | 17 | 46', 'Japan | 10 | 20', 'Australia | 8 | 27'], min: 150, minutes: 20, kw: ['whereas', 'while', 'highest', 'rose', 'compared', 'overall'] },
+      { id: 'w2', task: 2, title: 'Task 2: Thảo luận hai quan điểm', prompt: 'Some people believe that universities should focus on providing academic skills, while others think they should prepare students for the workplace. Discuss both views and give your own opinion. Write at least 250 words.', min: 250, minutes: 40, kw: ['on the one hand', 'on the other hand', 'in my opinion', 'for instance', 'in conclusion', 'whereas'] }
+    ],
+    speaking: [
+      { id: 's1', p1: ['Do you think your hometown has changed much in recent years?', 'How important is it for you to keep a daily routine?', 'What technology could you not live without?', 'Do you prefer working alone or in a team?', 'How do you usually relax after a busy day?'],
+        cue: { topic: 'Describe a time when you had to make a difficult decision.', points: ['What the decision was', 'Why it was difficult', 'What you decided', 'How you felt afterwards'] }, p3: ['Do people make better decisions alone or in groups?', 'How does social pressure influence the choices young people make?', 'Should schools teach students how to make decisions?'], prep: 60, talk: 120 }
+    ]
+  },
+  {
+    id: 4, name: 'Stage 4 — Advanced', band: '7.5 – 8.0+', ico: '🏔️', color: '#F59E0B',
+    goal: 'Lập luận tinh tế, từ vựng ít gặp dùng chính xác và kiểm soát hoàn toàn cấu trúc phức.',
+    role: { name: 'Senior Examiner', style: 'Nói bằng tiếng Anh học thuật, phản biện thẳng, chỉ ra vì sao câu chưa đạt band 8 và viết lại ở mức nâng cao.' },
+    vocab: [
+      { w: 'ubiquitous', p: 'juːˈbɪkwɪtəs', vi: 'có mặt khắp nơi', ex: 'Smartphones are now ubiquitous.' }, { w: 'exacerbate', p: 'ɪɡˈzæsəbeɪt', vi: 'làm trầm trọng thêm', ex: 'Stress can exacerbate illness.' },
+      { w: 'ramifications', p: 'ˌræmɪfɪˈkeɪʃnz', vi: 'hệ quả phức tạp', ex: 'The ramifications are far-reaching.' }, { w: 'paradigm shift', p: 'ˈpærədaɪm ʃɪft', vi: 'sự thay đổi mô hình tư duy', ex: 'Remote work caused a paradigm shift.' },
+      { w: 'pervasive', p: 'pəˈveɪsɪv', vi: 'lan tràn', ex: 'Advertising is pervasive.' }, { w: 'disparity', p: 'dɪˈspærəti', vi: 'sự chênh lệch', ex: 'There is a disparity in incomes.' },
+      { w: 'scrutiny', p: 'ˈskruːtəni', vi: 'sự xem xét kỹ', ex: 'The policy came under scrutiny.' }, { w: 'culminate in', p: 'ˈkʌlmɪneɪt ɪn', vi: 'lên đến đỉnh điểm bằng', ex: 'Years of work culminated in success.' },
+      { w: 'proliferation', p: 'prəˌlɪfəˈreɪʃn', vi: 'sự gia tăng nhanh', ex: 'The proliferation of apps is striking.' }, { w: 'underpin', p: 'ˌʌndəˈpɪn', vi: 'làm nền tảng cho', ex: 'Trust underpins every economy.' },
+      { w: 'nuanced', p: 'ˈnjuːɑːnst', vi: 'tinh tế, nhiều sắc thái', ex: 'We need a more nuanced debate.' }, { w: 'detrimental', p: 'ˌdetrɪˈmentl', vi: 'có hại', ex: 'Noise is detrimental to learning.' },
+      { w: 'advocate', p: 'ˈædvəkeɪt', vi: 'ủng hộ, biện hộ', ex: 'Many experts advocate shorter hours.' }, { w: 'plausible', p: 'ˈplɔːzəbl', vi: 'hợp lý, có vẻ đúng', ex: 'That is a plausible explanation.' },
+      { w: 'at the expense of', p: 'æt ðə ɪkˈspens əv', vi: 'đánh đổi bằng, gây thiệt cho', ex: 'Growth came at the expense of nature.' }
+    ],
+    listening: [
+      { id: 'l1', title: 'Bài giảng về kinh tế hành vi', accent: 'en-GB', text: 'Behavioural economics challenges the assumption that people always act rationally. Consider the so-called default effect: when employees are automatically enrolled in a pension scheme, participation rises from roughly forty percent to over ninety percent, even though they remain free to opt out. This suggests that inertia, rather than conscious preference, drives many decisions. Critics argue that such nudges are manipulative; proponents counter that every choice environment is designed by someone, so it is better to design it deliberately and transparently.',
+        qs: [{ t: 'gap', q: 'Automatic enrolment raises participation to over ___ percent.', a: ['ninety', '90'] }, { t: 'mcq', q: 'What does the default effect suggest?', o: ['People compare all options carefully', 'Inertia drives many decisions', 'Employees dislike pensions'], a: 1 }, { t: 'mcq', q: 'How do proponents answer the critics?', o: ['Nudges should be banned', 'Choice environments are always designed, so design them openly', 'Rational choice is correct after all'], a: 1 }, { t: 'gap', q: 'Critics call such nudges ___.', a: 'manipulative' }] },
+      { id: 'l2', title: 'Phỏng vấn nhà sinh thái học', accent: 'en-US', text: 'Interviewer: Your latest report is rather pessimistic about coral reefs. Dr Hale: Pessimistic, perhaps, but not fatalistic. Roughly half of the shallow reefs we surveyed have bleached at least once since 2016. However, a few sites recovered within five years, and what they share is not remoteness but low pollution from local farms. Interviewer: So local action still matters? Dr Hale: Absolutely. Global warming sets the ceiling, but local management determines whether a reef reaches it.',
+        qs: [{ t: 'mcq', q: 'How does Dr Hale describe her report?', o: ['Fatalistic', 'Pessimistic but not fatalistic', 'Optimistic'], a: 1 }, { t: 'gap', q: 'About ___ of surveyed reefs have bleached.', a: ['half', 'a half'] }, { t: 'mcq', q: 'What do the recovered reefs have in common?', o: ['Remote location', 'Low farm pollution', 'Cold water'], a: 1 }, { t: 'gap', q: 'Local management decides whether a reef reaches the ___.', a: 'ceiling' }] }
+    ],
+    reading: [
+      { id: 'r1', title: 'Attention in the age of notifications', text: 'It is widely assumed that the ubiquity of smartphones has eroded our capacity for sustained attention. The evidence, however, is more nuanced than headlines suggest. Laboratory studies consistently show that the mere presence of a phone on a desk reduces performance on demanding tasks, an effect attributed to the cognitive effort of resisting the urge to check it. Yet large longitudinal surveys have found only a weak association between overall screen time and measures of concentration, and some researchers argue that the direction of causality may be reversed: people who already struggle to focus may be drawn to constant stimulation. A third perspective focuses less on the device than on design. Features such as infinite scroll and variable-reward notifications exploit well-documented psychological tendencies, and critics contend that individual willpower is an inadequate defence against systems engineered by teams of specialists. Proposals range from default notification limits to regulation of persuasive design, although advocates of the latter concede that enforcement would be difficult. What emerges is less a verdict than a reframing: the pertinent question is not whether technology harms attention, but under which conditions, and for whom.',
+        gloss: { ubiquity: 'sự có mặt khắp nơi', eroded: 'bào mòn', sustained: 'bền bỉ', nuanced: 'tinh tế', longitudinal: 'theo dõi dài hạn', causality: 'quan hệ nhân quả', stimulation: 'sự kích thích', exploit: 'khai thác', willpower: 'ý chí', engineered: 'được thiết kế', concede: 'thừa nhận', reframing: 'đặt lại vấn đề', pertinent: 'thích đáng' },
+        qs: [{ t: 'tfng', q: 'Laboratory studies show that a phone’s presence alone can reduce performance.', a: 'T' }, { t: 'tfng', q: 'Large surveys found a strong link between screen time and poor concentration.', a: 'F' }, { t: 'tfng', q: 'Some researchers suggest weak focus may lead to heavy phone use.', a: 'T' }, { t: 'tfng', q: 'All critics of persuasive design want it banned.', a: 'NG' }, { t: 'tfng', q: 'Advocates of regulating persuasive design think it would be easy to enforce.', a: 'F' }, { t: 'mcq', q: 'What is the writer’s overall conclusion?', o: ['Phones clearly destroy attention', 'The key issue is under what conditions and for whom harm occurs', 'Willpower is sufficient defence'], a: 1 }] }
+    ],
+    writing: [
+      { id: 'w1', task: 1, title: 'Task 1: Số liệu phức hợp', prompt: 'The table compares three cities in terms of population, average commute and cycling share in 2000 and 2020. Summarise the information by selecting and reporting the main features and making comparisons where relevant. Write at least 170 words.', data: ['City | Population (m) 2000/2020 | Commute (min) 2000/2020 | Cycling (%) 2000/2020', 'Aldport | 1.2 / 1.5 | 35 / 31 | 5 / 30', 'Brenton | 3.4 / 4.8 | 40 / 52 | 3 / 4', 'Corvale | 0.8 / 0.9 | 25 / 24 | 12 / 14'], min: 170, minutes: 20, kw: ['whereas', 'by contrast', 'in contrast', 'whilst', 'overall', 'the most striking'] },
+      { id: 'w2', task: 2, title: 'Task 2: Vấn đề và giải pháp', prompt: 'In many countries, the gap between the incomes of the rich and the poor is growing. What problems does this cause, and what measures could governments take to address it? Write at least 270 words.', min: 270, minutes: 40, kw: ['consequently', 'moreover', 'in addition', 'a case in point', 'to tackle', 'ultimately', 'whereas'] }
+    ],
+    speaking: [
+      { id: 's1', p1: ['How has the way you use your free time changed over the years?', 'Is there a skill you wish you had learned earlier?', 'Do you think people rely too much on their phones?', 'What role does music play in your life?', 'How do you deal with unexpected changes to your plans?'],
+        cue: { topic: 'Describe an idea or invention that has changed society.', points: ['What it is', 'When and how it appeared', 'How it has changed daily life', 'Whether the change has been entirely positive'] }, p3: ['To what extent can technology solve social problems?', 'Why do some societies adopt new ideas faster than others?', 'Is it ethical for companies to design products to be addictive?'], prep: 60, talk: 120 }
+    ]
+  }
+] };
