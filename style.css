@@ -327,3 +327,13 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .name-edit { border: 0; background: transparent; font-size: 15px; padding: 4px 6px; margin-left: 2px; cursor: pointer; vertical-align: middle; }
 
 .chip-row.lb-tabs { flex-wrap: nowrap; -webkit-overflow-scrolling: touch; } .chip-row.lb-tabs .chip { flex-shrink: 0; white-space: nowrap; }
+
+/* ---- Gọn UI (Học / Tài khoản / Cài đặt / Ứng dụng) ---- */
+.home-top { padding: 10px 12px; margin-bottom: 10px; } .home-top .goal-bar { margin-bottom: 8px; } .home-top .panda-box { padding: 6px 10px; margin-bottom: 8px; } .home-top .panda-emoji { font-size: 26px; } .home-top .panda-text { font-size: 13px; } .home-top .cta { margin-bottom: 0; }
+.quick-row { flex-wrap: wrap; overflow-x: visible; } .quick-btn { white-space: normal; }
+.okpill { font-size: 12px; font-weight: 800; color: var(--primary); background: var(--mint); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.tgl.static { cursor: default; }
+.rate-line { display: flex; align-items: center; gap: 10px; width: 100%; } .rate-line input[type=range] { flex: 1; min-width: 0; }
+.compact-btns .btn { padding-top: 9px; padding-bottom: 9px; font-size: 13px; }
+.btn-soft-danger { color: var(--danger); opacity: .75; border-style: dashed; }
+.card .two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }

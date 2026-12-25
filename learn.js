@@ -36,7 +36,7 @@
     if (JSON.stringify(got) !== JSON.stringify(S.unlockedMilestones || [])) { S.unlockedMilestones = got; S.updatedAt = Date.now(); H.save(); }
     return `<div class="card"><h3>Tiến độ theo bậc <small>(HSK ước lượng)</small></h3>${st.map(b => `<div style="margin:8px 0"><div class="goal-row"><span>${b.t}</span><span>${b.actualCount ? b.done + ' / ' + b.actualCount + ' bài' : 'Đang cập nhật'}</span></div>
       <div class="goal-track"><div class="goal-fill" style="width:${b.actualCount ? Math.round(b.done / b.actualCount * 100) : 0}%"></div></div>
-      <div class="muted small">${b.actualCount ? '🏁 Mốc ' + b.milestones + ' (mỗi ' + H.LESSONS_PER_HSK_MILESTONE + ' bài)' + (b.isPartialPool ? ' • đang cập nhật thêm' : '') : 'Chưa có nội dung bậc này, sẽ được bổ sung dần'}</div></div>`).join('')}</div>`;
+      <div class="muted small">${b.actualCount ? '🏁 Mốc ' + b.milestones + ' (mỗi ' + H.LESSONS_PER_HSK_MILESTONE + ' bài)' + (b.isPartialPool ? ' • đang cập nhật thêm' : '') : ''}</div></div>`).join('')}</div>`;
   };
   const unlocked = l => isDone(l) || ((l.idx === 0 || isDone(LES[l.idx - 1])) && (H.full() || l.idx < H.TRIAL));
   const currentLesson = () => LES.find(l => !isDone(l));
@@ -47,13 +47,13 @@
     H.syncTop();
     const cur = currentLesson();
     const pct = Math.min(100, Math.round(S.dailyXp / S.goal * 100));
-    let h = `
+    let h = `<div class="card home-top">
       <div class="goal-bar"><span style="font-size:20px">🎯</span><div style="flex:1">
         <div class="goal-row"><span>Mục tiêu hôm nay</span><span style="color:var(--secondary)">${S.dailyXp} / ${S.goal} XP</span></div>
         <div class="goal-track"><div class="goal-fill" style="width:${pct}%"></div></div></div></div>
       <div class="panda-box" data-act="tip"><div class="panda-emoji">🐼</div><div class="panda-text">${esc(rnd(TIPS))}</div></div>
       ${H.full() ? '' : '<div class="trial-bar">🎁 Bạn đang ở chế độ <b>trải nghiệm</b> (chỉ ' + H.TRIAL + ' bài đầu). Tạo tài khoản và đồng ý điều khoản để học đầy đủ.<button class="btn btn-primary btn-sm" data-act="trialUp">Tạo tài khoản</button></div>'}
-      ${cur ? `<button class="btn btn-primary btn-full cta" data-act="lesson" data-id="${cur.id}">▶ Tiếp tục: ${esc(cur.u.title)} • ${esc(cur.title)}</button>` : '<div class="panda-box"><div class="panda-emoji">🏆</div><div class="panda-text">Bạn đã hoàn thành toàn bộ lộ trình! Hãy ôn tập SRS mỗi ngày để nhớ lâu nhé.</div></div>'}
+      ${cur ? `<button class="btn btn-primary btn-full cta" data-act="lesson" data-id="${cur.id}">▶ Tiếp tục: ${esc(cur.u.title)} • ${esc(cur.title)}</button>` : '<div class="panda-box"><div class="panda-emoji">🏆</div><div class="panda-text">Bạn đã hoàn thành toàn bộ lộ trình! Hãy ôn tập SRS mỗi ngày để nhớ lâu nhé.</div></div>'}</div>
       ${H.levelBanner ? H.levelBanner() : ''}
       ${bandCard()}
       <div class="quick-box"><div class="quick-title">⚡ Phản xạ nhanh <small>chạm để nghe</small></div>

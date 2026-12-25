@@ -153,15 +153,15 @@
       <div class="card"><h3>Cài đặt</h3>
         ${tg('py', 'Hiện Pinyin', 'Tắt để luyện đọc chữ Hán thật')}${tg('tone', 'Màu theo thanh điệu', 'Thanh 1 đỏ • 2 cam • 3 xanh lá • 4 xanh dương')}
         ${tg('sfx', 'Âm thanh hiệu ứng')}${tg('dark', 'Chế độ tối')}
-        <label class="tgl locked-on" aria-disabled="true"><div><b>🎤 Chấm giọng bằng ghi âm</b><small>Luôn bật • không thể tắt</small></div><input type="checkbox" checked disabled><span class="sw"></span></label>
-        <label class="tgl col"><div><b>Tốc độ đọc: <span id="rateV">${S.set.rate.toFixed(2)}x</span></b></div><input type="range" min="0.5" max="1.2" step="0.05" value="${S.set.rate}" data-set="rate"></label>
-        <button class="btn btn-outline btn-full" data-act="say" data-t="你好！欢迎学习中文。">🔊 Thử giọng đọc</button></div>
-      <div class="card"><h3>Ứng dụng & dữ liệu</h3>
+        <div class="tgl static"><div><b>🎤 Chấm giọng bằng ghi âm</b><small>Tính năng cốt lõi của app</small></div><span class="okpill">✅ Đang bật</span></div>
+        <div class="tgl col rate-row"><div><b>Tốc độ đọc: <span id="rateV">${S.set.rate.toFixed(2)}x</span></b></div>
+          <div class="rate-line"><input type="range" min="0.5" max="1.2" step="0.05" value="${S.set.rate}" data-set="rate"><button class="btn btn-outline btn-sm" data-act="say" data-t="你好！欢迎学习中文。">🔊 Thử</button></div></div></div>
+      <div class="card compact-btns"><h3>Ứng dụng & dữ liệu</h3>
         <button class="btn btn-secondary btn-full" data-act="install">📲 ${H.isStandalone() ? 'Đã cài trên thiết bị này' : H.deferred ? 'Cài app ra màn hình chính' : 'Hướng dẫn cài app'}</button>
         <button class="btn ${H.upd.ready ? 'btn-upd' : 'btn-outline'} btn-full" data-act="chkUpd">${H.upd.ready ? '🔴 Cập nhật phiên bản mới' : '🔄 Kiểm tra cập nhật'}</button>
         <button class="btn btn-outline btn-full" data-act="tourStart">❓ Xem lại hướng dẫn sử dụng</button>
         <button class="btn btn-outline btn-full" data-act="supOpen">💬 Hỗ trợ &amp; Góp ý</button>
-        <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="reset">🗑️ Đặt lại toàn bộ tiến độ</button>
+        <button class="btn btn-outline btn-full btn-soft-danger" data-act="reset">🗑️ Đặt lại toàn bộ tiến độ</button>
         <input type="file" id="impFile" accept="application/json,.json,text/plain,.txt" hidden></div>
       <div class="about"><img src="icons/logo-96.png" alt="M-学汉语" width="64" height="64"><b class="font-zh">M-学汉语</b><span data-act="admTap">Học offline • ${H.VER}</span><span>Developed by Nguyễn Mùa</span><span>AI-Assisted Development</span></div>`;
   };
@@ -184,13 +184,13 @@
     return `<h3>🔐 Tài khoản: ${esc(a.name)}</h3>
       <p class="muted small">Dữ liệu lưu trên máy này. Có thể sao lưu/nhập mã khi đổi máy.</p>
       <p class="small ${old && has ? 'warnbox' : 'muted'}">${a.saved ? '💾 Lưu gần nhất: ' + fmtDate(a.saved) : '⚠️ Bạn chưa lưu tài khoản lần nào.'}${old && has && a.saved ? ' (đã lâu, nên lưu lại)' : ''}</p>
-      <button class="btn btn-secondary btn-full" data-act="acctFile">⬇️ Lưu tài khoản thành file</button>
-      <button class="btn btn-outline btn-full" data-act="acctCode">📋 Sao chép mã tài khoản</button>
-      <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đăng nhập (máy mới / tài khoản khác)</button>
-      <button class="btn btn-outline btn-full" style="color:var(--danger)" data-act="acctOut">🚪 Đăng xuất khỏi tài khoản</button>
-      <details class="movebox"><summary>📱 Chuyển sang điện thoại mới (Android ⇄ iPhone)</summary>
+      <div class="two"><button class="btn btn-secondary" data-act="acctFile">⬇️ Lưu file</button>
+      <button class="btn btn-outline" data-act="acctCode">📋 Sao chép mã</button></div>
+      <details class="movebox"><summary>🔑 Đăng nhập &amp; chuyển sang điện thoại mới</summary>
+        <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đăng nhập (máy mới / tài khoản khác)</button>
         <ol><li><b>Máy cũ:</b> bấm “Sao chép mã tài khoản” rồi dán vào Zalo/Ghi chú gửi cho chính bạn (hoặc “Lưu tài khoản thành file”).</li><li><b>Máy mới:</b> mở app, ở màn tài khoản chọn “Đã có tài khoản? Đăng nhập”, dán mã (hoặc chọn file).</li><li>Làm bước 1 <b>trước khi</b> xoá app hoặc đổi máy. Hai máy không tự đồng bộ: học thêm trên máy cũ thì phải lưu và đăng nhập lại.</li></ol></details>
-      <button class="termsbtn" data-act="terms">🔒 Điều khoản sử dụng &amp; quyền riêng tư <small>(bấm để đọc)</small></button>`;
+      <button class="termsbtn" data-act="terms">🔒 Điều khoản sử dụng &amp; quyền riêng tư <small>(bấm để đọc)</small></button>
+      <button class="btn btn-outline btn-full btn-soft-danger" data-act="acctOut">🚪 Đăng xuất khỏi tài khoản</button>`;
   }
   function doImport(text) {
     let raw = (text || '').trim(), j;
