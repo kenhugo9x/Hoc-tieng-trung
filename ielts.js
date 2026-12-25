@@ -32,7 +32,8 @@
       const u = new SpeechSynthesisUtterance(text); u.lang = accent || ST.accent; u.rate = rate || ST.rate;
       const vs = speechSynthesis.getVoices(), want = u.lang.replace('_', '-').toLowerCase();
       const v = vs.find(x => x.lang.replace('_', '-').toLowerCase() === want) || vs.find(x => x.lang.toLowerCase().indexOf('en') === 0);
-      if (v) u.voice = v; speechSynthesis.speak(u);
+      if (v) { u.voice = v; if (v.lang.replace('_', '-').toLowerCase() !== want) { u.lang = v.lang; if (!speak.warned) { speak.warned = 1; H.toast('Máy chưa có giọng ' + (want === 'en-gb' ? 'Anh-Anh' : 'Anh-Mỹ') + ', đang dùng giọng ' + v.lang.replace('_', '-')); } } }
+      speechSynthesis.speak(u);
     } catch (e) { H.toast('Không phát được giọng đọc.'); }
   };
   const stopSpeak = () => { try { speechSynthesis.cancel(); } catch (e) { } };
