@@ -182,8 +182,8 @@
       <button class="termsbtn" data-act="terms">🔒 Điều khoản sử dụng &amp; quyền riêng tư <small>(bấm để đọc)</small></button>`;
     const old = !a.saved || Date.now() - a.saved > 7 * 864e5, has = S.xp > 0;
     return `<h3>🔐 Tài khoản: ${esc(a.name)}</h3>
-      <p class="muted small">Tiến độ của <b>${esc(a.name)}</b> đang nằm trên máy này. App chưa tự đồng bộ giữa các máy, vì vậy <b>trước khi đổi điện thoại hoặc xoá app</b> hãy lưu tài khoản bằng file hoặc mã, rồi bấm “Đăng nhập” trên máy mới.</p>
-      <p class="small ${old && has ? 'warnbox' : 'muted'}">${a.saved ? '💾 Lần lưu gần nhất: ' + fmtDate(a.saved) : '⚠️ Bạn chưa lưu tài khoản lần nào.'}${old && has && a.saved ? ' (đã lâu, nên lưu lại)' : ''}</p>
+      <p class="muted small">Dữ liệu lưu trên máy này. Có thể sao lưu/nhập mã khi đổi máy.</p>
+      <p class="small ${old && has ? 'warnbox' : 'muted'}">${a.saved ? '💾 Lưu gần nhất: ' + fmtDate(a.saved) : '⚠️ Bạn chưa lưu tài khoản lần nào.'}${old && has && a.saved ? ' (đã lâu, nên lưu lại)' : ''}</p>
       <button class="btn btn-secondary btn-full" data-act="acctFile">⬇️ Lưu tài khoản thành file</button>
       <button class="btn btn-outline btn-full" data-act="acctCode">📋 Sao chép mã tài khoản</button>
       <button class="btn btn-outline btn-full" data-act="acctLogin">🔑 Đăng nhập (máy mới / tài khoản khác)</button>

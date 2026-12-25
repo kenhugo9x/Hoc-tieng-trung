@@ -248,7 +248,7 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .bottom-nav { display: grid; grid-template-columns: repeat(5, 1fr); background: var(--surface); border-top: 2px solid var(--border); padding: 6px 4px calc(8px + var(--sab, env(safe-area-inset-bottom))); flex-shrink: 0; }
 .nav-item { border: none; background: transparent; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 5px 2px; border-radius: 14px; cursor: pointer; font-size: 10.5px; font-weight: 800; color: var(--muted); position: relative; }
 .nav-item .ico { font-size: 20px; } .nav-item.active { color: var(--secondary); background: var(--mint); }
-#navDue { position: absolute; top: 0; right: 14%; background: var(--danger); color: #fff; font-size: 10px; border-radius: 999px; padding: 1px 6px; font-weight: 800; }
+#navDue { position: absolute; top: 1px; right: 16%; background: #F59E0B; color: #fff; font-size: 9px; border-radius: 999px; padding: 0 5px; min-width: 15px; line-height: 15px; text-align: center; font-weight: 700; opacity: .85; }
 
 /* Modal & toast */
 .modal { z-index: 90; background: rgba(15, 23, 42, .55); backdrop-filter: blur(3px); display: flex; align-items: center; justify-content: center; padding: calc(18px + var(--sat, 0px)) 18px calc(18px + var(--sab, 0px)); }
@@ -325,3 +325,5 @@ body.dark .profile { border-color: #1FA99A; } .avatar { font-size: 52px; } .prof
 .avatar-edit { position: absolute; right: -6px; bottom: -4px; width: 36px; height: 36px; padding: 0; border-radius: 50%; border: 3px solid var(--mint); background: var(--secondary, #1CB0F6); font-size: 16px; line-height: 1; display: grid; place-items: center; cursor: pointer; box-shadow: 0 2px 6px rgba(0, 0, 0, .25); }
 .avatar-edit:active { transform: scale(.92); }
 .name-edit { border: 0; background: transparent; font-size: 15px; padding: 4px 6px; margin-left: 2px; cursor: pointer; vertical-align: middle; }
+
+.chip-row.lb-tabs { flex-wrap: nowrap; -webkit-overflow-scrolling: touch; } .chip-row.lb-tabs .chip { flex-shrink: 0; white-space: nowrap; }
