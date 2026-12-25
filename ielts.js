@@ -25,18 +25,28 @@
   const addMis = (si, skill, q, yours, ans) => { MIS.unshift({ si, skill, q, yours: yours || '(bỏ trống)', ans, t: Date.now() }); saveM(); };
 
   /* ---------- Giọng đọc (Web Speech) ---------- */
+  let spT = null, spV = [];
+  const loadV = () => { try { spV = speechSynthesis.getVoices() || []; } catch (e) { } };
+  if ('speechSynthesis' in window) { loadV(); try { speechSynthesis.addEventListener('voiceschanged', loadV); } catch (e) { } }
   const speak = (text, accent, rate) => {
     if (!('speechSynthesis' in window)) { H.toast('Thiết bị chưa hỗ trợ đọc giọng nói.'); return; }
     try {
-      speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(text); u.lang = accent || ST.accent; u.rate = rate || ST.rate;
-      const vs = speechSynthesis.getVoices(), want = u.lang.replace('_', '-').toLowerCase();
-      const v = vs.find(x => x.lang.replace('_', '-').toLowerCase() === want) || vs.find(x => x.lang.toLowerCase().indexOf('en') === 0);
-      if (v) { u.voice = v; if (v.lang.replace('_', '-').toLowerCase() !== want) { u.lang = v.lang; if (!speak.warned) { speak.warned = 1; H.toast('Máy chưa có giọng ' + (want === 'en-gb' ? 'Anh-Anh' : 'Anh-Mỹ') + ', đang dùng giọng ' + v.lang.replace('_', '-')); } } }
-      speechSynthesis.speak(u);
+      clearTimeout(spT); speechSynthesis.cancel();
+      // Chrome Android hay bỏ lệnh speak() gọi ngay sau cancel(): chờ một nhịp ngắn (giống phần Tiếng Trung)
+      spT = setTimeout(() => {
+        try {
+          if (!spV.length) loadV();
+          const lang = (accent || ST.accent).replace('_', '-'), want = lang.toLowerCase();
+          const v = spV.find(x => x.lang.replace('_', '-').toLowerCase() === want) || spV.find(x => /^en[-_]/i.test(x.lang));
+          const u = new SpeechSynthesisUtterance(text); u.rate = rate || ST.rate; u.volume = 1; u.lang = lang;
+          if (v) { u.voice = v; if (v.lang.replace('_', '-').toLowerCase() !== want) { u.lang = v.lang; if (!speak.warned) { speak.warned = 1; H.toast('Máy chưa có giọng ' + (want === 'en-gb' ? 'Anh-Anh' : 'Anh-Mỹ') + ', đang dùng giọng ' + v.lang.replace('_', '-')); } } }
+          else if (spV.length && !speak.warnedNo) { speak.warnedNo = 1; H.toast('⚠️ Máy chưa có giọng tiếng Anh. Hãy cài “English” trong cài đặt Text-to-speech.'); }
+          window.__ieUtt = u; speechSynthesis.resume(); speechSynthesis.speak(u);
+        } catch (e) { }
+      }, 120);
     } catch (e) { H.toast('Không phát được giọng đọc.'); }
   };
-  const stopSpeak = () => { try { speechSynthesis.cancel(); } catch (e) { } };
+  const stopSpeak = () => { try { clearTimeout(spT); speechSynthesis.cancel(); } catch (e) { } };
 
   /* ---------- Bộ đếm giờ ---------- */
   const TM = {};
@@ -113,9 +123,8 @@
   const qStart = (si, id, title) => { Q = { si, id, title, items: qItems(si, id), i: 0, ok: 0, locked: false }; qDraw(); };
   const qDraw = () => {
     const it = Q.items[Q.i]; if (!it) return qEnd(); Q.locked = false;
-    H.showOv(ovHead(Q.title, `<span class="muted small">${Q.i + 1}/${Q.items.length}</span>`) +
-      `<div class="progress" style="margin:0 14px"><i style="width:${Math.round(Q.i / Q.items.length * 100)}%"></i></div>
-      <div class="ov-body"><h3 style="white-space:pre-line">${esc(it.q)}</h3>
+    H.showOv(ovHead(Q.title, `<div class="progress" style="max-width:110px"><i style="width:${Math.round(Q.i / Q.items.length * 100)}%"></i></div><span class="muted small">${Q.i + 1}/${Q.items.length}</span>`) +
+      `<div class="ov-body"><h3 style="white-space:pre-line">${esc(it.q)}</h3>
         ${it.say ? `<button class="btn btn-outline btn-sm" data-act="ie_say" data-t="${esc(it.say)}">🔊 Nghe</button>` : ''}
         <div style="display:grid;gap:10px;margin-top:12px">${it.o.map((o, i) => `<button class="opt ${it.big ? 'font-zh' : ''}" style="${it.big ? 'font-size:24px;text-align:center' : 'text-align:left'}" data-act="ie_qpick" data-i="${i}">${it.big ? '/' + esc(o) + '/' : esc(o)}</button>`).join('')}</div><div id="ieFb"></div></div>`);
     if (it.say && Q.id === 'ipa') setTimeout(() => speak(it.say, 'en-GB', 0.9), 250);
