@@ -79,12 +79,12 @@ const DRIP = [
     '我可以加你微信吗？|Wǒ kěyǐ jiā nǐ Wēixìn ma?|Tôi thêm WeChat của bạn được không?|我 可以 加 你 微信 吗'
   ] },
   { id: 'n9', title: 'Công việc & đời sống 05–06/12', sub: 'Tổng hợp từ HanziType 05–06/12', ico: '📘', color: '#0EA5E9', words: [
-    '习惯|xíguàn|Thói quen; quen với|🏡', '放松|fàngsōng|Thư giãn, thả lỏng|🌿', '安排|ānpái|Sắp xếp, bố trí|🛒',
-    '提醒|tíxǐng|Nhắc nhở, lưu ý|☕', '健康|jiànkāng|Sức khỏe; khỏe mạnh|🧺', '顺路|shùnlù|Tiện đường|💤',
-    '协调|xiétiáo|Điều phối, phối hợp|💼', '进度|jìndù|Tiến độ công việc|📋', '交班|jiāobān|Giao ca, bàn giao ca trực|📊',
-    '汇报|huìbào|Báo cáo (lên cấp trên/nhóm)|🤝', '部门|bùmén|Bộ phận, phòng ban|📝', '故障|gùzhàng|Sự cố, trục trặc máy móc|🏭',
-    '耗材|hàocái|Vật tư tiêu hao|⚙️', '治具|zhìjù|Đồ gá / Jig / Carrier|🔧', '调试|tiáoshì|Chạy thử, hiệu chỉnh, debug thiết bị|🛠️',
-    '保养|bǎoyǎng|Bảo dưỡng định kỳ (PM)|📏', '备件|bèijiàn|Phụ tùng thay thế (Spare parts)|🧰'
+    '习惯|xíguàn|Thói quen; quen với|🔁', '放松|fàngsōng|Thư giãn, thả lỏng|😌', '安排|ānpái|Sắp xếp, bố trí|🗓️',
+    '提醒|tíxǐng|Nhắc nhở, lưu ý|🔔', '健康|jiànkāng|Sức khỏe; khỏe mạnh|💪', '顺路|shùnlù|Tiện đường|🛣️',
+    '协调|xiétiáo|Điều phối, phối hợp|🤝', '进度|jìndù|Tiến độ công việc|📊', '交班|jiāobān|Giao ca, bàn giao ca trực|🔄',
+    '汇报|huìbào|Báo cáo (lên cấp trên/nhóm)|🗣️', '部门|bùmén|Bộ phận, phòng ban|🏢', '故障|gùzhàng|Sự cố, trục trặc máy móc|⚠️',
+    '耗材|hàocái|Vật tư tiêu hao|📦', '治具|zhìjù|Đồ gá / Jig / Carrier|🗜️', '调试|tiáoshì|Chạy thử, hiệu chỉnh, debug thiết bị|🎛️',
+    '保养|bǎoyǎng|Bảo dưỡng định kỳ (PM)|🛠️', '备件|bèijiàn|Phụ tùng thay thế (Spare parts)|⚙️'
   ], sents: [
     '虽然最近下班比较晚，但是我还是尽量每天早睡，保持身体健康。|Suīrán zuìjìn xiàbān bǐjiào wǎn, dànshì wǒ háishì jǐnliàng měitiān zǎoshuì, bǎochí shēntǐ jiànkāng.|Tuy dạo này tan ca hơi muộn, nhưng tôi vẫn cố gắng đi ngủ sớm mỗi ngày để giữ gìn sức khỏe.|虽然 最近 下班 比较 晚 但是 我 还是 尽量 每天 早睡 保持 身体 健康',
     '如果你今天顺路经过超市，就帮我买一瓶水，顺便提醒我晚上早点休息。|Rúguǒ nǐ jīntiān shùnlù jīngguò chāoshì, jiù bāng wǒ mǎi yì píng shuǐ, shùnbiàn tíxǐng wǒ wǎnshang zǎodiǎn xiūxi.|Nếu hôm nay bạn tiện đường đi qua siêu thị thì mua giúp mình một chai nước, tiện thể nhắc mình tối nay nghỉ ngơi sớm.|如果 你 今天 顺路 经过 超市 就 帮 我 买 一瓶 水 顺便 提醒 我 晚上 早点 休息',
@@ -94,12 +94,12 @@ const DRIP = [
     '只要按时完成设备保养并提前核对耗材库存，就能减少停机时间，提高生产效率。|Zhǐyào ànshí wánchéng shèbèi bǎoyǎng bìng tíqián héduì hàocái kùcún, jiù néng jiǎnshǎo tíngjī shíjiān, tígāo shēngchǎn xiàolǜ.|Chỉ cần hoàn thành bảo dưỡng thiết bị đúng hạn và kiểm tra tồn kho vật tư tiêu hao sớm thì có thể giảm thời gian dừng máy và tăng hiệu suất sản xuất.|只要 按时 完成 设备 保养 并 提前 核对 耗材 库存 就 能 减少 停机 时间 提高 生产 效率'
   ] },
   { id: 'n10', title: 'Công việc & đời sống 07–09/12', sub: 'Tổng hợp từ HanziType 07–09/12', ico: '🗒️', color: '#8B5CF6', words: [
-    '作息|zuòxī|Nhịp sinh hoạt, giờ giấc nghỉ ngơi|👨‍👩‍👧', '采购|cǎigòu|Mua hàng, thu mua, mua sắm đồ dùng|🚶', '照顾|zhàogù|Chăm sóc, quan tâm|🍎',
-    '商量|shāngliang|Bàn bạc, thương lượng|📅', '沟通|gōutōng|Trao đổi, giao tiếp|🗂️', '任务|rènwu|Nhiệm vụ công việc|📣',
-    '总结|zǒngjié|Tổng kết, tóm tắt|✅', '配合|pèihé|Phối hợp, hỗ trợ nhau|🕐', '期限|qíxiàn|Thời hạn, deadline|🧾',
-    '通知|tōngzhī|Thông báo|📌', '产能|chǎnnéng|Năng lực sản xuất, công suất chuyền|🔩', '良率|liánglǜ|Tỷ lệ đạt chuẩn, tỷ lệ hàng tốt (Yield)|🦺',
-    '报废|bàofèi|Phế phẩm, hủy bỏ hàng lỗi|📦', '点检|diǎnjiǎn|Kiểm tra đầu ca / kiểm tra điểm (Check sheet)|🔌', '停机|tíngjī|Dừng máy, ngưng vận hành|🧪',
-    '放行|fàngxíng|Cho phép xuất/chạy tiếp (Release/Pass)|🚧'
+    '作息|zuòxī|Nhịp sinh hoạt, giờ giấc nghỉ ngơi|⏰', '采购|cǎigòu|Mua hàng, thu mua, mua sắm đồ dùng|🛒', '照顾|zhàogù|Chăm sóc, quan tâm|🤲',
+    '商量|shāngliang|Bàn bạc, thương lượng|💬', '沟通|gōutōng|Trao đổi, giao tiếp|🗣️', '任务|rènwu|Nhiệm vụ công việc|🎯',
+    '总结|zǒngjié|Tổng kết, tóm tắt|📝', '配合|pèihé|Phối hợp, hỗ trợ nhau|🤝', '期限|qíxiàn|Thời hạn, deadline|⏳',
+    '通知|tōngzhī|Thông báo|📢', '产能|chǎnnéng|Năng lực sản xuất, công suất chuyền|🏭', '良率|liánglǜ|Tỷ lệ đạt chuẩn, tỷ lệ hàng tốt (Yield)|💯',
+    '报废|bàofèi|Phế phẩm, hủy bỏ hàng lỗi|🗑️', '点检|diǎnjiǎn|Kiểm tra đầu ca / kiểm tra điểm (Check sheet)|📋', '停机|tíngjī|Dừng máy, ngưng vận hành|🛑',
+    '放行|fàngxíng|Cho phép xuất/chạy tiếp (Release/Pass)|✅'
   ], sents: [
     '虽然今天白天工作很忙，但是晚上回家我还是想先打扫房间，再好好充电休息。|Suīrán jīntiān báitiān gōngzuò hěn máng, dànshì wǎnshang huíjiā wǒ háishì xiǎng xiān dǎsǎo fángjiān, zài hǎohāo chōngdiàn xiūxi.|Tuy ban ngày hôm nay làm việc rất bận, nhưng tối về nhà tôi vẫn muốn quét dọn phòng trước, rồi nghỉ ngơi nạp lại năng lượng cho đàng hoàng.|虽然 今天 白天 工作 很 忙 但是 晚上 回家 我 还是 想 先 打扫 房间 再 好好 充电 休息',
     '周末我们要去采购生活用品，所以先跟你商量一下，顺便看看家里还有什么需要照顾的地方。|Zhōumò wǒmen yào qù cǎigòu shēnghuó yòngpǐn, suǒyǐ xiān gēn nǐ shāngliang yíxià, shùnbiàn kànkan jiālǐ hái yǒu shénme xūyào zhàogù de dìfang.|Cuối tuần chúng ta sẽ đi mua đồ sinh hoạt, nên trao đổi trước với bạn một chút, tiện thể xem trong nhà còn chỗ nào cần chăm lo, để ý không.|周末 我们 要 去 采购 生 活 用 品 所以 先 跟 你 商量 一下 顺便 看看 家里 还有 什么 需要 照顾 的 地方',
@@ -109,12 +109,12 @@ const DRIP = [
     '这批物料如果良率达不到标准，就不能直接放行，必须按规定隔离并确认是否报废。|Zhè pī wùliào rúguǒ liánglǜ dábúdào biāozhǔn, jiù bùnéng zhíjiē fàngxíng, bìxū àn guīdìng gélí bìng què rèn shìfǒu bàofèi.|Lô vật liệu này nếu tỷ lệ đạt chuẩn không đủ tiêu chuẩn thì không thể cho đi tiếp trực tiếp, phải cách ly theo quy định và xác nhận có báo phế hay không.|这 批 物 料 如果 良率 达 不到 标准 就 不能 直接 放行 必须 按 规 定 隔离 并 确认 是否 报废'
   ] },
   { id: 'n11', title: 'Công việc & đời sống 09–11/12', sub: 'Tổng hợp từ HanziType 09–11/12', ico: '🧩', color: '#F59E0B', words: [
-    '营养|yíngyǎng|Dinh dưỡng, chất bổ|🎒', '整理|zhěnglǐ|Sắp xếp, thu dọn gọn gàng|🧹', '联系|liánxì|Liên lạc, liên hệ|💡',
-    '节省|jiéshěng|Tiết kiệm (thời gian, chi phí)|🪴', '适应|shìyìng|Thích nghi, làm quen với|🛍️', '缓解|huǎnjiě|Giảm bớt, xoa dịu (mệt mỏi, căng thẳng)|🌙',
-    '核对|héduì|Đối chiếu, kiểm tra lại số liệu|💬', '效率|xiàolǜ|Hiệu suất, hiệu quả làm việc|🔍', '反馈|fǎnkuì|Phản hồi, báo lại ý kiến|📎',
-    '批准|pīzhǔn|Phê duyệt, thông qua|🖇️', '责任|zérèn|Trách nhiệm|🏢', '分工|fēngōng|Phân công công việc|📈',
-    '巡检|xúnjiǎn|Kiểm tra tuần tra định kỳ trên chuyền (IPQC/Patrol)|🧯', '参数|cānshù|Thông số kỹ thuật, thông số máy|🪛', '偏差|piānchā|Sai lệch, độ lệch chuẩn|📟',
-    '隔离|gélí|Cách ly (hàng lỗi / khu vực nghi ngờ)|🔬', '复测|fùcè|Đo lại, kiểm tra lại (Retest)|🚨', '交接|jiāojiē|Bàn giao (ca làm việc, thiết bị, vật tư)|⏱️'
+    '营养|yíngyǎng|Dinh dưỡng, chất bổ|🥗', '整理|zhěnglǐ|Sắp xếp, thu dọn gọn gàng|🧹', '联系|liánxì|Liên lạc, liên hệ|📞',
+    '节省|jiéshěng|Tiết kiệm (thời gian, chi phí)|💰', '适应|shìyìng|Thích nghi, làm quen với|🌱', '缓解|huǎnjiě|Giảm bớt, xoa dịu (mệt mỏi, căng thẳng)|😌',
+    '核对|héduì|Đối chiếu, kiểm tra lại số liệu|☑️', '效率|xiàolǜ|Hiệu suất, hiệu quả làm việc|⚡', '反馈|fǎnkuì|Phản hồi, báo lại ý kiến|💬',
+    '批准|pīzhǔn|Phê duyệt, thông qua|✅', '责任|zérèn|Trách nhiệm|🎖️', '分工|fēngōng|Phân công công việc|👥',
+    '巡检|xúnjiǎn|Kiểm tra tuần tra định kỳ trên chuyền (IPQC/Patrol)|👀', '参数|cānshù|Thông số kỹ thuật, thông số máy|🎛️', '偏差|piānchā|Sai lệch, độ lệch chuẩn|📉',
+    '隔离|gélí|Cách ly (hàng lỗi / khu vực nghi ngờ)|🚧', '复测|fùcè|Đo lại, kiểm tra lại (Retest)|📏', '交接|jiāojiē|Bàn giao (ca làm việc, thiết bị, vật tư)|🔄'
   ], sents: [
     '平时多注意饮食营养并合理安排睡眠，不仅能快速适应高强度工作，还能有效缓解疲劳。|Píngshí duō zhùyì yǐnshí yíngyǎng bìng hélǐ ānpái shuìmián, bùjǐn néng kuàisù shìyìng gāo qiángdù gōngzuò, hái néng yǒuxiào huǎnjiě píláo.|Bình thường chú ý thêm dinh dưỡng ăn uống và sắp xếp giấc ngủ hợp lý, không chỉ giúp nhanh chóng thích nghi với công việc cường độ cao mà còn giảm bớt mệt mỏi hiệu quả.|平时 多 注意 饮食 营养 并 合理 安排 睡眠 不仅 能 快速 适应 高 强 度 工作 还 能 有效 缓解 疲劳',
     '出发前先把随身物品整理好，如果路上遇到堵车就提前联系家人，这样也能节省彼此等待的时间。|Chūfā qián xiān bǎ suíshēn wùpǐn zhěnglǐ hǎo, rúguǒ lùshang yùdào dǔchē jiù tíqián liánxì jiārén, zhèyàng yě néng jiéshěng bǐcǐ děngdài de shíjiān.|Trước khi xuất phát hãy sắp xếp gọn gàng đồ đạc mang theo, nếu trên đường gặp tắc xe thì liên lạc trước với người nhà, như vậy cũng tiết kiệm thời gian chờ đợi của đôi bên.|出发 前 先 把 随身 物品 整理 好 如果 路上 遇到 堵 车 就 提前 联系 家人 这样 也 能 节省 彼此 等待 的 时间',
@@ -124,12 +124,12 @@ const DRIP = [
     '夜班与白班交接时要把异常记录写清楚，同时确认治具和备件状态，确保下一班顺利生产。|Yèbān yǔ báibān jiāojiē shí yào bǎ yìcháng jìlù xiě qīngchu, tóngshí què rèn zhìjù hé bèijiàn zhuàngtài, quèbǎo xià yì bān shùnlì shēngchǎn.|Khi ca đêm và ca ngày bàn giao phải ghi rõ lịch sử bất thường, đồng thời xác nhận tình trạng đồ gá và phụ tùng để đảm bảo ca tiếp theo sản xuất suôn sẻ.|夜 班 与 白 班 交接 时 要 把 异常 记录 写 清楚 同时 确认 治具 和 备件 状态 确保 下 一班 顺利 生产'
   ] },
   { id: 'n12', title: 'Công việc & đời sống 12–14/12', sub: 'Tổng hợp từ HanziType 12–14/12', ico: '🛠️', color: '#10B981', words: [
-    '规律|guīlǜ|Quy luật; đều đặn, có quy luật|🚌', '预算|yùsuàn|Ngân sách, dự trù chi tiêu|🧘', '陪伴|péibàn|Đồng hành, ở bên cạnh|🏡',
-    '减轻|jiǎnqīng|Làm nhẹ bớt, giảm bớt (gánh nặng)|🌿', '习惯性|xíguànxìng|Tính thói quen, mang tính quen thuộc|🛒', '充电站|chōngdiànzhàn|Trạm sạc (hoặc nơi tái tạo năng lượng)|☕',
-    '落实|luòshí|Triển khai thực tế, đưa vào thực hiện|🧠', '评估|pínggū|Đánh giá, thẩm định|💼', '流程|liúchéng|Quy trình làm việc|📋',
-    '督促|dūcù|Đôn đốc, thúc giục|📊', '备忘|bèiwàng|Ghi nhớ, biên bản ghi nhớ|🤝', '同步|tóngbù|Đồng bộ thông tin, cập nhật cùng nhau|📝',
-    '节拍|jiépāi|Nhịp chạy chuyền, thời gian chu kỳ (Cycle time)|🏭', '换型|huànxíng|Đổi mã hàng / đổi model trên chuyền (Changeover)|⚙️', '校准|jiàozhǔn|Hiệu chuẩn, cân chỉnh độ chính xác (Calibration)|🔧',
-    '抽检|chōujiǎn|Kiểm tra lấy mẫu ngẫu nhiên (Sampling inspection)|🛠️', '防呆|fángdāi|Chống nhầm lẫn, cơ cấu chống sai thao tác (Poka-yoke)|📏', '复产|fùchǎn|Khôi phục sản xuất trở lại|🧰'
+    '规律|guīlǜ|Quy luật; đều đặn, có quy luật|🔁', '预算|yùsuàn|Ngân sách, dự trù chi tiêu|💰', '陪伴|péibàn|Đồng hành, ở bên cạnh|👨‍👩‍👧',
+    '减轻|jiǎnqīng|Làm nhẹ bớt, giảm bớt (gánh nặng)|🎈', '习惯性|xíguànxìng|Tính thói quen, mang tính quen thuộc|🧠', '充电站|chōngdiànzhàn|Trạm sạc (hoặc nơi tái tạo năng lượng)|🔌',
+    '落实|luòshí|Triển khai thực tế, đưa vào thực hiện|✅', '评估|pínggū|Đánh giá, thẩm định|⚖️', '流程|liúchéng|Quy trình làm việc|➡️',
+    '督促|dūcù|Đôn đốc, thúc giục|📣', '备忘|bèiwàng|Ghi nhớ, biên bản ghi nhớ|📝', '同步|tóngbù|Đồng bộ thông tin, cập nhật cùng nhau|🔄',
+    '节拍|jiépāi|Nhịp chạy chuyền, thời gian chu kỳ (Cycle time)|⏱️', '换型|huànxíng|Đổi mã hàng / đổi model trên chuyền (Changeover)|🔀', '校准|jiàozhǔn|Hiệu chuẩn, cân chỉnh độ chính xác (Calibration)|📏',
+    '抽检|chōujiǎn|Kiểm tra lấy mẫu ngẫu nhiên (Sampling inspection)|🔍', '防呆|fángdāi|Chống nhầm lẫn, cơ cấu chống sai thao tác (Poka-yoke)|🛡️', '复产|fùchǎn|Khôi phục sản xuất trở lại|🏭'
   ], sents: [
     '只要保持规律的作息并合理控制预算，就能减轻生活压力，从而有更多时间陪伴家人。|Zhǐyào bǎochí guīlǜ de zuòxī bìng hélǐ kòngzhì yùsuàn, jiù néng jiǎnqīng shēnghuó yālì, cóng\'ér yǒu gèng duō shíjiān péibàn jiārén.|Chỉ cần giữ nhịp sinh hoạt đều đặn và kiểm soát ngân sách hợp lý thì có thể giảm bớt áp lực cuộc sống, từ đó có nhiều thời gian ở bên gia đình hơn.|只要 保持 规律 的 作息 并 合理 控制 预算 就 能 减轻 生活 压力 从而 有 更 多 时间 陪伴 家人',
     '虽然周末天气有点冷，但是我还是习惯性早起走一走，让自己像回到充电站一样恢复精神。|Suīrán zhōumò tiānqì yǒudiǎn lěng, dànshì wǒ háishì xíguànxìng zǎoqǐ zǒu yì zǒu, ràng zìjǐ xiàng huídào chōngdiànzhàn yíyàng huīfù jīngshén.|Tuy thời tiết cuối tuần hơi lạnh, nhưng tôi vẫn theo thói quen dậy sớm đi dạo một chút, để bản thân như quay lại trạm sạc mà hồi phục tinh thần.|虽然 周末 天气 有点 冷 但是 我 还是 习惯性 早 起 走 一 走 让 自己 像 回到 充电站 一样 恢复 精神',
@@ -139,12 +139,12 @@ const DRIP = [
     '如果抽检时发现测量数据异常，应立即暂停放行并重新校准仪器，防止不良品流入下一道工序。|Rúguǒ chōujiǎn shí fāxiàn cèliáng shùjù yìcháng, yīng lìjí zàntíng fàngxíng bìng chóngxīn jiàozhǔn yíqì, fángzhǐ bùliángpǐn liúrù xià yí dào gōngxù.|Nếu khi kiểm tra mẫu phát hiện số liệu đo lường bất thường, cần lập tức tạm dừng cho qua và hiệu chuẩn lại dụng cụ, ngăn chặn hàng lỗi chảy sang công đoạn tiếp theo.|如果 抽检 时 发现 测量 数据 异常 应 立 即 暂停 放行 并 重新 校准 仪器 防止 不良 品 流入 下 一道 工序'
   ] },
   { id: 'n13', title: 'Công việc & đời sống 14–16/12', sub: 'Tổng hợp từ HanziType 14–16/12', ico: '📚', color: '#EC4899', words: [
-    '坚持|jiānchí|Kiên trì, duy trì|🧺', '储蓄|chǔxù|Tiết kiệm tiền, tích lũy|💤', '分担|fēndān|San sẻ, cùng gánh vác|👨‍👩‍👧',
-    '舒适|shūshì|Thoải mái, dễ chịu|🚶', '顺便|shùnbiàn|Tiện thể, nhân tiện|🍎', '跟进|gēnjìn|Theo dõi sát sao, bám sát tiến độ|🗂️',
-    '复盘|fùpán|Nhìn lại, rà soát sau khi làm xong (Review)|📣', '审批|shěnpī|Xét duyệt, phê duyệt|✅', '统筹|tǒngchóu|Điều hành tổng thể, bao quát chung|🕐',
-    '归档|guīdàng|Lưu trữ hồ sơ, sắp xếp vào kho lưu|🧾', '对齐|duìqí|Thống nhất quan điểm/mục tiêu (Align)|📌', '首件|shǒujiàn|Hàng mẫu đầu ca / đầu lô (FAI)|🔩',
-    '待料|dàiliào|Chờ vật tư, thiếu nguyên liệu trên chuyền|🦺', '返工|fǎngōng|Làm lại hàng lỗi (Rework)|📦', '追溯|zhuīsù|Truy xuất nguồn gốc (Traceability)|🔌',
-    '满载|mǎnzài|Chạy đủ tải, hết công suất thiết kế|🧪', '放空|fàngkōng|Chạy không tải, xả trống|🚧'
+    '坚持|jiānchí|Kiên trì, duy trì|💪', '储蓄|chǔxù|Tiết kiệm tiền, tích lũy|🐷', '分担|fēndān|San sẻ, cùng gánh vác|🤲',
+    '舒适|shūshì|Thoải mái, dễ chịu|🛋️', '顺便|shùnbiàn|Tiện thể, nhân tiện|👉', '跟进|gēnjìn|Theo dõi sát sao, bám sát tiến độ|👣',
+    '复盘|fùpán|Nhìn lại, rà soát sau khi làm xong (Review)|🔙', '审批|shěnpī|Xét duyệt, phê duyệt|✅', '统筹|tǒngchóu|Điều hành tổng thể, bao quát chung|🧭',
+    '归档|guīdàng|Lưu trữ hồ sơ, sắp xếp vào kho lưu|🗄️', '对齐|duìqí|Thống nhất quan điểm/mục tiêu (Align)|🎯', '首件|shǒujiàn|Hàng mẫu đầu ca / đầu lô (FAI)|🥇',
+    '待料|dàiliào|Chờ vật tư, thiếu nguyên liệu trên chuyền|⏳', '返工|fǎngōng|Làm lại hàng lỗi (Rework)|🔧', '追溯|zhuīsù|Truy xuất nguồn gốc (Traceability)|🔎',
+    '满载|mǎnzài|Chạy đủ tải, hết công suất thiết kế|🔋', '放空|fàngkōng|Chạy không tải, xả trống|💨'
   ], sents: [
     '只要每天坚持锻炼并适当储蓄，不仅能让生活环境更舒适，还能在家里互相分担家务。|Zhǐyào měitiān jiānchí duànliàn bìng shìdàng chǔxù, bùjǐn néng ràng shēnghuó huánjìng gèng shūshì, hái néng zài jiālǐ hùxiāng fēndān jiāwù.|Chỉ cần mỗi ngày kiên trì tập luyện và tích lũy hợp lý, không chỉ giúp môi trường sống thoải mái hơn mà còn san sẻ việc nhà với nhau trong gia đình.|只要 每天 坚持 锻炼 并 适当 储蓄 不仅 能 让 生活 环境 更 舒适 还 能 在 家里 互相 分担 家务',
     '如果周末有朋友聚会，你可以顺便带点水果过去，不过记得别太晚才回家。|Rúguǒ zhōumò yǒu péngyou jùhuì, nǐ kěyǐ shùnbiàn dài diǎn shuǐguǒ guòqù, búguò jìde bié tài wǎn cái huíjiā.|Nếu cuối tuần có buổi gặp gỡ bạn bè thì bạn có thể tiện tay mang ít trái cây qua đó, nhưng nhớ đừng về nhà quá muộn.|如果 周末 有 朋友 聚会 你 可以 顺便 带 点 水果 过去 不过 记得 别 太 晚 才 回家',
@@ -154,12 +154,12 @@ const DRIP = [
     '一旦发现批次异常，必须立刻做好物料追溯并暂停放空测试，查明原因后再继续生产。|Yídàn fāxiàn pīcì yìcháng, bìxū lìkè zuòhǎo wùliào zhuīsù bìng zàntíng fàngkōng cèshì, chámíng yuányīn hòu zài jìxù shēngchǎn.|Một khi phát hiện bất thường theo lô, phải lập tức truy xuất nguồn gốc vật liệu và tạm dừng chạy thử không tải, làm rõ nguyên nhân rồi mới tiếp tục sản xuất.|一旦 发现 批次 异常 必须 立刻 做好 物 料 追溯 并 暂停 放空 测试 查明 原因 后 再 继续 生产'
   ] },
   { id: 'n14', title: 'Công việc & đời sống 16–18/12', sub: 'Tổng hợp từ HanziType 16–18/12', ico: '🔖', color: '#14B8A6', words: [
-    '规律化|guīlǜhuà|Chuẩn hóa theo nề nếp, đều đặn|📅', '采购单|cǎigòudān|Danh sách mua sắm|🎒', '收纳|shōunà|Cất gọn, lưu trữ đồ đạc|🧹',
-    '补觉|bǔjiào|Ngủ bù|💡', '照料|zhàoliào|Chăm sóc, săn sóc|🪴', '商议|shāngyì|Bàn bạc, thống nhất|🛍️',
-    '复核|fùhé|Kiểm tra lại, rà soát lần hai|💬', '沉淀|chéndiàn|Tích lũy kinh nghiệm, đúc kết|🔍', '排期|páiqī|Lên lịch trình, xếp lịch|📎',
-    '督导|dūdǎo|Giám sát, hướng dẫn đôn đốc|🖇️', '纪要|jìyào|Biên bản tóm tắt (cuộc họp)|🏢', '对齐会|duìqíhuì|Cuộc họp đồng bộ mục tiêu/thông tin|📈',
-    '首检|shǒujiǎn|Kiểm tra sản phẩm đầu ca/đầu lô|🧯', '缺料|quēliào|Thiếu vật tư, hụt nguyên liệu|🪛', '报废率|bàofèilǜ|Tỷ lệ phế phẩm|📟',
-    '防错|fángcuò|Cơ chế phòng ngừa sai sót|🔬', '满产|mǎnchǎn|Chạy hết công suất, sản xuất tối đa|🚨', '复线|fùxiàn|Khôi phục lại dây chuyền|⏱️'
+    '规律化|guīlǜhuà|Chuẩn hóa theo nề nếp, đều đặn|📅', '采购单|cǎigòudān|Danh sách mua sắm|🛒', '收纳|shōunà|Cất gọn, lưu trữ đồ đạc|🧺',
+    '补觉|bǔjiào|Ngủ bù|😴', '照料|zhàoliào|Chăm sóc, săn sóc|🤲', '商议|shāngyì|Bàn bạc, thống nhất|💬',
+    '复核|fùhé|Kiểm tra lại, rà soát lần hai|🔍', '沉淀|chéndiàn|Tích lũy kinh nghiệm, đúc kết|📚', '排期|páiqī|Lên lịch trình, xếp lịch|🗓️',
+    '督导|dūdǎo|Giám sát, hướng dẫn đôn đốc|🧑‍🏫', '纪要|jìyào|Biên bản tóm tắt (cuộc họp)|📝', '对齐会|duìqíhuì|Cuộc họp đồng bộ mục tiêu/thông tin|👥',
+    '首检|shǒujiǎn|Kiểm tra sản phẩm đầu ca/đầu lô|🥇', '缺料|quēliào|Thiếu vật tư, hụt nguyên liệu|📭', '报废率|bàofèilǜ|Tỷ lệ phế phẩm|📉',
+    '防错|fángcuò|Cơ chế phòng ngừa sai sót|🛡️', '满产|mǎnchǎn|Chạy hết công suất, sản xuất tối đa|🏭', '复线|fùxiàn|Khôi phục lại dây chuyền|🔄'
   ], sents: [
     '最近换季容易犯困，所以我打算先补觉再做收纳，顺便把采购单列出来。|Zuìjìn huànjì róngyì fànkùn, suǒyǐ wǒ dǎsuàn xiān bǔjiào zài zuò shōunà, shùnbiàn bǎ cǎigòudān liè chūlái.|Dạo này giao mùa dễ buồn ngủ, nên tôi định ngủ bù trước rồi mới cất dọn đồ đạc, tiện thể lập sẵn danh sách mua sắm.|最近 换 季 容易 犯 困 所以 我 打算 先 补觉 再 做 收纳 顺便 把 采购单 列 出 来',
     '家里老人需要多照料，我们今晚一起商议一下，尽量让作息规律化。|Jiālǐ lǎorén xūyào duō zhàoliào, wǒmen jīnwǎn yìqǐ shāngyì yíxià, jǐnliàng ràng zuòxī guīlǜhuà.|Người lớn trong nhà cần được chăm sóc nhiều hơn, tối nay chúng ta cùng bàn bạc một chút, cố gắng đưa nhịp sinh hoạt vào nề nếp.|家里 老人 需要 多 照料 我们 今晚 一起 商议 一下 尽量 让 作息 规律化',
@@ -169,12 +169,12 @@ const DRIP = [
     '维持满产的同时必须盯紧报废率，发现异常参数及时停机排查。|Wéichí mǎnchǎn de tóngshí bìxū dīngjǐn bàofèilǜ, fāxiàn yìcháng cānshù jíshí tíngjī páichá.|Vừa duy trì chạy hết công suất vừa phải bám sát tỷ lệ phế phẩm, phát hiện thông số bất thường thì dừng máy kiểm tra kịp thời.|维持 满产 的 同时 必须 盯 紧 报废率 发 现 异 常 参数 及时 停机 排 查'
   ] },
   { id: 'n15', title: 'Công việc & đời sống 19–21/12', sub: 'Tổng hợp từ HanziType 19–21/12', ico: '🎯', color: '#6366F1', words: [
-    '保暖|bǎonuǎn|Giữ ấm|🌙', '采购员|cǎigòuyuán|Người đi mua sắm / phụ trách mua hàng|🚌', '晾晒|liàngshài|Phơi phóng, hong khô|🧘',
-    '作息表|zuòxībiǎo|Thời gian biểu sinh hoạt|🏡', '叮嘱|dīngzhǔ|Dặn dò kỹ lưỡng|🌿', '清淡|qīngdàn|Thanh đạm, ít dầu mỡ|🛒',
-    '交办|jiāobàn|Giao việc, ủy thác thực hiện|🧠', '核销|héxiāo|Đối trừ, quyết toán/thanh toán chứng từ|💼', '台账|táizhàng|Sổ theo dõi, bảng kê hệ thống (Ledger)|📋',
-    '催办|cuībàn|Thúc giục xử lý công việc|📊', '定稿|dìnggǎo|Chốt bản thảo cuối cùng|🤝', '传阅|chuányuè|Chuyển xem lần lượt (tài liệu/thông báo)|📝',
-    '换料|huànliào|Đổi cuộn/lô vật liệu trên máy|🏭', '清线|qīngxiàn|Dọn sạch vật tư/sản phẩm cũ trên chuyền|⚙️', '点位|diǎnwèi|Tọa độ/điểm thao tác, điểm kiểm tra|🔧',
-    '误判|wùpàn|Đánh giá nhầm, báo lỗi giả (False call)|🛠️', '锁机|suǒjī|Khóa máy tự động khi có cảnh báo|📏', '复机|fùjī|Khởi động chạy lại máy sau khi xử lý|🧰'
+    '保暖|bǎonuǎn|Giữ ấm|🧣', '采购员|cǎigòuyuán|Người đi mua sắm / phụ trách mua hàng|🛒', '晾晒|liàngshài|Phơi phóng, hong khô|☀️',
+    '作息表|zuòxībiǎo|Thời gian biểu sinh hoạt|🗓️', '叮嘱|dīngzhǔ|Dặn dò kỹ lưỡng|☝️', '清淡|qīngdàn|Thanh đạm, ít dầu mỡ|🥬',
+    '交办|jiāobàn|Giao việc, ủy thác thực hiện|📤', '核销|héxiāo|Đối trừ, quyết toán/thanh toán chứng từ|🧾', '台账|táizhàng|Sổ theo dõi, bảng kê hệ thống (Ledger)|📒',
+    '催办|cuībàn|Thúc giục xử lý công việc|⏰', '定稿|dìnggǎo|Chốt bản thảo cuối cùng|📄', '传阅|chuányuè|Chuyển xem lần lượt (tài liệu/thông báo)|📨',
+    '换料|huànliào|Đổi cuộn/lô vật liệu trên máy|🔄', '清线|qīngxiàn|Dọn sạch vật tư/sản phẩm cũ trên chuyền|🧹', '点位|diǎnwèi|Tọa độ/điểm thao tác, điểm kiểm tra|📍',
+    '误判|wùpàn|Đánh giá nhầm, báo lỗi giả (False call)|❌', '锁机|suǒjī|Khóa máy tự động khi có cảnh báo|🔒', '复机|fùjī|Khởi động chạy lại máy sau khi xử lý|▶️'
   ], sents: [
     '天气转冷后记得多穿衣保暖，饮食尽量清淡一些，晚上按作息表休息，出门前别忘了把刚晾晒好的衣物收进屋。|Tiānqì zhuǎn lěng hòu jìde duō chuānyī bǎonuǎn, yǐnshí jǐnliàng qīngdàn yìxiē, wǎnshang àn zuòxībiǎo xiūxi, chūmén qián bié wàngle bǎ gāng liàngshài hǎo de yīwù shōu jìn wū.|Trời trở lạnh thì nhớ mặc thêm đồ giữ ấm, ăn uống cố gắng thanh đạm một chút, tối nghỉ ngơi theo thời gian biểu, trước khi ra ngoài đừng quên cất quần áo vừa phơi vào nhà.|天气 转 冷 后 记得 多 穿 衣 保暖 饮食 尽量 清淡 一些 晚上 按 作息表 休息 出 门前 别 忘 了 把 刚 晾晒 好 的 衣物 收 进屋',
     '临出门前家人又叮嘱了几句，让我顺便问问采购员本周的日用品清单有没有漏记。|Lín chūmén qián jiārén yòu dīngzhǔ le jǐ jù, ràng wǒ shùnbiàn wènwen cǎigòuyuán běn zhōu de rìyòngpǐn qīngdān yǒuméiyǒu lòujì.|Trước lúc ra khỏi cửa người nhà lại dặn dò thêm vài câu, bảo tôi tiện thể hỏi nhân viên mua hàng xem danh sách đồ dùng tuần này có ghi thiếu gì không.|临 出 门前 家人 又 叮嘱 了 几句 让 我 顺便 问问 采购员 本 周 的 日 用 品 清单 有没有 漏 记',
@@ -183,12 +183,12 @@ const DRIP = [
     '为了减少误判造成的停机损失，班组要定期更新点位台账，并在每次清线后复核换料记录。|Wèile jiǎnshǎo wùpàn zàochéng de tíngjī sǔnshī, bānzǔ yào dìngqī gēngxīn diǎnwèi táizhàng, bìng zài měi cì qīngxiàn hòu fùhé huànliào jìlù.|Để giảm thiệt hại dừng máy do đánh giá nhầm, tổ sản xuất cần cập nhật sổ điểm định kỳ và kiểm tra lại nhật ký đổi vật liệu sau mỗi lần dọn chuyền.|为了 减少 误判 造成 的 停机 损失 班 组 要 定期 更新 点位 台账 并 在 每次 清线 后 复核 换料 记录'
   ] },
   { id: 'n16', title: 'Công việc & đời sống 20–22/12', sub: 'Tổng hợp từ HanziType 20–22/12', ico: '🏷️', color: '#F97316', words: [
-    '保暖衣|bǎonuǎnyī|Áo giữ nhiệt|☕', '备餐|bèicān|Chuẩn bị bữa ăn trước|🧺', '通风|tōngfēng|Thông gió, mở cửa cho thoáng|💤',
-    '记账|jìzhàng|Ghi chép chi tiêu|👨‍👩‍👧', '早睡|zǎoshuì|Đi ngủ sớm|🚶', '添衣|tiānyī|Mặc thêm áo|🍎',
-    '周报|zhōubào|Báo cáo tuần|🗂️', '立项|lìxiàng|Lập dự án, duyệt đề tài mới|📣', '交底|jiāodǐ|Quán triệt kỹ thuật / bàn giao chi tiết đầu việc|✅',
-    '核查|héchá|Kiểm tra xác minh lại|🕐', '留痕|liúhén|Lưu vết, lưu bằng chứng hồ sơ|🧾', '签字|qiānzì|Ký tên xác nhận|📌',
-    '调机|tiáojī|Căn chỉnh máy móc (Setup/Tune)|🔩', '治具码|zhìjùmǎ|Mã đồ gá / mã Jig|🦺', '首件单|shǒujiàndān|Phiếu xác nhận hàng mẫu đầu (FAI sheet)|📦',
-    '卡料|kǎliào|Kẹt vật liệu trong máy|🔌', '报警码|bàojǐngmǎ|Mã lỗi cảnh báo (Alarm code)|🧪', '复检|fùjiǎn|Kiểm tra lại lần hai|🚧'
+    '保暖衣|bǎonuǎnyī|Áo giữ nhiệt|👕', '备餐|bèicān|Chuẩn bị bữa ăn trước|🍱', '通风|tōngfēng|Thông gió, mở cửa cho thoáng|🪟',
+    '记账|jìzhàng|Ghi chép chi tiêu|📒', '早睡|zǎoshuì|Đi ngủ sớm|😴', '添衣|tiānyī|Mặc thêm áo|🧥',
+    '周报|zhōubào|Báo cáo tuần|📰', '立项|lìxiàng|Lập dự án, duyệt đề tài mới|🚀', '交底|jiāodǐ|Quán triệt kỹ thuật / bàn giao chi tiết đầu việc|🗣️',
+    '核查|héchá|Kiểm tra xác minh lại|🔍', '留痕|liúhén|Lưu vết, lưu bằng chứng hồ sơ|👣', '签字|qiānzì|Ký tên xác nhận|✍️',
+    '调机|tiáojī|Căn chỉnh máy móc (Setup/Tune)|🎛️', '治具码|zhìjùmǎ|Mã đồ gá / mã Jig|🔢', '首件单|shǒujiàndān|Phiếu xác nhận hàng mẫu đầu (FAI sheet)|📋',
+    '卡料|kǎliào|Kẹt vật liệu trong máy|⛔', '报警码|bàojǐngmǎ|Mã lỗi cảnh báo (Alarm code)|🚨', '复检|fùjiǎn|Kiểm tra lại lần hai|🔁'
   ], sents: [
     '今天降温比较明显，出门记得添衣和穿保暖衣，晚上回来先给房间通风，再简单备餐。|Jīntiān jiàngwēn bǐjiào míngxiǎn, chūmén jìde tiānyī hé chuān bǎonuǎnyī, wǎnshang huílái xiān gěi fángjiān tōngfēng, zài jiǎndān bèicān.|Hôm nay nhiệt độ giảm khá rõ, ra ngoài nhớ mặc thêm áo và áo giữ nhiệt, tối về nhà thì mở thông gió cho phòng trước rồi hãy chuẩn bị bữa ăn đơn giản.|今天 降 温 比较 明显 出门 记得 添衣 和 穿 保暖衣 晚上 回来 先 给 房间 通风 再 简单 备餐',
     '如果每天坚持记账并尽量早睡，不仅能看清开销去向，第二天精神也会好很多。|Rúguǒ měitiān jiānchí jìzhàng bìng jǐnliàng zǎoshuì, bùjǐn néng kànqīng kāixiāo qùxiàng, dì èr tiān jīngshén yě huì hǎo hěnduō.|Nếu mỗi ngày kiên trì ghi chép chi tiêu và cố gắng đi ngủ sớm thì không chỉ nắm rõ tiền đi đâu mà tinh thần hôm sau cũng tốt hơn nhiều.|如果 每天 坚持 记账 并 尽量 早睡 不仅 能 看清 开 销 去向 第二天 精神 也 会 好 很多',
@@ -198,95 +198,95 @@ const DRIP = [
     '每次解决卡料问题后都要记录报警码，方便下一班技术员快速对照并复检设备状态。|Měi cì jiějué kǎliào wèntí hòu dōu yào jìlù bàojǐngmǎ, fāngbiàn xià yì bān jìshùyuán kuàisù duìzhào bìng fùjiǎn shèbèi zhuàngtài.|Sau mỗi lần xử lý sự cố kẹt vật liệu đều phải ghi lại mã cảnh báo, giúp kỹ thuật viên ca sau đối chiếu nhanh và kiểm tra lại tình trạng thiết bị.|每次 解决 卡料 问题 后 都 要 记录 报警码 方便 下 一班 技 术 员 快速 对照 并 复检 设备 状态'
   ] },
   { id: 'n17', title: 'Bổ sung: Sinh hoạt & an toàn', sub: 'Soạn thêm theo mục Đời sống / Công ty / Công xưởng', ico: '🧤', color: '#0EA5E9', words: [
-    '洗衣液|xǐyīyè|Nước giặt|📘', '晾衣架|liàngyījià|Giá phơi đồ|🗒️', '垃圾袋|lājīdài|Túi rác|🧩',
-    '拖鞋|tuōxié|Dép đi trong nhà|🛠️', '雨伞|yǔsǎn|Cái ô, cái dù|📚', '充电宝|chōngdiànbǎo|Sạc dự phòng|🔖',
-    '日程|rìchéng|Lịch trình|🎯', '附件|fùjiàn|Tệp đính kèm|🏷️', '转发|zhuǎnfā|Chuyển tiếp|🧺',
-    '会议室|huìyìshì|Phòng họp|🪴', '预约|yùyuē|Đặt lịch hẹn|🧹', '手套|shǒutào|Găng tay|💡',
-    '口罩|kǒuzhào|Khẩu trang|📋', '护目镜|hùmùjìng|Kính bảo hộ|📊', '耳塞|ěrsāi|Nút tai chống ồn|🤝',
-    '防滑鞋|fánghuáxié|Giày chống trơn|📝'
+    '洗衣液|xǐyīyè|Nước giặt|🧴', '晾衣架|liàngyījià|Giá phơi đồ|👕', '垃圾袋|lājīdài|Túi rác|🗑️',
+    '拖鞋|tuōxié|Dép đi trong nhà|🩴', '雨伞|yǔsǎn|Cái ô, cái dù|☂️', '充电宝|chōngdiànbǎo|Sạc dự phòng|🔋',
+    '日程|rìchéng|Lịch trình|📅', '附件|fùjiàn|Tệp đính kèm|📎', '转发|zhuǎnfā|Chuyển tiếp|↪️',
+    '会议室|huìyìshì|Phòng họp|🏢', '预约|yùyuē|Đặt lịch hẹn|📞', '手套|shǒutào|Găng tay|🧤',
+    '口罩|kǒuzhào|Khẩu trang|😷', '护目镜|hùmùjìng|Kính bảo hộ|🥽', '耳塞|ěrsāi|Nút tai chống ồn|👂',
+    '防滑鞋|fánghuáxié|Giày chống trơn|🥾'
   ], sents: [
     '进车间前请先戴好安全帽和口罩，再检查手套有没有破。|Jìn chējiān qián qǐng xiān dài hǎo ānquánmào hé kǒuzhào, zài jiǎnchá shǒutào yǒuméiyǒu pò.|Trước khi vào xưởng hãy đội mũ bảo hộ và đeo khẩu trang, rồi kiểm tra găng tay có bị rách không.|进 车间 前 请 先 戴 好 安全帽 和 口罩 再 检查 手套 有没有 破', '我把明天的日程转发给你了，请看一下附件。|Wǒ bǎ míngtiān de rìchéng zhuǎnfā gěi nǐ le, qǐng kàn yíxià fùjiàn.|Mình đã chuyển tiếp lịch trình ngày mai cho bạn, bạn xem tệp đính kèm nhé.|我 把 明天 的 日程 转发 给 你 了 请 看 一下 附件', '会议室已经预约好了，开会前我会再提醒大家。|Huìyìshì yǐjīng yùyuē hǎo le, kāihuì qián wǒ huì zài tíxǐng dàjiā.|Phòng họp đã đặt xong, trước khi họp mình sẽ nhắc mọi người lần nữa.|会议室 已经 预约 好 了 开会 前 我 会 再 提醒 大家',
     '外面下雨了，出门别忘了带雨伞和充电宝。|Wàimiàn xiàyǔ le, chūmén bié wàng le dài yǔsǎn hé chōngdiànbǎo.|Bên ngoài đang mưa, ra ngoài đừng quên mang ô và sạc dự phòng.|外面 下雨 了 出门 别 忘 了 带 雨伞 和 充电宝', '回宿舍先换拖鞋，再把洗好的衣服挂到晾衣架上。|Huí sùshè xiān huàn tuōxié, zài bǎ xǐ hǎo de yīfu guà dào liàngyījià shàng.|Về ký túc xá thì đổi dép trước, rồi phơi quần áo đã giặt lên giá.|回 宿舍 先 换 拖鞋 再 把 洗 好 的 衣服 挂 到 晾衣架 上', '车间噪音很大，请大家戴上耳塞和护目镜。|Chējiān zàoyīn hěndà, qǐng dàjiā dài shàng ěrsāi hé hùmùjìng.|Xưởng rất ồn, mọi người hãy đeo nút tai và kính bảo hộ.|车间 噪音 很大 请 大家 戴 上 耳塞 和 护目镜'
   ] },
   { id: 'n18', title: 'Bổ sung: Ăn uống & chấm công', sub: 'Soạn thêm theo mục Đời sống / Công ty / Công xưởng', ico: '🍱', color: '#8B5CF6', words: [
-    '早餐|zǎocān|Bữa sáng|🏷️', '外卖|wàimài|Đồ ăn giao tận nơi|🧺', '饭盒|fànhé|Hộp cơm|🪴',
-    '筷子|kuàizi|Đũa|🧹', '矿泉水|kuàngquánshuǐ|Nước khoáng|💡', '考勤|kǎoqín|Chấm công|📋',
-    '调休|diàoxiū|Nghỉ bù|📊', '出差|chūchāi|Đi công tác|🤝', '流水线|liúshuǐxiàn|Dây chuyền sản xuất|📝',
-    '班组长|bānzǔzhǎng|Tổ trưởng|🗂️', '交接班|jiāojiēbān|Giao ca|📣', '夜班|yèbān|Ca đêm|✅',
-    '产量|chǎnliàng|Sản lượng|🕐', '工位|gōngwèi|Vị trí làm việc|🧾', '午休|wǔxiū|Nghỉ trưa|📌',
-    '工牌|gōngpái|Thẻ nhân viên|🔩'
+    '早餐|zǎocān|Bữa sáng|🍳', '外卖|wàimài|Đồ ăn giao tận nơi|🛵', '饭盒|fànhé|Hộp cơm|🍱',
+    '筷子|kuàizi|Đũa|🥢', '矿泉水|kuàngquánshuǐ|Nước khoáng|💧', '考勤|kǎoqín|Chấm công|✅',
+    '调休|diàoxiū|Nghỉ bù|🔄', '出差|chūchāi|Đi công tác|✈️', '流水线|liúshuǐxiàn|Dây chuyền sản xuất|🏭',
+    '班组长|bānzǔzhǎng|Tổ trưởng|👷', '交接班|jiāojiēbān|Giao ca|🤝', '夜班|yèbān|Ca đêm|🌙',
+    '产量|chǎnliàng|Sản lượng|📊', '工位|gōngwèi|Vị trí làm việc|📍', '午休|wǔxiū|Nghỉ trưa|😴',
+    '工牌|gōngpái|Thẻ nhân viên|🪪'
   ], sents: [
     '今天我在食堂吃了早餐，还带了饭盒和矿泉水上班。|Jīntiān wǒ zài shítáng chī le zǎocān, hái dài le fànhé hé kuàngquánshuǐ shàngbān.|Hôm nay mình ăn sáng ở căng tin, còn mang cả hộp cơm và nước khoáng đi làm.|今天 我 在 食堂 吃 了 早餐 还 带 了 饭盒 和 矿泉水 上班', '上班前别忘了打卡，不然考勤会出问题。|Shàngbān qián bié wàng le dǎkǎ, bùrán kǎoqín huì chū wèntí.|Trước khi vào làm đừng quên bấm thẻ, nếu không chấm công sẽ có vấn đề.|上班 前 别 忘 了 打卡 不然 考勤 会 出 问题', '如果要请假，请提前告诉班组长。|Rúguǒ yào qǐngjià, qǐng tíqián gàosù bānzǔzhǎng.|Nếu cần xin nghỉ, hãy báo trước cho tổ trưởng.|如果 要 请假 请 提前 告诉 班组长',
     '这个月加班比较多，加班费会在下个月发。|Zhège yuè jiābān bǐjiào duō, jiābānfèi huì zài xià gè yuè fā.|Tháng này tăng ca khá nhiều, tiền tăng ca sẽ được trả vào tháng sau.|这个 月 加班 比较 多 加班费 会 在 下 个 月 发', '夜班同事下班前要和白班同事交接班，说明今天的产量。|Yèbān tóngshì xiàbān qián yào hé bái bān tóngshì jiāojiēbān, shuōmíng jīntiān de chǎnliàng.|Đồng nghiệp ca đêm trước khi tan ca phải giao ca cho ca ngày và nói rõ sản lượng hôm nay.|夜班 同事 下班 前 要 和 白 班 同事 交接班 说明 今天 的 产量', '下周我要出差，回来以后再申请调休。|Xià zhōu wǒ yào chūchāi, huílái yǐhòu zài shēnqǐng diàoxiū.|Tuần sau mình đi công tác, về rồi sẽ xin nghỉ bù.|下 周 我 要 出差 回来 以后 再 申请 调休'
   ] },
   { id: 'n19', title: 'Bổ sung: Đi lại & đơn hàng', sub: 'Soạn thêm theo mục Đời sống / Công ty / Công xưởng', ico: '🚌', color: '#F59E0B', words: [
-    '地铁站|dìtiězhàn|Ga tàu điện ngầm|🤝', '堵车|dǔchē|Tắc đường|📝', '电动车|diàndòngchē|Xe điện|🗂️',
-    '红绿灯|hónglǜdēng|Đèn giao thông|📣', '报销|bàoxiāo|Thanh toán lại chi phí|✅', '报价|bàojià|Báo giá|🕐',
-    '订单|dìngdān|Đơn hàng|🧾', '客户|kèhù|Khách hàng|📌', '原材料|yuáncáiliào|Nguyên vật liệu|🔩',
-    '成品|chéngpǐn|Thành phẩm|🦺', '半成品|bànchéngpǐn|Bán thành phẩm|📦', '仓库|cāngkù|Kho|🔌',
-    '库存|kùcún|Hàng tồn kho|🧪', '出货|chūhuò|Xuất hàng|🚧', '物流|wùliú|Vận chuyển, logistics|🧯'
+    '地铁站|dìtiězhàn|Ga tàu điện ngầm|🚇', '堵车|dǔchē|Tắc đường|🚗', '电动车|diàndòngchē|Xe điện|🛵',
+    '红绿灯|hónglǜdēng|Đèn giao thông|🚦', '报销|bàoxiāo|Thanh toán lại chi phí|🧾', '报价|bàojià|Báo giá|💲',
+    '订单|dìngdān|Đơn hàng|📝', '客户|kèhù|Khách hàng|🤵', '原材料|yuáncáiliào|Nguyên vật liệu|🪵',
+    '成品|chéngpǐn|Thành phẩm|🎁', '半成品|bànchéngpǐn|Bán thành phẩm|🧩', '仓库|cāngkù|Kho|🏚️',
+    '库存|kùcún|Hàng tồn kho|📦', '出货|chūhuò|Xuất hàng|🚚', '物流|wùliú|Vận chuyển, logistics|🌐'
   ], sents: [
     '早上堵车很严重，我坐公交车到了地铁站才没迟到。|Zǎoshang dǔchē hěn yánzhòng, wǒ zuò gōngjiāochē dào le dìtiězhàn cái méi chídào.|Sáng nay tắc đường rất nặng, mình đi xe buýt đến ga tàu điện mới không bị muộn.|早上 堵车 很 严重 我 坐 公交车 到 了 地铁站 才 没 迟到', '骑电动车一定要戴头盔，过红绿灯时也要小心。|Qí diàndòngchē yídìng yào dài tóukuī, guò hónglǜdēng shí yě yào xiǎoxīn.|Đi xe điện nhất định phải đội mũ bảo hiểm, qua đèn giao thông cũng phải cẩn thận.|骑 电动车 一定 要 戴 头盔 过 红绿灯 时 也 要 小心', '客户今天确认了报价，下午会把订单发过来。|Kèhù jīntiān quèrèn le bàojià, xiàwǔ huì bǎ dìngdān fā guò lái.|Hôm nay khách hàng đã xác nhận báo giá, chiều sẽ gửi đơn hàng sang.|客户 今天 确认 了 报价 下午 会 把 订单 发 过 来',
     '出差的发票要在月底前交给财务报销。|Chūchāi de fāpiào yào zài yuèdǐ qián jiāogěi cáiwù bàoxiāo.|Hóa đơn đi công tác phải nộp cho kế toán trước cuối tháng để thanh toán.|出差 的 发票 要 在 月底 前 交给 财务 报销', '仓库里原材料的库存不多了，请尽快安排采购。|Cāngkù lǐ yuáncáiliào de kùcún bù duō le, qǐng jǐnkuài ānpái cǎigòu.|Tồn kho nguyên vật liệu trong kho không còn nhiều, hãy sắp xếp mua hàng sớm.|仓库 里 原材料 的 库存 不 多 了 请 尽快 安排 采购', '成品和半成品要分开放，出货前再核对一次数量。|Chéngpǐn hé bànchéngpǐn yào fēn kāifàng, chūhuò qián zài héduì yīcì shùliàng.|Thành phẩm và bán thành phẩm phải để riêng, trước khi xuất hàng đối chiếu lại số lượng một lần nữa.|成品 和 半成品 要 分 开放 出货 前 再 核对 一次 数量'
   ] },
   { id: 'n20', title: 'Bổ sung: Sức khỏe & bảo dưỡng', sub: 'Soạn thêm theo mục Đời sống / Công ty / Công xưởng', ico: '🩺', color: '#10B981', words: [
-    '体检|tǐjiǎn|Khám sức khỏe|📌', '感冒药|gǎnmàoyào|Thuốc cảm|🔩', '药店|yàodiàn|Hiệu thuốc|🦺',
-    '休养|xiūyǎng|Tĩnh dưỡng|📦', '培训|péixùn|Đào tạo|🔌', '考核|kǎohé|Đánh giá, sát hạch|🧪',
-    '晋升|jìnshēng|Thăng chức|🚧', '绩效|jìxiào|Hiệu suất công việc|🧯', '福利|fúlì|Phúc lợi|🪛',
-    '试用期|shìyòngqī|Thời gian thử việc|📟', '润滑油|rùnhuáyóu|Dầu bôi trơn|🔬', '量具|liángjù|Dụng cụ đo|🚨',
-    '公差|gōngchā|Dung sai|⏱️', '病假|bìngjià|Nghỉ ốm|🏡', '挂号|guàhào|Đăng ký khám bệnh|🌿',
-    '退烧|tuìshāo|Hạ sốt|🛒'
+    '体检|tǐjiǎn|Khám sức khỏe|🩺', '感冒药|gǎnmàoyào|Thuốc cảm|💊', '药店|yàodiàn|Hiệu thuốc|🏪',
+    '休养|xiūyǎng|Tĩnh dưỡng|🛌', '培训|péixùn|Đào tạo|🧑‍🏫', '考核|kǎohé|Đánh giá, sát hạch|📝',
+    '晋升|jìnshēng|Thăng chức|📈', '绩效|jìxiào|Hiệu suất công việc|🎯', '福利|fúlì|Phúc lợi|🎁',
+    '试用期|shìyòngqī|Thời gian thử việc|⏳', '润滑油|rùnhuáyóu|Dầu bôi trơn|🛢️', '量具|liángjù|Dụng cụ đo|📏',
+    '公差|gōngchā|Dung sai|↔️', '病假|bìngjià|Nghỉ ốm|🤒', '挂号|guàhào|Đăng ký khám bệnh|🏥',
+    '退烧|tuìshāo|Hạ sốt|🌡️'
   ], sents: [
     '我昨晚发烧又咳嗽，今天去药店买了感冒药。|Wǒ zuówǎn fāshāo yòu késou, jīntiān qù yàodiàn mǎi le gǎnmàoyào.|Tối qua mình bị sốt lại còn ho, hôm nay ra hiệu thuốc mua thuốc cảm.|我 昨晚 发烧 又 咳嗽 今天 去 药店 买 了 感冒药', '公司每年都会安排体检，这也是员工福利的一部分。|Gōngsī měinián dōu huì ānpái tǐjiǎn, zhè yě shì yuángōng fúlì de yībùfèn.|Công ty mỗi năm đều sắp xếp khám sức khỏe, đây cũng là một phần phúc lợi của nhân viên.|公司 每年 都 会 安排 体检 这 也 是 员工 福利 的 一部分', '新员工在试用期要参加培训，期满后还有考核。|Xīn yuángōng zài shìyòngqī yào cānjiā péixùn, qīmǎn hòu háiyǒu kǎohé.|Nhân viên mới trong thời gian thử việc phải tham gia đào tạo, hết hạn còn có đợt đánh giá.|新 员工 在 试用期 要 参加 培训 期满 后 还有 考核',
     '绩效好的同事有机会晋升。|Jìxiào hǎo de tóngshì yǒu jīhuì jìnshēng.|Đồng nghiệp có hiệu suất tốt sẽ có cơ hội thăng chức.|绩效 好 的 同事 有 机会 晋升', '每天开机前先点检，再给设备加润滑油做保养。|Měitiān kāijī qián xiān diǎnjiǎn, zài gěi shèbèi jiā rùnhuáyóu zuò bǎoyǎng.|Mỗi ngày trước khi mở máy phải kiểm tra trước, rồi tra dầu bôi trơn cho thiết bị để bảo dưỡng.|每天 开机 前 先 点检 再 给 设备 加 润滑油 做 保养', '量具要定期校准，不然测出来的公差可能不准。|Liángjù yào dìngqī jiàozhǔn, bùrán cè chūlái de gōngchā kěnéng bùzhǔn.|Dụng cụ đo phải hiệu chuẩn định kỳ, nếu không dung sai đo được có thể không chính xác.|量具 要 定期 校准 不然 测 出来 的 公差 可能 不准'
   ] },
   { id: 'n21', title: 'Bổ sung: Nhà ở & tiến độ', sub: 'Soạn thêm theo mục Đời sống / Công ty / Công xưởng', ico: '🏠', color: '#EC4899', words: [
-    '房租|fángzū|Tiền thuê nhà|🧯', '水电费|shuǐdiànfèi|Tiền điện nước|🪛', '房东|fángdōng|Chủ nhà|📟',
-    '搬家|bānjiā|Chuyển nhà|🔬', '洗衣机|xǐyījī|Máy giặt|🚨', '方案|fāngàn|Phương án|⏱️',
-    '截止|jiézhǐ|Hết hạn, chốt|🏡', '优先|yōuxiān|Ưu tiên|🌿', '不良品|bùliángpǐn|Hàng lỗi|🛒',
-    '批次|pīcì|Lô hàng|☕', '押金|yājīn|Tiền đặt cọc|🎒', '合租|hézū|Ở ghép|🌙',
-    '物业|wùyè|Ban quản lý tòa nhà|🚌', '门禁|ménjìn|Kiểm soát ra vào|🧘', '电梯|diàntī|Thang máy|📘'
+    '房租|fángzū|Tiền thuê nhà|🏠', '水电费|shuǐdiànfèi|Tiền điện nước|💡', '房东|fángdōng|Chủ nhà|🔑',
+    '搬家|bānjiā|Chuyển nhà|🚚', '洗衣机|xǐyījī|Máy giặt|🧺', '方案|fāngàn|Phương án|📋',
+    '截止|jiézhǐ|Hết hạn, chốt|⏰', '优先|yōuxiān|Ưu tiên|🥇', '不良品|bùliángpǐn|Hàng lỗi|❌',
+    '批次|pīcì|Lô hàng|📦', '押金|yājīn|Tiền đặt cọc|💰', '合租|hézū|Ở ghép|👥',
+    '物业|wùyè|Ban quản lý tòa nhà|🏢', '门禁|ménjìn|Kiểm soát ra vào|🚪', '电梯|diàntī|Thang máy|🛗'
   ], sents: [
     '这个月的房租和水电费要在五号以前交给房东。|Zhège yuè de fángzū hé shuǐdiànfèi yào zài wǔ hào yǐqián jiāogěi fángdōng.|Tiền thuê nhà và tiền điện nước tháng này phải nộp cho chủ nhà trước ngày mùng 5.|这个 月 的 房租 和 水电费 要 在 五 号 以前 交给 房东', '我们下周搬家，洗衣机和空调都要先拆下来。|Wǒmen xià zhōu bānjiā, xǐyījī hé kōngtiáo dōu yào xiān chāi xià lái.|Tuần sau chúng mình chuyển nhà, máy giặt và điều hòa đều phải tháo xuống trước.|我们 下 周 搬家 洗衣机 和 空调 都 要 先 拆 下 来', '请你今天先汇报一下项目的进度，再把总结发给我。|Qǐng nǐ jīntiān xiān huìbào yíxià xiàngmù de jìndù, zài bǎ zǒngjié fāgěi wǒ.|Hôm nay bạn hãy báo cáo tiến độ dự án trước, rồi gửi bản tổng kết cho mình.|请 你 今天 先 汇报 一下 项目 的 进度 再 把 总结 发给 我',
     '这个方案的截止时间是周五，请大家优先处理。|Zhège fāngàn de jiézhǐ shíjiān shì zhōu wǔ, qǐng dàjiā yōuxiān chǔlǐ.|Hạn chót của phương án này là thứ Sáu, mọi người hãy ưu tiên xử lý.|这个 方案 的 截止 时间 是 周 五 请 大家 优先 处理', '发现不良品要马上隔离，不能混进合格品里。|Fāxiàn bùliángpǐn yào mǎshàng gélí, bùnéng hùn jìn hégépǐn lǐ.|Phát hiện hàng lỗi phải cách ly ngay, không được lẫn vào hàng đạt.|发现 不良品 要 马上 隔离 不能 混 进 合格品 里', '这个批次的产品需要返工，严重的就报废，并且要能追溯原因。|Zhège pīcì de chǎnpǐn xūyào fǎngōng, yánzhòng de jiù bàofèi, bìngqiě yào néng zhuīsù yuányīn.|Lô sản phẩm này cần làm lại, cái nào nặng thì hủy, và phải truy xuất được nguyên nhân.|这个 批次 的 产品 需要 返工 严重 的 就 报废 并且 要 能 追溯 原因'
   ] },
   { id: 'n22', title: 'Bổ sung: Thời tiết & email', sub: 'Soạn thêm theo mục Đời sống / Công ty / Công xưởng', ico: '⛈️', color: '#14B8A6', words: [
-    '雨衣|yǔyī|Áo mưa|🌿', '天气预报|tiānqìyùbào|Dự báo thời tiết|🛒', '台风|táifēng|Bão|☕',
-    '潮湿|cháoshī|Ẩm ướt|🎒', '凉快|liángkuai|Mát mẻ|🌙', '回复|huífù|Trả lời, phản hồi|🚌',
-    '抄送|chāosòng|Gửi CC|🧘', '会议纪要|huìyìjìyào|Biên bản họp|📘', '议题|yìtí|Chủ đề thảo luận|🗒️',
-    '静电|jìngdiàn|Tĩnh điện|🧩', '防尘|fángchén|Chống bụi|🛠️', '焊接|hànjiē|Hàn|📚',
-    '扭矩|niǔjǔ|Mô-men xoắn|🔖', '夹具|jiājù|Đồ gá kẹp|🎯', '闷热|mēnrè|Oi bức|🏷️',
-    '雾|wù|Sương mù|🧺'
+    '雨衣|yǔyī|Áo mưa|🧥', '天气预报|tiānqìyùbào|Dự báo thời tiết|🌦️', '台风|táifēng|Bão|🌀',
+    '潮湿|cháoshī|Ẩm ướt|💦', '凉快|liángkuai|Mát mẻ|🍃', '回复|huífù|Trả lời, phản hồi|↩️',
+    '抄送|chāosòng|Gửi CC|📧', '会议纪要|huìyìjìyào|Biên bản họp|📝', '议题|yìtí|Chủ đề thảo luận|💬',
+    '静电|jìngdiàn|Tĩnh điện|⚡', '防尘|fángchén|Chống bụi|😷', '焊接|hànjiē|Hàn|🔥',
+    '扭矩|niǔjǔ|Mô-men xoắn|🔩', '夹具|jiājù|Đồ gá kẹp|🗜️', '闷热|mēnrè|Oi bức|🥵',
+    '雾|wù|Sương mù|🌫️'
   ], sents: [
     '天气预报说明天有台风，下雨时记得穿雨衣。|Tiānqìyùbào shuō míngtiān yǒu táifēng, xiàyǔ shí jìde chuān yǔyī.|Dự báo thời tiết nói ngày mai có bão, lúc mưa nhớ mặc áo mưa.|天气预报 说 明天 有 台风 下雨 时 记得 穿 雨衣', '这几天天气很潮湿，今天终于凉快了一点。|Zhè jǐtiān tiānqì hěn cháoshī, jīntiān zhōngyú liángkuai le yìdiǎn.|Mấy hôm nay thời tiết rất ẩm ướt, hôm nay cuối cùng cũng mát hơn một chút.|这 几天 天气 很 潮湿 今天 终于 凉快 了 一点', '我已经回复了客户的邮件，也抄送给了经理。|Wǒ yǐjīng huífù le kèhù de yóujiàn, yě chāosòng gěi le jīnglǐ.|Mình đã trả lời email của khách hàng, đồng thời gửi CC cho quản lý.|我 已经 回复 了 客户 的 邮件 也 抄送 给 了 经理',
     '会议纪要发出后，请大家确认今天的议题有没有遗漏。|Huìyìjìyào fāchū hòu, qǐng dàjiā quèrèn jīntiān de yìtí yǒuméiyǒu yílòu.|Sau khi gửi biên bản họp, mời mọi người xác nhận các chủ đề hôm nay có sót gì không.|会议纪要 发出 后 请 大家 确认 今天 的 议题 有没有 遗漏', '进入防尘区前要先消除静电。|Jìnrù fángchén qū qián yào xiān xiāochú jìngdiàn.|Trước khi vào khu chống bụi phải xử lý tĩnh điện trước.|进入 防尘 区 前 要 先 消除 静电', '焊接前先用夹具固定好，螺丝的扭矩要按标准来拧。|Hànjiē qián xiān yòng jiājù gùdìng hǎo, luósī de niǔjǔ yào àn biāozhǔn lái níng.|Trước khi hàn phải cố định bằng đồ gá kẹp, mô-men xoắn của ốc vít phải siết đúng tiêu chuẩn.|焊接 前 先 用 夹具 固定 好 螺丝 的 扭矩 要 按 标准 来 拧'
   ] },
   { id: 'n23', title: 'Bổ sung: Quan hệ & đổi chuyền', sub: 'Soạn thêm theo mục Đời sống / Công ty / Công xưởng', ico: '🎁', color: '#6366F1', words: [
-    '邀请|yāoqǐng|Mời|📘', '请客|qǐngkè|Mời ăn|🗒️', '祝福|zhùfú|Lời chúc|🧩',
-    '经理|jīnglǐ|Quản lý|🛠️', '合作|hézuò|Hợp tác|📚', '开机|kāijī|Mở máy|🔖',
-    '换线|huànxiàn|Đổi chuyền|🎯', '试产|shìchǎn|Sản xuất thử|🏷️', '首次|shǒucì|Lần đầu|🧺',
-    '聚餐|jùcān|Liên hoan|🪴', '干杯|gānbēi|Cạn ly|🧹', '迟到|chídào|Đến muộn|💡',
-    '道歉|dàoqiàn|Xin lỗi|📋', '感谢|gǎnxiè|Cảm ơn|📊', '客气|kèqi|Khách sáo|🤝'
+    '邀请|yāoqǐng|Mời|💌', '请客|qǐngkè|Mời ăn|🍽️', '祝福|zhùfú|Lời chúc|🎊',
+    '经理|jīnglǐ|Quản lý|👔', '合作|hézuò|Hợp tác|🤝', '开机|kāijī|Mở máy|▶️',
+    '换线|huànxiàn|Đổi chuyền|🔀', '试产|shìchǎn|Sản xuất thử|🧪', '首次|shǒucì|Lần đầu|1️⃣',
+    '聚餐|jùcān|Liên hoan|🍲', '干杯|gānbēi|Cạn ly|🍻', '迟到|chídào|Đến muộn|⏰',
+    '道歉|dàoqiàn|Xin lỗi|🙇', '感谢|gǎnxiè|Cảm ơn|🙏', '客气|kèqi|Khách sáo|😊'
   ], sents: [
     '明天是同事的生日，大家准备了礼物和红包给他送祝福。|Míngtiān shì tóngshì de shēngrì, dàjiā zhǔnbèi le lǐwù hé hóngbāo gěi tā sòng zhùfú.|Ngày mai là sinh nhật đồng nghiệp, mọi người chuẩn bị quà và lì xì để gửi lời chúc.|明天 是 同事 的 生日 大家 准备 了 礼物 和 红包 给 他 送 祝福', '他今天请客，邀请我们一起去吃晚饭。|Tā jīntiān qǐngkè, yāoqǐng wǒmen yìqǐ qù chī wǎn fàn.|Hôm nay anh ấy mời ăn, rủ chúng mình cùng đi ăn tối.|他 今天 请客 邀请 我们 一起 去 吃 晚 饭', '经理希望各部门多沟通，也要协调好合作的时间。|Jīnglǐ xīwàng gè bùmén duō gōutōng, yě yào xiétiáo hǎo hézuò de shíjiān.|Quản lý mong các bộ phận trao đổi nhiều hơn và phối hợp tốt thời gian hợp tác.|经理 希望 各 部门 多 沟通 也 要 协调 好 合作 的 时间',
     '换线之前要先停机，换型完成后再重新开机。|Huànxiàn zhīqián yào xiān tíngjī, huànxíng wánchéng hòu zài chóngxīn kāijī.|Trước khi đổi chuyền phải dừng máy, đổi mã hàng xong mới mở máy lại.|换线 之前 要 先 停机 换型 完成 后 再 重新 开机', '新产品首次试产，请大家把每一步都记录下来。|Xīn chǎnpǐn shǒucì shìchǎn, qǐng dàjiā bǎ měiyībù dōu jìlù xiàlái.|Sản phẩm mới sản xuất thử lần đầu, mong mọi người ghi lại từng bước.|新 产品 首次 试产 请 大家 把 每一步 都 记录 下来', '试产完成以后，我们再开会总结。|Shìchǎn wánchéng yǐhòu, wǒmen zài kāihuì zǒngjié.|Sau khi sản xuất thử xong, chúng ta sẽ họp tổng kết.|试产 完成 以后 我们 再 开会 总结'
   ] },
   { id: 'n24', title: 'Bổ sung: Học tập & hồ sơ', sub: 'Soạn thêm theo mục Đời sống / Công ty / Công xưởng', ico: '📖', color: '#F97316', words: [
-    '词典|cídiǎn|Từ điển|🏷️', '笔记本|bǐjìběn|Vở ghi chép|🧺', '复习|fùxí|Ôn tập|🪴',
-    '听力|tīnglì|Kỹ năng nghe|🧹', '口语|kǒuyǔ|Kỹ năng nói|💡', '练习|liànxí|Luyện tập|📋',
-    '翻译|fānyì|Phiên dịch|📊', '通话|tōnghuà|Cuộc gọi|🤝', '资料|zīliào|Tài liệu|📝',
-    '文件夹|wénjiànjiā|Thư mục|🗂️', '备份|bèifèn|Sao lưu|📣', '工艺|gōngyì|Quy trình công nghệ|✅',
-    '图纸|túzhǐ|Bản vẽ|🕐', '作业指导书|zuòyèzhǐdǎoshū|Hướng dẫn công việc (SOP)|🧾', '规格|guīgé|Quy cách|📌',
-    '标签|biāoqiān|Nhãn dán|🔩', '条码|tiáomǎ|Mã vạch|🦺', '扫描|sǎomiáo|Quét|📦'
+    '词典|cídiǎn|Từ điển|📖', '笔记本|bǐjìběn|Vở ghi chép|📓', '复习|fùxí|Ôn tập|🔁',
+    '听力|tīnglì|Kỹ năng nghe|👂', '口语|kǒuyǔ|Kỹ năng nói|🗣️', '练习|liànxí|Luyện tập|✍️',
+    '翻译|fānyì|Phiên dịch|🌐', '通话|tōnghuà|Cuộc gọi|📞', '资料|zīliào|Tài liệu|📚',
+    '文件夹|wénjiànjiā|Thư mục|📁', '备份|bèifèn|Sao lưu|💾', '工艺|gōngyì|Quy trình công nghệ|⚙️',
+    '图纸|túzhǐ|Bản vẽ|📐', '作业指导书|zuòyèzhǐdǎoshū|Hướng dẫn công việc (SOP)|📋', '规格|guīgé|Quy cách|📏',
+    '标签|biāoqiān|Nhãn dán|🏷️', '条码|tiáomǎ|Mã vạch|🔢', '扫描|sǎomiáo|Quét|📷'
   ], sents: [
     '每天晚上我会复习一小时，先看笔记本，再查词典。|Měi tiān wǎn shàng wǒ huì fùxí yī xiǎoshí, xiān kàn bǐjìběn, zài chá cídiǎn.|Mỗi tối mình ôn một tiếng, xem vở ghi chép trước rồi tra từ điển.|每 天 晚 上 我 会 复习 一 小时 先 看 笔记本 再 查 词典', '想提高听力和口语，就要多练习，也可以多听别人通话。|Xiǎng tígāo tīnglì hé kǒuyǔ, jiùyào duō liànxí, yě kěyǐ duō tīng biérén tōnghuà.|Muốn nâng cao kỹ năng nghe và nói thì phải luyện tập nhiều, cũng có thể nghe người khác nói chuyện qua điện thoại.|想 提高 听力 和 口语 就要 多 练习 也 可以 多 听 别人 通话', '请把这份资料翻译成中文，放进共享的文件夹里并做好备份。|Qǐng bǎ zhèfèn zīliào fānyì chéng Zhōngwén, fàng jìn gòngxiǎng de wénjiànjiā lǐ bìng zuòhǎo bèifèn.|Hãy dịch tài liệu này sang tiếng Trung, bỏ vào thư mục dùng chung và nhớ sao lưu.|请 把 这份 资料 翻译 成 中文 放 进 共享 的 文件夹 里 并 做好 备份',
     '操作前先看图纸和作业指导书，确认工艺和规格。|Cāozuò qián xiān kàn túzhǐ hé zuòyèzhǐdǎoshū, quèrèn gōngyì hé guīgé.|Trước khi thao tác hãy xem bản vẽ và hướng dẫn công việc, xác nhận quy trình công nghệ và quy cách.|操作 前 先 看 图纸 和 作业指导书 确认 工艺 和 规格', '每个箱子都要贴标签，出货时扫描条码。|Měigè xiāngzi dōu yào tiē biāo qiān, chūhuò shí sǎomiáo tiáomǎ.|Mỗi thùng đều phải dán nhãn, khi xuất hàng thì quét mã vạch.|每个 箱子 都 要 贴 标 签 出货 时 扫描 条码', '如果扫描不出来，请马上告诉班组长。|Rúguǒ sǎomiáo bù chūlái, qǐng mǎshàng gàosù bānzǔzhǎng.|Nếu quét không ra, hãy báo ngay cho tổ trưởng.|如果 扫描 不 出来 请 马上 告诉 班组长'
   ] },
   { id: 'n25', title: 'Tuần 25/12: Sinh hoạt, mua sắm, du lịch', sub: 'Tổng hợp tuần 25/12/2026 — Đời sống / Công ty / Công xưởng', ico: '🧳', color: '#0EA5E9', words: [
-    '熬夜|áoyè|Thức khuya|🧳', '散步|sànbù|Đi dạo, tản bộ|🛒', '补水|bǔshuǐ|Bổ sung nước, uống đủ nước|🚉',
-    '小票|xiǎopiào|Hóa đơn mua hàng, biên lai nhỏ|📋', '退换|tuìhuàn|Đổi trả hàng|🏭', '订房|dìngfáng|Đặt phòng khách sạn|🔧',
-    '行李箱|xínglixiāng|Vali hành lý|📦', '行程|xíngchéng|Lịch trình chuyến đi|🚏', '退房|tuìfáng|Trả phòng khách sạn (Check-out)|💊',
-    '换钱|huànqián|Đổi tiền|🏨'
+    '熬夜|áoyè|Thức khuya|🌙', '散步|sànbù|Đi dạo, tản bộ|🚶', '补水|bǔshuǐ|Bổ sung nước, uống đủ nước|💧',
+    '小票|xiǎopiào|Hóa đơn mua hàng, biên lai nhỏ|🧾', '退换|tuìhuàn|Đổi trả hàng|🔄', '订房|dìngfáng|Đặt phòng khách sạn|🏨',
+    '行李箱|xínglixiāng|Vali hành lý|🧳', '行程|xíngchéng|Lịch trình chuyến đi|🗺️', '退房|tuìfáng|Trả phòng khách sạn (Check-out)|🔑',
+    '换钱|huànqián|Đổi tiền|💱'
   ], sents: [
     '为了避免换季感冒，最近我尽量不熬夜，每天晚饭后还会出去散步并多补水。|Wèile bìmiǎn huànjì gǎnmào, zuìjìn wǒ jǐnliàng bù áoyè, měitiān wǎnfàn hòu hái huì chūqù sànbù bìng duō bǔshuǐ.|Để tránh bị cảm khi giao mùa, dạo này tôi cố gắng không thức khuya, mỗi ngày sau bữa tối còn ra ngoài đi dạo và uống thêm nhiều nước.|为了 避免 换 季 感冒 最近 我 尽量 不 熬夜 每天 晚饭 后 还 会 出去 散步 并 多 补水',
     '结账时可以直接扫码付款，记得把小票留好，万一商品有问题才方便去柜台退换。|Jiézhàng shí kěyǐ zhíjiē sǎomǎ fùkuǎn, jìde bǎ xiǎopiào liúhǎo, wànyī shāngpǐn yǒu wèntí cái fāngbiàn qù guìtái tuìhuàn.|Khi thanh toán có thể quét mã trực tiếp, nhớ giữ kỹ hóa đơn nhỏ để nhỡ sản phẩm có vấn đề thì còn tiện ra quầy đổi trả.|结账 时 可以 直接 扫码 付 款 记得 把 小票 留 好 万一 商品 有 问题 才 方便 去 柜台 退换',
@@ -294,9 +294,9 @@ const DRIP = [
     '明天中午退房之前，我们得先去附近的银行换钱，免得路上不方便买东西。|Míngtiān zhōngwǔ tuìfáng zhīqián, wǒmen děi xiān qù fùjìn de yínháng huànqián, miǎnde lùshang bù fāngbiàn mǎi dōngxi.|Trước khi trả phòng vào trưa mai, chúng ta phải ra ngân hàng gần đây đổi tiền trước để tránh dọc đường bất tiện khi mua đồ.|明天 中午 退房 之前 我们 得 先 去 附近 的 银行 换钱 免得 路上 不 方便 买 东西'
   ] },
   { id: 'n26', title: 'Tuần 25/12: Hỏi đường, bến xe & ga', sub: 'Tổng hợp tuần 25/12/2026 — Đời sống / Công ty / Công xưởng', ico: '🚉', color: '#14B8A6', words: [
-    '十字路口|shízìlùkǒu|Ngã tư đường|📋', '往右拐|wǎngyòuguǎi|Rẽ phải|🏭', '对面|duìmiàn|Đối diện|🔧',
-    '汽车站|qìchēzhàn|Bến xe khách|📦', '检票口|jiǎnpiàokǒu|Cổng soát vé|🚏', '站台|zhàntái|Sân ga, bến đón tàu|💊',
-    '晚点|wǎndiǎn|Trễ giờ, chậm chuyến|🏨', '末班车|mòbānchē|Chuyến xe / tàu cuối trong ngày|🧾'
+    '十字路口|shízìlùkǒu|Ngã tư đường|🚦', '往右拐|wǎngyòuguǎi|Rẽ phải|↪️', '对面|duìmiàn|Đối diện|↔️',
+    '汽车站|qìchēzhàn|Bến xe khách|🚌', '检票口|jiǎnpiàokǒu|Cổng soát vé|🎫', '站台|zhàntái|Sân ga, bến đón tàu|🚉',
+    '晚点|wǎndiǎn|Trễ giờ, chậm chuyến|⏰', '末班车|mòbānchē|Chuyến xe / tàu cuối trong ngày|🌙'
   ], sents: [
     '您从这里一直直走，过了前面的红绿灯以后往右拐，地铁口就在银行对面。|Nín cóng zhèlǐ yìzhí zhízǒu, guòle qiánmiàn de hónglǜdēng yǐhòu wǎng yòu guǎi, dìtiěkǒu jiù zài yínháng duìmiàn.|Anh/chị từ đây cứ đi thẳng, qua đèn giao thông phía trước rồi rẽ phải, lối vào tàu điện ngầm nằm ngay đối diện ngân hàng.|您 从 这里 一直 直走 过 了 前面 的 红绿灯 以后 往右拐 地铁 口 就 在 银行 对面',
     '前面那个十字路口经常堵车，所以我建议您绕一下路，以免赶不上约定时间。|Qiánmiàn nàge shízìlùkǒu jīngcháng dǔchē, suǒyǐ wǒ jiànyì nín rào yíxià lù, yǐmiǎn gǎnbúshàng yuēdìng shíjiān.|Ngã tư phía trước thường xuyên kẹt xe, nên tôi khuyên anh/chị đi vòng một chút để tránh không kịp giờ hẹn.|前面 那个 十字路口 经常 堵车 所以 我 建 议 您 绕 一下 路 以免 赶 不 上 约定 时间',
@@ -304,20 +304,20 @@ const DRIP = [
     '我们得快点去汽车站或火车站买票，否则错过了末班车就只能在附近住一晚了。|Wǒmen děi kuàidiǎn qù qìchēzhàn huò huǒchēzhàn mǎipiào, fǒuzé cuòguòle mòbānchē jiù zhǐnéng zài fùjìn zhù yì wǎn le.|Chúng ta phải nhanh chóng ra bến xe hoặc ga tàu mua vé, nếu không lỡ chuyến cuối thì chỉ còn cách ở lại gần đây một đêm.|我们 得 快点 去 汽车站 或 火车站 买 票 否则 错 过 了 末班车 就 只能 在 附近 住 一 晚 了'
   ] },
   { id: 'n27', title: 'Tuần 25/12: Họp hành, tiến độ, hồ sơ', sub: 'Tổng hợp tuần 25/12/2026 — Đời sống / Công ty / Công xưởng', ico: '📋', color: '#8B5CF6', words: [
-    '议程|yìchéng|Chương trình / nội dung cuộc họp|📦', '发言|fāyán|Phát biểu ý kiến|🚏', '月报|yuèbào|Báo cáo tháng|💊',
-    '对接|duìjiē|Kết nối, đầu mối làm việc trực tiếp|🏨', '延误|yánwù|Chậm trễ, bị trì hoãn|🧾', '加急|jiājí|Làm gấp, xử lý khẩn|🔩',
-    '收尾|shōuwěi|Hoàn tất giai đoạn cuối|🕐', '盖章|gàizhāng|Đóng dấu xác nhận|📣', '原件|yuánjiàn|Bản gốc|✅',
-    '复印件|fùyìnjiàn|Bản sao, bản photo|🗂️'
+    '议程|yìchéng|Chương trình / nội dung cuộc họp|📋', '发言|fāyán|Phát biểu ý kiến|🎤', '月报|yuèbào|Báo cáo tháng|📊',
+    '对接|duìjiē|Kết nối, đầu mối làm việc trực tiếp|🔗', '延误|yánwù|Chậm trễ, bị trì hoãn|⏳', '加急|jiājí|Làm gấp, xử lý khẩn|⚡',
+    '收尾|shōuwěi|Hoàn tất giai đoạn cuối|🏁', '盖章|gàizhāng|Đóng dấu xác nhận|🔏', '原件|yuánjiàn|Bản gốc|📄',
+    '复印件|fùyìnjiàn|Bản sao, bản photo|🖨️'
   ], sents: [
     '开会前请大家先熟悉议程，等会轮到发言时再结合月报数据进行重点说明。|Kāihuì qián qǐng dàjiā xiān shúxī yìchéng, děng huì lúndào fāyán shí zài jiéhé yuèbào shùjù jìnxíng zhòngdiǎn shuōmíng.|Trước khi họp xin mọi người xem qua nội dung cuộc họp trước, lát nữa đến lượt phát biểu thì kết hợp số liệu báo cáo tháng để trình bày trọng tâm.|开会 前 请 大家 先 熟悉 议程 等 会 轮 到 发言 时 再 结合 月报 数据 进行 重点 说明',
     '既然这个任务需要加急收尾，我们就赶紧安排专人对接，避免交付时间再次延误。|Jìrán zhège rènwu xūyào jiājí shōuwěi, wǒmen jiù gǎnjǐn ānpái zhuānrén duìjiē, bìmiǎn jiāofù shíjiān zàicì yánwù.|Đã biết nhiệm vụ này cần làm gấp để hoàn tất, vậy chúng ta mau chóng cử người phụ trách kết nối trực tiếp để tránh thời gian giao hàng lại bị trễ thêm.|既然 这个 任务 需要 加急 收尾 我们 就 赶紧 安排 专 人 对接 避免 交付 时间 再次 延误',
     '提交报销单时请同时附上发票原件和盖章的复印件，这样财务审核会快很多。|Tíjiāo bàoxiāodān shí qǐng tóngshí fùshàng fāpiào yuánjiàn hé gàizhāng de fùyìnjiàn, zhèyàng cáiwù shěnhé huì kuài hěnduō.|Khi nộp phiếu thanh toán chi phí xin đính kèm cả hóa đơn gốc lẫn bản sao có đóng dấu, như vậy kế toán duyệt sẽ nhanh hơn nhiều.|提交 报销 单 时 请 同时 附 上 发票 原件 和 盖章 的 复印件 这样 财务 审核 会 快 很多'
   ] },
   { id: 'n28', title: 'Tuần 25/12: Vận hành, sự cố, chuyền', sub: 'Tổng hợp tuần 25/12/2026 — Đời sống / Công ty / Công xưởng', ico: '🔧', color: '#EF4444', words: [
-    '上料|shàngliào|Cấp liệu, đưa nguyên liệu vào máy|🏨', '下料|xiàliào|Lấy sản phẩm/liệu ra khỏi máy|🧾', '全检|quánjiǎn|Kiểm tra 100% số lượng|🔩',
-    '目检|mùjiǎn|Kiểm tra ngoại quan bằng mắt|🕐', '漏装|lòuzhuāng|Lắp thiếu linh kiện|📣', '虚焊|xūhàn|Hàn giả, mối hàn hở không bám|✅',
-    '划伤|huáshāng|Trầy xước bề mặt|🗂️', '返修|fǎnxiū|Sửa lại sản phẩm lỗi (Repair)|🧺', '节拍平衡|jiépāipínghéng|Cân bằng nhịp chuyền (Line balancing)|🛠️',
-    '瓶颈|píngjǐng|Điểm nghẽn năng suất trên chuyền (Bottleneck)|🧳'
+    '上料|shàngliào|Cấp liệu, đưa nguyên liệu vào máy|📥', '下料|xiàliào|Lấy sản phẩm/liệu ra khỏi máy|📤', '全检|quánjiǎn|Kiểm tra 100% số lượng|💯',
+    '目检|mùjiǎn|Kiểm tra ngoại quan bằng mắt|👀', '漏装|lòuzhuāng|Lắp thiếu linh kiện|🧩', '虚焊|xūhàn|Hàn giả, mối hàn hở không bám|🔥',
+    '划伤|huáshāng|Trầy xước bề mặt|🔪', '返修|fǎnxiū|Sửa lại sản phẩm lỗi (Repair)|🔧', '节拍平衡|jiépāipínghéng|Cân bằng nhịp chuyền (Line balancing)|⚖️',
+    '瓶颈|píngjǐng|Điểm nghẽn năng suất trên chuyền (Bottleneck)|🍾'
   ], sents: [
     '上料前要先核对批次标签，下料后的产品必须先经过目检，必要时还要安排全检。|Shàngliào qián yào xiān héduì pīcì biāoqiān, xiàliào hòu de chǎnpǐn bìxū xiān jīngguò mùjiǎn, bìyào shí hái yào ānpái quánjiǎn.|Trước khi cấp liệu phải đối chiếu nhãn lô hàng trước, sản phẩm sau khi ra khỏi máy bắt buộc phải qua kiểm tra ngoại quan, khi cần thiết còn phải kiểm tra 100%.|上料 前 要 先 核对 批次 标签 下料 后 的 产品 必须 先 经过 目检 必要 时 还要 安排 全检',
     '这批板子出现了虚焊和漏装现象，请立刻挑出来放到返修区，同时防止外壳被划伤。|Zhè pī bǎnzi chūxiànle xūhàn hé lòuzhuāng xiànxiàng, qǐng lìkè tiāo chūlái fàngdào fǎnxiūqū, tóngshí fángzhǐ wàiké bèi huáshāng.|Lô mạch này xuất hiện lỗi hàn giả và lắp thiếu, hãy lập tức nhặt riêng ra đưa vào khu sửa chữa, đồng thời tránh làm trầy xước vỏ ngoài.|这 批 板 子 出现 了 虚焊 和 漏装 现象 请 立刻 挑 出 来 放到 返修 区 同时 防止 外 壳 被 划伤',
