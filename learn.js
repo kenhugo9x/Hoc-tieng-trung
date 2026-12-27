@@ -73,13 +73,13 @@
   const lvOf = u => hskOf(u), lvName = n => n === 7 ? 'HSK 7–9' : 'HSK ' + n;
   const LV = [...new Set(UNITS.map(lvOf))].sort((a, b) => a - b);
   const LS = new Map(UNITS.map(u => [u, []])); LES.forEach(l => LS.get(l.u).push(l));
-  let openLv = null, openU = {}, curU = '';   // openLv: null = cấp đang học, 0 = thu gọn hết
+  let openLv = 0, openU = {}, curU = '';   // openLv: 0 = thu gọn hết (mặc định khi mở app), chạm vào cấp nào thì mở cấp đó
   H.hskLevels = () => LV.map(n => ({ n, t: lvName(n), units: UNITS.filter(u => lvOf(u) === n) }));
   function drawRoad() {
     const box = $('#roadmap'); if (!box) return;
     const cur = currentLesson(), cu = cur ? cur.u : null;
-    if (cu && cu.id !== curU) { curU = cu.id; openU = { [cu.id]: true }; openLv = null; }   // sang chặng mới: mở đúng chỗ đang học
-    const lv = openLv === null ? (cu ? lvOf(cu) : LV[0]) : openLv;
+    if (cu && cu.id !== curU) { curU = cu.id; openU = { [cu.id]: true }; if (openLv) openLv = lvOf(cu); }   // sang chặng mới: nếu đang mở thì mở đúng chỗ đang học, đang thu gọn thì giữ nguyên
+    const lv = openLv;
     const no = new Map(UNITS.map((u, i) => [u, i + 1]));
     box.innerHTML = H.hskLevels().map(L => {
       const on = L.n === lv;
