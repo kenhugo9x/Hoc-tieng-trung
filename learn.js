@@ -596,6 +596,8 @@
       ${card('🗣️', 'Luyện nói theo chủ đề', `${H.SQ_COUNT ? H.SQ_COUNT() : 0} câu hỏi: app hỏi, bạn nói, app chấm & giải thích ngữ pháp`, 'sqMenu')}
       ${card('🔀', 'Phân biệt từ đồng âm', `${H.HOM_COUNT ? H.HOM_COUNT() : 0} chữ dễ nhầm: 配/陪, 检/减, 再/在...`, 'homStart')}
       ${card('💬', 'Hội thoại WeChat', `${DIALOGS.length} kịch bản: quán ăn, sếp, công xưởng, hỏi đường…`, 'dialogMenu')}
+      ${card('🎬', 'Video hội thoại', `${H.LS_COUNT()} đoạn hoạt hình có giọng đọc và phụ đề`, 'lsVideos')}
+      ${card('📻', 'Bài nghe hội thoại', 'Nghe MP3 rồi điền từ, xếp câu, chọn nghĩa', 'lsMenu')}
       ${card('🎮', 'Ghép cặp thần tốc', 'Ghép chữ Hán với nghĩa càng nhanh càng tốt', 'openMatch')}
       ${card('🪂', 'Nghe – bắt chữ', 'Nghe âm, chạm đúng chữ đang rơi', 'gmCatch')}
       ${card('⏱️', 'Xếp câu đua giờ', 'Xếp từ thành câu trước khi hết 90 giây', 'gmBuild')}

@@ -259,7 +259,7 @@
   window.addEventListener('resize', fit); window.addEventListener('orientationchange', () => setTimeout(fit, 300));
   if (document.body) fit(); else document.addEventListener('DOMContentLoaded', fit);
   setTimeout(fit, 600);
-  H.VER = 'v3.2.0';
+  H.VER = 'v3.3.0';
   H.upd = { ready: false, shown: false, reg: null };
   H.markUpdate = () => {
     if (H.upd.ready) return;

@@ -1,0 +1,11 @@
+36 file MP3 trong thư mục này là giọng đọc AI, tạo riêng cho app ngày 27/12/2026. Không lấy từ giáo trình, phim hay app khác.
+
+Mô hình: Kokoro-82M v1.1-zh (hexgrad), giấy phép Apache 2.0 (cho phép dùng thương mại), chạy bằng sherpa-onnx (Apache 2.0).
+Giọng nữ: số 45. Giọng nam: số 58.
+Tên file: <mã hội thoại>/<số câu>.mp3. Câu lẻ là câu app nói, câu chẵn là câu trả lời đúng trong DIALOGS (data.js).
+Mono, 24 kHz, 64 kbps.
+
+Đã kiểm: nhận giọng nói tự động (SenseVoice) ra đúng chữ cả 36 câu; bảng phát âm đã đối chiếu thanh điệu với pinyin trong app.
+Chưa có người bản xứ nghe duyệt.
+
+Muốn thay bằng giọng người thật: thu từng câu, đặt đúng tên file cũ, rồi tăng số trong AUDIO và VERSION ở sw.js.

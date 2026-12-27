@@ -24,6 +24,7 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `guide.js` | Màn hình khởi động, hướng dẫn, điều khoản |
 | `lb.js`, `config.js` | Bảng xếp hạng thật (Firebase) |
 | `games.js` | Trò chơi: Nghe – bắt chữ, Xếp câu đua giờ, Lật thẻ nhớ, Đấu trùm cuối cấp (tab Ôn tập). Từ và câu lấy tự động từ dữ liệu bài học |
+| `listen.js`, `audio/` | Bài nghe và video hội thoại (hoạt hình SVG), dùng 36 file MP3 trong `audio/`. Nguồn giọng: `audio/NGUON.txt` |
 | `tone.js` | Chấm thanh điệu offline |
 | `sw.js` | Service worker (chạy offline, cập nhật) |
 | `nhac-viec.json`, `.github/workflows/nhac-viec.yml` | Tự tạo Issue nhắc việc (GitHub gửi email cho bạn) |
