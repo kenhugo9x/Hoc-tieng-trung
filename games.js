@@ -66,7 +66,7 @@
     if (G) H.modal('<h3>Thoát trò chơi?</h3><p class="muted">Trò chơi đang tạm dừng. Nếu thoát, điểm ván này không được tính.</p><button class="btn btn-primary btn-full" data-act="closeModal">CHƠI TIẾP</button><button class="btn btn-out btn-full" style="margin-top:8px" data-act="gmExit">THOÁT</button>');
     else H.A.gmExit();
   };
-  H.A.gmExit = () => { stop(); try { speechSynthesis.cancel(); } catch (e) { } H.closeModal(); H.hideOv(); H.rerender(); };
+  H.A.gmExit = () => { stop(); if (H.stopVoice) H.stopVoice(); try { speechSynthesis.cancel(); } catch (e) { } H.closeModal(); H.hideOv(); H.rerender(); };
 
   /* Vòng lặp chung: tự dừng khi mở hộp thoại hoặc chuyển sang app khác */
   function run(tick) {

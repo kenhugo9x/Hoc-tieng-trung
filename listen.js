@@ -16,7 +16,7 @@
     return blobs.get(src);
   };
   const ready = new Map();
-  const hush = () => { token++; au.pause(); au.onended = au.onerror = null; try { speechSynthesis.cancel(); } catch (e) { } };
+  const hush = () => { token++; if (H.stopVoice) H.stopVoice(); au.pause(); au.onended = au.onerror = null; try { speechSynthesis.cancel(); } catch (e) { } };
   function play(l, rate, done) {
     hush();
     const t = token, end = () => { if (t === token) { au.onended = au.onerror = null; done && done(); } };

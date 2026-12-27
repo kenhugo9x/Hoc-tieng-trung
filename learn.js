@@ -126,6 +126,7 @@
       startSession({ title: l.u.title + ' • ' + l.title, qs: rs.q, def: l, resume: rs });
       H.toast('▶️ Học tiếp từ câu ' + (rs.i + 1) + '/' + rs.q.length);
     } else startSession({ title: l.u.title + ' • ' + l.title, qs: genLesson(l), def: l });
+    if (l.kind !== 'w' && H.preVoice) H.preVoice(l.u.sents.map(s => s.zh));   // tải trước MP3 câu mẫu của chặng
   };
 
   /* ---------- Sinh câu hỏi ---------- */
