@@ -214,7 +214,7 @@ addHsk('h4_43', [
   unit('h5_17', 'HSK 5: Khẩu ngữ & thán từ', 'Ôi, thôi chết, biết đâu, chúc mừng', '💬', '#1FA99A', [
     '哎|āi|Này / Ôi (gọi, nhắc)|👋', '哎呀|āiyā|Ôi chao|😮', '唉|āi|Haizz (thở dài)|😮‍💨', '哈|hā|Ha (tiếng cười)|😆',
     '哦|ò|Ồ / À (đã hiểu)|💡', '呀|ya|(trợ từ cảm thán) à, nha|❗', '恭喜|gōngxǐ|Chúc mừng|🎊', '安慰|ānwèi|An ủi|🫂',
-    '在乎|zàihu|Để tâm / Bận lòng|💭', '没法儿|méifǎr5|Không có cách nào (khẩu ngữ)|🤷', '不得了|bùdéliǎo|Ghê gớm / Cực kỳ|😱', '不要紧|búyàojǐn|Không sao / Không hề gì|👌',
+    '在乎|zàihu|Để tâm / Bận lòng|💭', '没法儿|méifǎr|Không có cách nào (khẩu ngữ)|🤷', '不得了|bùdéliǎo|Ghê gớm / Cực kỳ|😱', '不要紧|búyàojǐn|Không sao / Không hề gì|👌',
     '说不定|shuōbudìng|Biết đâu / Chưa biết chừng|🎲', '要不|yàobù|Hay là / Nếu không|🔀', '要不是|yàobushì|Nếu không phải vì|🚧', '万一|wànyī|Nhỡ đâu / Lỡ như|☔',
     '似的|shìde|Giống như (là)|🪞', '里头|lǐtou|Bên trong (khẩu ngữ)|📥', '糟|zāo|Tệ / Hỏng việc|🥴', '糟糕|zāogāo|Tồi tệ / Thôi chết|😫',
     '闹|nào|Làm ồn / Quậy|🥁', '骂|mà|Mắng|🤬', '一路顺风|yílùshùnfēng|Thượng lộ bình an|⛵', '平安|píng\'ān|Bình an|🕊️'

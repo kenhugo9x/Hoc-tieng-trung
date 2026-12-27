@@ -200,7 +200,7 @@ addHsk('h5_61', [
     '公民|gōngmín|Công dân|👥', '移民|yímín|Di dân|👥', '人士|rénshì|Nhân sĩ / Người (giới)|👥', '人家|rénjia|Người ta|👥',
     '大伙儿|dàhuǒr|Mọi người (khẩu ngữ)|👥', '同伴|tóngbàn|Bạn cùng đi|👥', '同行|tóngháng|Người cùng ngành|👥', '同类|tónglèi|Đồng loại / Cùng loại|👥',
     '个体|gètǐ|Cá thể|👥', '游人|yóurén|Du khách|👥', '盲人|mángrén|Người mù|👥', '骗子|piànzi|Kẻ lừa đảo|👥',
-    '小偷儿|xiǎotōur5|Kẻ trộm|👥', '英雄|yīngxióng|Anh hùng|👥', '偶像|ǒuxiàng|Thần tượng|👥', '榜样|bǎngyàng|Tấm gương|👥',
+    '小偷儿|xiǎotōur|Kẻ trộm|👥', '英雄|yīngxióng|Anh hùng|👥', '偶像|ǒuxiàng|Thần tượng|👥', '榜样|bǎngyàng|Tấm gương|👥',
     '高手|gāoshǒu|Cao thủ|👥', '艺人|yìrén|Nghệ sĩ|👥', '后人|hòurén|Người đời sau|👥', '古人|gǔrén|Người xưa|👥',
     '后者|hòuzhě|Cái sau / Người sau|👥', '前者|qiánzhě|Cái trước / Người trước|👥'
   ], [
@@ -466,7 +466,7 @@ addHsk('h5_61', [
     '认知|rènzhī|Nhận thức|🧠', '认定|rèndìng|Nhận định|🧠', '识|shí|Biết / Nhận biết|🧠', '识别|shíbié|Nhận dạng|🧠',
     '智力|zhìlì|Trí lực|🧠', '思路|sīlù|Mạch suy nghĩ|🧠', '设想|shèxiǎng|Ý tưởng / Hình dung|🧠', '联想|liánxiǎng|Liên tưởng|🧠',
     '幻想|huànxiǎng|Ảo tưởng|🧠', '猜测|cāicè|Phỏng đoán|🧠', '推测|tuīcè|Suy đoán|🧠', '假设|jiǎshè|Giả thiết|🧠',
-    '衡量|héngliáng|Cân nhắc / Đo lường|🧠', '反思|fǎnsī|Tự nhìn lại|🧠', '回顾|huígù|Nhìn lại|🧠', '忽略|hūlu:è|Bỏ sót / Lờ đi|🧠',
+    '衡量|héngliáng|Cân nhắc / Đo lường|🧠', '反思|fǎnsī|Tự nhìn lại|🧠', '回顾|huígù|Nhìn lại|🧠', '忽略|hūlüè|Bỏ sót / Lờ đi|🧠',
     '理念|lǐniàn|Quan niệm / Triết lý|🧠', '信念|xìnniàn|Niềm tin|🧠', '信赖|xìnlài|Tin cậy|🧠', '精心|jīngxīn|Chu tâm / Kỳ công|🧠',
     '眼光|yǎnguāng|Con mắt nhìn / Tầm nhìn|🧠', '心灵|xīnlíng|Tâm hồn|🧠', '心目|xīnmù|Trong lòng / Trong mắt|🧠', '心愿|xīnyuàn|Tâm nguyện|🧠',
     '自我|zìwǒ|Bản thân / Cái tôi|🧠', '本身|běnshēn|Bản thân (sự vật)|🧠', '本能|běnnéng|Bản năng|🧠', '欲望|yùwàng|Dục vọng|🧠',
@@ -597,7 +597,7 @@ addHsk('h5_61', [
     '灯灭了。|Dēng miè le.|Đèn tắt rồi.|灯 灭 了'
   ]),
   unit('h6_42', 'HSK 6: Kế hoạch & tổ chức', 'Sách lược, bước, phân chia, thực thi', '📋', '#10B981', [
-    '策划|cèhuà|Lên kế hoạch / Trù hoạch|📋', '策略|cèlu:è|Sách lược|📋', '规划|guīhuà|Quy hoạch|📋', '筹备|chóubèi|Trù bị|📋',
+    '策划|cèhuà|Lên kế hoạch / Trù hoạch|📋', '策略|cèlüè|Sách lược|📋', '规划|guīhuà|Quy hoạch|📋', '筹备|chóubèi|Trù bị|📋',
     '布置|bùzhì|Bố trí|📋', '步骤|bùzhòu|Các bước|📋', '决策|juécè|Quyết sách|📋', '指挥|zhǐhuī|Chỉ huy|📋',
     '指定|zhǐdìng|Chỉ định|📋', '主办|zhǔbàn|Đăng cai / Chủ trì tổ chức|📋', '主导|zhǔdǎo|Chủ đạo|📋', '主张|zhǔzhāng|Chủ trương|📋',
     '承办|chéngbàn|Đứng ra tổ chức|📋', '承诺|chéngnuò|Cam kết|📋', '协会|xiéhuì|Hiệp hội|📋', '协助|xiézhù|Hiệp trợ|📋',
