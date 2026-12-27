@@ -597,6 +597,8 @@
       ${card('🔀', 'Phân biệt từ đồng âm', `${H.HOM_COUNT ? H.HOM_COUNT() : 0} chữ dễ nhầm: 配/陪, 检/减, 再/在...`, 'homStart')}
       ${card('💬', 'Hội thoại WeChat', `${DIALOGS.length} kịch bản: quán ăn, sếp, công xưởng, hỏi đường…`, 'dialogMenu')}
       ${card('🎮', 'Ghép cặp thần tốc', 'Ghép chữ Hán với nghĩa càng nhanh càng tốt', 'openMatch')}
+      ${card('🪂', 'Nghe – bắt chữ', 'Nghe âm, chạm đúng chữ đang rơi', 'gmCatch')}
+      ${card('⏱️', 'Xếp câu đua giờ', 'Xếp từ thành câu trước khi hết 90 giây', 'gmBuild')}
       ${card('🎧', 'Luyện nghe', 'Nghe từ và câu, chọn/ghép đáp án', 'listenGame')}
       ${card('🎵', 'Luyện thanh điệu', 'Nghe & phân biệt 4 thanh (mā má mǎ mà)', 'toneGame')}
       ${card('⭐', 'Ôn từ khó', S.hard.length ? `${S.hard.length} từ bạn đã đánh dấu / hay quên` : 'Chưa có từ khó nào', 'hardGame')}

@@ -23,6 +23,7 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `tabs.js` | Tab Từ vựng, Phát âm, Cá nhân, tài khoản offline |
 | `guide.js` | Màn hình khởi động, hướng dẫn, điều khoản |
 | `lb.js`, `config.js` | Bảng xếp hạng thật (Firebase) |
+| `games.js` | Trò chơi: Nghe – bắt chữ, Xếp câu đua giờ (tab Ôn tập). Từ và câu lấy tự động từ dữ liệu bài học |
 | `tone.js` | Chấm thanh điệu offline |
 | `sw.js` | Service worker (chạy offline, cập nhật) |
 | `nhac-viec.json`, `.github/workflows/nhac-viec.yml` | Tự tạo Issue nhắc việc (GitHub gửi email cho bạn) |
