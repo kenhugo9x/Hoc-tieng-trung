@@ -440,3 +440,10 @@ body.dark .gm-card.ok small span, body.dark .gm-card.bad small span, body.dark .
 .lv-big { position: absolute; inset: 0; margin: auto; width: 66px; height: 66px; border-radius: 50%; background: rgba(15, 23, 42, .65); color: #fff; font-size: 30px; display: flex; align-items: center; justify-content: center; } .lv-big:empty { display: none; }
 .lv-sub { flex-shrink: 0; min-height: 138px; padding: 10px 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 3px; border-top: 4px solid var(--secondary); } .lv-sub.user { border-top-color: var(--gold); } .lv-sub small { color: var(--muted); font-weight: 800; font-size: 12px; } .lv-sub .font-zh { font-size: 24px; font-weight: 800; line-height: 1.3; } .lv-py { font-size: 15px; font-weight: 700; } .lv-vi { font-size: 15px; }
 .lv-bar { display: flex; gap: 4px; margin: -4px 0 6px; } .lv-bar button { flex: 1; padding: 6px 0; border: none; background: none; cursor: pointer; } .lv-bar i { display: block; height: 6px; border-radius: 9px; background: var(--border); } .lv-bar .done i { background: var(--secondary); } .lv-bar .now i { background: var(--gold); }
+/* Viền vàng gold theo logo cho các khung chính. Đổi màu viền: chỉ sửa 4 mã màu dưới đây (--line: viền, --lip: gờ dưới) */
+:root { --line: #DDBF7A; --lip: #EAD9AE; }
+body.dark { --line: #94713A; --lip: #4B3A1D; }
+.card, .lv-head, .quick-box, .list-btn, .vocab-card, .stat, .rank-item, .modal-card, .phrase, .pinyin-card, .prompt, .rv-card, .fin-stats div, .sq-gram, .ie-act, .ie-q, .ie-word { border-width: 1.5px; border-color: var(--line); }
+.lv-head { box-shadow: 0 4px 0 var(--lip); }
+.list-btn, .vocab-card, .pinyin-card { box-shadow: 0 3px 0 var(--lip); }
+.rv-card { box-shadow: 0 5px 0 var(--lip); }
