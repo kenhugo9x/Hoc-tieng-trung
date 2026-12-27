@@ -5,13 +5,14 @@
 
   /* ---------- TỪ VỰNG ---------- */
   let vFilter = 'all', vQuery = '';
+  const V_PAGE = 60; let vShown = V_PAGE, vIO = null;   // tải dần: mỗi lần vẽ thêm 60 từ khi cuộn gần tới cuối
   H.views.vocab = function () {
     const sec = $('#tab-vocab');
     if (!$('#vlist', sec)) {
       sec.innerHTML = `<div class="row-between"><h2 class="h2">📚 Kho từ vựng <small id="vcount"></small></h2><button class="chip pybtn" data-act="togglePy"></button></div>
         <input id="vsearch" class="search" type="search" placeholder="Tìm chữ Hán, pinyin hoặc nghĩa tiếng Việt..." autocomplete="off">
         <div class="chip-row" id="vchips"></div><div class="vocab-list" id="vlist"></div>`;
-      $('#vsearch').addEventListener('input', e => { vQuery = e.target.value; drawVocab(); });
+      $('#vsearch').addEventListener('input', e => { vQuery = e.target.value; vShown = V_PAGE; drawVocab(); });
     }
     H.syncTop(); drawVocab();
   };
@@ -26,15 +27,28 @@
       return !q || w.zh.includes(vQuery.trim()) || norm(w.py).includes(q) || norm(w.vi).includes(q);
     });
     $('#vcount').textContent = `(${list.length}/${H.WORDS.length})`;
-    $('#vlist').innerHTML = list.length ? list.map(w => {
+    const card = w => {
       const hard = S.hard.includes(w.zh), lr = S.srs[w.zh];
       return `<div class="vocab-card" data-act="vdetail" data-z="${esc(w.zh)}" role="button" tabindex="0"><div class="vocab-left"><div class="vocab-icon">${w.ico}</div><div style="min-width:0">
         <div><span class="vocab-zh font-zh">${esc(w.zh)}</span> <span class="vocab-py">${H.py(w.py)}</span></div><div class="vocab-vi">${esc(w.vi)}${lr ? ' <i class="dot" title="Đã học"></i>' : ''}</div></div></div>
         <div class="vocab-actions"><button class="btn btn-out btn-sm" data-act="hard" data-z="${esc(w.zh)}" aria-label="Đánh dấu từ khó">${hard ? '⭐' : '☆'}</button><button class="btn btn-out btn-sm" data-act="say" data-t="${esc(w.zh)}" aria-label="Nghe">🔊</button></div></div>`;
-    }).join('') : '<div class="empty">Không có từ nào phù hợp. Bấm ☆ để đánh dấu từ khó nhé!</div>';
+    };
+    if (vIO) { vIO.disconnect(); vIO = null; }
+    if (!('IntersectionObserver' in window)) vShown = list.length;   // máy quá cũ: vẽ hết như trước
+    const box = $('#vlist');
+    box.innerHTML = list.length ? list.slice(0, vShown).map(card).join('') : '<div class="empty">Không có từ nào phù hợp. Bấm ☆ để đánh dấu từ khó nhé!</div>';
+    if (vShown >= list.length) return;
+    const end = document.createElement('div'); end.style.height = '1px'; box.appendChild(end);
+    vIO = new IntersectionObserver(es => {
+      if (!es.some(e => e.isIntersecting)) return;
+      end.insertAdjacentHTML('beforebegin', list.slice(vShown, vShown + V_PAGE).map(card).join('')); vShown += V_PAGE;
+      vIO.unobserve(end);
+      if (vShown < list.length) vIO.observe(end); else { vIO.disconnect(); end.remove(); }
+    }, { root: $('#main'), rootMargin: '800px 0px' });
+    vIO.observe(end);
   }
   Object.assign(H.A, {
-    vfilter: el => { vFilter = el.dataset.k; drawVocab(); },
+    vfilter: el => { vFilter = el.dataset.k; vShown = V_PAGE; drawVocab(); },
     hard: el => { const z = el.dataset.z, i = S.hard.indexOf(z); if (i >= 0) S.hard.splice(i, 1); else S.hard.push(z); H.save(); if (H.tab === 'vocab') drawVocab(); else H.rerender(); },
     vdetail: el => {
       const w = H.WMAP.get(el.dataset.z); if (!w) return;
