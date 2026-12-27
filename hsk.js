@@ -718,7 +718,7 @@ addHsk('n28', [
     '请带上你的身份证。|Qǐng dài shàng nǐ de shēnfènzhèng.|Xin mang theo căn cước của bạn.|请 带 上 你 的 身份证'
   ]),
   unit('h4_15', 'HSK 4: Giao thông', 'Đường bộ, tốc độ, đỗ xe', '🚦', '#F97316', [
-    '交通|jiāotōng|Giao thông|🚦', '交警|jiāojǐng|Cảnh sát giao thông|👮', '道路|dàolù|Con đường|🛤️', '公路|gōnglù|Đường quốc lộ|🛣️',
+    '交通|jiāotōng|Giao thông|🚦', '交警|jiāojǐng|Cảnh sát giao thông|👮', '道路|dàolù|Con đường|🛤️', '公路|gōnglù|Đường bộ / Quốc lộ|🛣️',
     '街道|jiēdào|Đường phố|🏙️', '公里|gōnglǐ|Ki-lô-mét|📏', '高速|gāosù|Cao tốc / Tốc độ cao|🏎️', '速度|sùdù|Tốc độ|⚡',
     '车速|chēsù|Tốc độ xe|🚘', '停车|tíngchē|Đỗ xe|🅿️', '停车场|tíngchēchǎng|Bãi đỗ xe|🚗', '车位|chēwèi|Chỗ đỗ xe|🚙',
     '大巴|dàbā|Xe khách lớn|🚌', '乘|chéng|Đi (xe) / Nhân (toán)|🚋', '乘坐|chéngzuò|Đi bằng (phương tiện)|🚇', '乘客|chéngkè|Hành khách (trên xe)|💺',
@@ -730,7 +730,7 @@ addHsk('n28', [
     '我每天路过这家店。|Wǒ měi tiān lùguò zhè jiā diàn.|Ngày nào tôi cũng đi ngang qua cửa hàng này.|我 每 天 路过 这 家 店'
   ]),
   unit('h4_16', 'HSK 4: Sân bay & đúng giờ', 'Chuyến bay, xếp hàng, kịp giờ', '🛫', '#EF4444', [
-    '航班|hángbān|Chuyến bay|🛩️', '登机|dēngjī|Lên máy bay|🛫', '降落|jiàngluò|Hạ cánh|🛬', '转机|zhuǎnjī|Quá cảnh / Đổi chuyến bay|🔄',
+    '航班|hángbān|Chuyến bay|🛩️', '登机|dēngjī|Lên máy bay|🛫', '降落|jiàngluò|Hạ cánh|🛬', '转机|zhuǎnjī|Nối chuyến / Đổi chuyến bay|🔄',
     '安检|ānjiǎn|Kiểm tra an ninh|🛃', '出行|chūxíng|Đi lại / Ra ngoài|🚶', '外出|wàichū|Đi ra ngoài (vắng nhà)|🚪', '目的地|mùdìdì|Điểm đến|📍',
     '座|zuò|Tòa, ngọn (lượng từ) / Chỗ ngồi|🏔️', '座位|zuòwèi|Chỗ ngồi|💺', '排|pái|Xếp / Hàng|📋', '排队|páiduì|Xếp hàng|🧍‍♂️',
     '准时|zhǔnshí|Đúng giờ|⏰', '按时|ànshí|Đúng hạn|📅', '提前|tíqián|Trước thời hạn|⏪', '推迟|tuīchí|Hoãn lại|⏩',
@@ -746,7 +746,7 @@ addHsk('n28', [
     '首都|shǒudū|Thủ đô|🏛️', '省|shěng|Tỉnh / Tiết kiệm|🗺️', '城|chéng|Thành / Thành phố|🏯', '区|qū|Khu / Quận|🏘️',
     '市区|shìqū|Nội thành|🌆', '郊区|jiāoqū|Ngoại ô|🌳', '农村|nóngcūn|Nông thôn|🌾', '村|cūn|Làng|🛖',
     '东部|dōngbù|Miền Đông / Phía đông|🌅', '西部|xībù|Miền Tây / Phía tây|🌇', '南部|nánbù|Vùng phía nam|🌴', '北部|běibù|Vùng phía bắc|🏔️',
-    '亚洲|yàzhōu|Châu Á|🌏', '国际|guójì|Quốc tế|🌐', '民族|mínzú|Dân tộc|👘', '各地|gèdì|Các nơi|📌',
+    '亚洲|Yàzhōu|Châu Á|🌏', '国际|guójì|Quốc tế|🌐', '民族|mínzú|Dân tộc|👘', '各地|gèdì|Các nơi|📌',
     '地址|dìzhǐ|Địa chỉ|📮', '周围|zhōuwéi|Xung quanh|⭕', '前方|qiánfāng|Phía trước (đằng trước)|⏩', '底|dǐ|Đáy|🔽',
     '底下|dǐxia|Bên dưới / Dưới đáy|⤵️'
   ], [
@@ -867,7 +867,7 @@ addHsk('n28', [
   ], [
     '请数一下数量。|Qǐng shǔ yíxià shùliàng.|Hãy đếm số lượng.|请 数 一下 数量',
     '所有的人都来了。|Suǒyǒu de rén dōu lái le.|Tất cả mọi người đều đến rồi.|所有 的 人 都 来 了',
-    '这个药一次吃两片。|Zhège yào yí cì chī liǎng piàn.|Thuốc này mỗi lần uống hai viên.|这个 药 一 次 吃 两 片',
+    '这种药一次吃两片。|Zhè zhǒng yào yí cì chī liǎng piàn.|Loại thuốc này mỗi lần uống hai viên.|这 种 药 一 次 吃 两 片',
     '我要去一趟银行。|Wǒ yào qù yí tàng yínháng.|Tôi phải đi ngân hàng một chuyến.|我 要 去 一 趟 银行'
   ]),
   unit('h4_27', 'HSK 4: Kế hoạch & thành công', 'Mục tiêu, tiếp tục, kết quả', '🎯', '#EF4444', [
@@ -964,7 +964,7 @@ addHsk('n28', [
     '正常|zhèngcháng|Bình thường (không lỗi)|🟢', '正确|zhèngquè|Đúng đắn|✅', '准确|zhǔnquè|Chính xác|🎯', '准|zhǔn|Chuẩn / Đúng|📏',
     '正式|zhèngshì|Chính thức|👔', '直接|zhíjiē|Trực tiếp|➡️', '顺利|shùnlì|Thuận lợi|⛵', '严格|yángé|Nghiêm khắc|📐',
     '严重|yánzhòng|Nghiêm trọng|🚨', '普通|pǔtōng|Phổ thông / Bình thường|⚪', '普遍|pǔbiàn|Phổ biến (rộng khắp)|🌐', '平常|píngcháng|Thường ngày|🏠',
-    '日常|rìcháng|Hằng ngày|📆', '流行|liúxíng|Thịnh hành|🔥', '有趣|yǒuqù|Thú vị (hay ho)|🎈', '有效|yǒuxiào|Có hiệu lực|💊',
+    '日常|rìcháng|Hằng ngày|📆', '流行|liúxíng|Thịnh hành|🔥', '有趣|yǒuqù|Thú vị (hay ho)|🎈', '有效|yǒuxiào|Có hiệu quả / Có hiệu lực|💊',
     '少见|shǎojiàn|Hiếm gặp|💎'
   ], [
     '请仔细检查。|Qǐng zǐxì jiǎnchá.|Hãy kiểm tra kỹ.|请 仔细 检查',
@@ -1013,7 +1013,7 @@ addHsk('n28', [
     '及时|jíshí|Kịp thời|🚑', '赶紧|gǎnjǐn|Mau chóng / Khẩn trương|💨', '赶快|gǎnkuài|Nhanh lên|🏃', '忽然|hūrán|Bỗng nhiên|⚡',
     '暂时|zànshí|Tạm thời|⏸️', '已|yǐ|Đã (văn viết)|✔️', '仍|réng|Vẫn (văn viết)|🔄', '仍然|réngrán|Vẫn còn|🔁',
     '再次|zàicì|Lần nữa|2️⃣', '重新|chóngxīn|Làm lại từ đầu|🔃', '首先|shǒuxiān|Trước tiên|🥇', '其次|qícì|Thứ hai là / Kế đến|🥈',
-    '接着|jiēzhe|Tiếp theo|➡️', '最终|zuìzhōng|Cuối cùng / Rốt cuộc|🏁', '到底|dàodǐ|Rốt cuộc (thì sao)|❓', '究竟|jiūjìng|Suy cho cùng|🧐',
+    '接着|jiēzhe|Tiếp theo|➡️', '最终|zuìzhōng|Cuối cùng / Rốt cuộc|🏁', '到底|dàodǐ|Rốt cuộc (thì sao)|❓', '究竟|jiūjìng|Rốt cuộc là / Suy cho cùng|🧐',
     '竟然|jìngrán|Thế mà lại / Không ngờ|😲', '同时|tóngshí|Đồng thời|👯', '等到|děngdào|Đợi đến khi|⌛', '时间表|shíjiānbiǎo|Thời gian biểu|🗓️'
   ], [
     '请重新做一遍。|Qǐng chóngxīn zuò yí biàn.|Hãy làm lại một lần nữa.|请 重新 做 一 遍',

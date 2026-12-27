@@ -389,7 +389,7 @@ addHsk('h4_43', [
   unit('h5_30', 'HSK 5: Khu vực & vị trí', 'Địa phương, ngoại ô, xung quanh, trung tâm', '📍', '#8B5CF6', [
     '当地|dāngdì|Nơi đó / Bản địa|🏘️', '本地|běndì|Bản địa / Ở đây|📌', '地区|dìqū|Khu vực|🗺️', '区域|qūyù|Vùng|🔲',
     '城区|chéngqū|Khu nội thành|🌆', '社区|shèqū|Cộng đồng dân cư|🏘️', '乡|xiāng|Quê / Xã|🌾', '乡村|xiāngcūn|Thôn quê|🛖',
-    '县|xiàn|Huyện|🏞️', '省会|shěnghuì|Tỉnh lỵ|🏛️', '欧洲|ōuzhōu|Châu Âu|🌍', '中外|zhōngwài|Trong và ngoài Trung Quốc|🌐',
+    '县|xiàn|Huyện|🏞️', '省会|shěnghuì|Tỉnh lỵ|🏛️', '欧洲|Ōuzhōu|Châu Âu|🌍', '中外|zhōngwài|Trong và ngoài Trung Quốc|🌐',
     '中心|zhōngxīn|Trung tâm|🎯', '内部|nèibù|Nội bộ / Bên trong|📥', '外部|wàibù|Bên ngoài (phần ngoài)|📤', '四周|sìzhōu|Bốn phía|⭕',
     '四处|sìchù|Khắp chốn|🧭', '场所|chǎngsuǒ|Nơi (công cộng)|🏟️', '现场|xiànchǎng|Hiện trường / Tại chỗ|🎪', '处|chù|Nơi / Chỗ|📍',
     '位于|wèiyú|Nằm ở|🗾', '位置|wèizhi|Vị trí|📌', '范围|fànwéi|Phạm vi|📐', '空间|kōngjiān|Không gian|🌌'
@@ -404,7 +404,7 @@ addHsk('h4_43', [
     '营业|yíngyè|Mở cửa bán hàng|🟢', '开业|kāiyè|Khai trương|🎉', '买卖|mǎimai|Buôn bán|🤝', '交易|jiāoyì|Giao dịch|💱',
     '进口|jìnkǒu|Nhập khẩu|🛬', '成本|chéngběn|Giá thành / Chi phí|🧾', '利润|lìrùn|Lợi nhuận|💹', '利益|lìyì|Lợi ích|⚖️',
     '投入|tóurù|Đầu tư vào / Bỏ công|💰', '资金|zījīn|Vốn|🏦', '资源|zīyuán|Tài nguyên / Nguồn lực|🛢️', '品牌|pǐnpái|Thương hiệu|🏷️',
-    '名牌|míngpái|Hàng hiệu|👜', '销售|xiāoshòu|Tiêu thụ / Bán hàng|🛍️', '销量|xiāoliàng|Doanh số|📊', '出售|chūshòu|Bán ra|🏠',
+    '名牌|míngpái|Hàng hiệu|👜', '销售|xiāoshòu|Tiêu thụ / Bán hàng|🛍️', '销量|xiāoliàng|Lượng bán ra / Doanh số|📊', '出售|chūshòu|Bán ra|🏠',
     '售价|shòujià|Giá bán|💲', '促销|cùxiāo|Khuyến mãi|🎈', '消费|xiāofèi|Tiêu dùng|💳', '消费者|xiāofèizhě|Người tiêu dùng|🧑',
     '需求|xūqiú|Nhu cầu|📋'
   ], [
@@ -456,7 +456,7 @@ addHsk('h4_43', [
   unit('h5_35', 'HSK 5: Pháp luật & an toàn', 'Vi phạm, bằng chứng, báo cảnh sát', '⚖️', '#6366F1', [
     '政府|zhèngfǔ|Chính phủ|🏛️', '政治|zhèngzhì|Chính trị|🗳️', '法院|fǎyuàn|Tòa án|⚖️', '合法|héfǎ|Hợp pháp|✅',
     '违法|wéifǎ|Phạm pháp|🚔', '违反|wéifǎn|Vi phạm|🚫', '遵守|zūnshǒu|Tuân thủ|🫡', '执行|zhíxíng|Chấp hành / Thực thi|📋',
-    '权|quán|Quyền|🔑', '权利|quánlì|Quyền lợi|📜', '义务|yìwù|Nghĩa vụ|🎗️', '证据|zhèngjù|Bằng chứng|🔍',
+    '权|quán|Quyền|🔑', '权利|quánlì|Quyền (được hưởng)|📜', '义务|yìwù|Nghĩa vụ|🎗️', '证据|zhèngjù|Bằng chứng|🔍',
     '证书|zhèngshū|Giấy chứng nhận / Chứng chỉ|🏅', '协议|xiéyì|Thỏa thuận|🤝', '签订|qiāndìng|Ký kết|✍️', '限制|xiànzhì|Hạn chế|⛔',
     '防|fáng|Phòng / Ngừa|🛡️', '防止|fángzhǐ|Ngăn ngừa|🧯', '阻止|zǔzhǐ|Ngăn cản|✋', '报警|bàojǐng|Báo cảnh sát|🚨',
     '危害|wēihài|Nguy hại|☠️', '威胁|wēixié|Đe dọa|😠', '骗|piàn|Lừa|🎭', '事故|shìgù|Sự cố / Tai nạn|💥'
@@ -786,14 +786,14 @@ addHsk('h4_43', [
   unit('h5_59', 'HSK 5: Trình bày & xuất hiện', 'Trưng bày, nổi bật, phổ cập', '🖼️', '#EF4444', [
     '展出|zhǎnchū|Trưng bày|🖼️', '展开|zhǎnkāi|Mở ra / Triển khai|📜', '展示|zhǎnshì|Phô bày / Giới thiệu|🪧', '展现|zhǎnxiàn|Bày ra / Thể hiện ra|🌅',
     '显示|xiǎnshì|Hiển thị|🖥️', '突出|tūchū|Nổi bật|⭐', '知名|zhīmíng|Có tiếng|📣', '普及|pǔjí|Phổ cập|📚',
-    '召开|zhàokāi|Triệu tập (họp)|📢', '引进|yǐnjìn|Đưa vào / Du nhập|📥', '出自|chūzì|Xuất phát từ|📖', '在场|zàichǎng|Có mặt tại chỗ|🙋',
+    '召开|zhàokāi|Tổ chức / Triệu tập (họp)|📢', '引进|yǐnjìn|Đưa vào / Du nhập|📥', '出自|chūzì|Xuất phát từ|📖', '在场|zàichǎng|Có mặt tại chỗ|🙋',
     '在内|zàinèi|Kể cả / Trong đó|📦', '在于|zàiyú|Ở chỗ|📍', '拥有|yōngyǒu|Sở hữu|🔑', '占|zhàn|Chiếm|🚩',
     '划|huá|Chèo / Vạch|🚣', '排列|páiliè|Sắp xếp (thứ tự)|🔢', '齐|qí|Đủ / Đều|✅', '顺|shùn|Thuận / Xuôi|🛶',
     '面向|miànxiàng|Hướng tới|🧭', '朝|cháo|Hướng về / Triều đại|🧭', '赏|shǎng|Thưởng / Ngắm|🌕', '生动|shēngdòng|Sinh động|🎨',
     '上下|shàngxià|Trên dưới|↕️', '将近|jiāngjìn|Gần (đến mức)|📏'
   ], [
     '人都到齐了吗？|Rén dōu dào qí le ma?|Mọi người đến đủ chưa?|人 都 到 齐 了 吗',
-    '会议明天召开。|Huìyì míngtiān zhàokāi.|Cuộc họp ngày mai được triệu tập.|会议 明天 召开',
+    '会议明天召开。|Huìyì míngtiān zhàokāi.|Cuộc họp sẽ được tổ chức vào ngày mai.|会议 明天 召开',
     '屏幕上显示错误。|Píngmù shàng xiǎnshì cuòwù.|Màn hình hiển thị lỗi.|屏幕 上 显示 错误',
     '他拥有自己的公司。|Tā yōngyǒu zìjǐ de gōngsī.|Anh ấy sở hữu công ty riêng.|他 拥有 自己 的 公司'
   ]),

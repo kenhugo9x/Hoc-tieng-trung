@@ -23,7 +23,7 @@ addHsk('h6_56', [
     '灵|líng|Linh nghiệm, nhạy|🎨', '猛|měng|Mạnh, dữ|🎨', '宁静|níngjìng|Yên bình|🎨', '潜在|qiánzài|Tiềm ẩn|🎨',
     '确凿|quèzáo|Xác thực|🎨', '衰弱|shuāiruò|Suy nhược|🎨', '通俗|tōngsú|Phổ thông dễ hiểu|🎨', '旺盛|wàngshèng|Dồi dào, sung mãn|🎨',
     '无穷|wúqióng|Vô tận|🎨', '显赫|xiǎnhè|Hiển hách|🎨', '新式|xīnshì|Kiểu mới|🎨', '虚假|xūjiǎ|Giả dối|🎨',
-    '隐形|yǐnxíng|Tàng hình|🎨', '长效|chángxiào|Hiệu quả lâu dài|🎨', '庄重|zhuāngzhòng|Trang trọng|🎨'
+    '隐形|yǐnxíng|Tàng hình|🎨', '长效|chángxiào|Hiệu quả lâu dài|🎨', '庄重|zhuāngzhòng|Trang trọng|🎨', '切身|qièshēn|Liên quan trực tiếp đến mình|🎨'
   ], [
     '这个箱子太笨重了。|Zhège xiāngzi tài bènzhòng le.|Cái va-li này quá cồng kềnh.|这个 箱子 太 笨重 了',
     '灿烂的阳光照进房间。|Cànlàn de yángguāng zhào jìn fángjiān.|Ánh nắng rực rỡ chiếu vào phòng.|灿烂 的 阳光 照 进 房间',
@@ -254,7 +254,7 @@ addHsk('h6_56', [
     '捏|niē|Nặn, véo|✋', '劈|pī|Bổ, chẻ|✋', '切除|qiēchú|Cắt bỏ|✋', '揉|róu|Xoa, nhào|✋',
     '踏|tà|Giẫm, đặt chân|✋', '拴|shuān|Buộc, cột|✋', '腾|téng|Dành ra, bay vọt|✋', '舔|tiǎn|Liếm|✋',
     '挽|wǎn|Khoác, kéo, xắn|✋', '悬挂|xuánguà|Treo|✋', '遗失|yíshī|Đánh mất|✋', '沾|zhān|Dính, thấm|✋',
-    '遮盖|zhēgài|Che phủ|✋'
+    '遮盖|zhēgài|Che phủ|✋', '磨|mó|Mài|✋'
   ], [
     '妈妈抚摸着孩子的头。|Māma fǔmō zhe háizi de tóu.|Mẹ vuốt ve đầu con.|妈妈 抚摸 着 孩子 的 头',
     '请不要触摸这幅画。|Qǐng búyào chùmō zhè fú huà.|Xin đừng chạm vào bức tranh này.|请 不要 触摸 这 幅 画',
@@ -265,9 +265,9 @@ addHsk('h6_56', [
     '裁|cái|Cắt (vải, giấy)|🧵', '凳子|dèngzi|Ghế đẩu|🧵', '服饰|fúshì|Trang phục và phụ kiện|🧵', '更衣室|gēngyīshì|Phòng thay đồ|🧵',
     '棺材|guāncai|Quan tài|🧵', '摆设|bǎishe|Đồ bày biện|🧵', '夹子|jiāzi|Cái kẹp|🧵', '框|kuàng|Khung|🧵',
     '冷气|lěngqì|Khí lạnh, điều hòa|🧵', '炉子|lúzi|Bếp lò|🧵', '墨|mò|Mực (mài)|🧵', '皮革|pígé|Da thuộc|🧵',
-    '器械|qìxiè|Dụng cụ, khí cụ|🧵', '沙龙|shālóng|Buổi gặp gỡ văn nghệ, salon|🧵', '实物|shíwù|Vật thật|🧵', '熨|yùn|Là, ủi|🧵',
-    '丝|sī|Tơ, sợi|🧵', '天平|tiānpíng|Cái cân đĩa|🧵', '微波炉|wēibōlú|Lò vi sóng|🧵', '镶嵌|xiāngqiàn|Khảm nạm|🧵',
-    '遗物|yíwù|Di vật|🧵', '油漆|yóuqī|Nước sơn|🧵', '钟|zhōng|Đồng hồ, chuông|🧵'
+    '器械|qìxiè|Dụng cụ, khí cụ|🧵', '实物|shíwù|Vật thật|🧵', '熨|yùn|Là, ủi|🧵', '丝|sī|Tơ, sợi|🧵',
+    '天平|tiānpíng|Cái cân đĩa|🧵', '微波炉|wēibōlú|Lò vi sóng|🧵', '镶嵌|xiāngqiàn|Khảm nạm|🧵', '遗物|yíwù|Di vật|🧵',
+    '油漆|yóuqī|Nước sơn|🧵', '钟|zhōng|Đồng hồ, chuông|🧵'
   ], [
     '钥匙在抽屉里。|Yàoshi zài chōuti lǐ.|Chìa khóa ở trong ngăn kéo.|钥匙 在 抽屉 里',
     '请把窗帘打开。|Qǐng bǎ chuānglián dǎkāi.|Xin mở rèm cửa ra.|请 把 窗帘 打开',
@@ -279,7 +279,7 @@ addHsk('h6_56', [
     '繁体字|fántǐzì|Chữ phồn thể|💬', '讽刺|fěngcì|Châm biếm|💬', '寒暄|hánxuān|Hỏi han xã giao|💬', '呼唤|hūhuàn|Kêu gọi, vẫy gọi|💬',
     '谎话|huǎnghuà|Lời nói dối|💬', '简称|jiǎnchēng|Gọi tắt|💬', '久仰|jiǔyǎng|Nghe danh đã lâu|💬', '口气|kǒuqì|Khẩu khí, giọng|💬',
     '朗诵|lǎngsòng|Ngâm, đọc diễn cảm|💬', '论述|lùnshù|Trình bày và phân tích|💬', '呐喊|nàhǎn|Hò hét|💬', '篇幅|piānfu|Độ dài bài|💬',
-    '声称|shēngchēng|Tuyên bố rằng|💬', '俗语|súyǔ|Thành ngữ dân gian|💬', '通顺|tōngshùn|Suôn (câu văn)|💬', '文|wén|Văn, chữ|💬',
+    '声称|shēngchēng|Tuyên bố rằng|💬', '俗语|súyǔ|Tục ngữ, câu nói dân gian|💬', '通顺|tōngshùn|Suôn (câu văn)|💬', '文|wén|Văn, chữ|💬',
     '宣读|xuāndú|Đọc công khai|💬', '言论|yánlùn|Ngôn luận|💬', '译|yì|Dịch|💬', '寓意|yùyì|Ngụ ý|💬',
     '赞许|zànxǔ|Tán dương, đồng tình|💬', '致辞|zhìcí|Đọc diễn văn|💬', '追问|zhuīwèn|Gặng hỏi|💬'
   ], [
@@ -304,7 +304,7 @@ addHsk('h6_56', [
   ]),
   unit('h7_22', 'HSK 7–9: Suy nghĩ & nhận thức 1', 'Ý tưởng, phán đoán, trí nhớ', '💡', '#6366F1', [
     '辨认|biànrèn|Nhận ra, nhận diện|💡', '低估|dīgū|Đánh giá thấp|💡', '点子|diǎnzi|Ý tưởng|💡', '本意|běnyì|Ý ban đầu|💡',
-    '侧重|cèzhòng|Thiên về|💡', '出发点|chūfādiǎn|Điểm xuất phát|💡', '错觉|cuòjué|Ảo giác|💡', '断定|duàndìng|Khẳng định chắc|💡',
+    '侧重|cèzhòng|Thiên về|💡', '出发点|chūfādiǎn|Điểm xuất phát|💡', '错觉|cuòjué|Cảm giác sai, nhầm tưởng|💡', '断定|duàndìng|Khẳng định chắc|💡',
     '感性|gǎnxìng|Cảm tính|💡', '顾及|gùjí|Lo tới, để ý tới|💡', '回首|huíshǒu|Ngoảnh đầu nhìn lại|💡', '计|jì|Kế, tính|💡',
     '见解|jiànjiě|Quan điểm, cách nhìn|💡', '解析|jiěxī|Phân tích lý giải|💡', '考量|kǎoliáng|Suy xét cân nhắc|💡', '领悟|lǐngwù|Lĩnh ngộ|💡',
     '论证|lùnzhèng|Chứng minh bằng lập luận|💡', '秘诀|mìjué|Bí quyết (thành công)|💡', '脑海|nǎohǎi|Tâm trí|💡', '偏向|piānxiàng|Thiên vị|💡',
@@ -366,7 +366,7 @@ addHsk('h6_56', [
     '遛|liù|Dắt đi dạo|🏅', '名次|míngcì|Thứ hạng|🏅', '扑克|pūkè|Bài tú-lơ-khơ|🏅', '强项|qiángxiàng|Thế mạnh, môn tủ|🏅',
     '入场|rùchǎng|Vào sân, vào cửa|🏅', '赛车|sàichē|Đua xe|🏅', '胜出|shèngchū|Chiến thắng (vòng thi)|🏅', '食宿|shísù|Ăn ở|🏅',
     '耍|shuǎ|Chơi, giở trò|🏅', '体能|tǐnéng|Thể lực|🏅', '徒步|túbù|Đi bộ đường dài|🏅', '席|xí|Chiếu, bàn tiệc|🏅',
-    '勋章|xūnzhāng|Huân chương|🏅', '预赛|yùsài|Vòng loại|🏅', '征|zhēng|Chinh phạt / Trưng thu|🏅', '转悠|zhuànyou|Đi loanh quanh|🏅'
+    '勋章|xūnzhāng|Huân chương|🏅', '预赛|yùsài|Vòng loại|🏅', '转悠|zhuànyou|Đi loanh quanh|🏅'
   ], [
     '最后一百米，他开始冲刺。|Zuìhòu yìbǎi mǐ, tā kāishǐ chōngcì.|Một trăm mét cuối, anh ấy bắt đầu nước rút.|最后 一百 米 他 开始 冲刺',
     '我们队夺冠了！|Wǒmen duì duóguàn le!|Đội chúng ta vô địch rồi!|我们 队 夺冠 了',
@@ -623,7 +623,8 @@ addHsk('h6_56', [
     '口径|kǒujìng|Cỡ nòng / Cách nói thống nhất|🧩', '里程碑|lǐchéngbēi|Cột mốc|🧩', '灵魂|línghún|Linh hồn|🧩', '矛头|máotóu|Mũi nhọn (công kích)|🧩',
     '名义|míngyì|Danh nghĩa|🧩', '屏障|píngzhàng|Lá chắn|🧩', '权威|quánwēi|Uy quyền, có thẩm quyền|🧩', '神仙|shénxiān|Thần tiên|🧩',
     '声势|shēngshì|Thanh thế|🧩', '事态|shìtài|Tình thế|🧩', '疏忽|shūhu|Sơ suất, lơ là|🧩', '威力|wēilì|Uy lực|🧩',
-    '写照|xiězhào|Sự phản ánh chân thực|🧩', '余地|yúdì|Khoảng trống xoay xở|🧩', '兆头|zhàotou|Điềm|🧩', '主体|zhǔtǐ|Chủ thể, phần chính|🧩'
+    '写照|xiězhào|Sự phản ánh chân thực|🧩', '余地|yúdì|Khoảng trống xoay xở|🧩', '兆头|zhàotou|Điềm|🧩', '主体|zhǔtǐ|Chủ thể, phần chính|🧩',
+    '风气|fēngqì|Nếp sống, phong khí|🧩'
   ], [
     '我知道他的处境。|Wǒ zhīdào tā de chǔjìng.|Tôi biết hoàn cảnh của anh ấy.|我 知道 他 的 处境',
     '做事要有底线。|Zuò shì yào yǒu dǐxiàn.|Làm việc phải có giới hạn.|做 事 要 有 底线',
@@ -649,10 +650,10 @@ addHsk('h6_56', [
     '哺乳|bǔrǔ|Cho bú|👪', '传人|chuánrén|Truyền nhân|👪', '爹|diē|Cha|👪', '富翁|fùwēng|Người giàu, triệu phú|👪',
     '寡妇|guǎfu|Góa phụ|👪', '贵族|guìzú|Quý tộc|👪', '皇室|huángshì|Hoàng thất|👪', '继父|jìfù|Cha dượng|👪',
     '家政|jiāzhèng|Việc giúp việc nhà|👪', '楷模|kǎimó|Gương mẫu|👪', '老乡|lǎoxiāng|Đồng hương|👪', '流浪|liúlàng|Lang thang|👪',
-    '牧民|mùmín|Dân du mục|👪', '奴隶|núlì|Nô lệ|👪', '切身|qièshēn|Liên quan trực tiếp đến mình|👪', '僧人|sēngrén|Nhà sư|👪',
-    '绅士|shēnshì|Quý ông lịch lãm|👪', '收养|shōuyǎng|Nhận con nuôi|👪', '团员|tuányuán|Đoàn viên|👪', '文人|wénrén|Văn nhân|👪',
-    '小丑|xiǎochǒu|Chú hề|👪', '姓氏|xìngshì|Họ|👪', '摇篮|yáolán|Nôi|👪', '渔民|yúmín|Ngư dân|👪',
-    '战友|zhànyǒu|Chiến hữu|👪', '住户|zhùhù|Hộ dân|👪', '宗|zōng|Dòng họ, tông|👪'
+    '牧民|mùmín|Dân du mục|👪', '奴隶|núlì|Nô lệ|👪', '僧人|sēngrén|Nhà sư|👪', '绅士|shēnshì|Quý ông lịch lãm|👪',
+    '收养|shōuyǎng|Nhận con nuôi|👪', '团员|tuányuán|Đoàn viên|👪', '文人|wénrén|Văn nhân|👪', '小丑|xiǎochǒu|Chú hề|👪',
+    '姓氏|xìngshì|Họ|👪', '摇篮|yáolán|Nôi|👪', '渔民|yúmín|Ngư dân|👪', '战友|zhànyǒu|Chiến hữu|👪',
+    '住户|zhùhù|Hộ dân|👪', '宗|zōng|Dòng họ, tông|👪'
   ], [
     '他们去年成家了。|Tāmen qùnián chéngjiā le.|Năm ngoái họ đã lập gia đình.|他们 去年 成家 了',
     '这个歌手有很多粉丝。|Zhège gēshǒu yǒu hěn duō fěnsī.|Ca sĩ này có nhiều người hâm mộ.|这个 歌手 有 很 多 粉丝',
@@ -667,7 +668,7 @@ addHsk('h6_56', [
     '扭头|niǔtóu|Ngoảnh đầu|✋', '撇|piě|Ném / Nét phẩy|✋', '切割|qiēgē|Cắt|✋', '扫除|sǎochú|Quét dọn|✋',
     '驮|tuó|Cõng, thồ|✋', '耸|sǒng|Dựng, nhún (vai)|✋', '剔除|tīchú|Gạt bỏ|✋', '捅|tǒng|Chọc, thọc|✋',
     '捂|wǔ|Bịt, che|✋', '寻|xún|Tìm|✋', '倚|yǐ|Dựa, tựa|✋', '斩|zhǎn|Chém|✋',
-    '置|zhì|Đặt, sắm|✋'
+    '置|zhì|Đặt, sắm|✋', '贮藏|zhùcáng|Cất trữ|✋'
   ], [
     '球在地上滚动。|Qiú zài dìshang gǔndòng.|Quả bóng lăn trên mặt đất.|球 在 地上 滚动',
     '请用力搅拌。|Qǐng yònglì jiǎobàn.|Hãy khuấy mạnh.|请 用力 搅拌',
@@ -779,7 +780,7 @@ addHsk('h6_56', [
     '礼服|lǐfú|Lễ phục|🧵', '马桶|mǎtǒng|Bồn cầu|🧵', '墨水|mòshuǐ|Mực nước|🧵', '漆|qī|Sơn|🧵',
     '寝室|qǐnshì|Phòng ký túc xá|🧵', '纱|shā|Sợi, vải màn|🧵', '收音机|shōuyīnjī|Máy thu thanh, radio|🧵', '梳子|shūzi|Cái lược|🧵',
     '算盘|suànpán|Bàn tính|🧵', '筒|tǒng|Ống|🧵', '温度计|wēndùjì|Nhiệt kế|🧵', '绣|xiù|Thêu|🧵',
-    '易拉罐|yìlāguàn|Lon (nước)|🧵', '玉|yù|Ngọc|🧵', '贮藏|zhùcáng|Cất trữ|🧵'
+    '易拉罐|yìlāguàn|Lon (nước)|🧵', '玉|yù|Ngọc|🧵'
   ], [
     '地板很干净。|Dìbǎn hěn gānjìng.|Sàn nhà rất sạch.|地板 很 干净',
     '用肥皂洗手吧。|Yòng féizào xǐshǒu ba.|Rửa tay bằng xà phòng đi.|用 肥皂 洗手 吧',
@@ -808,7 +809,7 @@ addHsk('h6_56', [
     '年画|niánhuà|Tranh Tết|🎭', '片段|piànduàn|Đoạn trích|🎭', '情调|qíngdiào|Không khí lãng mạn, gu|🎭', '哨|shào|Còi, huýt sáo|🎭',
     '抒情|shūqíng|Trữ tình|🎭', '投稿|tóugǎo|Gửi bài|🎭', '舞|wǔ|Múa|🎭', '虚构|xūgòu|Hư cấu|🎭',
     '旋律|xuánlǜ|Giai điệu|🎭', '银幕|yínmù|Màn bạc|🎭', '原创|yuánchuàng|Nguyên tác, tự sáng tác|🎭', '正版|zhèngbǎn|Bản quyền chính thức|🎭',
-    '转播|zhuǎnbō|Tiếp sóng|🎭'
+    '转播|zhuǎnbō|Tiếp sóng|🎭', '沙龙|shālóng|Buổi gặp gỡ văn nghệ, salon|🎭'
   ], [
     '门口贴着一副对联。|Ménkǒu tiē zhe yí fù duìlián.|Trước cửa dán một đôi câu đối.|门口 贴 着 一 副 对联',
     '弟弟会弹吉他。|Dìdi huì tán jítā.|Em trai biết chơi ghi-ta.|弟弟 会 弹 吉他',
@@ -909,7 +910,7 @@ addHsk('h6_56', [
     '民用|mínyòng|Dân dụng|🏛️', '侵略|qīnlüè|Xâm lược|🏛️', '社会主义|shèhuìzhǔyì|Chủ nghĩa xã hội|🏛️', '首府|shǒufǔ|Thủ phủ|🏛️',
     '坦克|tǎnkè|Xe tăng|🏛️', '推翻|tuīfān|Lật đổ, bác bỏ|🏛️', '威慑|wēishè|Răn đe|🏛️', '协定|xiédìng|Hiệp định|🏛️',
     '压迫|yāpò|Áp bức|🏛️', '元首|yuánshǒu|Nguyên thủ quốc gia|🏛️', '战役|zhànyì|Chiến dịch|🏛️', '政权|zhèngquán|Chính quyền|🏛️',
-    '驻|zhù|Đóng, đồn trú|🏛️'
+    '驻|zhù|Đóng, đồn trú|🏛️', '征|zhēng|Chinh phạt / Trưng thu|🏛️'
   ], [
     '他对军事很感兴趣。|Tā duì jūnshì hěn gǎnxìngqù.|Anh ấy rất hứng thú với quân sự.|他 对 军事 很 感兴趣',
     '这个领袖很受欢迎。|Zhège lǐngxiù hěn shòu huānyíng.|Vị lãnh tụ này rất được yêu mến.|这个 领袖 很 受 欢迎',
@@ -1150,7 +1151,7 @@ addHsk('h6_56', [
     '继|jì|Tiếp nối|⏱️', '尽情|jìnqíng|Thỏa sức|⏱️', '牢牢|láoláo|Chặt, vững|⏱️', '临|lín|Kề, sắp|⏱️',
     '乃至|nǎizhì|Thậm chí tới|⏱️', '颇|pō|Khá là (văn)|⏱️', '情愿|qíngyuàn|Tình nguyện, thà|⏱️', '稍稍|shāoshāo|Hơi, chút ít|⏱️',
     '首批|shǒupī|Đợt đầu|⏱️', '私自|sīzì|Tự ý (lén)|⏱️', '同期|tóngqī|Cùng kỳ|⏱️', '往常|wǎngcháng|Mọi khi|⏱️',
-    '无故|wúgù|Không lý do|⏱️', '幸亏|xìngkuī|Cũng may|⏱️', '一晃|yìhuǎng|Thoáng cái|⏱️', '依|yī|Dựa theo|⏱️',
+    '无故|wúgù|Không lý do|⏱️', '幸亏|xìngkuī|Cũng may|⏱️', '一晃|yíhuàng|Thoáng cái|⏱️', '依|yī|Dựa theo|⏱️',
     '尤为|yóuwéi|Đặc biệt là|⏱️', '预先|yùxiān|Trước, sẵn|⏱️', '照例|zhàolì|Theo lệ|⏱️', '昼夜|zhòuyè|Ngày đêm|⏱️',
     '自行|zìxíng|Tự mình|⏱️'
   ], [
@@ -1230,13 +1231,13 @@ addHsk('h6_56', [
   ]),
   unit('h7_87', 'HSK 7–9: Thiên nhiên & sinh vật 4', 'Trời đất, sông núi, cây, con vật', '🌿', '#14B8A6', [
     '荷花|héhuā|Hoa sen|🌿', '瀑布|pùbù|Thác nước|🌿', '清澈|qīngchè|Trong vắt|🌿', '贝壳|bèiké|Vỏ sò|🌿',
-    '赤道|chìdào|Xích đạo|🌿', '倒塌|dǎotā|Sập, đổ|🌿', '发源地|fāyuándì|Nơi khởi nguồn|🌿', '风气|fēngqì|Nếp sống, phong khí|🌿',
-    '怪物|guàiwu|Quái vật|🌿', '害虫|hàichóng|Sâu bọ có hại|🌿', '化肥|huàféi|Phân hóa học|🌿', '龟|guī|Con rùa|🌿',
-    '荆棘|jīngjí|Gai góc|🌿', '枯竭|kūjié|Cạn kiệt|🌿', '流淌|liútǎng|Tuôn chảy|🌿', '茂密|màomì|Rậm rạp|🌿',
-    '牡丹|mǔdan|Hoa mẫu đơn|🌿', '飘扬|piāoyáng|Tung bay|🌿', '迁徙|qiānxǐ|Di trú|🌿', '山川|shānchuān|Núi sông|🌿',
-    '盛产|shèngchǎn|Sản xuất nhiều|🌿', '树荫|shùyīn|Bóng cây|🌿', '饲养|sìyǎng|Chăn nuôi|🌿', '汪洋|wāngyáng|Biển cả mênh mông|🌿',
-    '乌云|wūyún|Mây đen|🌿', '猩猩|xīngxing|Đười ươi, vượn lớn|🌿', '驯|xùn|Thuần hóa|🌿', '妖怪|yāoguài|Yêu quái|🌿',
-    '杂交|zájiāo|Lai tạo|🌿', '照耀|zhàoyào|Chiếu rọi|🌿', '注|zhù|Rót, chú|🌿'
+    '赤道|chìdào|Xích đạo|🌿', '倒塌|dǎotā|Sập, đổ|🌿', '发源地|fāyuándì|Nơi khởi nguồn|🌿', '怪物|guàiwu|Quái vật|🌿',
+    '害虫|hàichóng|Sâu bọ có hại|🌿', '化肥|huàféi|Phân hóa học|🌿', '龟|guī|Con rùa|🌿', '荆棘|jīngjí|Gai góc|🌿',
+    '枯竭|kūjié|Cạn kiệt|🌿', '流淌|liútǎng|Tuôn chảy|🌿', '茂密|màomì|Rậm rạp|🌿', '牡丹|mǔdan|Hoa mẫu đơn|🌿',
+    '飘扬|piāoyáng|Tung bay|🌿', '迁徙|qiānxǐ|Di trú|🌿', '山川|shānchuān|Núi sông|🌿', '盛产|shèngchǎn|Sản xuất nhiều|🌿',
+    '树荫|shùyīn|Bóng cây|🌿', '饲养|sìyǎng|Chăn nuôi|🌿', '汪洋|wāngyáng|Biển cả mênh mông|🌿', '乌云|wūyún|Mây đen|🌿',
+    '猩猩|xīngxing|Đười ươi, vượn lớn|🌿', '驯|xùn|Thuần hóa|🌿', '妖怪|yāoguài|Yêu quái|🌿', '杂交|zájiāo|Lai tạo|🌿',
+    '照耀|zhàoyào|Chiếu rọi|🌿', '注|zhù|Rót, chú|🌿'
   ], [
     '荷花开了，真漂亮。|Héhuā kāi le, zhēn piàoliang.|Hoa sen nở rồi, đẹp thật.|荷花 开 了 真 漂亮',
     '这座山上有瀑布。|Zhè zuò shān shàng yǒu pùbù.|Trên ngọn núi này có thác nước.|这 座 山 上 有 瀑布',
@@ -1323,7 +1324,8 @@ addHsk('h6_56', [
     '裂|liè|Nứt|🔄', '蔓延|mànyán|Lan tràn|🔄', '抹杀|mǒshā|Xóa sạch, phủ nhận|🔄', '浓缩|nóngsuō|Cô đặc|🔄',
     '破灭|pòmiè|Tan vỡ (ước mơ)|🔄', '日趋|rìqū|Ngày một|🔄', '渗透|shèntòu|Thẩm thấu|🔄', '收缩|shōusuō|Co lại|🔄',
     '提速|tísù|Tăng tốc|🔄', '脱离|tuōlí|Thoát khỏi|🔄', '吸纳|xīnà|Thu hút, tiếp nạp|🔄', '陷|xiàn|Lún, sa vào|🔄',
-    '延缓|yánhuǎn|Làm chậm lại|🔄', '酝酿|yùnniàng|Ủ, chuẩn bị chín muồi|🔄', '致|zhì|Gây ra, gửi đến|🔄', '重合|chónghé|Trùng khít|🔄'
+    '延缓|yánhuǎn|Làm chậm lại|🔄', '酝酿|yùnniàng|Ủ, chuẩn bị chín muồi|🔄', '致|zhì|Gây ra, gửi đến|🔄', '重合|chónghé|Trùng khít|🔄',
+    '溢|yì|Tràn ra|🔄'
   ], [
     '这个工程被搁置了。|Zhège gōngchéng bèi gēzhì le.|Công trình này bị gác lại.|这个 工程 被 搁置 了',
     '这种动物灭绝了。|Zhè zhǒng dòngwù mièjué le.|Loài động vật này đã tuyệt chủng.|这 种 动物 灭绝 了',
@@ -1374,12 +1376,12 @@ addHsk('h6_56', [
   ]),
   unit('h7_97', 'HSK 7–9: Đồ vật & trang phục 3', 'Vật dụng, vải vóc, trang sức', '🧵', '#EC4899', [
     '旗袍|qípáo|Sườn xám|🧵', '丝绸|sīchóu|Lụa|🧵', '毯子|tǎnzi|Chăn mỏng|🧵', '背面|bèimiàn|Mặt sau|🧵',
-    '锤|chuí|Cái búa|🧵', '钉子|dīngzi|Cái đinh|🧵', '附|fù|Kèm, phụ|🧵', '钩|gōu|Cái móc|🧵',
-    '火炬|huǒjù|Đuốc|🧵', '缝|féng|Khâu, may|🧵', '架子|jiàzi|Giá, khung / Vẻ ta đây|🧵', '蜡|là|Sáp|🧵',
-    '帘子|liánzi|Rèm, mành|🧵', '膜|mó|Màng, miếng dán|🧵', '纽扣|niǔkòu|Cúc áo|🧵', '气泡|qìpào|Bong bóng khí|🧵',
-    '取暖|qǔnuǎn|Sưởi ấm|🧵', '绳子|shéngzi|Dây thừng|🧵', '手帕|shǒupà|Khăn tay|🧵', '水晶|shuǐjīng|Thạch anh, pha lê|🧵',
-    '陶瓷|táocí|Gốm sứ|🧵', '玩意儿|wányìr|Món đồ, thứ|🧵', '蚊帐|wénzhàng|Màn chống muỗi|🧵', '靴子|xuēzi|Ủng, bốt|🧵',
-    '音响|yīnxiǎng|Dàn âm thanh|🧵', '盏|zhǎn|Cây, ngọn (lượng từ đèn)|🧵', '装扮|zhuāngbàn|Trang điểm, hóa trang|🧵'
+    '锤|chuí|Cái búa|🧵', '钉子|dīngzi|Cái đinh|🧵', '钩|gōu|Cái móc|🧵', '火炬|huǒjù|Đuốc|🧵',
+    '缝|féng|Khâu, may|🧵', '架子|jiàzi|Giá, khung / Vẻ ta đây|🧵', '蜡|là|Sáp|🧵', '帘子|liánzi|Rèm, mành|🧵',
+    '膜|mó|Màng, miếng dán|🧵', '纽扣|niǔkòu|Cúc áo|🧵', '气泡|qìpào|Bong bóng khí|🧵', '取暖|qǔnuǎn|Sưởi ấm|🧵',
+    '绳子|shéngzi|Dây thừng|🧵', '手帕|shǒupà|Khăn tay|🧵', '水晶|shuǐjīng|Thạch anh, pha lê|🧵', '陶瓷|táocí|Gốm sứ|🧵',
+    '玩意儿|wányìr|Món đồ, thứ|🧵', '蚊帐|wénzhàng|Màn chống muỗi|🧵', '靴子|xuēzi|Ủng, bốt|🧵', '音响|yīnxiǎng|Dàn âm thanh|🧵',
+    '盏|zhǎn|Cây, ngọn (lượng từ đèn)|🧵', '装扮|zhuāngbàn|Trang điểm, hóa trang|🧵'
   ], [
     '她今天穿了一件旗袍。|Tā jīntiān chuān le yí jiàn qípáo.|Hôm nay cô ấy mặc một chiếc sườn xám.|她 今天 穿 了 一 件 旗袍',
     '这件衣服是丝绸的。|Zhè jiàn yīfu shì sīchóu de.|Bộ quần áo này bằng lụa.|这 件 衣服 是 丝绸 的',
@@ -1391,7 +1393,7 @@ addHsk('h6_56', [
     '反问|fǎnwèn|Hỏi vặn lại|💬', '更正|gēngzhèng|Đính chính|💬', '哼|hēng|Hừ / Ngân nga|💬', '呼声|hūshēng|Tiếng hô, nguyện vọng|💬',
     '活该|huógāi|Đáng đời|💬', '借口|jièkǒu|Cái cớ|💬', '可不是|kěbushì|Còn gì nữa, đúng thế|💬', '夸耀|kuāyào|Khoe khoang|💬',
     '离谱儿|lípǔr|Quá đáng, vô lý|💬', '谜语|míyǔ|Câu đố (để đoán)|💬', '抨击|pēngjī|Chỉ trích kịch liệt|💬', '嚷|rǎng|La hét|💬',
-    '说不上|shuōbushàng|Không nói rõ được, chưa thể coi là|💬', '提纲|tígāng|Dàn ý|💬', '外号|wàihào|Tên lóng|💬', '絮叨|xùdao|Nói lải nhải|💬',
+    '说不上|shuōbushàng|Không nói rõ được, chưa thể coi là|💬', '提纲|tígāng|Dàn ý|💬', '外号|wàihào|Biệt hiệu, tên gọi đùa|💬', '絮叨|xùdao|Nói lải nhải|💬',
     '炫耀|xuànyào|Khoe mẽ|💬', '演说|yǎnshuō|Diễn thuyết|💬', '预言|yùyán|Tiên tri|💬', '曰|yuē|Nói rằng (văn ngôn)|💬',
     '摘要|zhāiyào|Tóm tắt, trích yếu|💬', '注释|zhùshì|Chú thích|💬', '字眼|zìyǎn|Từ ngữ, câu chữ|💬'
   ], [
@@ -1676,7 +1678,8 @@ addHsk('h6_56', [
     '流失|liúshī|Thất thoát|🔄', '没落|mòluò|Suy tàn|🔄', '纳入|nàrù|Đưa vào (khuôn khổ)|🔄', '攀升|pānshēng|Leo thang|🔄',
     '破碎|pòsuì|Vỡ vụn|🔄', '融|róng|Tan, hòa vào|🔄', '省略|shěnglüè|Lược bớt|🔄', '降临|jiànglín|Giáng xuống, đến|🔄',
     '停滞|tíngzhì|Đình trệ|🔄', '脱落|tuōluò|Rụng, bong|🔄', '熄灭|xīmiè|Tắt (lửa, đèn)|🔄', '消|xiāo|Tan, tiêu|🔄',
-    '衍生|yǎnshēng|Phái sinh|🔄', '蕴藏|yùncáng|Ẩn chứa|🔄', '致使|zhìshǐ|Làm cho, khiến cho|🔄', '重现|chóngxiàn|Xuất hiện lại|🔄'
+    '衍生|yǎnshēng|Phái sinh|🔄', '蕴藏|yùncáng|Ẩn chứa|🔄', '致使|zhìshǐ|Làm cho, khiến cho|🔄', '重现|chóngxiàn|Xuất hiện lại|🔄',
+    '塌|tā|Sụp, xẹp|🔄'
   ], [
     '这份合同今天生效。|Zhè fèn hétong jīntiān shēngxiào.|Hợp đồng này hôm nay có hiệu lực.|这 份 合同 今天 生效',
     '我们在拓展市场。|Wǒmen zài tuòzhǎn shìchǎng.|Chúng tôi đang mở mang thị trường.|我们 在 拓展 市场',
@@ -1800,8 +1803,8 @@ addHsk('h6_56', [
     '罐头|guàntou|Đồ hộp|🍲', '红薯|hóngshǔ|Khoai lang|🍲', '伙食|huǒshí|Cơm nước|🍲', '糊|hú|Cháy khét / Dán|🍲',
     '煎|jiān|Rán, chiên|🍲', '酒楼|jiǔlóu|Tửu lầu, nhà hàng|🍲', '啃|kěn|Gặm|🍲', '卤味|lǔwèi|Đồ kho, đồ luộc nước dùng|🍲',
     '酿造|niàngzào|Ủ, chưng cất|🍲', '沏|qī|Pha (trà)|🍲', '柿子|shìzi|Quả hồng|🍲', '酥|sū|Giòn xốp|🍲',
-    '蒜|suàn|Tỏi|🍲', '香料|xiāngliào|Hương liệu|🍲', '酗酒|xùjiǔ|Nghiện rượu, nát rượu|🍲', '溢|yì|Tràn ra|🍲',
-    '渣|zhā|Bã, cặn|🍲', '正宗|zhèngzōng|Chính tông, chuẩn vị|🍲'
+    '蒜|suàn|Tỏi|🍲', '香料|xiāngliào|Hương liệu|🍲', '酗酒|xùjiǔ|Nghiện rượu, nát rượu|🍲', '渣|zhā|Bã, cặn|🍲',
+    '正宗|zhèngzōng|Chính tông, chuẩn vị|🍲'
   ], [
     '请少放一点儿味精。|Qǐng shǎo fàng yìdiǎnr wèijīng.|Xin cho ít bột ngọt thôi.|请 少 放 一点儿 味精',
     '这条鱼很鲜美。|Zhè tiáo yú hěn xiānměi.|Con cá này rất tươi ngon.|这 条 鱼 很 鲜美',
@@ -1882,10 +1885,10 @@ addHsk('h6_56', [
     '水龙头|shuǐlóngtóu|Vòi nước|🧵', '制服|zhìfú|Đồng phục|🧵', '帐篷|zhàngpeng|Lều|🧵', '编织|biānzhī|Đan, dệt|🧵',
     '地毯|dìtǎn|Thảm|🧵', '定做|dìngzuò|Đặt làm|🧵', '缸|gāng|Vại, bể|🧵', '拐杖|guǎizhàng|Gậy chống|🧵',
     '把手|bǎshou|Tay nắm cửa|🧵', '杆|gān|Cột, sào|🧵', '嫁妆|jiàzhuang|Của hồi môn|🧵', '蜡烛|làzhú|Nến|🧵',
-    '笼子|lóngzi|Cái lồng|🧵', '磨|mó|Mài|🧵', '泡沫|pàomò|Bọt / Bong bóng|🧵', '器材|qìcái|Dụng cụ, thiết bị|🧵',
-    '容器|róngqì|Đồ đựng|🧵', '时装|shízhuāng|Thời trang (quần áo)|🧵', '首饰|shǒushì|Đồ trang sức|🧵', '睡袋|shuìdài|Túi ngủ|🧵',
-    '梯子|tīzi|Cái thang|🧵', '望远镜|wàngyuǎnjìng|Kính viễn vọng, ống nhòm|🧵', '镶|xiāng|Khảm, viền|🧵', '衣裳|yīshang|Quần áo|🧵',
-    '印章|yìnzhāng|Con dấu|🧵', '织|zhī|Dệt, đan|🧵', '钻石|zuànshí|Kim cương|🧵'
+    '笼子|lóngzi|Cái lồng|🧵', '泡沫|pàomò|Bọt / Bong bóng|🧵', '器材|qìcái|Dụng cụ, thiết bị|🧵', '容器|róngqì|Đồ đựng|🧵',
+    '时装|shízhuāng|Thời trang (quần áo)|🧵', '首饰|shǒushì|Đồ trang sức|🧵', '睡袋|shuìdài|Túi ngủ|🧵', '梯子|tīzi|Cái thang|🧵',
+    '望远镜|wàngyuǎnjìng|Kính viễn vọng, ống nhòm|🧵', '镶|xiāng|Khảm, viền|🧵', '衣裳|yīshang|Quần áo|🧵', '印章|yìnzhāng|Con dấu|🧵',
+    '织|zhī|Dệt, đan|🧵', '钻石|zuànshí|Kim cương|🧵'
   ], [
     '水龙头坏了。|Shuǐlóngtóu huài le.|Vòi nước hỏng rồi.|水龙头 坏 了',
     '公司发了新的制服。|Gōngsī fā le xīn de zhìfú.|Công ty phát đồng phục mới.|公司 发 了 新 的 制服',
@@ -1956,7 +1959,8 @@ addHsk('h6_56', [
     '截|jié|Cắt, chặn|✋', '挎|kuà|Khoác (tay, vai)|✋', '搂|lǒu|Ôm (vào lòng)|✋', '挠|náo|Gãi|✋',
     '刨|páo|Đào bới|✋', '撬|qiào|Cạy, bẩy|✋', '燃放|ránfàng|Đốt (pháo)|✋', '伸手|shēnshǒu|Chìa tay|✋',
     '梳|shū|Chải|✋', '淘|táo|Đãi, vo / Săn tìm|✋', '填充|tiánchōng|Nhồi, điền|✋', '托|tuō|Đỡ, nhờ|✋',
-    '悬|xuán|Treo lơ lửng|✋', '摇晃|yáohuàng|Lay, rung lắc|✋', '凿|záo|Đục|✋', '遮挡|zhēdǎng|Che chắn|✋'
+    '悬|xuán|Treo lơ lửng|✋', '摇晃|yáohuàng|Lay, rung lắc|✋', '凿|záo|Đục|✋', '遮挡|zhēdǎng|Che chắn|✋',
+    '附|fù|Kèm, phụ|✋'
   ], [
     '请把衣服折叠好。|Qǐng bǎ yīfu zhédié hǎo.|Hãy gấp quần áo gọn lại.|请 把 衣服 折叠 好',
     '他用手遮住了眼睛。|Tā yòng shǒu zhē zhù le yǎnjing.|Anh ấy lấy tay che mắt.|他 用 手 遮 住 了 眼睛',
@@ -1968,9 +1972,9 @@ addHsk('h6_56', [
     '桂花|guìhuā|Hoa mộc (quế hoa)|🌿', '禾苗|hémiáo|Lúa non, mạ|🌿', '荒|huāng|Hoang|🌿', '礁石|jiāoshí|Đá ngầm|🌿',
     '骏马|jùnmǎ|Tuấn mã|🌿', '连绵|liánmián|Trùng điệp|🌿', '柳树|liǔshù|Cây liễu|🌿', '弥漫|mímàn|Lan tỏa mù mịt|🌿',
     '泥土|nítǔ|Đất, bùn đất|🌿', '平原|píngyuán|Đồng bằng|🌿', '丘陵|qiūlíng|Đồi núi thấp|🌿', '山岭|shānlǐng|Núi non trùng điệp|🌿',
-    '湿润|shīrùn|Ẩm ướt|🌿', '水利|shuǐlì|Thủy lợi|🌿', '塌|tā|Sụp, xẹp|🌿', '纬度|wěidù|Vĩ độ|🌿',
-    '峡谷|xiágǔ|Hẻm núi|🌿', '汹涌|xiōngyǒng|Cuồn cuộn (sóng)|🌿', '岩石|yánshí|Nham thạch, đá|🌿', '鹰|yīng|Đại bàng, diều hâu|🌿',
-    '栽培|zāipéi|Vun trồng, bồi dưỡng|🌿', '震动|zhèndòng|Rung chuyển|🌿', '作物|zuòwù|Cây trồng|🌿'
+    '湿润|shīrùn|Ẩm ướt|🌿', '水利|shuǐlì|Thủy lợi|🌿', '纬度|wěidù|Vĩ độ|🌿', '峡谷|xiágǔ|Hẻm núi|🌿',
+    '汹涌|xiōngyǒng|Cuồn cuộn (sóng)|🌿', '岩石|yánshí|Nham thạch, đá|🌿', '鹰|yīng|Đại bàng, diều hâu|🌿', '栽培|zāipéi|Vun trồng, bồi dưỡng|🌿',
+    '震动|zhèndòng|Rung chuyển|🌿', '作物|zuòwù|Cây trồng|🌿'
   ], [
     '周末我们去泡温泉。|Zhōumò wǒmen qù pào wēnquán.|Cuối tuần chúng tôi đi tắm suối nước nóng.|周末 我们 去 泡 温泉',
     '春天花都绽放了。|Chūntiān huā dōu zhànfàng le.|Mùa xuân hoa đều nở rộ.|春天 花 都 绽放 了',
