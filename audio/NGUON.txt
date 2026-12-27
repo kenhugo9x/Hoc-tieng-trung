@@ -1,4 +1,4 @@
-Các file MP3 trong thư mục này (36 câu hội thoại d1–d6, 185 câu mẫu HSK 1–2 trong s/) là giọng đọc AI, tạo riêng cho app ngày 27/12/2026. Không lấy từ giáo trình, phim hay app khác.
+Các file MP3 trong thư mục này (36 câu hội thoại d1–d6, 185 câu mẫu HSK 1–2 trong s/, 11 bài Listening tiếng Anh trong en/) là giọng đọc AI, tạo riêng cho app ngày 27/12/2026. Không lấy từ giáo trình, phim hay app khác.
 
 Mô hình: Kokoro-82M v1.1-zh (hexgrad), giấy phép Apache 2.0 (cho phép dùng thương mại), chạy bằng sherpa-onnx (Apache 2.0).
 Giọng nữ: số 45. Giọng nam: số 58.
@@ -10,3 +10,10 @@ Mono, 24 kHz, 64 kbps.
 Chưa có người bản xứ nghe duyệt.
 
 Muốn thay bằng giọng người thật: thu từng câu, đặt đúng tên file cũ, rồi tăng số trong AUDIO và VERSION ở sw.js.
+
+== Tiếng Anh (en/) ==
+Mô hình: Kokoro-82M v1.0 (hexgrad), giấy phép Apache 2.0. Phân tích phát âm: misaki (cùng tác giả).
+Mỗi bài có 2 bản: -gb (Anh-Anh: nữ bf_emma, nam bm_george) và -us (Anh-Mỹ: nữ af_heart, nam am_michael). Mono, 24 kHz, 48 kbps.
+Bài hội thoại có 2 người đọc, không đọc nhãn tên ("Anna:", "Ben:").
+Tên file là mã của nội dung bài (hàm code trong voice.js), danh sách mã ở IE_AUDIO trong sent-audio.js.
+Đã kiểm bằng nhận giọng nói tự động (NVIDIA Parakeet). Chưa có người bản xứ nghe duyệt.

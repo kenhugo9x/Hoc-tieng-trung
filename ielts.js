@@ -32,7 +32,7 @@
   const speak = (text, accent, rate) => {
     if (!('speechSynthesis' in window)) { H.toast('Thiết bị chưa hỗ trợ đọc giọng nói.'); return; }
     try {
-      clearTimeout(spT); speechSynthesis.cancel();
+      mpStop(); clearTimeout(spT); speechSynthesis.cancel();
       // Chrome Android hay bỏ lệnh speak() gọi ngay sau cancel(): chờ một nhịp ngắn (giống phần Tiếng Trung)
       spT = setTimeout(() => {
         try {
@@ -47,7 +47,25 @@
       }, 120);
     } catch (e) { H.toast('Không phát được giọng đọc.'); }
   };
-  const stopSpeak = () => { try { clearTimeout(spT); speechSynthesis.cancel(); } catch (e) { } };
+  /* MP3 cho bài Listening: audio/en/<mã nội dung>-gb|us.mp3. Bài chưa có MP3 hoặc bị sửa chữ thì tự đọc bằng giọng của máy. */
+  const mp = new Audio(), mpOk = new Map(), mpHas = new Set((window.IE_AUDIO || '').split(' '));
+  let mpT = 0;
+  const mpStop = () => { mpT++; mp.pause(); };
+  const mpSrc = (text, accent) => { const c = H._voice.code(text); return mpHas.has(c) ? 'audio/en/' + c + (accent === 'en-US' ? '-us' : '-gb') + '.mp3' : ''; };
+  const mpLoad = s => { if (!mpOk.has(s)) mpOk.set(s, fetch(s).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => URL.createObjectURL(b)).catch(() => { mpOk.delete(s); return ''; })); return mpOk.get(s); };
+  const playText = (text, accent, rate) => {
+    stopSpeak(); const s = mpSrc(text, accent), k = mpT; let used = false;
+    if (!s) return speak(text, accent, rate);
+    const back = () => { if (k === mpT && !used) { used = true; mp.pause(); H.toast('Chưa tải được MP3, tạm dùng giọng đọc của máy.'); speak(text, accent, rate); } };
+    const wait = setTimeout(() => { if (k === mpT) H.toast('⏳ Đang tải bài nghe…'); }, 600), late = setTimeout(back, 8000);
+    mpLoad(s).then(u => {
+      clearTimeout(wait); clearTimeout(late); if (k !== mpT || used) return; if (!u) return back();
+      mp.src = u; mp.playbackRate = mp.defaultPlaybackRate = rate || 1; mp.preservesPitch = mp.webkitPreservesPitch = true; mp.onerror = back;
+      const p = mp.play(); if (p) p.catch(e => { if (e.name === 'NotAllowedError') H.toast('Bấm ▶ Phát lần nữa để nghe'); else if (e.name !== 'AbortError') back(); });
+    });
+  };
+  const stopSpeak = () => { mpStop(); try { clearTimeout(spT); speechSynthesis.cancel(); } catch (e) { } };
+  H._ieMp = { mp, mpSrc, open: (si, id) => paperOpen(si, id, 'l') };
 
   /* ---------- Bộ đếm giờ ---------- */
   const TM = {};
@@ -179,7 +197,7 @@
     H.showOv(ovHead((ls ? '🎧 ' : '📰 ') + it.title) + `<div class="ov-body ie-qb">${noteBox(it)}${ctl}${tx}${it.qs.map((q, i) => qHTML(q, i)).join('')}${res}
       ${PP.sub ? '<button class="btn btn-primary btn-full" data-act="ie_close">XONG</button>' : '<button class="btn btn-primary btn-full" data-act="ie_submit">NỘP BÀI</button>'}</div>`);
   };
-  const paperOpen = (si, id, kind) => { PP = { si, id, kind, item: find(si, id), ans: {}, sub: false, tx: ST.transcript, accent: find(si, id).accent || ST.accent, rate: ST.rate > 1.2 ? 1 : ST.rate }; paperDraw(); };
+  const paperOpen = (si, id, kind) => { PP = { si, id, kind, item: find(si, id), ans: {}, sub: false, tx: ST.transcript, accent: find(si, id).accent || ST.accent, rate: ST.rate > 1.2 ? 1 : ST.rate }; paperDraw(); if (kind === 'l') { const s = mpSrc(PP.item.text, PP.accent); if (s) mpLoad(s); } };
 
   /* ---------- Writing: chấm 4 tiêu chí (ước lượng offline) ---------- */
   const LINK = ['however', 'moreover', 'furthermore', 'in addition', 'for example', 'for instance', 'on the other hand', 'therefore', 'consequently', 'firstly', 'secondly', 'finally', 'in conclusion', 'whereas', 'while', 'although', 'because', 'in contrast', 'by contrast', 'overall', 'as a result', 'in my opinion'];
@@ -333,7 +351,7 @@
     },
     ie_acc: el => { if (PP) { PP.accent = el.dataset.v; paperDraw(); } },
     ie_rate: el => { if (PP) { PP.rate = +el.dataset.v; paperDraw(); } },
-    ie_play: () => { if (PP) speak(PP.item.text, PP.accent, PP.rate); }, ie_stop: stopSpeak,
+    ie_play: () => { if (PP) playText(PP.item.text, PP.accent, PP.rate); }, ie_stop: stopSpeak,
     ie_tx: () => { if (PP) { PP.tx = !PP.tx; paperDraw(); } },
     ie_word: el => {
       const w = el.dataset.w, g = PP && PP.item.gloss || {}, vi = g[w] || g[w.replace(/(ing|ed|es|s)$/, '')], base = D[PP ? PP.si : 0].vocab.filter(x => x.w === w)[0];
