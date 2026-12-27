@@ -20,7 +20,7 @@
   LES.forEach((l, i) => l.idx = i);
   /* Nhãn HSK ước lượng cho nội dung có sẵn (không bịa nội dung cho bậc chưa có). Mốc mềm sau mỗi 15 bài trong từng nhóm. */
   H.LESSONS_PER_HSK_MILESTONE = 15;
-  const hskOf = u => /^u[1-6]$/.test(u.id) ? 1 : /^u\d+$/.test(u.id) ? 2 : /^n[1-8]$/.test(u.id) ? 3 : 4;
+  const hskOf = u => /^h\d_/.test(u.id) ? +u.id[1] : /^u[1-6]$/.test(u.id) ? 1 : /^u\d+$/.test(u.id) ? 2 : /^n[1-8]$/.test(u.id) ? 3 : 4;
   const bandOf = h => h <= 3 ? 'HSK_1_3' : h <= 6 ? 'HSK_4_6' : 'HSK_7_9';
   const BANDS = [['HSK_1_3', 'HSK 1–3'], ['HSK_4_6', 'HSK 4–6'], ['HSK_7_9', 'HSK 7–9']];
   const bcount = {};
@@ -38,8 +38,15 @@
       <div class="goal-track"><div class="goal-fill" style="width:${b.actualCount ? Math.round(b.done / b.actualCount * 100) : 0}%"></div></div>
       <div class="muted small">${b.actualCount ? '🏁 Mốc ' + b.milestones + ' (mỗi ' + H.LESSONS_PER_HSK_MILESTONE + ' bài)' + (b.isPartialPool ? ' • đang cập nhật thêm' : '') : ''}</div></div>`).join('')}</div>`;
   };
-  const unlocked = l => isDone(l) || ((l.idx === 0 || isDone(LES[l.idx - 1])) && (H.full() || l.idx < H.TRIAL));
-  const currentLesson = () => LES.find(l => !isDone(l));
+  // Chặng bổ sung (u.extra, hsk.js) không khóa lại chặng cũ: bài cũ vẫn mở nếu bài cũ liền trước đã xong
+  const prevCore = l => { let i = l.idx - 1; while (i >= 0 && LES[i].u.extra) i--; return LES[i]; };
+  const unlocked = l => isDone(l) || ((l.idx === 0 || isDone(LES[l.idx - 1]) || (!l.u.extra && isDone(prevCore(l)))) && (H.full() || l.idx < H.TRIAL));
+  // Người đã học qua chặng bổ sung thì "Tiếp tục" vẫn ở chỗ đang học, không bị kéo lùi
+  const currentLesson = () => {
+    const f = LES.find(l => !isDone(l));
+    if (!f || !f.u.extra || !LES.some(l => l.idx > f.idx && !l.u.extra && isDone(l))) return f;
+    return LES.find(l => !l.u.extra && !isDone(l)) || f;
+  };
   H.LES = LES; H._L = () => L;
 
   /* ---------- Tab HỌC ---------- */
@@ -93,7 +100,9 @@
 
   /* ---------- Sinh câu hỏi ---------- */
   function distract(w, pl, n = 3) {
-    const ok = x => x.zh !== w.zh && x.vi !== w.vi && x.py !== w.py;
+    // Từ trong hsk.js có nhiều từ gần nghĩa (那儿/那里, 病/生病…): không đưa làm đáp án nhiễu cho nhau
+    const mean = x => x.vi.replace(/\(.*?\)/g, '').toLowerCase().split(/[\/,]/).map(t => t.trim()).filter(Boolean), mw = mean(w), hx = x => /^h\d_/.test(x.u);
+    const ok = x => x.zh !== w.zh && x.vi !== w.vi && x.py !== w.py && !((hx(w) || hx(x)) && mean(x).some(t => mw.includes(t)));
     let c = shuffle(pl.filter(ok));
     if (c.length < n) c = c.concat(shuffle(H.WORDS.filter(x => ok(x) && !c.includes(x))));
     return c.slice(0, n);
