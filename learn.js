@@ -24,7 +24,7 @@
   const bandOf = h => h <= 3 ? 'HSK_1_3' : h <= 6 ? 'HSK_4_6' : 'HSK_7_9';
   const BANDS = [['HSK_1_3', 'HSK 1–3'], ['HSK_4_6', 'HSK 4–6'], ['HSK_7_9', 'HSK 7–9']];
   const bcount = {};
-  UNITS.forEach(u => { u.hskEstimate = 'HSK' + hskOf(u); u.levelBand = bandOf(hskOf(u)); u.sourceType = 'community_collected'; });
+  UNITS.forEach(u => { u.hskEstimate = 'HSK' + (hskOf(u) === 7 ? '7–9' : hskOf(u)); u.levelBand = bandOf(hskOf(u)); u.sourceType = 'community_collected'; });
   LES.forEach(l => { l.hskEstimate = l.u.hskEstimate; l.levelBand = l.u.levelBand; l.sourceType = 'community_collected'; bcount[l.levelBand] = (bcount[l.levelBand] || 0) + 1; l.bandOrd = bcount[l.levelBand]; });
   const isDone = l => S.done[l.id] != null;
   H.bandStats = () => BANDS.map(([k, t]) => {
@@ -65,22 +65,52 @@
       ${bandCard()}
       <details class="quick-box"><summary class="quick-title">⚡ Phản xạ nhanh <small>chạm để nghe</small></summary>
         <div class="quick-row">${PHRASES.map((p, i) => `<button class="quick-btn" data-act="phrase" data-i="${i}">${p.ico} ${esc(p.label)}</button>`).join('')}</div></details>`;
-    UNITS.forEach((u, ui) => {
-      const ls = LES.filter(l => l.u === u), dn = ls.filter(isDone).length;
-      h += `<div class="unit-banner" id="unit-${u.id}" style="--c:${u.color}"><div><h2>Chặng ${ui + 1}: ${esc(u.title)}</h2><p>${esc(u.sub)} • <b>${u.hskEstimate}</b> (ước lượng) • ${u.words.length} từ, ${u.sents.length} câu${u.isNew ? ' • <b>🆕 Mới, pinyin luôn hiện đến ' + new Date(u.until - 864e5).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + '</b>' : ''}</p></div><div class="ub-r"><span>${dn}/${ls.length}</span><b>${u.ico}</b></div></div><div class="path">`;
-      ls.forEach(l => {
-        const off = [0, -34, -52, -34, 0, 34, 52, 34][l.idx % 8];
-        const st = isDone(l) ? 'done' : (unlocked(l) ? (l === cur ? 'current' : 'open') : 'locked');
-        h += `<div class="node-wrap" style="transform:translateX(${off}px)">
+    $('#tab-learn').innerHTML = h + '<div id="roadmap"></div>';
+    drawRoad();
+  };
+
+  /* Lộ trình gom theo cấp HSK: mỗi lần mở một cấp, trong cấp chỉ bung bài của chặng đang học hoặc chặng người dùng chạm vào */
+  const lvOf = u => hskOf(u), lvName = n => n === 7 ? 'HSK 7–9' : 'HSK ' + n;
+  const LV = [...new Set(UNITS.map(lvOf))].sort((a, b) => a - b);
+  const LS = new Map(UNITS.map(u => [u, []])); LES.forEach(l => LS.get(l.u).push(l));
+  let openLv = null, openU = {}, curU = '';   // openLv: null = cấp đang học, 0 = thu gọn hết
+  H.hskLevels = () => LV.map(n => ({ n, t: lvName(n), units: UNITS.filter(u => lvOf(u) === n) }));
+  function drawRoad() {
+    const box = $('#roadmap'); if (!box) return;
+    const cur = currentLesson(), cu = cur ? cur.u : null;
+    if (cu && cu.id !== curU) { curU = cu.id; openU = { [cu.id]: true }; openLv = null; }   // sang chặng mới: mở đúng chỗ đang học
+    const lv = openLv === null ? (cu ? lvOf(cu) : LV[0]) : openLv;
+    const no = new Map(UNITS.map((u, i) => [u, i + 1]));
+    box.innerHTML = H.hskLevels().map(L => {
+      let all = 0, dn = 0; L.units.forEach(u => LS.get(u).forEach(l => { all++; if (isDone(l)) dn++; }));
+      const on = L.n === lv;
+      return `<button class="lv-head ${on ? 'on' : ''}" id="lv-${L.n}" data-act="lvOpen" data-n="${L.n}" aria-expanded="${on}"><span><b>${L.t}</b>${cu && lvOf(cu) === L.n ? ' <i>đang học</i>' : ''}<small>${L.units.length} chặng • ${L.units.reduce((a, u) => a + u.words.length, 0)} từ • xong ${dn}/${all} bài</small></span><span class="lv-ar">${on ? '▾' : '▸'}</span></button>` + (on ? L.units.map(u => unitHtml(u, no.get(u), cur)).join('') : '');
+    }).join('');
+  }
+  function unitHtml(u, no, cur) {
+    const ls = LS.get(u), dn = ls.filter(isDone).length, on = !!openU[u.id];
+    let h = `<div class="unit-banner" id="unit-${u.id}" style="--c:${u.color}" data-act="unitOpen" data-id="${u.id}" role="button" tabindex="0" aria-expanded="${on}"><div><h2>Chặng ${no}: ${esc(u.title)}</h2><p>${esc(u.sub)} • <b>${u.hskEstimate}</b> (ước lượng) • ${u.words.length} từ, ${u.sents.length} câu${u.isNew ? ' • <b>🆕 Mới, pinyin luôn hiện đến ' + new Date(u.until - 864e5).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + '</b>' : ''}</p></div><div class="ub-r"><span>${dn === ls.length ? '✅ ' : ''}${dn}/${ls.length}</span><b>${u.ico}</b><span>${on ? '▾' : '▸'}</span></div></div>`;
+    if (!on) return h;
+    h += '<div class="path">';
+    ls.forEach(l => {
+      const off = [0, -34, -52, -34, 0, 34, 52, 34][l.idx % 8];
+      const st = isDone(l) ? 'done' : (unlocked(l) ? (l === cur ? 'current' : 'open') : 'locked');
+      h += `<div class="node-wrap" style="transform:translateX(${off}px)">
           ${st === 'current' ? '<div class="start-tip">BẮT ĐẦU</div>' : ''}
           <button class="node ${st} ${l.kind === 't' ? 'test' : ''}" data-act="lesson" data-id="${l.id}" aria-label="${esc(u.title + ' ' + l.title)}">${st === 'done' ? '✅' : st === 'locked' ? '🔒' : l.ico}</button>
           <div class="node-label">${esc(l.title)}</div></div>`;
-        if (l.bandOrd % H.LESSONS_PER_HSK_MILESTONE === 0) h += `<div class="muted small center" style="margin:6px 0">🏁 Mốc ${l.bandOrd} bài (${BANDS.find(b => b[0] === l.levelBand)[1]})</div>`;
-      });
-      h += '</div>';
+      if (l.bandOrd % H.LESSONS_PER_HSK_MILESTONE === 0) h += `<div class="muted small center" style="margin:6px 0">🏁 Mốc ${l.bandOrd} bài (${BANDS.find(b => b[0] === l.levelBand)[1]})</div>`;
     });
-    $('#tab-learn').innerHTML = h;
+    return h + '</div>';
+  }
+  H.A.lvOpen = el => {
+    const n = +el.dataset.n, was = el.getAttribute('aria-expanded') === 'true';
+    openLv = was ? 0 : n; drawRoad();
+    const e = $('#lv-' + n); if (e) e.scrollIntoView({ block: 'start' });
   };
+  H.A.unitOpen = el => { const id = el.dataset.id; openU[id] = !openU[id]; drawRoad(); };
+  H.showUnit = id => { const u = UNITS.find(x => x.id === id); if (!u) return; openLv = lvOf(u); openU[id] = true; drawRoad(); };
+  H.pathState = () => ({ cur: (currentLesson() || {}).id, open: LES.filter(unlocked).map(l => l.id) });
 
   H.A.tip = () => H.views.learn();
   H.A.phrase = el => { const p = PHRASES[+el.dataset.i]; H.speak(p.zh, 0.88); H.toast('🔊 ' + p.zh); };

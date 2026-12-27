@@ -138,7 +138,7 @@
   Object.assign(H.A, {
     lvAgain: () => H.resetPlacement(),
     lvHide: () => { S.lvHide = true; H.save(); H.views.learn(); },
-    lvGo: el => { const e = document.getElementById('unit-' + el.dataset.id); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); },
+    lvGo: el => { H.showUnit(el.dataset.id); const e = document.getElementById('unit-' + el.dataset.id); if (e) e.scrollIntoView({ behavior: 'smooth', block: 'start' }); },
     pgOpen: () => H.pronGuide(),
     pgNext: () => { pg = Math.min(PAGES.length - 1, pg + 1); drawPg(); },
     pgPrev: () => { pg = Math.max(0, pg - 1); drawPg(); },

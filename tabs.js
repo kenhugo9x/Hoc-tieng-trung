@@ -11,19 +11,23 @@
     if (!$('#vlist', sec)) {
       sec.innerHTML = `<div class="row-between"><h2 class="h2">📚 Kho từ vựng <small id="vcount"></small></h2><button class="chip pybtn" data-act="togglePy"></button></div>
         <input id="vsearch" class="search" type="search" placeholder="Tìm chữ Hán, pinyin hoặc nghĩa tiếng Việt..." autocomplete="off">
-        <div class="chip-row" id="vchips"></div><div class="vocab-list" id="vlist"></div>`;
+        <div class="chip-row" id="vchips"></div><div id="vtopic"></div><div class="vocab-list" id="vlist"></div>`;
       $('#vsearch').addEventListener('input', e => { vQuery = e.target.value; vShown = V_PAGE; drawVocab(); });
     }
     H.syncTop(); drawVocab();
   };
   function drawVocab() {
-    const chips = [['all', 'Tất cả'], ['hard', `⭐ Từ khó (${S.hard.length})`], ['learned', `✅ Đã học (${H.learned().length})`]].concat(UNITS.map((u, i) => [u.id, `${u.ico} ${u.title}`]));
-    $('#vchips').innerHTML = chips.map(([k, l]) => `<button class="chip ${vFilter === k ? 'active' : ''}" data-act="vfilter" data-k="${k}">${esc(l)}</button>`).join('');
+    const LVS = H.hskLevels();   // gom chặng theo cấp HSK, chọn cấp rồi mới chọn chủ đề
+    const chips = [['all', 'Tất cả'], ['hard', `⭐ Từ khó (${S.hard.length})`], ['learned', `✅ Đã học (${H.learned().length})`]].concat(LVS.map(L => ['L' + L.n, L.t]));
+    const lv = LVS.find(L => 'L' + L.n === vFilter || L.units.some(u => u.id === vFilter)), inLv = lv && new Set(lv.units.map(u => u.id));
+    $('#vchips').innerHTML = chips.map(([k, l]) => `<button class="chip ${vFilter === k || (lv && k === 'L' + lv.n) ? 'active' : ''}" data-act="vfilter" data-k="${k}">${esc(l)}</button>`).join('');
+    $('#vtopic').innerHTML = lv ? `<select class="search" id="vsel" aria-label="Chọn chủ đề"><option value="L${lv.n}">Tất cả chủ đề ${lv.t} (${lv.units.length})</option>${lv.units.map(u => `<option value="${u.id}" ${u.id === vFilter ? 'selected' : ''}>${u.ico} ${esc(u.title.replace(/^HSK [\d–]+: /, ''))} (${u.words.length})</option>`).join('')}</select>` : '';
+    if (lv) $('#vsel').addEventListener('change', e => { vFilter = e.target.value; vShown = V_PAGE; drawVocab(); });
     const q = norm(vQuery.trim());
     const list = H.WORDS.filter(w => {
       if (vFilter === 'hard' && !S.hard.includes(w.zh)) return false;
       if (vFilter === 'learned' && !S.srs[w.zh]) return false;
-      if (!['all', 'hard', 'learned'].includes(vFilter) && w.u !== vFilter) return false;
+      if (inLv && (vFilter[0] === 'L' ? !inLv.has(w.u) : w.u !== vFilter)) return false;
       return !q || w.zh.includes(vQuery.trim()) || norm(w.py).includes(q) || norm(w.vi).includes(q);
     });
     $('#vcount').textContent = `(${list.length}/${H.WORDS.length})`;
@@ -321,7 +325,7 @@
     const el = e.target;
     if (el.dataset && el.dataset.set === 'rate') { S.set.rate = parseFloat(el.value); const v = $('#rateV'); if (v) v.textContent = S.set.rate.toFixed(2) + 'x'; H.save(); }
   });
-  document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('vocab-card')) { e.preventDefault(); e.target.click(); } });
+  document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && (e.target.classList.contains('vocab-card') || e.target.classList.contains('unit-banner'))) { e.preventDefault(); e.target.click(); } });
 
   /* ---------- KHỞI ĐỘNG ---------- */
   function welcome() {
