@@ -102,6 +102,7 @@ body.dark .node.locked { box-shadow: 0 6px 0 #0B1120; }
 .node:active:not(.locked) { transform: translateY(4px); box-shadow: 0 2px 0 #46A302; }
 .node.current { animation: pulse 1.6s infinite; }
 @keyframes pulse { 0%, 100% { box-shadow: 0 6px 0 #46A302, 0 0 0 0 rgba(88, 204, 2, .5); } 50% { box-shadow: 0 6px 0 #46A302, 0 0 0 12px rgba(88, 204, 2, 0); } }
+.node-wrap.has-tip { margin-top: 24px; }
 .start-tip { position: absolute; top: -26px; background: var(--surface); color: var(--primary-dark); font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: 10px; border: 2px solid var(--border); animation: bob 1s infinite alternate; }
 @keyframes bob { to { transform: translateY(-4px); } }
 .node-label { font-size: 12px; font-weight: 800; background: var(--surface); padding: 3px 11px; border-radius: 999px; border: 1.5px solid var(--border); }

@@ -94,7 +94,7 @@
     ls.forEach(l => {
       const off = [0, -34, -52, -34, 0, 34, 52, 34][l.idx % 8];
       const st = isDone(l) ? 'done' : (unlocked(l) ? (l === cur ? 'current' : 'open') : 'locked');
-      h += `<div class="node-wrap" style="transform:translateX(${off}px)">
+      h += `<div class="node-wrap${st === 'current' ? ' has-tip' : ''}" style="transform:translateX(${off}px)">
           ${st === 'current' ? '<div class="start-tip">BẮT ĐẦU</div>' : ''}
           <button class="node ${st} ${l.kind === 't' ? 'test' : ''}" data-act="lesson" data-id="${l.id}" aria-label="${esc(u.title + ' ' + l.title)}">${st === 'done' ? '✅' : st === 'locked' ? '🔒' : l.ico}</button>
           <div class="node-label">${esc(l.title)}</div></div>`;
