@@ -599,6 +599,8 @@
       ${card('🎮', 'Ghép cặp thần tốc', 'Ghép chữ Hán với nghĩa càng nhanh càng tốt', 'openMatch')}
       ${card('🪂', 'Nghe – bắt chữ', 'Nghe âm, chạm đúng chữ đang rơi', 'gmCatch')}
       ${card('⏱️', 'Xếp câu đua giờ', 'Xếp từ thành câu trước khi hết 90 giây', 'gmBuild')}
+      ${card('🃏', 'Lật thẻ nhớ', 'Lật tìm cặp chữ Hán và nghĩa', 'gmFlip')}
+      ${card('⚔️', 'Đấu trùm cuối cấp', 'Ôn tổng hợp từng cấp HSK để hạ trùm', 'gmBoss')}
       ${card('🎧', 'Luyện nghe', 'Nghe từ và câu, chọn/ghép đáp án', 'listenGame')}
       ${card('🎵', 'Luyện thanh điệu', 'Nghe & phân biệt 4 thanh (mā má mǎ mà)', 'toneGame')}
       ${card('⭐', 'Ôn từ khó', S.hard.length ? `${S.hard.length} từ bạn đã đánh dấu / hay quên` : 'Chưa có từ khó nào', 'hardGame')}
