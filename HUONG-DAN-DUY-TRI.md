@@ -160,3 +160,10 @@ Chỉ cập nhật khi chủ app gửi PDF, không tự soạn nội dung thay t
 3. Đẩy lên nhánh `main` của cả hai repo, nội dung giống hệt nhau: `Hoc-tieng-trung` (app đang chạy trên GitHub Pages) và `mua-apps` (thư mục `apps/pwa-hoc-tieng-trung/`). Không đụng app khác trong `mua-apps`.
 4. Kiểm tra trang đang chạy đã nhận file mới.
 5. Báo cáo ngắn: đã thêm gì và ở đâu, đã bỏ từ trùng nào, lỗi trong PDF, phần tự thêm, phần chưa kiểm tra được.
+
+## 18. Từ vựng HSK theo đề cương mới (`hsk.js`, từ 27/12/2026)
+- Nguồn danh sách: github.com/drkameleon/complete-hsk-vocabulary (MIT), nhãn `newest-1` … `newest-7` (7 = HSK 7–9). Nghĩa Việt và câu mẫu soạn riêng.
+- Quy tắc của chủ app: **chỉ thêm, không xóa hay sửa từ đang có; từ trùng thì bỏ qua ở mọi cấp**.
+- Đã xong HSK 1 (162 từ), HSK 2 (166), HSK 3 (422). Chưa làm: HSK 4, 5, 6, 7–9.
+- Mã chặng `h<cấp>_<số>`. HSK 1 đứng sau `u6`, HSK 2 sau `u13`, HSK 3 sau `n8`. Chặng có `extra = true` không khóa lại và không kéo lùi người đã học xa hơn.
+- Trước khi thêm HSK 5 trở lên: tab Từ vựng đang vẽ toàn bộ từ một lần, cần đổi sang tải dần để máy yếu không bị chậm.

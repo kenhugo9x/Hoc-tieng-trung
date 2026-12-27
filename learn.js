@@ -195,10 +195,11 @@
         <div class="qgrid">${q.py.map((p, i) => `<div class="qcard ${optCls(i, i === q.ans)}" data-act="sel" data-i="${i}"><div class="zh">${H.pyH(p)}</div><div class="py muted">Thanh ${i + 1}</div></div>`).join('')}</div>`;
     } else if (q.t === 'build') {
       const listen = q.dir === 'listen';
+      const tpy = t => t === '得' && /děi/i.test(q.s.py) ? 'děi' : H.pyOf(t);   // 得 đọc děi (phải) hay de (trợ từ) tùy câu
       b.innerHTML = `<h3 class="q-h">${listen ? 'Nghe và ghép lại câu' : 'Dịch sang tiếng Trung'}</h3>
         <div class="prompt ${listen ? 'center' : ''}">${listen ? spkBtn(q.s.zh, true) : `<div class="vi-big">${esc(q.s.vi)}</div>`}</div>
-        <div class="slot">${L.built.map((bi, k) => `<button class="chip-w font-zh" data-act="unb" data-k="${k}">${esc(L.bank[bi].t)}${H.py(H.pyOf(L.bank[bi].t)) ? `<small>${H.pyH(H.pyOf(L.bank[bi].t))}</small>` : ''}</button>`).join('')}</div>
-        <div class="bank">${L.bank.map((x, i) => `<button class="chip-w font-zh ${x.used ? 'used' : ''}" data-act="bnk" data-i="${i}">${esc(x.t)}${H.py(H.pyOf(x.t)) ? `<small>${H.pyH(H.pyOf(x.t))}</small>` : ''}</button>`).join('')}</div>`;
+        <div class="slot">${L.built.map((bi, k) => `<button class="chip-w font-zh" data-act="unb" data-k="${k}">${esc(L.bank[bi].t)}${H.py(tpy(L.bank[bi].t)) ? `<small>${H.pyH(tpy(L.bank[bi].t))}</small>` : ''}</button>`).join('')}</div>
+        <div class="bank">${L.bank.map((x, i) => `<button class="chip-w font-zh ${x.used ? 'used' : ''}" data-act="bnk" data-i="${i}">${esc(x.t)}${H.py(tpy(x.t)) ? `<small>${H.pyH(tpy(x.t))}</small>` : ''}</button>`).join('')}</div>`;
     } else if (q.t === 'match') {
       b.innerHTML = `<h3 class="q-h">Chạm để ghép chữ Hán với nghĩa</h3><div id="mbox"></div>`;
       mountMatch($('#mbox'), q.ws, () => { L.checked = true; L.advance = true; $('#lf').className = 'ov-foot correct'; $('#lbtn').disabled = false; $('#lbtn').textContent = 'TIẾP TỤC'; H.sfx('ok'); },
