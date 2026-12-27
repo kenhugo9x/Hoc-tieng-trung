@@ -135,3 +135,28 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
 - Thêm nội dung: thêm phần tử vào `vocab/listening/reading/writing/speaking` của chặng trong `ielts-data.js` (id duy nhất trong chặng: l1, l2, r1, w1, s1…). Sau khi sửa nhớ tăng tên cache trong `sw.js`.
 - Gia sư là bộ quy tắc offline (chưa có AI trực tuyến). Có hook `H.ieltsTutor.ask(question, ctx)` trả về Promise<string> nếu sau này nối AI thật; lỗi hoặc quá 6 giây thì dùng câu trả lời offline.
 - Chấm Writing chỉ là ước lượng tự động (đếm từ, từ nối, đa dạng từ vựng, cấu trúc câu), có ghi chú trong giao diện.
+
+## 17. Quy trình cập nhật hằng tuần theo PDF (từ 27/12/2026)
+
+| Ngày | Phần | Nguồn |
+|---|---|---|
+| Thứ 6 hằng tuần | Tiếng Trung | File PDF chủ app gửi |
+| Thứ 7 hằng tuần | Tiếng Anh (IELTS) | File PDF chủ app gửi |
+
+Chỉ cập nhật khi chủ app gửi PDF, không tự soạn nội dung thay thế. Không có lịch nhắc tự động cho việc này.
+
+**Tiếng Trung (thứ 6):** làm theo mục 12, thêm thành đợt kế tiếp trong `newdata.js`, bỏ từ trùng. Khi `DRIP_ON = false` (mục 15) thì đợt mới mở ngay và không cần thêm ngày nhắc vào `nhac-viec.json`.
+
+**Tiếng Anh (thứ 7):** sửa `ielts-data.js`.
+1. Chọn Stage theo band ghi trong PDF, rồi chia vào đúng mục: `vocab`, `listening`, `reading`, `writing`, `speaking`. Id không trùng trong cùng chặng (đã có l3, r2, w5, s2 ở Stage 3).
+2. Bỏ từ vựng đã có ở bất kỳ Stage nào.
+3. Bài thêm mới phải có `extra: 1` để không làm tăng điều kiện mở chặng sau (tránh khóa lại chặng người dùng đã mở). Tên bài ghi ngày, ví dụ `(27/12)`.
+4. Trường tùy chọn: `note` (ô "Từ vựng & gợi ý"), `why` (giải thích đáp án), `mini: 1` (bài viết ngắn, không chấm band), `title` cho Speaking.
+5. PDF thiếu hoặc mâu thuẫn (thiếu biểu đồ, đáp án sai số từ...) thì ghi rõ và báo chủ app, không tự bịa số liệu. Phần tự thêm như phiên âm cũng phải báo.
+
+**Chung cho cả hai:**
+1. Tăng `VERSION` trong `sw.js`; không đổi `H.VER` nếu chỉ thêm nội dung (mục 3).
+2. Kiểm tra theo mục 8 và chạy thử đạt hết rồi mới đẩy lên. Khi chạy thử tự động, chờ màn hình khởi động tắt và đóng hộp thoại điều khoản trước.
+3. Đẩy lên nhánh `main` của cả hai repo, nội dung giống hệt nhau: `Hoc-tieng-trung` (app đang chạy trên GitHub Pages) và `mua-apps` (thư mục `apps/pwa-hoc-tieng-trung/`). Không đụng app khác trong `mua-apps`.
+4. Kiểm tra trang đang chạy đã nhận file mới.
+5. Báo cáo ngắn: đã thêm gì và ở đâu, đã bỏ từ trùng nào, lỗi trong PDF, phần tự thêm, phần chưa kiểm tra được.
