@@ -1,7 +1,9 @@
 /* ===== DỮ LIỆU IELTS OFFLINE (5 chặng, độc lập với dữ liệu Tiếng Trung) =====
  * Không đụng tới data.js / newdata.js. Nội dung do Claude soạn, IPA mang tính tham khảo (giọng Anh-Anh).
  * Câu hỏi: t = 'mcq' (o = lựa chọn, a = chỉ số đúng) | 'gap' (a = chuỗi hoặc mảng đáp án chấp nhận) | 'tfng' (a = 'T' | 'F' | 'NG').
- * Mỗi chặng: vocab, listening[], reading[], writing[], speaking[]; chặng 0 có thêm ipa[] và svo[]. */
+ * Mỗi chặng: vocab, listening[], reading[], writing[], speaking[]; chặng 0 có thêm ipa[] và svo[].
+ * Trường tùy chọn: note = [{ h, r: [[cụm từ, giải thích]] }] (sổ tay gập/mở trong bài), extra: 1 (bài bổ sung, không làm tăng điều kiện mở chặng sau),
+ *   mini: 1 (bài viết ngắn, không chấm band), why (giải thích đáp án), speaking.title. */
 window.IELTS_DATA = { stages: [
   {
     id: 0, name: 'Stage 0 — Newbie', band: '< 3.5', ico: '🌱', color: '#22C55E',
@@ -135,26 +137,103 @@ window.IELTS_DATA = { stages: [
       { w: 'widespread', p: 'ˈwaɪdspred', vi: 'phổ biến rộng', ex: 'Smartphone use is widespread.' }, { w: 'outweigh', p: 'ˌaʊtˈweɪ', vi: 'nặng hơn, vượt trội hơn', ex: 'The benefits outweigh the costs.' },
       { w: 'implement', p: 'ˈɪmplɪment', vi: 'triển khai', ex: 'The plan was implemented in 2022.' }, { w: 'tackle', p: 'ˈtækl', vi: 'giải quyết', ex: 'Governments must tackle poverty.' },
       { w: 'resilient', p: 'rɪˈzɪliənt', vi: 'kiên cường, phục hồi nhanh', ex: 'Children are often resilient.' }, { w: 'inevitable', p: 'ɪnˈevɪtəbl', vi: 'không thể tránh', ex: 'Change is inevitable.' },
-      { w: 'a double-edged sword', p: 'ə ˌdʌbl edʒd ˈsɔːd', vi: 'con dao hai lưỡi', ex: 'Social media is a double-edged sword.' }
+      { w: 'a double-edged sword', p: 'ə ˌdʌbl edʒd ˈsɔːd', vi: 'con dao hai lưỡi', ex: 'Social media is a double-edged sword.' },
+      // Bộ tài liệu IELTS 4 kỹ năng 27/12/2026 (mitigate, proliferation, paradigm shift đã có sẵn nên không lặp lại)
+      { w: 'deposit', p: 'dɪˈpɒzɪt', vi: 'tiền đặt cọc', ex: '' },
+      { w: 'refundable', p: 'rɪˈfʌndəbl', vi: 'được hoàn lại', ex: 'Paraphrase: money back guarantee' },
+      { w: 'wheelchair access', p: 'ˈwiːltʃeər ˌækses', vi: 'lối đi cho xe lăn', ex: 'Paraphrase: disabled-friendly entrance' },
+      { w: 'off-peak hours', p: 'ˌɒf piːk ˈaʊəz', vi: 'giờ thấp điểm', ex: 'Paraphrase: quieter times of the day' },
+      { w: 'refurbishment', p: 'ˌriːˈfɜːbɪʃmənt', vi: 'sự tân trang, sửa chữa', ex: 'Paraphrase: renovation / upgrade' },
+      { w: 'designated area', p: 'ˌdezɪɡneɪtɪd ˈeəriə', vi: 'khu vực được chỉ định', ex: 'Paraphrase: assigned zone / specific spot' },
+      { w: 'complimentary', p: 'ˌkɒmplɪˈmentri', vi: 'miễn phí (dịch vụ kèm theo)', ex: 'Paraphrase: free of charge / at no cost' },
+      { w: 'methodology', p: 'ˌmeθəˈdɒlədʒi', vi: 'phương pháp nghiên cứu', ex: 'Paraphrase: approach to the study' },
+      { w: 'empirical evidence', p: 'ɪmˌpɪrɪkl ˈevɪdəns', vi: 'bằng chứng thực nghiệm', ex: 'Paraphrase: real-world data' },
+      { w: 'skew the results', p: 'ˌskjuː ðə rɪˈzʌlts', vi: 'làm sai lệch kết quả', ex: 'Paraphrase: distort the findings' },
+      { w: 'biodiversity loss', p: 'ˌbaɪəʊdaɪˈvɜːsəti lɒs', vi: 'sự suy giảm đa dạng sinh học', ex: 'Paraphrase: decline in species variety' },
+      { w: 'longitudinal study', p: 'ˌlɒŋɡɪˌtjuːdɪnl ˈstʌdi', vi: 'nghiên cứu theo chiều dọc', ex: 'Paraphrase: research over several years' },
+      { w: 'indigenous', p: 'ɪnˈdɪdʒənəs', vi: 'bản địa, địa phương', ex: 'Indigenous tribes cultivated ancient grains across the valley.' },
+      { w: 'cultivate', p: 'ˈkʌltɪveɪt', vi: 'canh tác, nuôi dưỡng', ex: 'Indigenous tribes cultivated ancient grains across the valley.' },
+      { w: 'archaeological', p: 'ˌɑːkiəˈlɒdʒɪkl', vi: 'thuộc khảo cổ học', ex: '' },
+      { w: 'resilience', p: 'rɪˈzɪliəns', vi: 'khả năng phục hồi, thích nghi', ex: '' },
+      { w: 'incentive', p: 'ɪnˈsentɪv', vi: 'động lực, chính sách khuyến khích', ex: 'Financial incentives accelerated the adoption of solar panels.' },
+      { w: 'cognitive bias', p: 'ˌkɒɡnətɪv ˈbaɪəs', vi: 'thiên kiến nhận thức', ex: '' },
+      { w: 'unequivocal', p: 'ˌʌnɪˈkwɪvəkl', vi: 'rõ ràng, không thể chối cãi', ex: '' },
+      { w: 'automate routine tasks', p: 'ˌɔːtəmeɪt ruːˌtiːn ˈtɑːsks', vi: 'tự động hóa tác vụ lặp lại', ex: '' },
+      { w: 'reskill the workforce', p: 'ˌriːˌskɪl ðə ˈwɜːkfɔːs', vi: 'đào tạo lại lực lượng lao động', ex: '' },
+      { w: 'emotional intelligence', p: 'ɪˌməʊʃənl ɪnˈtelɪdʒəns', vi: 'trí tuệ cảm xúc', ex: '' },
+      { w: 'irreplaceable human judgment', p: 'ˌɪrɪˈpleɪsəbl ˌhjuːmən ˈdʒʌdʒmənt', vi: 'phán đoán không thể thay thế của con người', ex: '' },
+      { w: 'early bird', p: 'ˈɜːli bɜːd', vi: 'người dậy sớm', ex: '' },
+      { w: 'night owl', p: 'ˈnaɪt aʊl', vi: 'cú đêm', ex: '' },
+      { w: 'peak productivity', p: 'ˌpiːk ˌprɒdʌkˈtɪvəti', vi: 'năng suất đỉnh cao', ex: '' },
+      { w: 'commute to work', p: 'kəˌmjuːt tə ˈwɜːk', vi: 'đi làm hàng ngày', ex: '' },
+      { w: 'avoid traffic congestion', p: 'əˌvɔɪd ˈtræfɪk kənˌdʒestʃən', vi: 'tránh tắc đường', ex: '' },
+      { w: 'cost-effective', p: 'ˌkɒst ɪˈfektɪv', vi: 'tiết kiệm chi phí', ex: '' },
+      { w: 'pick up a skill', p: 'ˌpɪk ʌp ə ˈskɪl', vi: 'học một kỹ năng mới', ex: '' },
+      { w: 'steep learning curve', p: 'ˌstiːp ˈlɜːnɪŋ kɜːv', vi: 'khó học ở giai đoạn đầu', ex: '' },
+      { w: 'hands-on practice', p: 'ˌhændz ɒn ˈpræktɪs', vi: 'thực hành trực tiếp', ex: '' },
+      { w: 'streamline my daily routine', p: 'ˌstriːmlaɪn maɪ ˌdeɪli ruːˈtiːn', vi: 'tối ưu hóa thói quen hàng ngày', ex: '' },
+      { w: 'boost my confidence', p: 'ˌbuːst maɪ ˈkɒnfɪdəns', vi: 'tăng sự tự tin', ex: '' }
     ],
     listening: [
       { id: 'l1', title: 'Thảo luận nhóm về nhà ở', accent: 'en-GB', text: 'Anna: So, for our urban planning project, should we compare housing costs or transport links? Ben: I think transport is more interesting. Housing data is widely available, but nobody has really examined how commuting times affect wages. Anna: True, although we would need survey data, and that might take weeks. Ben: Then let us combine both. We can use the census for housing and interview about twenty commuters. Anna: Fine. I will draft the questionnaire by Thursday, and you can contact the council about the census figures.',
         qs: [{ t: 'mcq', q: 'Why does Ben prefer transport?', o: ['Data is easy to find', 'It has been little studied', 'It is shorter'], a: 1 }, { t: 'mcq', q: 'What worries Anna about surveys?', o: ['They cost too much', 'They take a long time', 'People refuse to answer'], a: 1 }, { t: 'gap', q: 'They will interview about ___ commuters.', a: ['twenty', '20'] }, { t: 'gap', q: 'Anna will draft the questionnaire by ___.', a: 'Thursday' }] },
       { id: 'l2', title: 'Bài giảng về giấc ngủ', accent: 'en-US', text: 'Research suggests that teenagers need around nine hours of sleep, yet surveys show that most get fewer than seven. One study followed three hundred students for two years. Those who slept less than six hours scored on average twelve percent lower in memory tests. Interestingly, simply starting school an hour later improved attendance, though it did not significantly change exam results. The researchers conclude that sleep is necessary but not sufficient for better grades.',
-        qs: [{ t: 'gap', q: 'Teenagers need around ___ hours of sleep.', a: ['nine', '9'] }, { t: 'gap', q: 'The study followed ___ students.', a: ['three hundred', '300'] }, { t: 'mcq', q: 'A later school start improved…', o: ['exam results', 'attendance', 'memory scores'], a: 1 }, { t: 'mcq', q: 'The researchers conclude that sleep is…', o: ['the only factor for grades', 'unimportant', 'necessary but not enough'], a: 2 }] }
+        qs: [{ t: 'gap', q: 'Teenagers need around ___ hours of sleep.', a: ['nine', '9'] }, { t: 'gap', q: 'The study followed ___ students.', a: ['three hundred', '300'] }, { t: 'mcq', q: 'A later school start improved…', o: ['exam results', 'attendance', 'memory scores'], a: 1 }, { t: 'mcq', q: 'The researchers conclude that sleep is…', o: ['the only factor for grades', 'unimportant', 'necessary but not enough'], a: 2 }] },
+      { id: 'l3', extra: 1, title: 'Điền từ & Paraphrase Part 1–4 (27/12)', accent: 'en-GB', text: 'Part 1. Guests must pay a refundable fee of $50 when booking the community hall, which is returned if the room is left clean. Part 2. During the refurbishment of the East Wing, visitors should use the temporary entrance near the gift shop. Part 3. Dr. Patel warned that using a very small sample size could skew the results of the entire survey. Part 4. Urban green roofs help to mitigate the urban heat island effect during summer months.',
+        note: [
+          { h: 'Part 1 (Hội thoại đời sống)', r: [['deposit / refundable', '(n / adj) tiền đặt cọc / được hoàn lại ≈ money back guarantee'], ['wheelchair access', '(n phr) lối đi cho xe lăn ≈ disabled-friendly entrance'], ['off-peak hours', '(n phr) giờ thấp điểm ≈ quieter times of the day']] },
+          { h: 'Part 2 (Độc thoại hướng dẫn)', r: [['refurbishment', '(n) sự tân trang, sửa chữa ≈ renovation / upgrade'], ['designated area', '(n phr) khu vực được chỉ định ≈ assigned zone / specific spot'], ['complimentary', '(adj) miễn phí (dịch vụ kèm theo) ≈ free of charge / at no cost']] },
+          { h: 'Part 3 (Thảo luận học thuật)', r: [['methodology', '(n) phương pháp nghiên cứu ≈ approach to the study'], ['empirical evidence', '(n phr) bằng chứng thực nghiệm ≈ real-world data'], ['skew the results', '(v phr) làm sai lệch kết quả ≈ distort the findings']] },
+          { h: 'Part 4 (Bài giảng học thuật)', r: [['mitigate', '(v) giảm thiểu tác động xấu ≈ reduce the severity of'], ['biodiversity loss', '(n phr) sự suy giảm đa dạng sinh học ≈ decline in species variety'], ['longitudinal study', '(n phr) nghiên cứu theo chiều dọc ≈ research over several years']] }
+        ],
+        qs: [{ t: 'gap', q: '[Part 1 - Đặt phòng] Guests must pay a ___ fee of $50 when booking the community hall, which is returned if the room is left clean.', a: 'refundable' }, { t: 'gap', q: '[Part 2 - Tham quan bảo tàng] During the ___ of the East Wing, visitors should use the temporary entrance near the gift shop.', a: 'refurbishment' }, { t: 'gap', q: '[Part 3 - Đồ án sinh viên] Dr. Patel warned that using a very small sample size could ___ of the entire survey. (cụm 3 từ)', a: 'skew the results' }, { t: 'gap', q: '[Part 4 - Bài giảng môi trường] Urban green roofs help to ___ the urban heat island effect during summer months.', a: 'mitigate' }] }
     ],
     reading: [
       { id: 'r1', title: 'Green spaces and the city', text: 'Urban planners have long argued that parks are more than decoration. A growing body of research indicates that access to green space is associated with lower stress, better physical health and stronger community ties. A decade-long study in Northbridge found that residents living within five hundred metres of a park reported fewer symptoms of anxiety than those living further away. Critics, however, point out that such studies cannot prove causation: healthier, wealthier people may simply choose to live near parks. To address this, a recent experiment converted twenty vacant lots into small gardens in one neighbourhood while leaving similar lots untouched in another. After eighteen months, residents near the new gardens reported feeling safer, and local crime fell by nine per cent. Nevertheless, the authors warn that green projects can raise property prices, which may force lower-income families to move away, undermining the very communities the projects were meant to help. They recommend that cities combine new parks with measures to keep housing affordable.',
         gloss: { associated: 'có liên quan', anxiety: 'lo âu', causation: 'quan hệ nhân quả', vacant: 'bỏ trống', lots: 'lô đất', untouched: 'không đụng tới', affordable: 'giá phải chăng', undermining: 'làm suy yếu', neighbourhood: 'khu phố', decade: 'thập kỷ', residents: 'cư dân', measures: 'biện pháp' },
-        qs: [{ t: 'tfng', q: 'Residents near parks in Northbridge reported less anxiety.', a: 'T' }, { t: 'tfng', q: 'The authors accept that the early studies prove parks cause better health.', a: 'F' }, { t: 'tfng', q: 'The experiment lasted eighteen months.', a: 'T' }, { t: 'tfng', q: 'Crime fell by nine per cent in both neighbourhoods.', a: 'F' }, { t: 'tfng', q: 'The new gardens were paid for by private companies.', a: 'NG' }, { t: 'mcq', q: 'What risk do the authors mention?', o: ['Gardens attract crime', 'Higher property prices may displace poorer families', 'Parks are too expensive to maintain'], a: 1 }] }
+        qs: [{ t: 'tfng', q: 'Residents near parks in Northbridge reported less anxiety.', a: 'T' }, { t: 'tfng', q: 'The authors accept that the early studies prove parks cause better health.', a: 'F' }, { t: 'tfng', q: 'The experiment lasted eighteen months.', a: 'T' }, { t: 'tfng', q: 'Crime fell by nine per cent in both neighbourhoods.', a: 'F' }, { t: 'tfng', q: 'The new gardens were paid for by private companies.', a: 'NG' }, { t: 'mcq', q: 'What risk do the authors mention?', o: ['Gardens attract crime', 'Higher property prices may displace poorer families', 'Parks are too expensive to maintain'], a: 1 }] },
+      { id: 'r2', extra: 1, title: 'Vertical farming (27/12)', text: 'Recent urban studies highlight that cities adopting vertical farming experience a modest reduction in food transportation emissions. However, critics argue that the substantial electricity required for artificial LED lighting currently offsets these environmental benefits, unless the facilities are powered entirely by renewable energy sources.',
+        note: [
+          { h: 'Passage 1 (Mô tả, lịch sử)', r: [['indigenous', '(adj) bản địa, địa phương'], ['cultivate', '(v) canh tác, nuôi dưỡng'], ['archaeological', '(adj) thuộc khảo cổ học'], ['Ví dụ:', 'Indigenous tribes cultivated ancient grains across the valley.']] },
+          { h: 'Passage 2 (Khoa học, xã hội)', r: [['resilience', '(n) khả năng phục hồi, thích nghi'], ['proliferation', '(n) sự gia tăng nhanh chóng'], ['incentive', '(n) động lực, chính sách khuyến khích'], ['Ví dụ:', 'Financial incentives accelerated the adoption of solar panels.']] },
+          { h: 'Passage 3 (Lập luận trừu tượng)', r: [['cognitive bias', '(n phr) thiên kiến nhận thức'], ['paradigm shift', '(n phr) sự thay đổi hệ hình/tư duy'], ['unequivocal', '(adj) rõ ràng, không thể chối cãi'], ['Ví dụ:', 'The discovery triggered a paradigm shift in modern neuroscience.']] }
+        ],
+        gloss: { urban: 'thuộc đô thị', highlight: 'nêu bật', adopting: 'áp dụng', vertical: 'thẳng đứng', modest: 'khiêm tốn, không lớn', reduction: 'sự giảm', emissions: 'khí thải', critics: 'người chỉ trích', substantial: 'đáng kể', artificial: 'nhân tạo', offsets: 'bù trừ, triệt tiêu', facilities: 'cơ sở', entirely: 'hoàn toàn', renewable: 'tái tạo' },
+        qs: [{ t: 'tfng', q: 'Vertical farming has completely eliminated food transportation emissions in major cities.', a: 'F', why: 'Bài chỉ nói “modest reduction”, không phải “completely eliminated”.' }, { t: 'tfng', q: 'Critics believe artificial lighting consumes a significant amount of electrical power.', a: 'T', why: '“substantial electricity required”.' }, { t: 'tfng', q: 'Most vertical farms in Europe are currently powered by wind energy.', a: 'NG', why: 'Bài không nhắc đến châu Âu hay điện gió.' }] }
     ],
     writing: [
       { id: 'w1', task: 1, title: 'Task 1: So sánh nhiều quốc gia', prompt: 'The table shows the share of electricity from renewable sources in four countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.', data: ['Country | 2010 (%) | 2020 (%)', 'Norway | 96 | 98', 'Germany | 17 | 46', 'Japan | 10 | 20', 'Australia | 8 | 27'], min: 150, minutes: 20, kw: ['whereas', 'while', 'highest', 'rose', 'compared', 'overall'] },
-      { id: 'w2', task: 2, title: 'Task 2: Thảo luận hai quan điểm', prompt: 'Some people believe that universities should focus on providing academic skills, while others think they should prepare students for the workplace. Discuss both views and give your own opinion. Write at least 250 words.', min: 250, minutes: 40, kw: ['on the one hand', 'on the other hand', 'in my opinion', 'for instance', 'in conclusion', 'whereas'] }
+      { id: 'w2', task: 2, title: 'Task 2: Thảo luận hai quan điểm', prompt: 'Some people believe that universities should focus on providing academic skills, while others think they should prepare students for the workplace. Discuss both views and give your own opinion. Write at least 250 words.', min: 250, minutes: 40, kw: ['on the one hand', 'on the other hand', 'in my opinion', 'for instance', 'in conclusion', 'whereas'] },
+      { id: 'w3', extra: 1, mini: 1, task: 1, title: 'Task 1: Viết Overview (27/12)', prompt: 'The graph below shows the percentage of households using renewable energy in four countries between 2010 and 2025. Hãy viết 2 câu cho phần Overview nêu xu hướng tổng thể và nước cao nhất/thấp nhất. (Tài liệu không kèm biểu đồ: hãy tự giả định số liệu của 4 nước.)', min: 25, minutes: 5, kw: ['overall', 'highest', 'lowest'],
+        note: [
+          { h: 'Tăng mạnh / Giảm mạnh', r: [['witness a sharp surge', ''], ['experience a steep decline', ''], ['Ví dụ:', 'Online sales witnessed a sharp surge between 2018 and 2022.']] },
+          { h: 'Ổn định / Dao động', r: [['remain relatively stable / plateau', ''], ['fluctuate mildly around', ''], ['Ví dụ:', 'Unemployment rates plateaued at roughly 5% for three years.']] },
+          { h: 'So sánh đối chiếu', r: [['account for the largest proportion', ''], ['outstrip / surpass', ''], ['Ví dụ:', 'Solar energy outstripped wind power in total output by 2025.']] }
+        ] },
+      { id: 'w4', extra: 1, mini: 1, task: 2, title: 'Task 2: Thesis về AI & việc làm (27/12)', prompt: 'As artificial intelligence becomes more capable of performing complex tasks, many people believe that human workers will soon be replaced in most industries. To what extent do you agree or disagree? Viết 1 câu Thesis Statement thể hiện lập trường cân bằng (Partially Agree/Disagree).', min: 15, minutes: 5, kw: ['while'],
+        note: [
+          { h: 'Từ vựng chủ đề (Collocations)', r: [['automate routine tasks', 'tự động hóa tác vụ lặp lại'], ['reskill the workforce', 'đào tạo lại lực lượng lao động'], ['emotional intelligence', 'trí tuệ cảm xúc'], ['irreplaceable human judgment', 'phán đoán không thể thay thế của con người']] },
+          { h: 'Cấu trúc câu nâng cao (Đảo ngữ / Nhượng bộ)', r: [['Mẫu:', 'While AI undeniably enhances operational efficiency across various sectors, it remains incapable of replicating genuine human empathy and ethical reasoning.']] }
+        ] },
+      { id: 'w5', extra: 1, task: 2, title: 'Task 2: AI & việc làm, bài đầy đủ (27/12)', prompt: 'As artificial intelligence becomes more capable of performing complex tasks, many people believe that human workers will soon be replaced in most industries. To what extent do you agree or disagree? Write at least 250 words.', min: 250, minutes: 40, kw: ['automate', 'reskill', 'emotional intelligence', 'human judgment', 'while'],
+        note: [
+          { h: 'Từ vựng chủ đề (Collocations)', r: [['automate routine tasks', 'tự động hóa tác vụ lặp lại'], ['reskill the workforce', 'đào tạo lại lực lượng lao động'], ['emotional intelligence', 'trí tuệ cảm xúc'], ['irreplaceable human judgment', 'phán đoán không thể thay thế của con người']] },
+          { h: 'Cấu trúc câu nâng cao (Đảo ngữ / Nhượng bộ)', r: [['Mẫu:', 'While AI undeniably enhances operational efficiency across various sectors, it remains incapable of replicating genuine human empathy and ethical reasoning.']] }
+        ] }
     ],
     speaking: [
       { id: 's1', p1: ['Do you think your hometown has changed much in recent years?', 'How important is it for you to keep a daily routine?', 'What technology could you not live without?', 'Do you prefer working alone or in a team?', 'How do you usually relax after a busy day?'],
-        cue: { topic: 'Describe a time when you had to make a difficult decision.', points: ['What the decision was', 'Why it was difficult', 'What you decided', 'How you felt afterwards'] }, p3: ['Do people make better decisions alone or in groups?', 'How does social pressure influence the choices young people make?', 'Should schools teach students how to make decisions?'], prep: 60, talk: 120 }
+        cue: { topic: 'Describe a time when you had to make a difficult decision.', points: ['What the decision was', 'Why it was difficult', 'What you decided', 'How you felt afterwards'] }, p3: ['Do people make better decisions alone or in groups?', 'How does social pressure influence the choices young people make?', 'Should schools teach students how to make decisions?'], prep: 60, talk: 120 },
+      { id: 's2', extra: 1, title: 'Kỹ năng mới học (27/12)', p1: ['Do you prefer studying or working in the morning or at night?', 'How often do you use public transportation?'],
+        cue: { topic: 'Describe a skill you learned recently that you find useful in daily life.', points: ['What the skill is', 'How and where you learned it', 'Why you decided to learn it', 'Explain how it helps you in your everyday life'] }, p3: ['Why do some adults find it harder to learn new skills compared to children?', 'Do you think online courses will eventually replace traditional classrooms?'], prep: 60, talk: 120,
+        note: [
+          { h: 'Part 1: Cụm từ gợi ý câu 1', r: [['early bird', 'người dậy sớm'], ['night owl', 'cú đêm'], ['peak productivity', 'năng suất đỉnh cao']] },
+          { h: 'Part 1: Cụm từ gợi ý câu 2', r: [['commute to work', 'đi làm hàng ngày'], ['avoid traffic congestion', 'tránh tắc đường'], ['cost-effective', 'tiết kiệm chi phí']] },
+          { h: 'Part 2: Mở đầu & Từ vựng (dàn ý PPF - Past, Present, Future)', r: [['pick up a skill', 'học một kỹ năng mới'], ['steep learning curve', 'khó học ở giai đoạn đầu'], ['hands-on practice', 'thực hành trực tiếp']] },
+          { h: 'Part 2: Giá trị thực tế', r: [['streamline my daily routine', 'tối ưu hóa thói quen hàng ngày'], ['boost my confidence', 'tăng sự tự tin']] },
+          { h: 'Part 3: Câu 1 (adults learning new skills)', r: [['Dẫn dắt:', 'From my perspective, a major factor is... / On top of that, adults often juggle...'], ['Từ vựng Band 7.0+:', 'time constraints, fear of failure, cognitive flexibility']] },
+          { h: 'Part 3: Câu 2 (online courses)', r: [['Dẫn dắt:', 'It is true that digital learning offers... / Nevertheless, face-to-face interaction...'], ['Từ vựng Band 7.0+:', 'self-paced learning, peer collaboration, hands-on mentorship']] }
+        ] }
     ]
   },
   {

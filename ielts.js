@@ -19,7 +19,8 @@
   const idsOf = si => { const s = D[si], a = []; if (si === 0) a.push('ipa', 'svo'); a.push('v'); s.listening.forEach(x => a.push(x.id)); s.reading.forEach(x => a.push(x.id)); s.writing.forEach(x => a.push(x.id)); s.speaking.forEach(x => a.push(x.id)); return a; };
   const isDone = (si, id) => (P.done[si] || []).indexOf(id) >= 0;
   const doneN = si => idsOf(si).filter(id => isDone(si, id)).length;
-  const needN = si => Math.ceil(idsOf(si).length * 0.7);
+  const extraN = si => [].concat(D[si].listening, D[si].reading, D[si].writing, D[si].speaking).filter(x => x.extra).length;
+  const needN = si => Math.ceil((idsOf(si).length - extraN(si)) * 0.7); // bài bổ sung (extra) không làm tăng điều kiện mở chặng
   const mark = (si, id) => { if (!P.done[si]) P.done[si] = []; if (P.done[si].indexOf(id) < 0) P.done[si].push(id); saveP(); };
   const unlocked = si => P.unlockAll || si === 0 || doneN(si - 1) >= needN(si - 1);
   const addMis = (si, skill, q, yours, ans) => { MIS.unshift({ si, skill, q, yours: yours || '(bỏ trống)', ans, t: Date.now() }); saveM(); };
@@ -94,7 +95,7 @@
     s.listening.forEach(x => a.push({ id: x.id, ico: '🎧', t: 'Listening: ' + x.title, sub: x.accent === 'en-GB' ? 'Giọng Anh-Anh • điền từ / trắc nghiệm' : 'Giọng Anh-Mỹ • điền từ / trắc nghiệm' }));
     s.reading.forEach(x => a.push({ id: x.id, ico: '📰', t: 'Reading: ' + x.title, sub: 'TRUE/FALSE/NOT GIVEN + trắc nghiệm • chạm từ để tra' }));
     s.writing.forEach(x => a.push({ id: x.id, ico: '✍️', t: 'Writing: ' + x.title, sub: 'Tối thiểu ' + x.min + ' từ • ' + x.minutes + ' phút' }));
-    s.speaking.forEach(x => a.push({ id: x.id, ico: '🗣️', t: 'Speaking: Part 1–3 + Cue Card', sub: 'Có bộ đếm giờ' }));
+    s.speaking.forEach(x => a.push({ id: x.id, ico: '🗣️', t: 'Speaking: ' + (x.title || 'Part 1–3 + Cue Card'), sub: 'Có bộ đếm giờ' }));
     return a;
   };
   function vStage_() {
@@ -107,6 +108,7 @@
 
   /* ---------- Overlay chung ---------- */
   const ovHead = (title, extra) => `<div class="ov-head"><button class="btn btn-out btn-sm" data-act="ie_close">✕</button><b style="flex:1">${esc(title)}</b>${extra || ''}</div>`;
+  const noteBox = x => x.note ? `<details class="card"><summary><b>📘 Từ vựng & gợi ý</b></summary>${x.note.map(g => `<p class="small" style="margin:10px 0 2px"><b>${esc(g.h)}</b></p><ul class="small" style="margin:0;padding-left:18px">${g.r.map(r => `<li><b>${esc(r[0])}</b>${r[1] ? ' ' + esc(r[1]) : ''}</li>`).join('')}</ul>`).join('')}</details>` : '';
   const close = () => { tmClear(); stopSpeak(); H.hideOv(); Q = null; PP = null; draw(); };
 
   /* ---------- Hướng dẫn IPA cho người mới ---------- */
@@ -163,7 +165,7 @@
     if (q.t === 'mcq') body = q.o.map((o, i) => `<button class="opt ie-o ${v === i ? 'sel' : ''} ${sub && q.a === i ? 'ok' : ''} ${sub && v === i && q.a !== i ? 'bad' : ''}" style="text-align:left" data-act="ie_pick" data-n="${n}" data-v="${i}">${esc(o)}</button>`).join('');
     else if (q.t === 'tfng') body = '<div class="ie-tf">' + [['T', 'TRUE'], ['F', 'FALSE'], ['NG', 'NOT GIVEN']].map(x => `<button class="opt ie-o ${v === x[0] ? 'sel' : ''} ${sub && q.a === x[0] ? 'ok' : ''} ${sub && v === x[0] && q.a !== x[0] ? 'bad' : ''}" data-act="ie_pick" data-n="${n}" data-v="${x[0]}">${x[1]}</button>`).join('') + '</div>';
     else body = `<input class="search" data-ie-gap="${n}" value="${esc(v || '')}" placeholder="Điền từ còn thiếu" autocomplete="off" autocapitalize="off" ${sub ? 'disabled' : ''}>`;
-    return `<div class="ie-q"><div><b>${n + 1}.</b> ${esc(q.q)}</div>${body}${sub ? `<div class="small ${res ? 'okc' : 'badc'}">${res ? '✅ Đúng' : '❌ Đáp án: <b>' + esc(ansText(q)) + '</b>'}</div>` : ''}</div>`;
+    return `<div class="ie-q"><div><b>${n + 1}.</b> ${esc(q.q)}</div>${body}${sub ? `<div class="small ${res ? 'okc' : 'badc'}">${res ? '✅ Đúng' : '❌ Đáp án: <b>' + esc(ansText(q)) + '</b>'}${q.why ? '<br>💡 ' + esc(q.why) : ''}</div>` : ''}</div>`;
   };
   const paperDraw = () => {
     const it = PP.item, ls = PP.kind === 'l';
@@ -174,7 +176,7 @@
     const tx = ls && PP.sub ? `<div class="card"><h3>📝 Transcript <button class="btn btn-out btn-sm" data-act="ie_tx">${PP.tx ? 'Ẩn' : 'Hiện'}</button></h3>${PP.tx ? '<p class="small">' + esc(it.text) + '</p>' : ''}</div>` : '';
     let res = '';
     if (PP.sub) { const n = it.qs.filter((q, i) => okAns(q, PP.ans[i])).length, pct = Math.round(n / it.qs.length * 100); res = `<div class="card" style="text-align:center"><h3>Kết quả: ${n}/${it.qs.length} (${pct}%)</h3><p class="muted small">${pct >= 60 ? '✅ Đã hoàn thành hoạt động. Ước lượng thô: ' + (ls ? 'Listening' : 'Reading') + ' ≈ band ' + (Math.round((2 + pct / 100 * 6.5) * 2) / 2) + ' (chỉ mang tính tham khảo).' : 'Cần đạt 60% để tính hoàn thành. Câu sai đã lưu ở mục Lỗi sai.'}</p></div>`; }
-    H.showOv(ovHead((ls ? '🎧 ' : '📰 ') + it.title) + `<div class="ov-body ie-qb">${ctl}${tx}${it.qs.map((q, i) => qHTML(q, i)).join('')}${res}
+    H.showOv(ovHead((ls ? '🎧 ' : '📰 ') + it.title) + `<div class="ov-body ie-qb">${noteBox(it)}${ctl}${tx}${it.qs.map((q, i) => qHTML(q, i)).join('')}${res}
       ${PP.sub ? '<button class="btn btn-primary btn-full" data-act="ie_close">XONG</button>' : '<button class="btn btn-primary btn-full" data-act="ie_submit">NỘP BÀI</button>'}</div>`);
   };
   const paperOpen = (si, id, kind) => { PP = { si, id, kind, item: find(si, id), ans: {}, sub: false, tx: ST.transcript, accent: find(si, id).accent || ST.accent, rate: ST.rate > 1.2 ? 1 : ST.rate }; paperDraw(); };
@@ -206,10 +208,10 @@
   const writeOpen = (si, id) => {
     const w = find(si, id), key = si + ':' + id, draft = P.drafts[key] || '';
     H.showOv(ovHead('✍️ ' + w.title) + `<div class="ov-body"><div class="card"><b>${esc(w.prompt)}</b>${w.data ? '<table class="ie-tab">' + w.data.map((r, i) => '<tr>' + r.split('|').map(c => (i ? '<td>' : '<th>') + esc(c.trim()) + (i ? '</td>' : '</th>')).join('') + '</tr>').join('') + '</table>' : ''}
-      <div class="small muted">Task ${w.task} • tối thiểu ${w.min} từ • ${w.minutes} phút</div></div>${tmBox('wr', w.minutes * 60, 'Thời gian làm bài')}
+      <div class="small muted">Task ${w.task} • tối thiểu ${w.min} từ • ${w.minutes} phút</div></div>${noteBox(w)}${tmBox('wr', w.minutes * 60, 'Thời gian làm bài')}
       <textarea id="ieWrite" class="search" rows="12" data-ie-write="${key}" placeholder="Viết bài của bạn bằng tiếng Anh tại đây…">${esc(draft)}</textarea>
       <div class="small muted" id="ieWc">0 từ</div>
-      <button class="btn btn-primary btn-full" data-act="ie_grade" data-i="${si}" data-id="${id}">CHẤM ĐIỂM (OFFLINE)</button><div id="ieGrade"></div></div>`);
+      <button class="btn btn-primary btn-full" data-act="ie_grade" data-i="${si}" data-id="${id}">${w.mini ? 'NỘP BÀI' : 'CHẤM ĐIỂM (OFFLINE)'}</button><div id="ieGrade"></div></div>`);
     wc();
   };
   const wc = () => { const t = $('#ieWrite'), c = $('#ieWc'); if (t && c) c.textContent = ((t.value.match(/[A-Za-z’'-]+/g) || []).length) + ' từ'; };
@@ -217,7 +219,7 @@
   /* ---------- Speaking ---------- */
   const speakOpen = (si, id) => {
     const s = find(si, id), line = (q, i, sec) => `<div class="ie-q"><div>${esc(q)} <button class="btn btn-out btn-sm" data-act="ie_say" data-t="${esc(q)}">🔊</button></div>${tmBox(id + sec + i, sec === 'a' ? 30 : 45, 'Trả lời')}</div>`;
-    H.showOv(ovHead('🗣️ Speaking') + `<div class="ov-body"><div class="card"><h3>Part 1 — Giới thiệu & câu hỏi quen thuộc</h3><p class="small muted">Bấm 🔊 nghe giám khảo đọc, bấm Bắt đầu rồi trả lời thành tiếng 2–3 câu.</p>${s.p1.map((q, i) => line(q, i, 'a')).join('')}</div>
+    H.showOv(ovHead('🗣️ Speaking' + (s.title ? ': ' + s.title : '')) + `<div class="ov-body">${noteBox(s)}<div class="card"><h3>Part 1 — Giới thiệu & câu hỏi quen thuộc</h3><p class="small muted">Bấm 🔊 nghe giám khảo đọc, bấm Bắt đầu rồi trả lời thành tiếng 2–3 câu.</p>${s.p1.map((q, i) => line(q, i, 'a')).join('')}</div>
       <div class="card"><h3>Part 2 — Cue Card</h3><p><b>${esc(s.cue.topic)}</b></p><p class="small">You should say:</p><ul class="small">${s.cue.points.map(p => '<li>' + esc(p) + '</li>').join('')}</ul>
         ${tmBox(id + 'prep', s.prep, 'Chuẩn bị')}${tmBox(id + 'talk', s.talk, 'Nói liên tục')}</div>
       <div class="card"><h3>Part 3 — Thảo luận mở rộng</h3><p class="small muted">Nêu quan điểm + lý do + ví dụ.</p>${s.p3.map((q, i) => line(q, i, 'c')).join('')}</div>
@@ -347,6 +349,7 @@
       const si = +el.dataset.i, id = el.dataset.id, w = find(si, id), t = $('#ieWrite').value, r = gradeWriting(t, w); if (r.n < 10) return H.toast('Hãy viết ít nhất vài câu trước khi chấm.');
       const names = ['Task Achievement / Response', 'Coherence & Cohesion', 'Lexical Resource', 'Grammatical Range & Accuracy'];
       if (r.n >= w.min * 0.6) mark(si, id);
+      if (w.mini) { const miss = w.kw.filter(k => t.toLowerCase().indexOf(k) < 0); $('#ieGrade').innerHTML = `<div class="card" style="margin-top:12px"><h3>${r.n >= w.min * 0.6 ? '✅ Đã ghi nhận' : '✍️ Còn hơi ngắn'} <small>${r.n} từ</small></h3><p class="small">${miss.length ? 'Gợi ý: thử dùng thêm ' + esc(miss.join(', ')) + '.' : 'Bạn đã dùng đủ các từ gợi ý.'}</p><p class="small muted">Bài viết ngắn nên app không chấm band. Hãy so với phần “Từ vựng & gợi ý” ở trên.</p></div>`; return; }
       $('#ieGrade').innerHTML = `<div class="card" style="margin-top:12px"><h3>Ước lượng: Band ${r.ov} <small>${r.n} từ</small></h3>${names.map((n, i) => `<div class="goal-row"><span>${n}</span><b>${r.s[i]}</b></div><div class="goal-track"><div class="goal-fill" style="width:${Math.round(r.s[i] / 9 * 100)}%"></div></div>`).join('')}
         <ul class="small">${r.tips.map(x => '<li>' + esc(x) + '</li>').join('')}</ul><p class="small muted">⚠️ Đây là chấm tự động đơn giản (đếm từ, từ nối, đa dạng từ vựng, cấu trúc câu), không thay thế giáo viên. ${r.n >= w.min * 0.6 ? 'Hoạt động đã được tính hoàn thành.' : 'Cần viết ≥ 60% số từ tối thiểu để tính hoàn thành.'}</p></div>`;
     },
