@@ -82,14 +82,13 @@
     const lv = openLv === null ? (cu ? lvOf(cu) : LV[0]) : openLv;
     const no = new Map(UNITS.map((u, i) => [u, i + 1]));
     box.innerHTML = H.hskLevels().map(L => {
-      let all = 0, dn = 0; L.units.forEach(u => LS.get(u).forEach(l => { all++; if (isDone(l)) dn++; }));
       const on = L.n === lv;
-      return `<button class="lv-head ${on ? 'on' : ''}" id="lv-${L.n}" data-act="lvOpen" data-n="${L.n}" aria-expanded="${on}"><span><b>${L.t}</b>${cu && lvOf(cu) === L.n ? ' <i>đang học</i>' : ''}<small>${L.units.length} chặng • ${L.units.reduce((a, u) => a + u.words.length, 0)} từ • xong ${dn}/${all} bài</small></span><span class="lv-ar">${on ? '▾' : '▸'}</span></button>` + (on ? L.units.map(u => unitHtml(u, no.get(u), cur)).join('') : '');
+      return `<button class="lv-head ${on ? 'on' : ''}" id="lv-${L.n}" data-act="lvOpen" data-n="${L.n}" aria-expanded="${on}"><span><b>${L.t}</b>${cu && lvOf(cu) === L.n ? ' <i>đang học</i>' : ''}</span><span class="lv-ar">${on ? '▾' : '▸'}</span></button>` + (on ? L.units.map(u => unitHtml(u, no.get(u), cur)).join('') : '');
     }).join('');
   }
   function unitHtml(u, no, cur) {
     const ls = LS.get(u), dn = ls.filter(isDone).length, on = !!openU[u.id];
-    let h = `<div class="unit-banner" id="unit-${u.id}" style="--c:${u.color}" data-act="unitOpen" data-id="${u.id}" role="button" tabindex="0" aria-expanded="${on}"><div><h2>Chặng ${no}: ${esc(u.title)}</h2><p>${esc(u.sub)} • <b>${u.hskEstimate}</b> (ước lượng) • ${u.words.length} từ, ${u.sents.length} câu${u.isNew ? ' • <b>🆕 Mới, pinyin luôn hiện đến ' + new Date(u.until - 864e5).toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit' }) + '</b>' : ''}</p></div><div class="ub-r"><span>${dn === ls.length ? '✅ ' : ''}${dn}/${ls.length}</span><b>${u.ico}</b><span>${on ? '▾' : '▸'}</span></div></div>`;
+    let h = `<div class="unit-banner" id="unit-${u.id}" style="--c:${u.color}" data-act="unitOpen" data-id="${u.id}" role="button" tabindex="0" aria-expanded="${on}"><div><h2>Chặng ${no}: ${esc(u.title)}${u.isNew ? ' 🆕' : ''}</h2></div><div class="ub-r"><span>${dn === ls.length ? '✅ ' : ''}${dn}/${ls.length}</span><b>${u.ico}</b><span>${on ? '▾' : '▸'}</span></div></div>`;
     if (!on) return h;
     h += '<div class="path">';
     ls.forEach(l => {
