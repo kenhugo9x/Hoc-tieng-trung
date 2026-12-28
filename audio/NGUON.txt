@@ -6,6 +6,7 @@ Tên file: <mã hội thoại>/<số câu>.mp3. Câu lẻ là câu app nói, câ
 Thư mục s/: tên file là mã của câu (hàm code trong voice.js), danh sách mã ở sent-audio.js.
 Mono, 24 kHz, 64 kbps.
 
+Bản tin 28/12/2026 (bantin.js): thêm 18 file vào s/, tạo ngày 28/12/2026, cùng mô hình và giọng.
 Đã kiểm: nhận giọng nói tự động (SenseVoice) ra đúng chữ cả 221 câu (riêng 有点儿 được máy ghi gọn là 有点); bảng phát âm đã đối chiếu thanh điệu với pinyin trong app.
 Chưa có người bản xứ nghe duyệt.
 

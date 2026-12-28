@@ -34,6 +34,7 @@
   function open(b, l, k) {
     hush(); const bt = BANTIN.find(x => x.id === b), lv = bt.lv[l], sk = SK.find(s => s[0] === k);
     G = { key: key(b, l, k), items: lv[k], st: {}, need: 0, ok: 0, fin: false };
+    if (H.preVoice) H.preVoice(G.items.filter(x => x.s).map(x => x.s.split('|')[0]));   // tải trước MP3 của bài
     G.need = G.items.filter(x => x.k === 'quiz' || x.k === 'order').length;
     H.showOv(`<div class="ov-head"><button class="btn btn-out btn-sm" data-act="skMenu" aria-label="Quay lại">←</button><b style="flex:1">${sk[1]} ${sk[2]} <small class="muted">${esc(lv.t)}</small></b></div>
       <div class="ov-body">${G.items.map((x, n) => DRAW[x.k](x, n)).join('')}</div>

@@ -26,7 +26,7 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `games.js` | Trò chơi: Nghe – bắt chữ, Xếp câu đua giờ, Lật thẻ nhớ, Đấu trùm cuối cấp (tab Ôn tập). Từ và câu lấy tự động từ dữ liệu bài học |
 | `ielts-games.js` | Trò chơi tiếng Anh: Nghe – chọn từ, Nghe – xếp câu (cuối Lộ trình IELTS). Cặp từ lấy từ `IELTS_IPA`, câu lấy từ `svo` và câu hỏi Speaking trong `ielts-data.js` |
 | `listen.js`, `audio/` | Bài nghe và video hội thoại (hoạt hình SVG), dùng 36 file MP3 trong `audio/`. Nguồn giọng: `audio/NGUON.txt` |
-| `voice.js`, `sent-audio.js`, `audio/s/` | MP3 cho câu mẫu HSK 1–2. Tên file là mã của câu, danh sách mã ở `sent-audio.js`. Câu chưa có MP3 hoặc đã bị sửa chữ thì tự dùng giọng của máy |
+| `voice.js`, `sent-audio.js`, `audio/s/` | MP3 cho câu mẫu HSK 1–2 và các câu của bản tin 28/12 (`bantin.js`). Tên file là mã của câu, danh sách mã ở `sent-audio.js`. Câu chưa có MP3 hoặc đã bị sửa chữ thì tự dùng giọng của máy |
 | `audio/en/` | MP3 cho bài Listening IELTS, mỗi bài 2 giọng (`-gb`, `-us`). Danh sách mã `IE_AUDIO` trong `sent-audio.js`. Bài Listening mới chưa có MP3 thì tự dùng giọng của máy |
 | `audio/en/w/` | MP3 cho từ vựng IELTS, từ mẫu bảng IPA, câu SVO và câu hỏi Speaking, mỗi mục 2 giọng (`-gb`, `-us`). Danh sách mã `IE_WORDS` trong `sent-audio.js`. Từ/câu mới chưa có MP3 thì tự dùng giọng của máy |
 | `bantin.js` | Bản tin tiếng Trung theo PDF 4 kỹ năng: chặng `h3_b1`, `h4_b1`, `h7_b1` (từ, câu) và bài tập `BANTIN` |
