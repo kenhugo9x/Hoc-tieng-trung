@@ -8,7 +8,7 @@
   const K = { prog: 'ielts_progress', mist: 'ielts_mistakes', voc: 'ielts_vocab_saved', set: 'ielts_settings', course: 'activeCourse' };
   const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } };
   const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { } };
-  let P = Object.assign({ done: {}, unlockAll: false, cur: 0, drafts: {}, best: {} }, load(K.prog, {}));
+  let P = Object.assign({ done: {}, cur: 0, drafts: {}, best: {} }, load(K.prog, {}));
   let MIS = load(K.mist, []), VOC = load(K.voc, []), ST = Object.assign({ accent: 'en-GB', rate: 1, transcript: true }, load(K.set, {}));
   if (!Array.isArray(MIS)) MIS = []; if (!Array.isArray(VOC)) VOC = [];
   const saveP = () => store(K.prog, P), saveM = () => store(K.mist, MIS.slice(0, 200)), saveV = () => store(K.voc, VOC), saveS = () => store(K.set, ST);
@@ -31,7 +31,9 @@
     return n;
   };
   const xpTx = n => n ? ` <b class="okc">+${n} XP</b>` : '';
-  const unlocked = si => P.unlockAll || si === 0 || doneN(si - 1) >= needN(si - 1);
+  const unlocked = si => si === 0 || doneN(si - 1) >= needN(si - 1);
+  /* Đã bỏ nút "Mở khóa tất cả" (v3.8.2): ai từng bật thì chặng chưa đủ điều kiện khóa lại, bài đã làm vẫn giữ nguyên */
+  delete P.unlockAll; while (P.cur > 0 && !unlocked(P.cur)) P.cur--;
   const addMis = (si, skill, q, yours, ans) => { MIS.unshift({ si, skill, q, yours: yours || '(bỏ trống)', ans, t: Date.now() }); saveM(); };
 
   /* ---------- Giọng đọc (Web Speech) ---------- */
@@ -324,8 +326,7 @@
     return `<div class="card"><h3>⚙️ Cài đặt IELTS</h3>
       <div class="small muted">Giọng đọc mặc định</div><div class="chip-row">${[['en-GB', '🇬🇧 Anh-Anh'], ['en-US', '🇺🇸 Anh-Mỹ']].map(a => `<button class="chip ${ST.accent === a[0] ? 'active' : ''}" data-act="ie_sacc" data-v="${a[0]}">${a[1]}</button>`).join('')}</div>
       <div class="tgl col rate-row"><div><b>Tốc độ đọc: <span id="ieRateV">${Number(ST.rate).toFixed(2)}x</span></b></div><div class="rate-line"><input type="range" min="0.7" max="1.2" step="0.05" value="${ST.rate}" data-ie-set="rate"><button class="btn btn-outline btn-sm" data-act="ie_say" data-t="Hello! Welcome to your IELTS course.">🔊 Thử</button></div></div>
-      <label class="tgl"><div><b>Hiện transcript sau khi nộp</b><small>Listening</small></div><input type="checkbox" data-ie-set="transcript" ${ST.transcript ? 'checked' : ''}><span class="sw"></span></label>
-      <label class="tgl"><div><b>Mở khóa tất cả chặng</b><small>Unlock All Stages — bỏ điều kiện hoàn thành chặng trước</small></div><input type="checkbox" data-ie-set="unlockAll" ${P.unlockAll ? 'checked' : ''}><span class="sw"></span></label></div>
+      <label class="tgl"><div><b>Hiện transcript sau khi nộp</b><small>Listening</small></div><input type="checkbox" data-ie-set="transcript" ${ST.transcript ? 'checked' : ''}><span class="sw"></span></label></div>
     <div class="card"><h3>Dữ liệu IELTS</h3><p class="small muted">Tiến độ IELTS lưu riêng trên máy này (không nằm trong file/mã sao lưu tài khoản Tiếng Trung).</p>
       <button class="btn btn-outline btn-full" data-act="ie_course" data-k="zh">🇨🇳 Quay về Tiếng Trung</button>
       <button class="btn btn-outline btn-full btn-soft-danger" data-act="ie_reset">🗑️ Xoá toàn bộ dữ liệu IELTS</button></div>`;
@@ -349,7 +350,7 @@
   Object.assign(H.A, {
     course: el => setCourse(el.dataset.k), ie_course: el => setCourse(el.dataset.k),
     ie_tab: el => { view = el.dataset.k; draw(); const m = $('#ieMain'); if (m) m.scrollTop = 0; },
-    ie_stage: el => { vStage = +el.dataset.i; if (!unlocked(vStage)) return H.modal('<h3>🔒 ' + esc(D[vStage].name) + '</h3><p class="small">Hoàn thành ' + needN(vStage - 1) + ' hoạt động của chặng trước (hiện ' + doneN(vStage - 1) + '/' + needN(vStage - 1) + '), hoặc bật “Mở khóa tất cả” trong Cài đặt IELTS.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button>'); P.cur = vStage; saveP(); view = 'stage'; draw(); },
+    ie_stage: el => { vStage = +el.dataset.i; if (!unlocked(vStage)) return H.modal('<h3>🔒 ' + esc(D[vStage].name) + '</h3><p class="small">Hoàn thành ' + needN(vStage - 1) + ' hoạt động của chặng trước (hiện ' + doneN(vStage - 1) + '/' + needN(vStage - 1) + ').</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button>'); P.cur = vStage; saveP(); view = 'stage'; draw(); },
     ie_close: close,
     ie_say: el => say(el.dataset.t, el.dataset.a, el.dataset.r ? +el.dataset.r : undefined),
     ie_open: el => {
@@ -405,7 +406,7 @@
     ie_ask: el => { const inp = $('#ieAsk'), q = el && el.dataset.q ? el.dataset.q : (inp ? inp.value : ''); if (inp) inp.value = ''; ask(q); },
     ie_sacc: el => { ST.accent = el.dataset.v; saveS(); draw(); },
     ie_reset: () => H.modal('<h3>Xoá dữ liệu IELTS?</h3><p class="muted">Tiến độ, lỗi sai, từ đã lưu và cài đặt IELTS sẽ bị xoá. Tiếng Trung không bị ảnh hưởng.</p><button class="btn btn-out btn-full" data-act="closeModal">GIỮ LẠI</button><button class="btn btn-danger btn-full" data-act="ie_resetok">XOÁ DỮ LIỆU IELTS</button>'),
-    ie_resetok: () => { [K.prog, K.mist, K.voc, K.set].forEach(k => { try { localStorage.removeItem(k); } catch (e) { } }); P = { done: {}, unlockAll: false, cur: 0, drafts: {}, best: {} }; MIS = []; VOC = []; ST = { accent: 'en-GB', rate: 1, transcript: true }; T = []; view = 'home'; vStage = 0; H.closeModal(); draw(); H.toast('Đã xoá dữ liệu IELTS'); }
+    ie_resetok: () => { [K.prog, K.mist, K.voc, K.set].forEach(k => { try { localStorage.removeItem(k); } catch (e) { } }); P = { done: {}, cur: 0, drafts: {}, best: {} }; MIS = []; VOC = []; ST = { accent: 'en-GB', rate: 1, transcript: true }; T = []; view = 'home'; vStage = 0; H.closeModal(); draw(); H.toast('Đã xoá dữ liệu IELTS'); }
   });
 
   document.addEventListener('input', e => {
@@ -416,7 +417,7 @@
   });
   document.addEventListener('change', e => {
     const el = e.target; if (!el || !el.dataset || !el.dataset.ieSet) return;
-    if (el.dataset.ieSet === 'transcript') { ST.transcript = el.checked; saveS(); } else if (el.dataset.ieSet === 'unlockAll') { P.unlockAll = el.checked; saveP(); H.toast(el.checked ? '🔓 Đã mở khóa tất cả chặng' : '🔒 Đã bật lại khóa chặng'); }
+    if (el.dataset.ieSet === 'transcript') { ST.transcript = el.checked; saveS(); }
   });
   document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target && e.target.id === 'ieAsk') { const q = e.target.value; e.target.value = ''; ask(q); } });
 
