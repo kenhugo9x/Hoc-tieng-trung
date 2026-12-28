@@ -64,8 +64,24 @@
       const p = mp.play(); if (p) p.catch(e => { if (e.name === 'NotAllowedError') H.toast('Bấm ▶ Phát lần nữa để nghe'); else if (e.name !== 'AbortError') back(); });
     });
   };
+  /* Từ vựng và IPA: audio/en/w/<mã từ>-gb|us.mp3 (danh sách IE_WORDS). Từ chưa có MP3, mạng chậm quá 2,5 giây hoặc lỗi thì dùng giọng của máy. */
+  const wHas = new Set((window.IE_WORDS || '').split(' '));
+  const wSrc = (t, accent) => { const c = H._voice.code(t); return wHas.has(c) ? 'audio/en/w/' + c + ((accent || ST.accent) === 'en-US' ? '-us' : '-gb') + '.mp3' : ''; };
+  const say = (t, accent, rate) => {
+    stopSpeak(); const s = wSrc(t, accent), k = mpT; let used = false;
+    if (!s) return speak(t, accent, rate);
+    const back = () => { if (k === mpT && !used) { used = true; mp.pause(); speak(t, accent, rate); } }, late = setTimeout(back, 2500);
+    mpLoad(s).then(u => {
+      clearTimeout(late); if (k !== mpT || used) return; if (!u) return back();
+      mp.src = u; mp.playbackRate = mp.defaultPlaybackRate = rate || ST.rate; mp.preservesPitch = mp.webkitPreservesPitch = true; mp.onerror = back;
+      const p = mp.play(); if (p) p.catch(e => { if (e.name !== 'AbortError') back(); });
+    });
+  };
+  const preSay = (t, accent) => { const s = t && wSrc(t, accent); if (s) mpLoad(s); };
+  /* Trình duyệt chỉ cho phát tiếng sau khi người dùng chạm: mở khóa ở lần chạm đầu */
+  document.addEventListener('click', () => { if (mp.src) return; mp.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA='; const p = mp.play(); if (p) p.catch(() => { }); }, { once: true, capture: true });
   const stopSpeak = () => { mpStop(); try { clearTimeout(spT); speechSynthesis.cancel(); } catch (e) { } };
-  H._ieMp = { mp, mpSrc, open: (si, id) => paperOpen(si, id, 'l') };
+  H._ieMp = { mp, mpSrc, wSrc, open: (si, id) => paperOpen(si, id, 'l') };
 
   /* ---------- Bộ đếm giờ ---------- */
   const TM = {};
@@ -162,7 +178,8 @@
       `<div class="ov-body ie-qb"><h3 style="white-space:pre-line">${esc(it.q)}</h3>
         ${it.say && it.sym ? `<div class="two" style="margin:6px 0 0"><button class="btn btn-outline btn-sm" data-act="ie_say" data-t="${esc(it.say)}" data-r="1">🔊 Nghe thường</button><button class="btn btn-outline btn-sm" data-act="ie_say" data-t="${esc(it.say)}" data-r="0.7">🐢 Nghe chậm</button></div>` : it.say ? `<button class="btn btn-outline btn-sm" data-act="ie_say" data-t="${esc(it.say)}">🔊 Nghe</button>` : ''}
         <div style="display:grid;gap:10px;margin-top:12px">${it.o.map((o, i) => `<button class="opt ${it.big ? 'font-zh' : ''}" style="${it.big ? 'font-size:20px;text-align:center' : 'text-align:left'}" data-act="ie_qpick" data-i="${i}">${it.big ? '/' + esc(o) + '/' : esc(o)}</button>`).join('')}</div><div id="ieHint"></div><div id="ieFb"></div></div>`);
-    if (it.say && Q.id === 'ipa') setTimeout(() => speak(it.say, 'en-GB', 0.9), 250);
+    const nx = Q.items[Q.i + 1] || {}, ipa = Q.id === 'ipa'; [it.say, nx.say].forEach(t => { preSay(t); if (ipa) preSay(t, 'en-GB'); });
+    if (it.say && ipa) setTimeout(() => say(it.say, 'en-GB', 0.9), 250);
   };
   const qEnd = () => {
     const pct = Math.round(Q.ok / Q.items.length * 100), pass = pct >= 60; if (pass) mark(Q.si, Q.id);
@@ -324,7 +341,7 @@
     ie_tab: el => { view = el.dataset.k; draw(); const m = $('#ieMain'); if (m) m.scrollTop = 0; },
     ie_stage: el => { vStage = +el.dataset.i; if (!unlocked(vStage)) return H.modal('<h3>🔒 ' + esc(D[vStage].name) + '</h3><p class="small">Hoàn thành ' + needN(vStage - 1) + ' hoạt động của chặng trước (hiện ' + doneN(vStage - 1) + '/' + needN(vStage - 1) + '), hoặc bật “Mở khóa tất cả” trong Cài đặt IELTS.</p><button class="btn btn-primary btn-full" data-act="closeModal">ĐÃ HIỂU</button>'); P.cur = vStage; saveP(); view = 'stage'; draw(); },
     ie_close: close,
-    ie_say: el => speak(el.dataset.t, el.dataset.a, el.dataset.r ? +el.dataset.r : undefined),
+    ie_say: el => say(el.dataset.t, el.dataset.a, el.dataset.r ? +el.dataset.r : undefined),
     ie_open: el => {
       const si = +el.dataset.i, id = el.dataset.id; vStage = si;
       if (id === 'ipa') ipaGuide(si); else if (id === 'svo') qStart(si, id, '🧩 Câu SVO'); else if (id === 'v') qStart(si, id, '📖 Từ vựng');
