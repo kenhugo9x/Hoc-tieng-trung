@@ -108,9 +108,9 @@
 
   function finish() {
     const g = G, I = INFO[g.k], lost = g.life <= 0, top = g.score > best(g.k); stop();
-    if (top) best(g.k, g.score); H.save(); H.sfx(g.ok && !lost ? 'win' : 'err');
+    if (top) best(g.k, g.score); const xp = Math.min(10, g.k === 'ear' ? Math.round(g.ok * 2 / 3) : g.ok); if (xp) H.addXp(xp); H.save(); H.sfx(g.ok && !lost ? 'win' : 'err');
     H.showOv(`${head(I.ico + ' ' + I.t)}<div class="ov-body center"><div class="gm-ico">${lost ? '💪' : top ? '🏆' : '🎉'}</div><h2>${lost ? 'Hết 3 mạng, thử lại nhé!' : top ? 'Kỷ lục mới!' : 'Hết ván!'}</h2>
-      <div class="fin-stats"><div><b>${g.score}</b><span>Điểm</span></div><div><b>${g.ok}/${g.q.length}</b><span>${I.unit}</span></div><div><b>${best(g.k)}</b><span>Kỷ lục</span></div></div>
+      <div class="fin-stats" style="grid-template-columns:repeat(4,1fr)"><div><b>+${xp}</b><span>XP</span></div><div><b>${g.score}</b><span>Điểm</span></div><div><b>${g.ok}/${g.q.length}</b><span>${I.unit}</span></div><div><b>${best(g.k)}</b><span>Kỷ lục</span></div></div>
       ${g.miss.length ? `<h3 class="h3 gm-left">Cần nghe lại (${g.miss.length})</h3>${g.miss.map(x => `<div class="gm-miss">${g.k === 'ear' ? [x.a, x.p.w.find(y => y !== x.a)].map(sayBtn).join('') : `<button class="btn btn-out btn-sm" data-act="ie_say" data-t="${esc(x.en)}" data-a="${acc()}" data-r="1" aria-label="Nghe">🔊</button><div>${esc(x.en)}</div>`}</div>`).join('')}` : ''}</div>
       <div class="ov-foot"><button class="btn btn-primary btn-full" data-act="igStart" data-k="${g.k}">🔄 CHƠI LẠI</button><button class="btn btn-out btn-full" style="margin-top:8px" data-act="igMenu" data-k="${g.k}">${g.k === 'order' ? 'ĐỔI CHẶNG' : 'VỀ MÀN HÌNH TRÒ CHƠI'}</button></div>`);
   }

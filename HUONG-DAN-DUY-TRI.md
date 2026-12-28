@@ -29,6 +29,8 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `voice.js`, `sent-audio.js`, `audio/s/` | MP3 cho câu mẫu HSK 1–2. Tên file là mã của câu, danh sách mã ở `sent-audio.js`. Câu chưa có MP3 hoặc đã bị sửa chữ thì tự dùng giọng của máy |
 | `audio/en/` | MP3 cho bài Listening IELTS, mỗi bài 2 giọng (`-gb`, `-us`). Danh sách mã `IE_AUDIO` trong `sent-audio.js`. Bài Listening mới chưa có MP3 thì tự dùng giọng của máy |
 | `audio/en/w/` | MP3 cho từ vựng IELTS, từ mẫu bảng IPA, câu SVO và câu hỏi Speaking, mỗi mục 2 giọng (`-gb`, `-us`). Danh sách mã `IE_WORDS` trong `sent-audio.js`. Từ/câu mới chưa có MP3 thì tự dùng giọng của máy |
+| `bantin.js` | Bản tin tiếng Trung theo PDF 4 kỹ năng: chặng `h3_b1`, `h4_b1`, `h7_b1` (từ, câu) và bài tập `BANTIN` |
+| `skills.js` | Màn hình "Bài 4 kỹ năng" ở tab Ôn tập (nghe, nói, đọc, viết) đọc dữ liệu từ `bantin.js` |
 | `tone.js` | Chấm thanh điệu offline |
 | `sw.js` | Service worker (chạy offline, cập nhật) |
 | `nhac-viec.json`, `.github/workflows/nhac-viec.yml` | Tự tạo Issue nhắc việc (GitHub gửi email cho bạn) |
@@ -141,6 +143,7 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
 - Thêm nội dung: thêm phần tử vào `vocab/listening/reading/writing/speaking` của chặng trong `ielts-data.js` (id duy nhất trong chặng: l1, l2, r1, w1, s1…). Sau khi sửa nhớ tăng tên cache trong `sw.js`.
 - Gia sư là bộ quy tắc offline (chưa có AI trực tuyến). Có hook `H.ieltsTutor.ask(question, ctx)` trả về Promise<string> nếu sau này nối AI thật; lỗi hoặc quá 6 giây thì dùng câu trả lời offline.
 - Chấm Writing chỉ là ước lượng tự động (đếm từ, từ nối, đa dạng từ vựng, cấu trúc câu), có ghi chú trong giao diện.
+- **XP tiếng Anh (v3.8.0)**: cộng chung vào XP, mục tiêu ngày và bảng xếp hạng của app qua `H.addXp`. Hàm `win()` trong `ielts.js`: từ vựng/IPA/SVO và Speaking 12, Listening/Reading 15 (cần đạt 60%), Writing ngắn 12, Writing đầy đủ 20. Làm lại bài có chấm điểm được 4 XP; mỗi bài chỉ tính 1 lần mỗi ngày. Trò chơi tiếng Anh tối đa 10 XP mỗi ván. Bài đã xong trước bản này không cộng bù.
 
 ## 17. Quy trình cập nhật hằng tuần theo PDF (từ 27/12/2026)
 
@@ -152,6 +155,8 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
 Chỉ cập nhật khi chủ app gửi PDF, không tự soạn nội dung thay thế. Không có lịch nhắc tự động cho việc này.
 
 **Tiếng Trung (thứ 6):** làm theo mục 12, thêm thành đợt kế tiếp trong `newdata.js`, bỏ từ trùng. Khi `DRIP_ON = false` (mục 15) thì đợt mới mở ngay và không cần thêm ngày nhắc vào `nhac-viec.json`.
+
+**PDF "4 Kỹ Năng" (từ 28/12/2026):** sửa `bantin.js` (cách thêm ghi ở đầu file). Từ và câu mới thành chặng theo trình độ: Sơ cấp ở cuối HSK 3, Trung cấp ở cuối HSK 4, Cao cấp ở cuối HSK 7–9. Bài tập Nghe/Nói/Đọc/Viết thành mục đầu tiên của `BANTIN`. Lần làm đầu 10 XP, làm lại 3 XP, mỗi bài 1 lần mỗi ngày. Tiến độ và bản nháp bài viết lưu ở `S.skill`.
 
 **Tiếng Anh (thứ 7):** sửa `ielts-data.js`.
 1. Chọn Stage theo band ghi trong PDF, rồi chia vào đúng mục: `vocab`, `listening`, `reading`, `writing`, `speaking`. Id không trùng trong cùng chặng (đã có l3, r2, w5, s2 ở Stage 3).
