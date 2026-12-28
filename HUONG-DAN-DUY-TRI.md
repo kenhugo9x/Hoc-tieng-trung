@@ -27,8 +27,9 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `ielts-games.js` | Trò chơi tiếng Anh: Nghe – chọn từ, Nghe – xếp câu (cuối Lộ trình IELTS). Cặp từ lấy từ `IELTS_IPA`, câu lấy từ `svo` và câu hỏi Speaking trong `ielts-data.js` |
 | `listen.js`, `audio/` | Bài nghe và video hội thoại (hoạt hình SVG), dùng 36 file MP3 trong `audio/`. Nguồn giọng: `audio/NGUON.txt` |
 | `voice.js`, `sent-audio.js`, `audio/s/` | MP3 cho câu mẫu HSK 1–2 và các câu của bản tin 28/12 (`bantin.js`). Tên file là mã của câu, danh sách mã ở `sent-audio.js`. Câu chưa có MP3 hoặc đã bị sửa chữ thì tự dùng giọng của máy |
-| `audio/en/` | MP3 cho bài Listening IELTS, mỗi bài 2 giọng (`-gb`, `-us`). Danh sách mã `IE_AUDIO` trong `sent-audio.js`. Bài Listening mới chưa có MP3 thì tự dùng giọng của máy |
+| `audio/en/` | MP3 cho bài Listening IELTS và bài mẫu Writing/Speaking (từ v3.9.1), mỗi bài 2 giọng (`-gb`, `-us`). Danh sách mã `IE_AUDIO` trong `sent-audio.js`. Bài Listening mới chưa có MP3 thì tự dùng giọng của máy |
 | `audio/en/w/` | MP3 cho từ vựng IELTS, từ mẫu bảng IPA, câu SVO và câu hỏi Speaking, mỗi mục 2 giọng (`-gb`, `-us`). Danh sách mã `IE_WORDS` trong `sent-audio.js`. Từ/câu mới chưa có MP3 thì tự dùng giọng của máy |
+| `exam.js`, `exam-hsk.js`, `exam-ielts.js`, `audio/ex/` | Thi thử: máy thi và chấm điểm, đề HSK 1, đề IELTS Academic, file nghe của đề |
 | `ielts-more.js` | Nội dung IELTS bổ sung do app tự soạn (từ vựng, ngữ pháp, Listening/Reading, bài mẫu Writing/Speaking), ghép vào `IELTS_DATA` |
 | `bantin.js` | Bản tin tiếng Trung theo PDF 4 kỹ năng: chặng `h3_b1`, `h4_b1`, `h7_b1` (từ, câu) và bài tập `BANTIN` |
 | `skills.js` | Màn hình "Bài 4 kỹ năng" ở tab Ôn tập (nghe, nói, đọc, viết) đọc dữ liệu từ `bantin.js` |
@@ -181,3 +182,13 @@ Chỉ cập nhật khi chủ app gửi PDF, không tự soạn nội dung thay t
 - Mã chặng `h<cấp>_<số>`. HSK 1 đứng sau `u6`, HSK 2 sau `u13`, HSK 3 sau `n8`, HSK 4 sau `n28`, các cấp sau nối tiếp cấp trước. Chặng có `extra = true` không khóa lại và không kéo lùi người đã học xa hơn.
 - Tab Từ vựng tải dần 60 từ mỗi lần khi cuộn (`V_PAGE` trong tabs.js), tìm kiếm và bộ lọc vẫn chạy trên toàn bộ từ.
 - Tab Học gom chặng theo cấp HSK (`drawRoad` trong learn.js): mỗi lần mở một cấp, chỉ bung chặng đang học. Tab Từ vựng lọc theo cấp rồi chọn chủ đề. Chặng mới tự vào đúng cấp nhờ `hskOf`.
+
+## 19. Thi thử HSK và IELTS (v3.10.0, `exam.js`)
+
+- Mở ở: Luyện tập → Thi thử HSK; tab IELTS → Lộ trình → Thi thử IELTS.
+- Đề **tự soạn** theo khung đề thật. Không chép đề HSK/IELTS có sẵn (kể cả đề tải miễn phí) khi chưa có giấy phép; trong app chỉ đặt link tới trang chính thức.
+- Đề HSK 1 theo khung **HSK 3.0** (thi từ 13/12/2026; đề khung 2.0 đã hết dùng, không đưa vào app): Nghe 20 + Đọc 20 câu, 35 phút, tính trên 200 điểm, đạt từ 120. Khung lấy từ các trang luyện thi trích đề mẫu CTI, chưa đối chiếu bản gốc; có bản gốc thì soát lại. Từ vựng theo đề cương 11/2025 cấp 1.
+- Thêm đề: thêm một mục vào `EXAMS` (cùng cấu trúc), file nghe đặt ở `audio/ex/<mã đề>-<phần>.mp3`. HSK đọc mỗi câu 2 lần, IELTS phát 1 lần.
+- Chấm: HSK theo tỉ lệ câu đúng; IELTS đổi band theo bảng `BL` (Listening), `BR` (Academic Reading) trong `exam.js`; mốc 5/6/7/8 theo ielts.org, các mốc xen giữa là ước lượng. Writing chỉ ước lượng thô, Speaking không chấm.
+- XP: HSK, Listening, Reading 30; Writing 20; Speaking 12; làm lại 5 (mỗi bài 1 lần/ngày). Phải làm từ nửa số câu.
+- Lưu: bài đang làm `exam_run`, bài làm gần nhất `exam_last` (chỉ trên máy); điểm cao nhất `S.exam.best` (có trong sao lưu).

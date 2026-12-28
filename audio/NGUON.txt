@@ -20,3 +20,4 @@ Tên file là mã của nội dung bài (hàm code trong voice.js), danh sách m
 en/w/: 166 từ (từ vựng 5 chặng + từ mẫu bảng IPA), 8 câu SVO, 41 câu hỏi Speaking. Bản -gb đọc theo đúng phiên âm ghi trong ielts-data.js. Danh sách mã ở IE_WORDS.
 Đã kiểm bằng nhận giọng nói tự động (NVIDIA Parakeet). Chưa có người bản xứ nghe duyệt.
 Bổ sung 28/12/2026 (ielts-more.js): thêm 112 từ vào en/w/ và 5 bài Listening vào en/, cùng mô hình và giọng.
+Bổ sung 28/12/2026: 60 bài mẫu Writing/Speaking và 13 câu hỏi Speaking của đề thi thử vào en/ (32 kbps); ex/ là 8 file nghe của đề thi thử HSK 1 và IELTS (32 kbps). Lời đọc tự soạn, cùng mô hình và giọng như trên.

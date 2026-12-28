@@ -449,3 +449,12 @@ body.dark { --line: #94713A; --lip: #4B3A1D; }
 .rv-card { box-shadow: 0 5px 0 var(--lip); }
 /* Trò chơi tiếng Anh */
 .ig-opt { min-height: 92px; font-size: 24px; } .ig-cmp { display: flex; gap: 8px; justify-content: center; margin: 6px 0; } .ig-slot { min-height: 64px; margin-bottom: 14px; }
+/* Thi thử */
+.ex-tabs { display: flex; gap: 6px; overflow-x: auto; margin-bottom: 10px; } .ex-tabs .btn { white-space: nowrap; flex: none; }
+.ex-text { position: sticky; top: 0; z-index: 2; max-height: 38vh; overflow-y: auto; background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; padding: 12px; font-size: 14.5px; line-height: 1.6; margin-bottom: 8px; } .ex-text.wide { position: static; max-height: none; } .ex-text h3 { margin: 0 0 6px; }
+.ex-zh { font-size: 18px; } .ex-py, .ex-vi { display: block; font-weight: 600; } .ex-big { font-size: 38px; vertical-align: middle; }
+.ex-row { display: flex; flex-wrap: wrap; gap: 7px; } .ex-row .opt { flex: 1; text-align: center; padding: 9px 6px; } .ex-pic .opt { font-size: 36px; } .ex-pic small { display: block; font-size: 12px; } .ex-let .opt { min-width: 34px; }
+.ex-opts { display: grid; gap: 6px; font-size: 14px; } .ex-opts > div { display: flex; gap: 8px; } .ex-opts.big { grid-template-columns: repeat(3, 1fr); } .ex-opts.big span { font-size: 38px; } .ex-opts.big > div { align-items: center; justify-content: center; }
+.ex-tb { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 8px 0; } .ex-tb th, .ex-tb td { border: 1px solid var(--border); padding: 6px; text-align: center; } .ex-tb td:first-child, .ex-tb th:first-child { text-align: left; }
+#exClock.low { color: #DC2626; } .ex-r.no { border-color: var(--danger); } #exRev.only .ex-r.ok { display: none; } .ex-u { margin-bottom: 8px; } .ex-u .ie-act { margin-bottom: 4px; }
+.ex-in { width: 100%; box-sizing: border-box; margin: 0; font: inherit; }

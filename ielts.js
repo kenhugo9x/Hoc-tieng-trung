@@ -80,6 +80,7 @@
   const wSrc = (t, accent) => { const c = H._voice.code(t); return wHas.has(c) ? 'audio/en/w/' + c + ((accent || ST.accent) === 'en-US' ? '-us' : '-gb') + '.mp3' : ''; };
   const say = (t, accent, rate) => {
     stopSpeak(); const s = wSrc(t, accent), k = mpT; let used = false;
+    if (!s && mpSrc(t, accent || ST.accent)) return playText(t, accent || ST.accent, rate || ST.rate);   // bài mẫu Writing/Speaking
     if (!s) return speak(t, accent, rate);
     const back = () => { if (k === mpT && !used) { used = true; mp.pause(); speak(t, accent, rate); } }, late = setTimeout(back, 2500);
     mpLoad(s).then(u => {
@@ -132,7 +133,7 @@
     return D.map((s, i) => { const un = unlocked(i), cur = (P.cur || 0) === i; return `<div class="card ie-stage ${un ? '' : 'locked'}" style="border-color:${un ? s.color : 'var(--border)'}">
         <div class="ie-stage-h"><span style="font-size:${un ? 26 : 20}px">${s.ico}</span><div style="flex:1"><b>${esc(s.name)}</b>${cur && un ? ' <span class="okpill">Đang học</span>' : ''}<div class="muted small">Band ${esc(s.band)} • ${esc(oneLine(s.goal))}</div></div>${un ? '' : '<span title="Đang khóa">🔒</span>'}</div>
         ${bandBar(i)}
-        ${un ? `<button class="btn ${cur ? 'btn-primary' : 'btn-outline'} btn-full" data-act="ie_stage" data-i="${i}">${cur ? '▶ Học tiếp' : 'Mở chặng'}</button>` : `<button class="ie-lockbtn" data-act="ie_stage" data-i="${i}">🔒 Chặng khóa — chạm để xem cách mở</button>`}</div>`; }).join('') + (H.ieGames ? H.ieGames() : '');
+        ${un ? `<button class="btn ${cur ? 'btn-primary' : 'btn-outline'} btn-full" data-act="ie_stage" data-i="${i}">${cur ? '▶ Học tiếp' : 'Mở chặng'}</button>` : `<button class="ie-lockbtn" data-act="ie_stage" data-i="${i}">🔒 Chặng khóa — chạm để xem cách mở</button>`}</div>`; }).join('') + (H.exCard ? H.exCard() : '') + (H.ieGames ? H.ieGames() : '');
   }
   const actsOf = si => {
     const s = D[si], a = [];

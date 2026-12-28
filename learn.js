@@ -599,6 +599,7 @@
       ${card('🎬', 'Video hội thoại', `${H.LS_COUNT()} đoạn hoạt hình có giọng đọc và phụ đề`, 'lsVideos')}
       ${card('📻', 'Bài nghe hội thoại', 'Nghe MP3 rồi điền từ, xếp câu, chọn nghĩa', 'lsMenu')}
       ${card('📰', 'Bài 4 kỹ năng', `Nghe, nói, đọc, viết theo bản tin • ${H.SKILL_COUNT()} bài, 3 trình độ`, 'skMenu')}
+      ${card('📝', 'Thi thử HSK', 'Đề đủ Nghe + Đọc, có đồng hồ, chấm điểm và giải thích', 'exMenu" data-l="zh')}
       ${card('🎮', 'Ghép cặp thần tốc', 'Ghép chữ Hán với nghĩa càng nhanh càng tốt', 'openMatch')}
       ${card('🪂', 'Nghe – bắt chữ', 'Nghe âm, chạm đúng chữ đang rơi', 'gmCatch')}
       ${card('⏱️', 'Xếp câu đua giờ', 'Xếp từ thành câu trước khi hết 90 giây', 'gmBuild')}
