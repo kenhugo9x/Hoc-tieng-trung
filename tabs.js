@@ -186,7 +186,7 @@
 
   /* ---------- TÀI KHOẢN OFFLINE ---------- */
   const b64e = s => btoa(unescape(encodeURIComponent(s))), b64d = s => decodeURIComponent(escape(atob(s)));
-  const pack = () => JSON.stringify({ app: 'M-学汉语', v: 1, name: S.acct && S.acct.name, data: S });
+  const pack = () => JSON.stringify({ app: 'M-学汉语', v: 1, name: S.acct && S.acct.name, data: S, ie: H.iePack ? H.iePack() : undefined });
   const fmtDate = ts => { const d = new Date(ts); return d.toLocaleDateString('vi-VN') + ' ' + d.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' }); };
   function acctCard() {
     const a = S.acct;
@@ -222,6 +222,7 @@
       const acct = Object.assign({}, d.acct || {}, { name: nm, saved: Date.now() });
       H.replaceState(Object.assign({}, d, { acct, welcomed: true, terms: d.terms && d.terms.ok ? d.terms : { ok: true, at: Date.now(), login: 1 } }));
       try { localStorage.setItem('backup_code_saved', 'true'); } catch (e) { }
+      if (j.ie && H.ieLoad) H.ieLoad(j.ie);
       if (H.lb) H.lb.auto(); H.closeModal(); H.rerender(); H.toast('✅ Đăng nhập thành công, đã khôi phục dữ liệu của ' + nm);
       if (H.afterAcct) { const f = H.afterAcct; H.afterAcct = null; H.go('learn'); f(); } else H.go('me');
       return true;

@@ -29,6 +29,7 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `voice.js`, `sent-audio.js`, `audio/s/` | MP3 cho câu mẫu HSK 1–2 và các câu của bản tin 28/12 (`bantin.js`). Tên file là mã của câu, danh sách mã ở `sent-audio.js`. Câu chưa có MP3 hoặc đã bị sửa chữ thì tự dùng giọng của máy |
 | `audio/en/` | MP3 cho bài Listening IELTS, mỗi bài 2 giọng (`-gb`, `-us`). Danh sách mã `IE_AUDIO` trong `sent-audio.js`. Bài Listening mới chưa có MP3 thì tự dùng giọng của máy |
 | `audio/en/w/` | MP3 cho từ vựng IELTS, từ mẫu bảng IPA, câu SVO và câu hỏi Speaking, mỗi mục 2 giọng (`-gb`, `-us`). Danh sách mã `IE_WORDS` trong `sent-audio.js`. Từ/câu mới chưa có MP3 thì tự dùng giọng của máy |
+| `ielts-more.js` | Nội dung IELTS bổ sung do app tự soạn (từ vựng, ngữ pháp, Listening/Reading, bài mẫu Writing/Speaking), ghép vào `IELTS_DATA` |
 | `bantin.js` | Bản tin tiếng Trung theo PDF 4 kỹ năng: chặng `h3_b1`, `h4_b1`, `h7_b1` (từ, câu) và bài tập `BANTIN` |
 | `skills.js` | Màn hình "Bài 4 kỹ năng" ở tab Ôn tập (nghe, nói, đọc, viết) đọc dữ liệu từ `bantin.js` |
 | `tone.js` | Chấm thanh điệu offline |
@@ -138,12 +139,13 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
 
 - File mới: `ielts-data.js` (dữ liệu offline 5 chặng Stage 0 → Stage 4), `ielts.js` (giao diện + logic). Không sửa `data.js`, `newdata.js`, các hàm Tiếng Trung.
 - Chuyển khóa: thanh `[Tiếng Trung | IELTS]` dưới header, state `activeCourse` ('zh' | 'ielts', mặc định 'zh') lưu ở localStorage riêng.
-- localStorage riêng của IELTS: `ielts_progress`, `ielts_mistakes`, `ielts_vocab_saved`, `ielts_settings`. KHÔNG nằm trong file/mã sao lưu MHX1 của Tiếng Trung.
+- localStorage riêng của IELTS: `ielts_progress`, `ielts_mistakes`, `ielts_vocab_saved`, `ielts_settings`. Từ v3.9.0, tiến độ + từ đã lưu + cài đặt được kèm trong file/mã sao lưu MHX1 (trường `ie`, hàm `H.iePack`/`H.ieLoad`); lỗi sai và bản nháp thì không.
 - Vào thẳng Stage 0, không có bài xếp lớp. Mở chặng sau khi xong ≥70% hoạt động chặng trước; không có nút mở khóa tất cả (bỏ từ v3.8.2 theo yêu cầu chủ app).
 - Thêm nội dung: thêm phần tử vào `vocab/listening/reading/writing/speaking` của chặng trong `ielts-data.js` (id duy nhất trong chặng: l1, l2, r1, w1, s1…). Sau khi sửa nhớ tăng tên cache trong `sw.js`.
 - Gia sư là bộ quy tắc offline (chưa có AI trực tuyến). Có hook `H.ieltsTutor.ask(question, ctx)` trả về Promise<string> nếu sau này nối AI thật; lỗi hoặc quá 6 giây thì dùng câu trả lời offline.
 - Chấm Writing chỉ là ước lượng tự động (đếm từ, từ nối, đa dạng từ vựng, cấu trúc câu), có ghi chú trong giao diện.
 - **XP tiếng Anh (v3.8.0)**: cộng chung vào XP, mục tiêu ngày và bảng xếp hạng của app qua `H.addXp`. Hàm `win()` trong `ielts.js`: từ vựng/IPA/SVO và Speaking 12, Listening/Reading 15 (cần đạt 60%), Writing ngắn 12, Writing đầy đủ 20. Làm lại bài có chấm điểm được 4 XP; mỗi bài chỉ tính 1 lần mỗi ngày. Trò chơi tiếng Anh tối đa 10 XP mỗi ván. Bài đã xong trước bản này không cộng bù.
+- **Bổ sung v3.9.0** (`ielts-more.js`, tự soạn, không phải đề thi thật): mỗi chặng thêm 2 bài ngữ pháp (`g1`, `g2`), 1 Listening (`lm1`), 1 Reading có điền từ (`rm1`, từ Stage 2 có thêm chọn tiêu đề), 1 bài Kiểm tra cuối chặng (`t`, trộn tự động 20 câu, 20 XP); từ vựng Stage 0, 1, 2, 4 lên 45–49 từ. Writing có bài mẫu (`sample`, chỉ hiện sau khi nộp), Speaking có nghĩa Việt, câu trả lời mẫu và ghi âm nghe lại (không lưu, không gửi đi). Tất cả là phần bổ sung, số hoạt động cần để mở chặng không đổi.
 
 ## 17. Quy trình cập nhật hằng tuần theo PDF (từ 27/12/2026)
 
