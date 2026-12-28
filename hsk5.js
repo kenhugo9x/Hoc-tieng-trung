@@ -16,7 +16,7 @@ addHsk('h4_43', [
   ]),
   unit('h5_2', 'HSK 5: Đồ dùng & trang phục', 'Vest, khăn, thước, túi áo', '👔', '#6366F1', [
     '服装|fúzhuāng|Trang phục|👗', '西装|xīzhuāng|Bộ vest|🤵', '领带|lǐngdài|Cà vạt|👔', '围巾|wéijīn|Khăn quàng|🧣',
-    '牛仔裤|niúzǎikù|Quần bò / Quần jean|👖', '口袋|kǒudài|Túi áo / Túi quần|👝', '包裹|bāoguǒ|Bưu kiện / Gói hàng|📦', '扇子|shànzi|Cái quạt giấy|🪭',
+    '牛仔裤|niúzǎikù|Quần bò / Quần jean|👖', '口袋|kǒudai|Túi áo / Túi quần|👝', '包裹|bāoguǒ|Bưu kiện / Gói hàng|📦', '扇子|shànzi|Cái quạt giấy|🪭',
     '尺子|chǐzi|Cái thước|📏', '叉子|chāzi|Cái nĩa|🍴', '吸管|xīguǎn|Ống hút|🥤', '橡皮|xiàngpí|Cục tẩy|🩹',
     '毛笔|máobǐ|Bút lông|🖌️', '工具|gōngjù|Công cụ / Dụng cụ|🧰', '用品|yòngpǐn|Đồ dùng|🛒', '物品|wùpǐn|Vật phẩm|🎁',
     '用途|yòngtú|Công dụng|🔧', '样式|yàngshì|Kiểu dáng|👘', '二手|èrshǒu|Đồ cũ / Hàng qua tay|♻️', '套|tào|Bộ (lượng từ)|🧩',
@@ -67,14 +67,14 @@ addHsk('h4_43', [
     '你养宠物吗？|Nǐ yǎng chǒngwù ma?|Bạn có nuôi thú cưng không?|你 养 宠物 吗'
   ]),
   unit('h5_6', 'HSK 5: Cây cối & địa hình', 'Tre, hoa hồng, sa mạc, hồ', '🏜️', '#1FA99A', [
-    '竹子|zhúzi|Cây tre|🎋', '玫瑰|méiguī|Hoa hồng|🌹', '树木|shùmù|Cây cối|🌳', '种子|zhǒngzi|Hạt giống|🌰',
+    '竹子|zhúzi|Cây tre|🎋', '玫瑰|méigui|Hoa hồng|🌹', '树木|shùmù|Cây cối|🌳', '种子|zhǒngzi|Hạt giống|🌰',
     '种植|zhòngzhí|Trồng trọt|👨‍🌾', '果实|guǒshí|Quả / Thành quả|🍎', '木头|mùtou|Gỗ|🪵', '石头|shítou|Hòn đá|🪨',
     '沙子|shāzi|Cát|🏖️', '沙漠|shāmò|Sa mạc|🏜️', '陆地|lùdì|Đất liền|🏝️', '土地|tǔdì|Đất đai|🟫',
     '河流|héliú|Dòng sông|🏞️', '湖|hú|Hồ|🛶', '洞|dòng|Cái lỗ / Hang|🕳️', '天空|tiānkōng|Bầu trời|🌌',
     '天上|tiānshàng|Trên trời|☁️', '空中|kōngzhōng|Trên không|🪂', '地面|dìmiàn|Mặt đất|🛣️', '地下|dìxià|Dưới lòng đất|🚇',
     '地理|dìlǐ|Địa lý|🗺️', '山区|shānqū|Vùng núi|⛰️', '朵|duǒ|Bông, đóa (lượng từ)|🌼', '颗|kē|Hạt, viên, ngôi (lượng từ)|🫘'
   ], [
-    '他送我一朵玫瑰。|Tā sòng wǒ yì duǒ méiguī.|Anh ấy tặng tôi một bông hồng.|他 送 我 一 朵 玫瑰',
+    '他送我一朵玫瑰。|Tā sòng wǒ yì duǒ méigui.|Anh ấy tặng tôi một bông hồng.|他 送 我 一 朵 玫瑰',
     '公园里有一个大湖。|Gōngyuán lǐ yǒu yí gè dà hú.|Trong công viên có một cái hồ lớn.|公园 里 有 一 个 大 湖',
     '今天的天空很蓝。|Jīntiān de tiānkōng hěn lán.|Bầu trời hôm nay rất xanh.|今天 的 天空 很 蓝',
     '山区的冬天很冷。|Shānqū de dōngtiān hěn lěng.|Mùa đông vùng núi rất lạnh.|山区 的 冬天 很 冷'
@@ -123,7 +123,7 @@ addHsk('h4_43', [
   unit('h5_10', 'HSK 5: Họ hàng & người thân', 'Ông bà ngoại, con cái, vợ chồng', '👵', '#10B981', [
     '姥姥|lǎolao|Bà ngoại|👵', '姥爷|lǎoye|Ông ngoại|👴', '外婆|wàipó|Bà ngoại (miền Nam TQ)|🧓', '外公|wàigōng|Ông ngoại (miền Nam TQ)|👴',
     '儿女|érnǚ|Con trai con gái|🧑‍🤝‍🧑', '子女|zǐnǚ|Con cái|👨‍👩‍👧‍👦', '夫妇|fūfù|Đôi vợ chồng|👫', '太太|tàitai|Bà / Vợ|👩‍🦳',
-    '小姐|xiǎojie|Cô / Tiểu thư|💃', '大妈|dàmā|Bác gái|👩‍🦱', '大爷|dàye|Bác trai / Cụ ông|👨‍🦳', '亲人|qīnrén|Người thân|🫂',
+    '小姐|xiǎojiě|Cô / Tiểu thư|💃', '大妈|dàmā|Bác gái|👩‍🦱', '大爷|dàye|Bác trai / Cụ ông|👨‍🦳', '亲人|qīnrén|Người thân|🫂',
     '亲情|qīnqíng|Tình thân|❤️', '亲朋好友|qīnpénghǎoyǒu|Bạn bè người thân|👥', '亲|qīn|Thân / Hôn|😘', '亲爱|qīn\'ài|Thân yêu|💕',
     '亲切|qīnqiè|Thân thiết / Gần gũi|🤗', '宝|bǎo|Báu vật / Bé cưng|💎', '宝贝|bǎobèi|Bảo bối / Bé cưng|👶', '看望|kànwàng|Đến thăm|🎁',
     '去世|qùshì|Qua đời|🕯️', '年纪|niánjì|Tuổi (tác)|🎂', '成年|chéngnián|Trưởng thành (đủ tuổi)|🔞', '成人|chéngrén|Người trưởng thành|🧑'
@@ -212,10 +212,10 @@ addHsk('h4_43', [
     '很遗憾，我不能参加。|Hěn yíhàn, wǒ bù néng cānjiā.|Rất tiếc, tôi không tham gia được.|很 遗憾 我 不 能 参加'
   ]),
   unit('h5_17', 'HSK 5: Khẩu ngữ & thán từ', 'Ôi, thôi chết, biết đâu, chúc mừng', '💬', '#1FA99A', [
-    '哎|āi|Này / Ôi (gọi, nhắc)|👋', '哎呀|āiyā|Ôi chao|😮', '唉|āi|Haizz (thở dài)|😮‍💨', '哈|hā|Ha (tiếng cười)|😆',
+    '哎|āi|Này / Ôi (gọi, nhắc)|👋', '哎呀|āiyā|Ôi chao|😮', '唉|ài|Haizz (thở dài)|😮‍💨', '哈|hā|Ha (tiếng cười)|😆',
     '哦|ò|Ồ / À (đã hiểu)|💡', '呀|ya|(trợ từ cảm thán) à, nha|❗', '恭喜|gōngxǐ|Chúc mừng|🎊', '安慰|ānwèi|An ủi|🫂',
     '在乎|zàihu|Để tâm / Bận lòng|💭', '没法儿|méifǎr|Không có cách nào (khẩu ngữ)|🤷', '不得了|bùdéliǎo|Ghê gớm / Cực kỳ|😱', '不要紧|búyàojǐn|Không sao / Không hề gì|👌',
-    '说不定|shuōbudìng|Biết đâu / Chưa biết chừng|🎲', '要不|yàobù|Hay là / Nếu không|🔀', '要不是|yàobushì|Nếu không phải vì|🚧', '万一|wànyī|Nhỡ đâu / Lỡ như|☔',
+    '说不定|shuōbudìng|Biết đâu / Chưa biết chừng|🎲', '要不|yàobù|Hay là / Nếu không|🔀', '要不是|yàobúshì|Nếu không phải vì|🚧', '万一|wànyī|Nhỡ đâu / Lỡ như|☔',
     '似的|shìde|Giống như (là)|🪞', '里头|lǐtou|Bên trong (khẩu ngữ)|📥', '糟|zāo|Tệ / Hỏng việc|🥴', '糟糕|zāogāo|Tồi tệ / Thôi chết|😫',
     '闹|nào|Làm ồn / Quậy|🥁', '骂|mà|Mắng|🤬', '一路顺风|yílùshùnfēng|Thượng lộ bình an|⛵', '平安|píng\'ān|Bình an|🕊️'
   ], [
@@ -239,14 +239,14 @@ addHsk('h4_43', [
   ]),
   unit('h5_19', 'HSK 5: Tư duy & nhận thức', 'Suy nghĩ, quan điểm, lý lẽ', '🧠', '#8B5CF6', [
     '思考|sīkǎo|Suy ngẫm|🤔', '思维|sīwéi|Tư duy|🧠', '思想|sīxiǎng|Tư tưởng|💭', '观点|guāndiǎn|Quan điểm (lập luận)|👁️',
-    '观念|guānniàn|Quan niệm|🗿', '概念|gàiniàn|Khái niệm|📚', '概括|gàikuò|Khái quát|📝', '逻辑|luóji|Lô-gic|🧩',
+    '观念|guānniàn|Quan niệm|🗿', '概念|gàiniàn|Khái niệm|📚', '概括|gàikuò|Khái quát|📝', '逻辑|luójí|Lô-gic|🧩',
     '智慧|zhìhuì|Trí tuệ|🦉', '意识|yìshí|Ý thức|💡', '记忆|jìyì|Ký ức / Trí nhớ|🗃️', '想象|xiǎngxiàng|Tưởng tượng|🦄',
-    '分析|fēnxī|Phân tích|📊', '观察|guānchá|Quan sát|🔭', '理论|lǐlùn|Lý luận / Lý thuyết|📘', '道理|dàoli|Đạo lý / Lý lẽ|⚖️',
+    '分析|fēnxī|Phân tích|📊', '观察|guānchá|Quan sát|🔭', '理论|lǐlùn|Lý luận / Lý thuyết|📘', '道理|dàolǐ|Đạo lý / Lý lẽ|⚖️',
     '理由|lǐyóu|Lý do|❔', '疑问|yíwèn|Thắc mắc|❓', '比喻|bǐyù|Ví von|🎭', '本质|běnzhì|Bản chất|💎',
     '评|píng|Bình / Chấm|⭐', '评价|píngjià|Đánh giá|📋', '认|rèn|Nhận / Nhận ra|👤', '似乎|sìhū|Dường như|🌫️',
     '仿佛|fǎngfú|Tựa như|🪞'
   ], [
-    '你说得很有道理。|Nǐ shuō de hěn yǒu dàoli.|Bạn nói rất có lý.|你 说 得 很 有 道理',
+    '你说得很有道理。|Nǐ shuō de hěn yǒu dàolǐ.|Bạn nói rất có lý.|你 说 得 很 有 道理',
     '请说明你的理由。|Qǐng shuōmíng nǐ de lǐyóu.|Hãy nói rõ lý do của bạn.|请 说明 你 的 理由',
     '我需要时间思考。|Wǒ xūyào shíjiān sīkǎo.|Tôi cần thời gian suy nghĩ.|我 需要 时间 思考',
     '他似乎不太高兴。|Tā sìhū bú tài gāoxìng.|Anh ấy dường như không vui lắm.|他 似乎 不 太 高兴'
@@ -309,13 +309,13 @@ addHsk('h4_43', [
     '计算机|jìsuànjī|Máy tính (điện tử)|🖥️', '计算|jìsuàn|Tính toán|🧮', '软件|ruǎnjiàn|Phần mềm|💿', '硬件|yìngjiàn|Phần cứng|🔩',
     '系统|xìtǒng|Hệ thống|🗄️', '程序|chéngxù|Chương trình / Trình tự|👨‍💻', '数据|shùjù|Dữ liệu|📊', '屏幕|píngmù|Màn hình|📺',
     '键盘|jiànpán|Bàn phím|⌨️', '键|jiàn|Phím|🎹', '鼠标|shǔbiāo|Chuột máy tính|🖱️', '输入|shūrù|Nhập vào|✍️',
-    '搜|sōu|Tìm (trên mạng)|🔎', '搜索|sōusuǒ|Tìm kiếm|🔍', '浏览|liúlǎn|Xem lướt|👀', '下载|xiàzǎi|Tải xuống|⬇️',
+    '搜|sōu|Tìm (trên mạng)|🔎', '搜索|sōusuǒ|Tìm kiếm|🔍', '浏览|liúlǎn|Xem lướt|👀', '下载|xiàzài|Tải xuống|⬇️',
     '删|shān|Xóa (nói gọn)|✖️', '删除|shānchú|Xóa bỏ|🗑️', '注册|zhùcè|Đăng ký (tài khoản)|📝', '登录|dēnglù|Đăng nhập|🔑',
     '账号|zhànghào|Tài khoản (đăng nhập)|👤', '用户|yònghù|Người dùng|🧑‍💻', '二维码|èrwéimǎ|Mã QR|🔳', '电子版|diànzǐbǎn|Bản điện tử|📱'
   ], [
     '请扫二维码。|Qǐng sǎo èrwéimǎ.|Hãy quét mã QR.|请 扫 二维码',
     '我忘了账号和密码。|Wǒ wàng le zhànghào hé mìmǎ.|Tôi quên tài khoản và mật khẩu.|我 忘 了 账号 和 密码',
-    '这个软件可以免费下载。|Zhège ruǎnjiàn kěyǐ miǎnfèi xiàzǎi.|Phần mềm này tải miễn phí được.|这个 软件 可以 免费 下载',
+    '这个软件可以免费下载。|Zhège ruǎnjiàn kěyǐ miǎnfèi xiàzài.|Phần mềm này tải miễn phí được.|这个 软件 可以 免费 下载',
     '请输入你的姓名。|Qǐng shūrù nǐ de xìngmíng.|Hãy nhập họ tên của bạn.|请 输入 你 的 姓名'
   ]),
   unit('h5_25', 'HSK 5: Báo chí & liên lạc', 'Đưa tin, phát trực tiếp, thu âm', '📡', '#F97316', [
@@ -392,11 +392,11 @@ addHsk('h4_43', [
     '县|xiàn|Huyện|🏞️', '省会|shěnghuì|Tỉnh lỵ|🏛️', '欧洲|Ōuzhōu|Châu Âu|🌍', '中外|zhōngwài|Trong và ngoài Trung Quốc|🌐',
     '中心|zhōngxīn|Trung tâm|🎯', '内部|nèibù|Nội bộ / Bên trong|📥', '外部|wàibù|Bên ngoài (phần ngoài)|📤', '四周|sìzhōu|Bốn phía|⭕',
     '四处|sìchù|Khắp chốn|🧭', '场所|chǎngsuǒ|Nơi (công cộng)|🏟️', '现场|xiànchǎng|Hiện trường / Tại chỗ|🎪', '处|chù|Nơi / Chỗ|📍',
-    '位于|wèiyú|Nằm ở|🗾', '位置|wèizhi|Vị trí|📌', '范围|fànwéi|Phạm vi|📐', '空间|kōngjiān|Không gian|🌌'
+    '位于|wèiyú|Nằm ở|🗾', '位置|wèizhì|Vị trí|📌', '范围|fànwéi|Phạm vi|📐', '空间|kōngjiān|Không gian|🌌'
   ], [
     '公司位于市中心。|Gōngsī wèiyú shì zhōngxīn.|Công ty nằm ở trung tâm thành phố.|公司 位于 市 中心',
     '我是本地人。|Wǒ shì běndì rén.|Tôi là người ở đây.|我 是 本地 人',
-    '请告诉我你的位置。|Qǐng gàosu wǒ nǐ de wèizhi.|Hãy cho tôi biết vị trí của bạn.|请 告诉 我 你 的 位置',
+    '请告诉我你的位置。|Qǐng gàosu wǒ nǐ de wèizhì.|Hãy cho tôi biết vị trí của bạn.|请 告诉 我 你 的 位置',
     '公共场所不能吸烟。|Gōnggòng chǎngsuǒ bù néng xī yān.|Nơi công cộng không được hút thuốc.|公共 场所 不 能 吸 烟'
   ]),
   unit('h5_31', 'HSK 5: Kinh doanh', 'Doanh nghiệp, lợi nhuận, bán hàng', '📈', '#F59E0B', [
@@ -443,7 +443,7 @@ addHsk('h4_43', [
   unit('h5_34', 'HSK 5: Tổ chức & quy định', 'Nhóm, thành viên, chế độ, thi hành', '🏛️', '#14B8A6', [
     '组织|zǔzhī|Tổ chức|🏛️', '组成|zǔchéng|Hợp thành|🧩', '组合|zǔhé|Kết hợp / Tổ hợp|🔗', '机构|jīgòu|Cơ quan / Tổ chức|🏢',
     '成立|chénglì|Thành lập|🎉', '成员|chéngyuán|Thành viên|👤', '团|tuán|Đoàn / Nhóm|🚩', '团队|tuánduì|Đội ngũ|👥',
-    '队伍|duìwǔ|Đội ngũ / Hàng ngũ|🪖', '集|jí|Tập (phim) / Gom|🎞️', '集体|jítǐ|Tập thể|🧑‍🤝‍🧑', '集合|jíhé|Tập hợp|📢',
+    '队伍|duìwu|Đội ngũ / Hàng ngũ|🪖', '集|jí|Tập (phim) / Gom|🎞️', '集体|jítǐ|Tập thể|🧑‍🤝‍🧑', '集合|jíhé|Tập hợp|📢',
     '集中|jízhōng|Tập trung|🎯', '结合|jiéhé|Kết hợp|🤝', '联合|liánhé|Liên hợp|🔗', '分配|fēnpèi|Phân công / Phân phối|📤',
     '调整|tiáozhěng|Điều chỉnh|🎚️', '调|tiáo|Chỉnh / Điều chỉnh|🎛️', '调研|diàoyán|Khảo sát nghiên cứu|🕵️', '规则|guīzé|Quy tắc|📏',
     '原则|yuánzé|Nguyên tắc|📐', '制度|zhìdù|Chế độ|📜', '制定|zhìdìng|Đề ra / Lập (chính sách)|🖊️', '制订|zhìdìng|Soạn lập (kế hoạch)|📝'
@@ -524,7 +524,7 @@ addHsk('h4_43', [
     '良好|liánghǎo|Tốt đẹp (tình trạng)|😊', '最佳|zuìjiā|Tốt nhất|🏆', '有利|yǒulì|Có lợi|📈', '有益|yǒuyì|Hữu ích|🥦',
     '有力|yǒulì|Mạnh mẽ|💪', '有害|yǒuhài|Có hại|☠️', '有助于|yǒuzhùyú|Có ích cho việc|🤲', '有限|yǒuxiàn|Có hạn|⏳',
     '无限|wúxiàn|Vô hạn|♾️', '无数|wúshù|Vô số|🌌', '无关|wúguān|Không liên quan|🚫', '无效|wúxiào|Vô hiệu|❌',
-    '实力|shílì|Thực lực|🦾', '力|lì|Sức / Lực|🏋️', '力量|lìliang|Sức mạnh|⚡', '实用|shíyòng|Thiết thực|🧰',
+    '实力|shílì|Thực lực|🦾', '力|lì|Sức / Lực|🏋️', '力量|lìliàng|Sức mạnh|⚡', '实用|shíyòng|Thiết thực|🧰',
     '适用|shìyòng|Thích dụng / Áp dụng được|🧩', '适当|shìdàng|Thích đáng / Vừa phải|👌', '足够|zúgòu|Đầy đủ|🈵', '充足|chōngzú|Dồi dào|🌊',
     '充分|chōngfèn|Trọn vẹn / Đầy đủ (lý do)|📋', '充满|chōngmǎn|Tràn đầy|🎈'
   ], [
@@ -781,7 +781,7 @@ addHsk('h4_43', [
     '时间很宝贵。|Shíjiān hěn bǎoguì.|Thời gian rất quý báu.|时间 很 宝贵',
     '请把东西放整齐。|Qǐng bǎ dōngxi fàng zhěngqí.|Hãy xếp đồ ngăn nắp.|请 把 东西 放 整齐',
     '全体员工都参加了。|Quántǐ yuángōng dōu cānjiā le.|Toàn thể nhân viên đều tham gia.|全体 员工 都 参加 了',
-    '他给我留下深刻的印象。|Tā gěi wǒ liúxià shēnkè de yìnxiàng.|Anh ấy để lại ấn tượng sâu sắc cho tôi.|他 给 我 留下 深刻 的 印象'
+    '他给我留下深刻的印象。|Tā gěi wǒ liúxia shēnkè de yìnxiàng.|Anh ấy để lại ấn tượng sâu sắc cho tôi.|他 给 我 留下 深刻 的 印象'
   ]),
   unit('h5_59', 'HSK 5: Trình bày & xuất hiện', 'Trưng bày, nổi bật, phổ cập', '🖼️', '#EF4444', [
     '展出|zhǎnchū|Trưng bày|🖼️', '展开|zhǎnkāi|Mở ra / Triển khai|📜', '展示|zhǎnshì|Phô bày / Giới thiệu|🪧', '展现|zhǎnxiàn|Bày ra / Thể hiện ra|🌅',

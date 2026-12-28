@@ -30,7 +30,7 @@ addHsk('h6_56', [
     '他的脸色苍白。|Tā de liǎnsè cāngbái.|Sắc mặt anh ấy nhợt nhạt.|他 的 脸色 苍白'
   ]),
   unit('h7_3', 'HSK 7–9: Thời gian, liên từ & hư từ 1', 'Phó từ, từ nối, thời điểm', '⏱️', '#3B82F6', [
-    '不妨|bùfáng|Không ngại, cứ thử|⏱️', '不见得|bújiànde|Chưa hẳn|⏱️', '趁机|chènjī|Nhân cơ hội|⏱️', '按说|ànshuō|Theo lẽ thì|⏱️',
+    '不妨|bùfáng|Không ngại, cứ thử|⏱️', '不见得|bújiàndé|Chưa hẳn|⏱️', '趁机|chènjī|Nhân cơ hội|⏱️', '按说|ànshuō|Theo lẽ thì|⏱️',
     '濒临|bīnlín|Bên bờ vực|⏱️', '不算|búsuàn|Không tính là|⏱️', '除去|chúqù|Trừ đi, ngoài ra|⏱️', '大体|dàtǐ|Đại thể|⏱️',
     '多年来|duōniánlái|Nhiều năm nay|⏱️', '逢|féng|Gặp dịp|⏱️', '好似|hǎosì|Giống như|⏱️', '黄昏|huánghūn|Hoàng hôn|⏱️',
     '即可|jíkě|Là được|⏱️', '交替|jiāotì|Luân phiên thay nhau|⏱️', '酷似|kùsì|Giống hệt|⏱️', '历时|lìshí|Kéo dài (thời gian)|⏱️',
@@ -41,7 +41,7 @@ addHsk('h6_56', [
     '转眼|zhuǎnyǎn|Chớp mắt|⏱️'
   ], [
     '你不妨试一下。|Nǐ bùfáng shì yíxià.|Bạn cứ thử một chút xem.|你 不妨 试 一下',
-    '他不见得会来。|Tā bújiànde huì lái.|Chưa chắc anh ấy sẽ đến.|他 不见得 会 来',
+    '他不见得会来。|Tā bújiàndé huì lái.|Chưa chắc anh ấy sẽ đến.|他 不见得 会 来',
     '我趁机问了他一个问题。|Wǒ chènjī wèn le tā yí gè wèntí.|Tôi nhân cơ hội hỏi anh ấy một câu.|我 趁机 问 了 他 一 个 问题'
   ]),
   unit('h7_4', 'HSK 7–9: Pháp luật & an ninh 1', 'Vụ án, hợp đồng, quy định', '⚖️', '#1FA99A', [
@@ -80,7 +80,7 @@ addHsk('h6_56', [
     '美德|měidé|Đức tính tốt|🧠', '品位|pǐnwèi|Gu thẩm mỹ|🧠', '潜能|qiánnéng|Tiềm năng (bên trong)|🧠', '仁慈|réncí|Nhân từ|🧠',
     '奢侈|shēchǐ|Xa xỉ|🧠', '素养|sùyǎng|Trình độ, phẩm chất tu dưỡng|🧠', '天性|tiānxìng|Thiên tính|🧠', '文雅|wényǎ|Nho nhã|🧠',
     '无知|wúzhī|Thiếu hiểu biết|🧠', '心眼儿|xīnyǎnr|Lòng dạ, khôn vặt|🧠', '修养|xiūyǎng|Phẩm chất, sự tu dưỡng|🧠', '英勇|yīngyǒng|Anh dũng kiên cường|🧠',
-    '正经|zhèngjīng|Đứng đắn|🧠', '忠实|zhōngshí|Trung thực, trung thành|🧠', '自主|zìzhǔ|Tự chủ|🧠'
+    '正经|zhèngjing|Đứng đắn|🧠', '忠实|zhōngshí|Trung thực, trung thành|🧠', '自主|zìzhǔ|Tự chủ|🧠'
   ], [
     '他太傲慢了，没有朋友。|Tā tài àomàn le, méiyǒu péngyou.|Anh ta quá ngạo mạn, không có bạn.|他 太 傲慢 了 没有 朋友',
     '她对人很诚恳。|Tā duì rén hěn chéngkěn.|Cô ấy đối với người khác rất thành khẩn.|她 对 人 很 诚恳',
@@ -107,7 +107,7 @@ addHsk('h6_56', [
     '看护|kānhù|Chăm nom|🩺', '咧嘴|liězuǐ|Nhoẻn miệng|🩺', '脉搏|màibó|Mạch đập|🩺', '尿|niào|Nước tiểu|🩺',
     '器官|qìguān|Cơ quan nội tạng|🩺', '容貌|róngmào|Dung mạo|🩺', '伤势|shāngshì|Tình trạng vết thương|🩺', '肾|shèn|Thận|🩺',
     '哑|yǎ|Câm, khàn|🩺', '胎儿|tāi\'ér|Thai nhi|🩺', '剃|tì|Cạo|🩺', '膝盖|xīgài|Đầu gối|🩺',
-    '胸膛|xiōngtáng|Lồng ngực|🩺', '眼神|yǎnshén|Ánh mắt|🩺', '医务|yīwù|Y vụ|🩺', '硬朗|yìnglǎng|Khỏe khoắn (người già)|🩺',
+    '胸膛|xiōngtáng|Lồng ngực|🩺', '眼神|yǎnshén|Ánh mắt|🩺', '医务|yīwù|Y vụ|🩺', '硬朗|yìnglang|Khỏe khoắn (người già)|🩺',
     '胀|zhàng|Chướng, phình|🩺', '治愈|zhìyù|Chữa khỏi|🩺'
   ], [
     '癌症要早发现，早治疗。|Áizhèng yào zǎo fāxiàn, zǎo zhìliáo.|Ung thư phải phát hiện sớm, chữa sớm.|癌症 要 早 发现 早 治疗',
@@ -119,7 +119,7 @@ addHsk('h6_56', [
     '苍蝇|cāngying|Con ruồi|🌿', '丛林|cónglín|Rừng rậm|🌿', '雕|diāo|Chạm khắc / Chim đại bàng|🌿', '芬芳|fēnfāng|Thơm ngát|🌿',
     '孵化|fūhuà|Ấp nở|🌿', '海绵|hǎimián|Bọt biển, mút xốp|🌿', '呼啸|hūxiào|Gào rít (gió)|🌿', '荒凉|huāngliáng|Hoang vắng|🌿',
     '节气|jiéqì|Tiết khí|🌿', '开垦|kāikěn|Khai khẩn|🌿', '莲子|liánzǐ|Hạt sen|🌿', '鹿|lù|Con hươu|🌿',
-    '棉花|miánhua|Bông vải|🌿', '鸟巢|niǎocháo|Tổ chim|🌿', '气息|qìxī|Hơi thở, hơi hướng|🌿', '热带|rèdài|Nhiệt đới|🌿',
+    '棉花|miánhuā|Bông vải|🌿', '鸟巢|niǎocháo|Tổ chim|🌿', '气息|qìxī|Hơi thở, hơi hướng|🌿', '热带|rèdài|Nhiệt đới|🌿',
     '山脉|shānmài|Dãy núi|🌿', '时节|shíjié|Mùa, thời vụ, dịp|🌿', '水域|shuǐyù|Vùng nước|🌿', '淌|tǎng|Chảy, rỏ|🌿',
     '温带|wēndài|Ôn đới|🌿', '下游|xiàyóu|Hạ lưu|🌿', '旭日|xùrì|Mặt trời mới mọc|🌿', '燕子|yànzi|Chim én|🌿',
     '宇宙|yǔzhòu|Vũ trụ|🌿', '扎根|zhāgēn|Bén rễ, cắm rễ|🌿', '蒸发|zhēngfā|Bốc hơi|🌿'
@@ -214,16 +214,16 @@ addHsk('h6_56', [
   ], [
     '网站突然崩溃了。|Wǎngzhàn tūrán bēngkuì le.|Trang web đột nhiên sập.|网站 突然 崩溃 了',
     '他见证了这个城市的变迁。|Tā jiànzhèng le zhège chéngshì de biànqiān.|Anh ấy chứng kiến sự đổi thay của thành phố này.|他 见证 了 这个 城市 的 变迁',
-    '两国关系恶化了。|Liǎng guó guānxi èhuà le.|Quan hệ hai nước xấu đi.|两 国 关系 恶化 了'
+    '两国关系恶化了。|Liǎng guó guānxì èhuà le.|Quan hệ hai nước xấu đi.|两 国 关系 恶化 了'
   ]),
   unit('h7_16', 'HSK 7–9: Khái niệm trừu tượng 1', 'Tình thế, giá trị, tinh thần', '🧩', '#0EA5E9', [
     '宝库|bǎokù|Kho tàng|🧩', '弊端|bìduān|Mặt trái|🧩', '出路|chūlù|Lối thoát|🧩', '碍事|àishì|Vướng víu|🧩',
     '波澜|bōlán|Sóng gió (cảm xúc)|🧩', '常态|chángtài|Trạng thái bình thường|🧩', '地步|dìbù|Tình cảnh, mức độ|🧩', '典范|diǎnfàn|Mẫu mực|🧩',
     '反面|fǎnmiàn|Mặt trái, phản diện|🧩', '风水|fēngshuǐ|Phong thủy|🧩', '格局|géjú|Cục diện, tầm nhìn|🧩', '惯例|guànlì|Thông lệ|🧩',
-    '过错|guòcuò|Lỗi lầm|🧩', '祸害|huòhài|Tai họa, gây hại|🧩', '见证|jiànzhèng|Chứng kiến|🧩', '精髓|jīngsuǐ|Tinh túy|🧩',
+    '过错|guòcuò|Lỗi lầm|🧩', '祸害|huòhai|Tai họa, gây hại|🧩', '见证|jiànzhèng|Chứng kiến|🧩', '精髓|jīngsuǐ|Tinh túy|🧩',
     '孔|kǒng|Lỗ|🧩', '棱角|léngjiǎo|Góc cạnh|🧩', '裂痕|lièhén|Vết rạn|🧩', '脉络|màiluò|Mạch lạc|🧩',
     '名利|mínglì|Danh lợi|🧩', '泥潭|nítán|Vũng lầy|🧩', '全局|quánjú|Toàn cục|🧩', '神圣|shénshèng|Thiêng liêng|🧩',
-    '生涯|shēngyá|Sự nghiệp, cuộc đời|🧩', '世代|shìdài|Thế hệ, đời đời|🧩', '阎王|yánwáng|Diêm Vương|🧩', '突破口|tūpòkǒu|Điểm đột phá|🧩',
+    '生涯|shēngyá|Sự nghiệp, cuộc đời|🧩', '世代|shìdài|Thế hệ, đời đời|🧩', '阎王|Yánwang|Diêm Vương|🧩', '突破口|tūpòkǒu|Điểm đột phá|🧩',
     '相通|xiāngtōng|Thông với nhau|🧩', '阴影|yīnyǐng|Bóng đen, ám ảnh|🧩', '占卜|zhānbǔ|Bói toán|🧩', '周折|zhōuzhé|Trắc trở, rắc rối|🧩',
     '阻力|zǔlì|Lực cản|🧩'
   ], [
@@ -236,10 +236,10 @@ addHsk('h6_56', [
     '伯母|bómǔ|Bác gái|👪', '出身|chūshēn|Xuất thân|👪', '弟子|dìzǐ|Đệ tử|👪', '富豪|fùháo|Đại gia, nhà giàu lớn|👪',
     '孤儿|gū\'ér|Trẻ mồ côi|👪', '贵宾|guìbīn|Khách quý|👪', '皇上|huángshang|Hoàng thượng|👪', '籍贯|jíguàn|Quê quán|👪',
     '家境|jiājìng|Gia cảnh|👪', '巨人|jùrén|Người khổng lồ|👪', '老人家|lǎorenjia|Cụ, người già (kính)|👪', '领养|lǐngyǎng|Nhận nuôi|👪',
-    '木匠|mùjiang|Thợ mộc|👪', '农民工|nóngmíngōng|Lao động nhập cư|👪', '前辈|qiánbèi|Tiền bối|👪', '嫂子|sǎozi|Chị dâu|👪',
+    '木匠|mùjiàng|Thợ mộc|👪', '农民工|nóngmíngōng|Lao động nhập cư|👪', '前辈|qiánbèi|Tiền bối|👪', '嫂子|sǎozi|Chị dâu|👪',
     '少女|shàonǚ|Thiếu nữ|👪', '收留|shōuliú|Cưu mang|👪', '同志|tóngzhì|Đồng chí|👪', '喂养|wèiyǎng|Cho ăn, nuôi|👪',
-    '向导|xiàngdǎo|Người dẫn đường|👪', '行家|hángjiā|Người sành nghề|👪', '养活|yǎnghuo|Nuôi sống|👪', '友人|yǒurén|Bạn bè (trang trọng)|👪',
-    '孕妇|yùnfù|Bà bầu|👪', '诸位|zhūwèi|Các vị|👪', '子孙|zǐsūn|Con cháu|👪', '祖宗|zǔzōng|Tổ tông|👪'
+    '向导|xiàngdǎo|Người dẫn đường|👪', '行家|hángjia|Người sành nghề|👪', '养活|yǎnghuo|Nuôi sống|👪', '友人|yǒurén|Bạn bè (trang trọng)|👪',
+    '孕妇|yùnfù|Bà bầu|👪', '诸位|zhūwèi|Các vị|👪', '子孙|zǐsūn|Con cháu|👪', '祖宗|zǔzong|Tổ tông|👪'
   ], [
     '伯伯住在北京。|Bóbo zhù zài Běijīng.|Bác tôi sống ở Bắc Kinh.|伯伯 住 在 北京',
     '他还是单身。|Tā hái shì dānshēn.|Anh ấy vẫn còn độc thân.|他 还 是 单身',
@@ -278,7 +278,7 @@ addHsk('h6_56', [
     '标榜|biāobǎng|Tự đề cao|💬', '表态|biǎotài|Tỏ thái độ|💬', '畅谈|chàngtán|Nói chuyện thoải mái|💬', '错别字|cuòbiézì|Chữ viết sai|💬',
     '繁体字|fántǐzì|Chữ phồn thể|💬', '讽刺|fěngcì|Châm biếm|💬', '寒暄|hánxuān|Hỏi han xã giao|💬', '呼唤|hūhuàn|Kêu gọi, vẫy gọi|💬',
     '谎话|huǎnghuà|Lời nói dối|💬', '简称|jiǎnchēng|Gọi tắt|💬', '久仰|jiǔyǎng|Nghe danh đã lâu|💬', '口气|kǒuqì|Khẩu khí, giọng|💬',
-    '朗诵|lǎngsòng|Ngâm, đọc diễn cảm|💬', '论述|lùnshù|Trình bày và phân tích|💬', '呐喊|nàhǎn|Hò hét|💬', '篇幅|piānfu|Độ dài bài|💬',
+    '朗诵|lǎngsòng|Ngâm, đọc diễn cảm|💬', '论述|lùnshù|Trình bày và phân tích|💬', '呐喊|nàhǎn|Hò hét|💬', '篇幅|piānfú|Độ dài bài|💬',
     '声称|shēngchēng|Tuyên bố rằng|💬', '俗语|súyǔ|Tục ngữ, câu nói dân gian|💬', '通顺|tōngshùn|Suôn (câu văn)|💬', '文|wén|Văn, chữ|💬',
     '宣读|xuāndú|Đọc công khai|💬', '言论|yánlùn|Ngôn luận|💬', '译|yì|Dịch|💬', '寓意|yùyì|Ngụ ý|💬',
     '赞许|zànxǔ|Tán dương, đồng tình|💬', '致辞|zhìcí|Đọc diễn văn|💬', '追问|zhuīwèn|Gặng hỏi|💬'
@@ -308,7 +308,7 @@ addHsk('h6_56', [
     '感性|gǎnxìng|Cảm tính|💡', '顾及|gùjí|Lo tới, để ý tới|💡', '回首|huíshǒu|Ngoảnh đầu nhìn lại|💡', '计|jì|Kế, tính|💡',
     '见解|jiànjiě|Quan điểm, cách nhìn|💡', '解析|jiěxī|Phân tích lý giải|💡', '考量|kǎoliáng|Suy xét cân nhắc|💡', '领悟|lǐngwù|Lĩnh ngộ|💡',
     '论证|lùnzhèng|Chứng minh bằng lập luận|💡', '秘诀|mìjué|Bí quyết (thành công)|💡', '脑海|nǎohǎi|Tâm trí|💡', '偏向|piānxiàng|Thiên vị|💡',
-    '情理|qínglǐ|Tình lý|💡', '深思|shēnsī|Suy nghĩ sâu|💡', '试探|shìtan|Thăm dò|💡', '算计|suànji|Tính toán, mưu tính hại|💡',
+    '情理|qínglǐ|Tình lý|💡', '深思|shēnsī|Suy nghĩ sâu|💡', '试探|shìtan|Thăm dò|💡', '算计|suànjì|Tính toán, mưu tính hại|💡',
     '透彻|tòuchè|Thấu đáo|💡', '推敲|tuīqiāo|Cân nhắc câu chữ|💡', '醒悟|xǐngwù|Tỉnh ngộ|💡', '意料|yìliào|Dự liệu|💡',
     '印证|yìnzhèng|Chứng thực, khớp với|💡', '预兆|yùzhào|Điềm báo|💡', '着重|zhuózhòng|Nhấn mạnh|💡', '旨在|zhǐzài|Nhằm mục đích|💡'
   ], [
@@ -359,7 +359,7 @@ addHsk('h6_56', [
     '今天的晚饭很丰盛。|Jīntiān de wǎnfàn hěn fēngshèng.|Bữa tối hôm nay rất thịnh soạn.|今天 的 晚饭 很 丰盛'
   ]),
   unit('h7_26', 'HSK 7–9: Thể thao & giải trí 1', 'Thi đấu, vui chơi, du lịch', '🏅', '#1FA99A', [
-    '冲刺|chōngcì|Nước rút|🏅', '夺冠|duóguàn|Đoạt chức vô địch|🏅', '风筝|fēngzhēng|Diều|🏅', '比试|bǐshì|Đọ sức|🏅',
+    '冲刺|chōngcì|Nước rút|🏅', '夺冠|duóguàn|Đoạt chức vô địch|🏅', '风筝|fēngzheng|Diều|🏅', '比试|bǐshi|Đọ sức|🏅',
     '冲浪|chōnglàng|Lướt sóng|🏅', '打猎|dǎliè|Đi săn|🏅', '东道主|dōngdàozhǔ|Chủ nhà đăng cai|🏅', '夺魁|duókuí|Giành ngôi đầu|🏅',
     '过关|guòguān|Qua ải, đạt yêu cầu|🏅', '吉祥物|jíxiángwù|Linh vật|🏅', '郊游|jiāoyóu|Đi dã ngoại|🏅', '较量|jiàoliàng|So tài|🏅',
     '竞技|jìngjì|Thi đấu thể thao|🏅', '举重|jǔzhòng|Cử tạ|🏅', '客房|kèfáng|Phòng khách sạn|🏅', '乐园|lèyuán|Thiên đường vui chơi, công viên giải trí|🏅',
@@ -370,7 +370,7 @@ addHsk('h6_56', [
   ], [
     '最后一百米，他开始冲刺。|Zuìhòu yìbǎi mǐ, tā kāishǐ chōngcì.|Một trăm mét cuối, anh ấy bắt đầu nước rút.|最后 一百 米 他 开始 冲刺',
     '我们队夺冠了！|Wǒmen duì duóguàn le!|Đội chúng ta vô địch rồi!|我们 队 夺冠 了',
-    '春天可以去公园放风筝。|Chūntiān kěyǐ qù gōngyuán fàng fēngzhēng.|Mùa xuân có thể đi công viên thả diều.|春天 可以 去 公园 放 风筝'
+    '春天可以去公园放风筝。|Chūntiān kěyǐ qù gōngyuán fàng fēngzheng.|Mùa xuân có thể đi công viên thả diều.|春天 可以 去 公园 放 风筝'
   ]),
   unit('h7_27', 'HSK 7–9: Nỗ lực & thành tựu 1', 'Phấn đấu, mục tiêu, kết quả', '🚀', '#0EA5E9', [
     '吃苦|chīkǔ|Chịu khổ|🚀', '兑现|duìxiàn|Thực hiện lời hứa|🚀', '筹划|chóuhuà|Hoạch định|🚀', '摆平|bǎipíng|Dàn xếp ổn thỏa|🚀',
@@ -388,7 +388,7 @@ addHsk('h6_56', [
     '他在筹划一个新活动。|Tā zài chóuhuà yí gè xīn huódòng.|Anh ấy đang hoạch định một hoạt động mới.|他 在 筹划 一 个 新 活动'
   ]),
   unit('h7_28', 'HSK 7–9: Thời gian, liên từ & hư từ 2', 'Phó từ, từ nối, thời điểm', '⏱️', '#8B5CF6', [
-    '成天|chéngtiān|Suốt ngày|⏱️', '但愿|dànyuàn|Chỉ mong|⏱️', '大不了|dàbuliǎo|Cùng lắm thì|⏱️', '暗地里|àndìli|Ngấm ngầm|⏱️',
+    '成天|chéngtiān|Suốt ngày|⏱️', '但愿|dànyuàn|Chỉ mong|⏱️', '大不了|dàbuliǎo|Cùng lắm thì|⏱️', '暗地里|àndìlǐ|Ngấm ngầm|⏱️',
     '并非|bìngfēi|Không hề phải|⏱️', '不惜|bùxī|Không tiếc|⏱️', '除外|chúwài|Ngoại trừ|⏱️', '单方面|dānfāngmiàn|Từ một phía|⏱️',
     '略|lüè|Sơ lược, hơi|⏱️', '改日|gǎirì|Hôm khác|⏱️', '耗时|hàoshí|Tốn thời gian|⏱️', '火速|huǒsù|Hỏa tốc|⏱️',
     '极度|jídù|Cực độ|⏱️', '皆|jiē|Đều (văn)|⏱️', '况且|kuàngqiě|Vả lại|⏱️', '连年|liánnián|Liền nhiều năm|⏱️',
@@ -479,7 +479,7 @@ addHsk('h6_56', [
     '兢兢业业|jīngjīngyèyè|Cần mẫn tận tụy|📜', '刻不容缓|kèbùrónghuǎn|Không thể chậm trễ|📜', '恋恋不舍|liànliànbùshě|Lưu luyến không rời|📜', '名副其实|míngfùqíshí|Danh xứng với thực|📜',
     '弄虚作假|nòngxūzuòjiǎ|Gian dối|📜', '千军万马|qiānjūnwànmǎ|Thiên quân vạn mã|📜', '取而代之|qǔ\'érdàizhī|Thay vào chỗ|📜', '深入人心|shēnrùrénxīn|Đi sâu vào lòng người|📜',
     '顺理成章|shùnlǐchéngzhāng|Hợp lẽ tự nhiên|📜', '滔滔不绝|tāotāobùjué|Thao thao bất tuyệt|📜', '脱颖而出|tuōyǐng\'érchū|Nổi bật vượt trội|📜', '无可奈何|wúkěnàihé|Đành chịu, hết cách|📜',
-    '相辅相成|xiāngfǔxiāngchéng|Bổ trợ cho nhau|📜', '兴高采烈|xìnggāocǎiliè|Hớn hở vui mừng|📜', '一概而论|yígài\'érlùn|Vơ đũa cả nắm|📜', '一塌糊涂|yìtāhútu|Rối tinh rối mù|📜',
+    '相辅相成|xiāngfǔxiāngchéng|Bổ trợ cho nhau|📜', '兴高采烈|xìnggāocǎiliè|Hớn hở vui mừng|📜', '一概而论|yígài\'érlùn|Vơ đũa cả nắm|📜', '一塌糊涂|yìtāhútú|Rối tinh rối mù|📜',
     '抑扬顿挫|yìyángdùncuò|Trầm bổng nhịp nhàng|📜', '有的放矢|yǒudìfàngshǐ|Làm việc có mục tiêu rõ|📜', '杂乱无章|záluànwúzhāng|Lộn xộn không trật tự|📜', '诸如此类|zhūrúcǐlèi|Những thứ tương tự|📜',
     '钻空子|zuānkòngzi|Lợi dụng kẽ hở|📜'
   ], [
@@ -553,7 +553,7 @@ addHsk('h6_56', [
     '学说|xuéshuō|Học thuyết|🎓', '学子|xuézǐ|Sĩ tử, học trò|🎓', '训|xùn|Dạy, răn|🎓', '专著|zhuānzhù|Sách chuyên khảo|🎓'
   ], [
     '老师晚上在家备课。|Lǎoshī wǎnshang zàijiā bèikè.|Buổi tối thầy giáo soạn bài ở nhà.|老师 晚上 在家 备课',
-    '学生要背诵这篇课文。|Xuésheng yào bèisòng zhè piān kèwén.|Học sinh phải học thuộc bài khóa này.|学生 要 背诵 这 篇 课文',
+    '学生要背诵这篇课文。|Xuéshēng yào bèisòng zhè piān kèwén.|Học sinh phải học thuộc bài khóa này.|学生 要 背诵 这 篇 课文',
     '这本教科书很有用。|Zhè běn jiàokēshū hěn yǒuyòng.|Cuốn sách giáo khoa này rất hữu ích.|这 本 教科书 很 有用'
   ]),
   unit('h7_40', 'HSK 7–9: Nơi chốn & giao thông 2', 'Đường sá, tàu xe, công trình', '🗺️', '#F59E0B', [
@@ -692,7 +692,7 @@ addHsk('h6_56', [
     '反感|fǎngǎn|Phản cảm|💗', '孤单|gūdān|Cô đơn|💗', '慌张|huāngzhāng|Luống cuống|💗', '安详|ānxiáng|Thanh thản|💗',
     '鞭策|biāncè|Thúc giục|💗', '惨痛|cǎntòng|Đau xót|💗', '迟疑|chíyí|Chần chừ|💗', '惦记|diànjì|Canh cánh nhớ|💗',
     '烦闷|fánmèn|Buồn bực|💗', '疙瘩|gēda|Cục, nốt / Khúc mắc|💗', '过意不去|guòyìbúqù|Áy náy|💗', '慌|huāng|Hoảng|💗',
-    '仇|chóu|Mối thù|💗', '惊奇|jīngqí|Ngạc nhiên lạ lùng|💗', '克制|kèzhì|Kiềm chế (cảm xúc)|💗', '牢骚|láosao|Lời ca cẩm|💗',
+    '仇|chóu|Mối thù|💗', '惊奇|jīngqí|Ngạc nhiên lạ lùng|💗', '克制|kèzhì|Kiềm chế (cảm xúc)|💗', '牢骚|láosāo|Lời ca cẩm|💗',
     '茫然|mángrán|Ngơ ngác|💗', '蔑视|mièshì|Khinh miệt|💗', '偏见|piānjiàn|Thành kiến|💗', '轻视|qīngshì|Xem nhẹ|💗',
     '伤脑筋|shāngnǎojīn|Đau đầu, nan giải|💗', '受惊|shòujīng|Hoảng sợ|💗', '陶冶|táoyě|Hun đúc (tâm hồn)|💗', '惋惜|wǎnxī|Tiếc nuối|💗',
     '喜悦|xǐyuè|Vui mừng|💗', '心思|xīnsi|Tâm tư|💗', '宣泄|xuānxiè|Giải tỏa (cảm xúc)|💗', '疑虑|yílǜ|Nghi ngại|💗',
@@ -703,16 +703,16 @@ addHsk('h6_56', [
     '别慌张，慢慢说。|Bié huāngzhāng, mànmàn shuō.|Đừng luống cuống, nói từ từ.|别 慌张 慢慢 说'
   ]),
   unit('h7_50', 'HSK 7–9: Tính cách & phẩm chất 3', 'Tính nết, đạo đức, năng lực', '🧠', '#8B5CF6', [
-    '固执|gùzhí|Cố chấp|🧠', '乖|guāi|Ngoan|🧠', '和气|héqi|Ôn hòa, nhã nhặn|🧠', '包容|bāoróng|Bao dung|🧠',
+    '固执|gùzhi|Cố chấp|🧠', '乖|guāi|Ngoan|🧠', '和气|héqi|Ôn hòa, nhã nhặn|🧠', '包容|bāoróng|Bao dung|🧠',
     '残忍|cánrěn|Tàn nhẫn|🧠', '逞强|chěngqiáng|Tỏ ra mạnh mẽ|🧠', '从容|cóngróng|Ung dung|🧠', '恶意|èyì|Ác ý|🧠',
     '浮躁|fúzào|Bồng bột, xốc nổi|🧠', '功力|gōnglì|Công lực|🧠', '厚道|hòudao|Phúc hậu|🧠', '大意|dàyi|Sơ ý|🧠',
     '僵化|jiānghuà|Cứng nhắc|🧠', '君子|jūnzǐ|Quân tử|🧠', '冷淡|lěngdàn|Lạnh nhạt|🧠', '良心|liángxīn|Lương tâm|🧠',
     '敏锐|mǐnruì|Tinh nhạy|🧠', '魄力|pòlì|Quyết đoán, bản lĩnh|🧠', '勤俭|qínjiǎn|Cần kiệm|🧠', '任性|rènxìng|Bướng, tùy hứng|🧠',
-    '世故|shìgu|Lõi đời, khéo đời|🧠', '坦白|tǎnbái|Thú nhận, thẳng thắn|🧠', '偷懒|tōulǎn|Lười, trốn việc|🧠', '稳重|wěnzhòng|Chín chắn|🧠',
+    '世故|shìgù|Lõi đời, khéo đời|🧠', '坦白|tǎnbái|Thú nhận, thẳng thắn|🧠', '偷懒|tōulǎn|Lười, trốn việc|🧠', '稳重|wěnzhòng|Chín chắn|🧠',
     '狭隘|xiá\'ài|Hẹp hòi|🧠', '性情|xìngqíng|Tính tình|🧠', '虚伪|xūwěi|Đạo đức giả|🧠', '愚蠢|yúchǔn|Ngu ngốc|🧠',
     '正直|zhèngzhí|Chính trực|🧠', '忠于|zhōngyú|Trung với|🧠', '尊严|zūnyán|Tôn nghiêm, phẩm giá|🧠'
   ], [
-    '他很固执，不听别人的话。|Tā hěn gùzhí, bù tīng biéren de huà.|Anh ấy rất cố chấp, không nghe lời người khác.|他 很 固执 不 听 别人 的 话',
+    '他很固执，不听别人的话。|Tā hěn gùzhi, bù tīng biérén de huà.|Anh ấy rất cố chấp, không nghe lời người khác.|他 很 固执 不 听 别人 的 话',
     '这个孩子很乖。|Zhège háizi hěn guāi.|Đứa trẻ này rất ngoan.|这个 孩子 很 乖',
     '校长说话很和气。|Xiàozhǎng shuōhuà hěn héqi.|Hiệu trưởng nói chuyện rất ôn hòa.|校长 说话 很 和气'
   ]),
@@ -789,10 +789,10 @@ addHsk('h6_56', [
   unit('h7_56', 'HSK 7–9: Lời nói & chữ viết 2', 'Phát ngôn, văn bản, tranh luận', '💬', '#F97316', [
     '胡说|húshuō|Nói bậy|💬', '口音|kǒuyīn|Giọng vùng miền|💬', '口才|kǒucái|Tài ăn nói|💬', '贬低|biǎndī|Hạ thấp|💬',
     '标点|biāodiǎn|Dấu câu|💬', '不敢当|bùgǎndāng|Không dám nhận (lời khen)|💬', '陈述|chénshù|Trần thuật|💬', '打岔|dǎchà|Ngắt lời, đánh trống lảng|💬',
-    '反驳|fǎnbó|Phản bác|💬', '格式|géshì|Định dạng|💬', '号称|hàochēng|Được xưng là|💬', '呼救|hūjiù|Kêu cứu|💬',
+    '反驳|fǎnbó|Phản bác|💬', '格式|géshi|Định dạng|💬', '号称|hàochēng|Được xưng là|💬', '呼救|hūjiù|Kêu cứu|💬',
     '谎言|huǎngyán|Lời dối trá|💬', '简体字|jiǎntǐzì|Chữ giản thể|💬', '开场白|kāichǎngbái|Lời mở đầu|💬', '夸大|kuādà|Phóng đại|💬',
     '劳驾|láojià|Phiền bạn, làm ơn|💬', '啰唆|luōsuo|Dài dòng|💬', '诺言|nuòyán|Lời hứa|💬', '谴责|qiǎnzé|Lên án|💬',
-    '示意|shìyì|Ra hiệu|💬', '诉说|sùshuō|Giãi bày|💬', '挖苦|wākǔ|Mỉa mai|💬', '闲话|xiánhuà|Chuyện phiếm, lời đàm tiếu|💬',
+    '示意|shìyì|Ra hiệu|💬', '诉说|sùshuō|Giãi bày|💬', '挖苦|wāku|Mỉa mai|💬', '闲话|xiánhuà|Chuyện phiếm, lời đàm tiếu|💬',
     '宣扬|xuānyáng|Tuyên truyền, truyền bá rộng|💬', '演示|yǎnshì|Trình diễn minh họa|💬', '引用|yǐnyòng|Trích dẫn|💬', '怨言|yuànyán|Lời oán thán|💬',
     '责怪|zéguài|Trách móc|💬', '重申|chóngshēn|Nhắc lại, tái khẳng định|💬', '字体|zìtǐ|Kiểu chữ|💬'
   ], [
@@ -964,7 +964,7 @@ addHsk('h6_56', [
   unit('h7_68', 'HSK 7–9: Khái niệm trừu tượng 3', 'Tình thế, giá trị, tinh thần', '🧩', '#EF4444', [
     '结局|jiéjú|Kết cục|🧩', '困境|kùnjìng|Cảnh khốn khó|🧩', '名声|míngshēng|Danh tiếng|🧩', '把柄|bǎbǐng|Điểm yếu bị người khác nắm|🧩',
     '沧桑|cāngsāng|Dâu bể, thăng trầm|🧩', '次序|cìxù|Thứ tự trước sau|🧩', '得失|déshī|Được mất|🧩', '动静|dòngjing|Động tĩnh|🧩',
-    '风范|fēngfàn|Phong cách mẫu mực|🧩', '佛|fú|Phật|🧩', '根源|gēnyuán|Căn nguyên|🧩', '归属|guīshǔ|Thuộc về, quy thuộc|🧩',
+    '风范|fēngfàn|Phong cách mẫu mực|🧩', '佛|fó|Phật|🧩', '根源|gēnyuán|Căn nguyên|🧩', '归属|guīshǔ|Thuộc về, quy thuộc|🧩',
     '横向|héngxiàng|Hàng ngang|🧩', '级别|jíbié|Cấp bậc|🧩', '结晶|jiéjīng|Kết tinh|🧩', '境地|jìngdì|Tình cảnh|🧩',
     '口子|kǒuzi|Vết rách, chỗ hở|🧩', '利害|lìhài|Lợi hại (hơn thiệt)|🧩', '流向|liúxiàng|Hướng chảy|🧩', '门路|ménlu|Mối, cách|🧩',
     '名誉|míngyù|Danh dự|🧩', '菩萨|púsà|Bồ Tát|🧩', '热潮|rècháo|Cơn sốt, cao trào|🧩', '生机|shēngjī|Sức sống, cơ hội sống|🧩',
@@ -987,7 +987,7 @@ addHsk('h6_56', [
   ], [
     '他被关在监狱里。|Tā bèi guān zài jiānyù lǐ.|Anh ta bị giam trong tù.|他 被 关 在 监狱 里',
     '我要举报他。|Wǒ yào jǔbào tā.|Tôi phải tố cáo anh ta.|我 要 举报 他',
-    '别冒充别人。|Bié màochōng biéren.|Đừng mạo danh người khác.|别 冒充 别人'
+    '别冒充别人。|Bié màochōng biérén.|Đừng mạo danh người khác.|别 冒充 别人'
   ]),
   unit('h7_70', 'HSK 7–9: Cảm xúc 4', 'Vui, buồn, giận, lo', '💗', '#1FA99A', [
     '嫉妒|jídù|Ghen ghét|💗', '焦急|jiāojí|Sốt ruột lo lắng|💗', '怀旧|huáijiù|Hoài cổ|💗', '安逸|ānyì|An nhàn|💗',
@@ -1018,7 +1018,7 @@ addHsk('h6_56', [
     '他太懒惰了。|Tā tài lǎnduò le.|Anh ta quá lười biếng.|他 太 懒惰 了'
   ]),
   unit('h7_72', 'HSK 7–9: Quan hệ & ứng xử 4', 'Giao tiếp, giúp đỡ, lễ nghĩa', '🤝', '#8B5CF6', [
-    '恭维|gōngwei|Tâng bốc xã giao|🤝', '和解|héjiě|Làm hòa|🤝', '款待|kuǎndài|Khoản đãi|🤝', '爱惜|àixī|Yêu quý, giữ gìn|🤝',
+    '恭维|gōngwéi|Tâng bốc xã giao|🤝', '和解|héjiě|Làm hòa|🤝', '款待|kuǎndài|Khoản đãi|🤝', '爱惜|àixī|Yêu quý, giữ gìn|🤝',
     '报仇|bàochóu|Trả thù|🤝', '宠|chǒng|Cưng chiều|🤝', '簇拥|cùyōng|Xúm quanh|🤝', '对得起|duìdeqǐ|Xứng đáng với, không phụ|🤝',
     '敷衍|fūyǎn|Làm qua loa cho xong|🤝', '隔阂|géhé|Ngăn cách, xa cách|🤝', '过问|guòwèn|Hỏi đến, can dự|🤝', '呼应|hūyìng|Hưởng ứng, ăn khớp|🤝',
     '计较|jìjiào|Tính toán so đo|🤝', '较劲|jiàojìn|Đọ sức, găng nhau|🤝', '敬佩|jìngpèi|Khâm phục kính trọng|🤝', '恳求|kěnqiú|Khẩn cầu|🤝',
@@ -1027,7 +1027,7 @@ addHsk('h6_56', [
     '投奔|tóubèn|Đến nương nhờ|🤝', '问候|wènhòu|Hỏi thăm|🤝', '相遇|xiāngyù|Gặp nhau|🤝', '邀|yāo|Mời|🤝',
     '葬|zàng|Chôn cất|🤝', '致敬|zhìjìng|Gửi lời chào kính trọng|🤝'
   ], [
-    '他是在恭维你。|Tā shì zài gōngwei nǐ.|Anh ấy đang khen xã giao bạn đấy.|他 是 在 恭维 你',
+    '他是在恭维你。|Tā shì zài gōngwéi nǐ.|Anh ấy đang khen xã giao bạn đấy.|他 是 在 恭维 你',
     '他们终于和解了。|Tāmen zhōngyú héjiě le.|Cuối cùng họ đã làm hòa.|他们 终于 和解 了',
     '谢谢你的款待。|Xièxie nǐ de kuǎndài.|Cảm ơn bạn đã khoản đãi.|谢谢 你 的 款待'
   ]),
@@ -1037,7 +1037,7 @@ addHsk('h6_56', [
     '腐朽|fǔxiǔ|Mục ruỗng|🎨', '光芒|guāngmáng|Tia sáng|🎨', '华丽|huálì|Lộng lẫy|🎨', '畸形|jīxíng|Dị dạng|🎨',
     '简易|jiǎnyì|Giản tiện|🎨', '精密|jīngmì|Chính xác tinh vi|🎨', '空白|kòngbái|Khoảng trống|🎨', '雷同|léitóng|Giống nhau, trùng lặp|🎨',
     '笼统|lǒngtǒng|Chung chung|🎨', '明朗|mínglǎng|Sáng sủa, rõ ràng|🎨', '贫乏|pínfá|Nghèo nàn|🎨', '巧合|qiǎohé|Trùng hợp ngẫu nhiên|🎨',
-    '闪烁|shǎnshuò|Nhấp nháy, lấp lánh|🎨', '俗|sú|Tục, tầm thường|🎨', '妥当|tuǒdang|Thích đáng|🎨', '紊乱|wěnluàn|Rối loạn|🎨',
+    '闪烁|shǎnshuò|Nhấp nháy, lấp lánh|🎨', '俗|sú|Tục, tầm thường|🎨', '妥当|tuǒdàng|Thích đáng|🎨', '紊乱|wěnluàn|Rối loạn|🎨',
     '稀奇|xīqí|Lạ, hiếm|🎨', '祥和|xiánghé|An lành|🎨', '雄伟|xióngwěi|Nguy nga hùng vĩ|🎨', '寻常|xúncháng|Bình thường|🎨',
     '庸俗|yōngsú|Tầm thường, dung tục|🎨', '致命|zhìmìng|Chí mạng|🎨', '卓越|zhuóyuè|Xuất sắc|🎨'
   ], [
@@ -1046,7 +1046,7 @@ addHsk('h6_56', [
     '真正的友谊很可贵。|Zhēnzhèng de yǒuyì hěn kěguì.|Tình bạn chân chính rất đáng quý.|真正 的 友谊 很 可贵'
   ]),
   unit('h7_74', 'HSK 7–9: Thành ngữ 6', 'Cụm bốn chữ, câu cố định', '📜', '#10B981', [
-    '举一反三|jǔyìfǎnsān|Học một biết mười|📜', '竭尽全力|jiéjìnquánlì|Dốc toàn lực|📜', '乱七八糟|luànqībāzāo|Lộn xộn bừa bãi|📜', '变幻莫测|biànhuànmòcè|Biến ảo khôn lường|📜',
+    '举一反三|jǔyīfǎnsān|Học một biết mười|📜', '竭尽全力|jiéjìnquánlì|Dốc toàn lực|📜', '乱七八糟|luànqībāzāo|Lộn xộn bừa bãi|📜', '变幻莫测|biànhuànmòcè|Biến ảo khôn lường|📜',
     '不言而喻|bùyán\'éryù|Không nói cũng hiểu|📜', '成群结队|chéngqúnjiéduì|Kéo thành đoàn|📜', '错综复杂|cuòzōngfùzá|Rối ren phức tạp|📜', '定心丸|dìngxīnwán|Liều thuốc an thần (điều làm yên lòng)|📜',
     '废寝忘食|fèiqǐnwàngshí|Quên ăn quên ngủ|📜', '古今中外|gǔjīnzhōngwài|Xưa nay trong ngoài|📜', '画蛇添足|huàshétiānzú|Vẽ rắn thêm chân|📜', '接二连三|jiē\'èrliánsān|Hết cái này đến cái khác|📜',
     '精益求精|jīngyìqiújīng|Đã tốt càng tốt hơn|📜', '哭笑不得|kūxiàobùdé|Dở khóc dở cười|📜', '络绎不绝|luòyìbùjué|Nườm nượp không ngớt|📜', '目瞪口呆|mùdèngkǒudāi|Trố mắt há mồm|📜',
@@ -1055,7 +1055,7 @@ addHsk('h6_56', [
     '小心翼翼|xiǎoxīnyìyì|Cẩn thận từng li từng tí|📜', '雪上加霜|xuěshàngjiāshuāng|Họa vô đơn chí|📜', '一技之长|yíjìzhīcháng|Một nghề trong tay|📜', '一言不发|yìyánbùfā|Không nói một lời|📜',
     '引经据典|yǐnjīngjùdiǎn|Trích dẫn kinh điển|📜', '愚公移山|yúgōngyíshān|Ngu Công dời núi, kiên trì ắt thành|📜', '斩钉截铁|zhǎndīngjiétiě|Dứt khoát như đinh đóng cột|📜', '自然而然|zìrán\'érrán|Tự nhiên mà thành|📜'
   ], [
-    '他学得很快，能举一反三。|Tā xué de hěn kuài, néng jǔyìfǎnsān.|Anh ấy học nhanh, học một biết mười.|他 学 得 很 快 能 举一反三',
+    '他学得很快，能举一反三。|Tā xué de hěn kuài, néng jǔyīfǎnsān.|Anh ấy học nhanh, học một biết mười.|他 学 得 很 快 能 举一反三',
     '我们会竭尽全力帮助你。|Wǒmen huì jiéjìnquánlì bāngzhù nǐ.|Chúng tôi sẽ dốc toàn lực giúp bạn.|我们 会 竭尽全力 帮助 你',
     '她的房间乱七八糟的。|Tā de fángjiān luànqībāzāo de.|Phòng của cô ấy lộn xộn bừa bãi.|她 的 房间 乱七八糟 的'
   ]),
@@ -1087,7 +1087,7 @@ addHsk('h6_56', [
     '这种蘑菇可以吃吗？|Zhè zhǒng mógu kěyǐ chī ma?|Loại nấm này ăn được không?|这 种 蘑菇 可以 吃 吗'
   ]),
   unit('h7_77', 'HSK 7–9: Người & gia đình 3', 'Họ hàng, vai trò, kiểu người', '👪', '#6366F1', [
-    '华侨|huáqiáo|Hoa kiều|👪', '情侣|qínglǚ|Cặp tình nhân|👪', '女婿|nǚxu|Con rể|👪', '帮手|bāngshǒu|Người giúp đỡ|👪',
+    '华侨|huáqiáo|Hoa kiều|👪', '情侣|qínglǚ|Cặp tình nhân|👪', '女婿|nǚxu|Con rể|👪', '帮手|bāngshou|Người giúp đỡ|👪',
     '哺育|bǔyù|Nuôi dưỡng|👪', '搭档|dādàng|Cộng sự|👪', '栋梁|dòngliáng|Rường cột, trụ cột|👪', '高龄|gāolíng|Tuổi cao|👪',
     '管家|guǎnjiā|Quản gia|👪', '和尚|héshang|Hòa thượng|👪', '裁缝|cáifeng|Thợ may|👪', '继母|jìmǔ|Mẹ kế|👪',
     '家族|jiāzú|Gia tộc|👪', '来宾|láibīn|Khách đến dự|👪', '两口子|liǎngkǒuzi|Hai vợ chồng|👪', '孪生|luánshēng|Sinh đôi|👪',
@@ -1188,7 +1188,7 @@ addHsk('h6_56', [
     '他差点儿受骗。|Tā chàdiǎnr shòupiàn.|Anh ấy suýt bị lừa.|他 差点儿 受骗'
   ]),
   unit('h7_84', 'HSK 7–9: Cảm xúc 5', 'Vui, buồn, giận, lo', '💗', '#F59E0B', [
-    '沮丧|jǔsàng|Ủ rũ nản chí|💗', '懒得|lǎnde|Lười không muốn|💗', '困惑|kùnhuò|Bối rối|💗', '巴不得|bābude|Chỉ mong sao|💗',
+    '沮丧|jǔsàng|Ủ rũ nản chí|💗', '懒得|lǎnde|Lười không muốn|💗', '困惑|kùnhuò|Bối rối|💗', '巴不得|bābudé|Chỉ mong sao|💗',
     '不服|bùfú|Không phục|💗', '诧异|chàyì|Kinh ngạc lấy làm lạ|💗', '仇恨|chóuhèn|Thù hận|💗', '丢人|diūrén|Xấu mặt|💗',
     '犯愁|fànchóu|Âu lo|💗', '够呛|gòuqiàng|Quá sức, khó lòng|💗', '酣畅|hānchàng|Khoan khoái, đã đời|💗', '慌忙|huāngmáng|Cuống cuồng|💗',
     '焦躁|jiāozào|Bồn chồn|💗', '窘迫|jiǒngpò|Túng quẫn|💗', '恐慌|kǒnghuāng|Hoang mang|💗', '愣|lèng|Ngẩn người|💗',
@@ -1204,14 +1204,14 @@ addHsk('h6_56', [
   unit('h7_85', 'HSK 7–9: Tính cách & phẩm chất 5', 'Tính nết, đạo đức, năng lực', '🧠', '#10B981', [
     '冷漠|lěngmò|Hờ hững|🧠', '勤快|qínkuai|Siêng năng|🧠', '拿手|náshǒu|Sở trường, tủ|🧠', '卑鄙|bēibǐ|Hèn hạ|🧠',
     '猖狂|chāngkuáng|Hung hăng ngang ngược|🧠', '丑恶|chǒu\'è|Xấu xa|🧠', '粗鲁|cūlǔ|Lỗ mãng|🧠', '放纵|fàngzòng|Buông thả|🧠',
-    '高调|gāodiào|Phô trương|🧠', '乖巧|guāiqiǎo|Khéo léo dễ thương|🧠', '糊涂|hútu|Hồ đồ|🧠', '公道|gōngdào|Công bằng, phải chăng|🧠',
+    '高调|gāodiào|Phô trương|🧠', '乖巧|guāiqiǎo|Khéo léo dễ thương|🧠', '糊涂|hútu|Hồ đồ|🧠', '公道|gōngdao|Công bằng, phải chăng|🧠',
     '狡猾|jiǎohuá|Xảo quyệt|🧠', '慷慨|kāngkǎi|Hào phóng, hào hiệp|🧠', '礼节|lǐjié|Phép lịch sự, lễ nghi|🧠', '灵巧|língqiǎo|Khéo tay|🧠',
     '内向|nèixiàng|Hướng nội|🧠', '气魄|qìpò|Khí phách, tầm vóc|🧠', '人道|réndào|Nhân đạo|🧠', '软弱|ruǎnruò|Mềm yếu|🧠',
     '手艺|shǒuyì|Tay nghề thủ công|🧠', '坦然|tǎnrán|Thản nhiên|🧠', '外向|wàixiàng|Hướng ngoại|🧠', '无理|wúlǐ|Vô lý, ngang ngược|🧠',
     '邪|xié|Tà, gian|🧠', '凶残|xiōngcán|Hung tàn|🧠', '言行|yánxíng|Lời nói và việc làm|🧠', '张扬|zhāngyáng|Phô trương, ầm ĩ|🧠',
     '执着|zhízhuó|Kiên định theo đuổi, cố chấp|🧠', '专长|zhuāncháng|Sở trường|🧠'
   ], [
-    '他对别人很冷漠。|Tā duì biéren hěn lěngmò.|Anh ấy rất hờ hững với người khác.|他 对 别人 很 冷漠',
+    '他对别人很冷漠。|Tā duì biérén hěn lěngmò.|Anh ấy rất hờ hững với người khác.|他 对 别人 很 冷漠',
     '妈妈很勤快。|Māma hěn qínkuai.|Mẹ rất siêng năng.|妈妈 很 勤快',
     '这是她的拿手菜。|Zhè shì tā de náshǒu cài.|Đây là món tủ của cô ấy.|这 是 她 的 拿手 菜'
   ]),
@@ -1262,7 +1262,7 @@ addHsk('h6_56', [
     '财政|cáizhèng|Tài chính nhà nước|💰', '承包|chéngbāo|Nhận thầu|💰', '存折|cúnzhé|Sổ tiết kiệm|💰', '抵押|dǐyā|Thế chấp|💰',
     '返还|fǎnhuán|Trả lại|💰', '高昂|gāo\'áng|Đắt đỏ / Hăng hái|💰', '供求|gōngqiú|Cung cầu|💰', '关税|guānshuì|Thuế quan|💰',
     '换取|huànqǔ|Đổi lấy|💰', '加盟|jiāméng|Gia nhập, nhượng quyền|💰', '接济|jiējì|Chu cấp|💰', '经费|jīngfèi|Kinh phí|💰',
-    '开销|kāixiao|Khoản chi tiêu|💰', '阔绰|kuòchuò|Tiêu pha rộng rãi|💰', '垄断|lǒngduàn|Độc quyền (thị trường)|💰', '贫穷|pínqióng|Bần cùng|💰',
+    '开销|kāixiāo|Khoản chi tiêu|💰', '阔绰|kuòchuò|Tiêu pha rộng rãi|💰', '垄断|lǒngduàn|Độc quyền (thị trường)|💰', '贫穷|pínqióng|Bần cùng|💰',
     '缺口|quēkǒu|Chỗ hổng, thiếu hụt|💰', '收据|shōujù|Biên lai|💰', '赎|shú|Chuộc|💰', '私营|sīyíng|Tư doanh|💰',
     '退回|tuìhuí|Trả lại, hoàn lại|💰', '无偿|wúcháng|Miễn phí, không công|💰', '效益|xiàoyì|Lợi ích, hiệu quả kinh tế|💰', '押|yā|Cầm cố, áp giải|💰',
     '增产|zēngchǎn|Tăng sản lượng|💰', '招揽|zhāolǎn|Mời chào (khách)|💰', '周转|zhōuzhuǎn|Xoay vòng vốn|💰'
@@ -1391,7 +1391,7 @@ addHsk('h6_56', [
     '唠叨|láodao|Cằn nhằn, lải nhải|💬', '段落|duànluò|Đoạn văn|💬', '说谎|shuōhuǎng|Nói dối|💬', '辩|biàn|Biện luận|💬',
     '标语|biāoyǔ|Biểu ngữ|💬', '不像话|búxiànghuà|Chẳng ra làm sao|💬', '绰号|chuòhào|Biệt danh|💬', '点评|diǎnpíng|Nhận xét|💬',
     '反问|fǎnwèn|Hỏi vặn lại|💬', '更正|gēngzhèng|Đính chính|💬', '哼|hēng|Hừ / Ngân nga|💬', '呼声|hūshēng|Tiếng hô, nguyện vọng|💬',
-    '活该|huógāi|Đáng đời|💬', '借口|jièkǒu|Cái cớ|💬', '可不是|kěbushì|Còn gì nữa, đúng thế|💬', '夸耀|kuāyào|Khoe khoang|💬',
+    '活该|huógāi|Đáng đời|💬', '借口|jièkǒu|Cái cớ|💬', '可不是|kěbúshi|Còn gì nữa, đúng thế|💬', '夸耀|kuāyào|Khoe khoang|💬',
     '离谱儿|lípǔr|Quá đáng, vô lý|💬', '谜语|míyǔ|Câu đố (để đoán)|💬', '抨击|pēngjī|Chỉ trích kịch liệt|💬', '嚷|rǎng|La hét|💬',
     '说不上|shuōbushàng|Không nói rõ được, chưa thể coi là|💬', '提纲|tígāng|Dàn ý|💬', '外号|wàihào|Biệt hiệu, tên gọi đùa|💬', '絮叨|xùdao|Nói lải nhải|💬',
     '炫耀|xuànyào|Khoe mẽ|💬', '演说|yǎnshuō|Diễn thuyết|💬', '预言|yùyán|Tiên tri|💬', '曰|yuē|Nói rằng (văn ngôn)|💬',
@@ -1435,7 +1435,7 @@ addHsk('h6_56', [
     '喘|chuǎn|Thở dốc|🩺', '动脉|dòngmài|Động mạch|🩺', '发作|fāzuò|Phát tác|🩺', '疯子|fēngzi|Người điên|🩺',
     '个头儿|gètóur|Vóc dáng|🩺', '会诊|huìzhěn|Hội chẩn|🩺', '健美|jiànměi|Thể hình đẹp|🩺', '救治|jiùzhì|Cứu chữa|🩺',
     '脸颊|liǎnjiá|Gò má|🩺', '裸露|luǒlù|Phơi trần|🩺', '秘方|mìfāng|Bài thuốc bí truyền|🩺', '屁股|pìgu|Mông|🩺',
-    '拳头|quántou|Nắm đấm|🩺', '杀毒|shādú|Diệt vi-rút|🩺', '呻吟|shēnyín|Rên rỉ|🩺', '视线|shìxiàn|Tầm mắt|🩺',
+    '拳头|quántóu|Nắm đấm|🩺', '杀毒|shādú|Diệt vi-rút|🩺', '呻吟|shēnyín|Rên rỉ|🩺', '视线|shìxiàn|Tầm mắt|🩺',
     '搜救|sōujiù|Tìm kiếm cứu nạn|🩺', '糖尿病|tángniàobìng|Tiểu đường|🩺', '丸|wán|Viên (thuốc)|🩺', '新陈代谢|xīnchéndàixiè|Trao đổi chất|🩺',
     '虚弱|xūruò|Yếu ớt (sức khỏe)|🩺', '药材|yàocái|Dược liệu|🩺', '抑郁症|yìyùzhèng|Bệnh trầm cảm|🩺', '眨眼|zhǎyǎn|Chớp mắt|🩺',
     '知觉|zhījué|Tri giác|🩺', '姿态|zītài|Tư thế, dáng vẻ|🩺'
@@ -1536,7 +1536,7 @@ addHsk('h6_56', [
     '年迈|niánmài|Già yếu|👪', '评委|píngwěi|Giám khảo|👪', '情人|qíngrén|Người tình|👪', '商贩|shāngfàn|Người buôn bán nhỏ|👪',
     '圣贤|shèngxián|Thánh hiền|👪', '天使|tiānshǐ|Thiên thần|👪', '外行|wàiháng|Dân ngoại đạo|👪', '仙女|xiānnǚ|Tiên nữ|👪',
     '新生|xīnshēng|Sinh viên mới, sự sống mới|👪', '血缘|xuèyuán|Huyết thống|👪', '义工|yìgōng|Tình nguyện viên|👪', '院士|yuànshì|Viện sĩ|👪',
-    '终生|zhōngshēng|Suốt đời|👪', '状元|zhuàngyuán|Trạng nguyên|👪', '祖籍|zǔjí|Nguyên quán|👪'
+    '终生|zhōngshēng|Suốt đời|👪', '状元|zhuàngyuan|Trạng nguyên|👪', '祖籍|zǔjí|Nguyên quán|👪'
   ], [
     '他们是双胞胎。|Tāmen shì shuāngbāotāi.|Họ là cặp song sinh.|他们 是 双胞胎',
     '过年时一家人团聚在一起。|Guònián shí yìjiārén tuánjù zài yìqǐ.|Ngày Tết cả nhà đoàn tụ bên nhau.|过年 时 一家人 团聚 在 一起',
@@ -1619,7 +1619,7 @@ addHsk('h6_56', [
     '倡议|chàngyì|Sáng kiến kêu gọi|🏛️', '单边|dānbiān|Đơn phương (một bên)|🏛️', '抵制|dǐzhì|Tẩy chay|🏛️', '反击|fǎnjī|Phản kích|🏛️',
     '峰会|fēnghuì|Hội nghị thượng đỉnh|🏛️', '干涉|gānshè|Can thiệp (nội bộ)|🏛️', '共同体|gòngtóngtǐ|Cộng đồng chung|🏛️', '国徽|guóhuī|Quốc huy|🏛️',
     '轰|hōng|Ầm / Oanh tạc|🏛️', '国务院|guówùyuàn|Quốc vụ viện|🏛️', '践踏|jiàntà|Chà đạp|🏛️', '阶级|jiējí|Giai cấp|🏛️',
-    '竞选|jìngxuǎn|Tranh cử|🏛️', '抗拒|kàngjù|Cưỡng lại|🏛️', '联盟|liánméng|Liên minh|🏛️', '埋伏|máifu|Mai phục|🏛️',
+    '竞选|jìngxuǎn|Tranh cử|🏛️', '抗拒|kàngjù|Cưỡng lại|🏛️', '联盟|liánméng|Liên minh|🏛️', '埋伏|máifú|Mai phục|🏛️',
     '炮|pào|Pháo, đại bác|🏛️', '情报|qíngbào|Tin tình báo|🏛️', '使者|shǐzhě|Sứ giả|🏛️', '书记|shūjì|Bí thư|🏛️',
     '条约|tiáoyuē|Hiệp ước|🏛️', '退却|tuìquè|Rút lui, chùn bước|🏛️', '武装|wǔzhuāng|Vũ trang|🏛️', '宣誓|xuānshì|Tuyên thệ|🏛️',
     '掩护|yǎnhù|Yểm hộ|🏛️', '炸药|zhàyào|Thuốc nổ|🏛️', '阵地|zhèndì|Trận địa|🏛️', '制裁|zhìcái|Trừng phạt, cấm vận|🏛️',
@@ -1681,7 +1681,7 @@ addHsk('h6_56', [
     '衍生|yǎnshēng|Phái sinh|🔄', '蕴藏|yùncáng|Ẩn chứa|🔄', '致使|zhìshǐ|Làm cho, khiến cho|🔄', '重现|chóngxiàn|Xuất hiện lại|🔄',
     '塌|tā|Sụp, xẹp|🔄'
   ], [
-    '这份合同今天生效。|Zhè fèn hétong jīntiān shēngxiào.|Hợp đồng này hôm nay có hiệu lực.|这 份 合同 今天 生效',
+    '这份合同今天生效。|Zhè fèn hétóng jīntiān shēngxiào.|Hợp đồng này hôm nay có hiệu lực.|这 份 合同 今天 生效',
     '我们在拓展市场。|Wǒmen zài tuòzhǎn shìchǎng.|Chúng tôi đang mở mang thị trường.|我们 在 拓展 市场',
     '这些菜腐烂了。|Zhèxiē cài fǔlàn le.|Những rau này thối rồi.|这些 菜 腐烂 了'
   ]),
@@ -1711,11 +1711,11 @@ addHsk('h6_56', [
   ], [
     '这里的服务水准很高。|Zhèlǐ de fúwù shuǐzhǔn hěn gāo.|Chất lượng phục vụ ở đây rất cao.|这里 的 服务 水准 很 高',
     '他在家里没有威信。|Tā zài jiā lǐ méiyǒu wēixìn.|Anh ấy không có uy tín trong nhà.|他 在 家 里 没有 威信',
-    '信仰给了他力量。|Xìnyǎng gěi le tā lìliang.|Tín ngưỡng cho anh ấy sức mạnh.|信仰 给 了 他 力量'
+    '信仰给了他力量。|Xìnyǎng gěi le tā lìliàng.|Tín ngưỡng cho anh ấy sức mạnh.|信仰 给 了 他 力量'
   ]),
   unit('h7_121', 'HSK 7–9: Thành ngữ 9', 'Cụm bốn chữ, câu cố định', '📜', '#6366F1', [
     '实事求是|shíshìqiúshì|Thực sự cầu thị|📜', '随时随地|suíshísuídì|Mọi lúc mọi nơi|📜', '无微不至|wúwēibúzhì|Chăm lo từng li từng tí|📜', '博大精深|bódàjīngshēn|Uyên thâm rộng lớn|📜',
-    '不翼而飞|búyì\'érfēi|Không cánh mà bay|📜', '出口成章|chūkǒuchéngzhāng|Xuất khẩu thành thơ|📜', '大街小巷|dàjiēxiǎoxiàng|Khắp phố lớn ngõ nhỏ|📜', '独一无二|dúyìwú\'èr|Độc nhất vô nhị|📜',
+    '不翼而飞|búyì\'érfēi|Không cánh mà bay|📜', '出口成章|chūkǒuchéngzhāng|Xuất khẩu thành thơ|📜', '大街小巷|dàjiēxiǎoxiàng|Khắp phố lớn ngõ nhỏ|📜', '独一无二|dúyīwú\'èr|Độc nhất vô nhị|📜',
     '风和日丽|fēnghérìlì|Trời trong gió nhẹ|📜', '归根到底|guīgēndàodǐ|Xét đến cùng|📜', '或多或少|huòduōhuòshǎo|Ít nhiều|📜', '津津有味|jīnjīnyǒuwèi|Say sưa ngon lành|📜',
     '举足轻重|jǔzúqīngzhòng|Có vai trò quan trọng|📜', '来龙去脉|láilóngqùmài|Đầu đuôi ngọn ngành|📜', '眉开眼笑|méikāiyǎnxiào|Mặt mày hớn hở|📜', '难得一见|nándéyíjiàn|Hiếm khi gặp|📜',
     '七嘴八舌|qīzuǐbāshé|Mồm năm miệng mười|📜', '锲而不舍|qiè\'érbùshě|Kiên nhẫn đến cùng|📜', '容光焕发|róngguānghuànfā|Mặt mày rạng rỡ|📜', '似是而非|sìshìérfēi|Có vẻ đúng mà sai|📜',
@@ -1742,7 +1742,7 @@ addHsk('h6_56', [
     '他的手掌很大。|Tā de shǒuzhǎng hěn dà.|Bàn tay anh ấy rất to.|他 的 手掌 很 大'
   ]),
   unit('h7_123', 'HSK 7–9: Pháp luật & an ninh 7', 'Vụ án, hợp đồng, quy định', '⚖️', '#EF4444', [
-    '泄露|xièlù|Để lộ (thông tin)|⚖️', '陷害|xiànhài|Hãm hại|⚖️', '遵循|zūnxún|Tuân theo|⚖️', '编造|biānzào|Bịa đặt|⚖️',
+    '泄露|xièlòu|Để lộ (thông tin)|⚖️', '陷害|xiànhài|Hãm hại|⚖️', '遵循|zūnxún|Tuân theo|⚖️', '编造|biānzào|Bịa đặt|⚖️',
     '查获|cháhuò|Truy bắt được|⚖️', '当事人|dāngshìrén|Đương sự|⚖️', '杜绝|dùjué|Chấm dứt triệt để|⚖️', '防范|fángfàn|Đề phòng|⚖️',
     '个案|gè\'àn|Trường hợp riêng|⚖️', '回避|huíbì|Né tránh|⚖️', '监视|jiānshì|Theo dõi|⚖️', '界定|jièdìng|Xác định ranh giới|⚖️',
     '扣留|kòuliú|Giữ lại (người, vật)|⚖️', '谋害|móuhài|Mưu hại|⚖️', '判决|pànjué|Phán quyết (tòa)|⚖️', '枪毙|qiāngbì|Xử bắn|⚖️',
@@ -1751,7 +1751,7 @@ addHsk('h6_56', [
     '吸毒|xīdú|Dùng ma túy|⚖️', '销毁|xiāohuǐ|Tiêu hủy|⚖️', '巡逻|xúnluó|Tuần tra|⚖️', '引诱|yǐnyòu|Dụ dỗ|⚖️',
     '诈骗|zhàpiàn|Lừa đảo|⚖️', '仲裁|zhòngcái|Trọng tài phân xử|⚖️', '揍|zòu|Đánh đòn|⚖️'
   ], [
-    '请不要泄露我的电话号码。|Qǐng búyào xièlù wǒ de diànhuà hàomǎ.|Xin đừng để lộ số điện thoại của tôi.|请 不要 泄露 我 的 电话 号码',
+    '请不要泄露我的电话号码。|Qǐng búyào xièlòu wǒ de diànhuà hàomǎ.|Xin đừng để lộ số điện thoại của tôi.|请 不要 泄露 我 的 电话 号码',
     '他怕被人陷害。|Tā pà bèi rén xiànhài.|Anh ấy sợ bị người ta hãm hại.|他 怕 被 人 陷害',
     '我们要遵循公司的规定。|Wǒmen yào zūnxún gōngsī de guīdìng.|Chúng ta phải tuân theo quy định của công ty.|我们 要 遵循 公司 的 规定'
   ]),
@@ -1760,7 +1760,7 @@ addHsk('h6_56', [
     '不堪|bùkān|Không chịu nổi|💗', '沉闷|chénmèn|Ngột ngạt, trầm lắng|💗', '触动|chùdòng|Chạm tới (cảm xúc)|💗', '多心|duōxīn|Đa nghi|💗',
     '甘心|gānxīn|Cam lòng|💗', '顾虑|gùlǜ|Băn khoăn, e ngại|💗', '哗然|huárán|Xôn xao|💗', '悔恨|huǐhèn|Ăn năn|💗',
     '介意|jièyì|Để bụng|💗', '可悲|kěbēi|Đáng buồn|💗', '苦恼|kǔnǎo|Khổ não|💗', '流露|liúlù|Bộc lộ (tình cảm)|💗',
-    '迷惑|míhuo|Mê hoặc, hoang mang|💗', '难为情|nánwéiqíng|Ngượng, xấu hổ|💗', '气馁|qìněi|Nhụt chí|💗', '热衷|rèzhōng|Ham mê|💗',
+    '迷惑|míhuò|Mê hoặc, hoang mang|💗', '难为情|nánwéiqíng|Ngượng, xấu hổ|💗', '气馁|qìněi|Nhụt chí|💗', '热衷|rèzhōng|Ham mê|💗',
     '神气|shénqì|Vẻ oai vệ, vênh váo / Thần sắc|💗', '爽|shuǎng|Sảng khoái|💗', '痛心|tòngxīn|Đau lòng|💗', '无力|wúlì|Bất lực, không có sức|💗',
     '泄气|xièqì|Xì hơi, nản|💗', '欣喜|xīnxǐ|Mừng rỡ|💗', '厌烦|yànfán|Phát ngán|💗', '忧虑|yōulǜ|Lo nghĩ|💗',
     '赞叹|zàntàn|Trầm trồ|💗', '真心|zhēnxīn|Thật lòng|💗', '自在|zìzai|Thoải mái tự do|💗'
@@ -1854,8 +1854,8 @@ addHsk('h6_56', [
     '他向来不迟到。|Tā xiànglái bù chídào.|Anh ấy xưa nay không đi muộn.|他 向来 不 迟到'
   ]),
   unit('h7_131', 'HSK 7–9: Tính chất & trạng thái 9', 'Từ miêu tả sự vật, cảnh vật', '🎨', '#14B8A6', [
-    '秀美|xiùměi|Xinh đẹp dịu dàng|🎨', '细腻|xìnì|Mịn màng, tinh tế|🎨', '耀眼|yàoyǎn|Chói lóa|🎨', '标致|biāozhi|Xinh xắn|🎨',
-    '沉甸甸|chéndiāndiān|Nặng trĩu|🎨', '粗略|cūlüè|Sơ lược|🎨', '第一手|dìyīshǒu|Trực tiếp, đầu tay|🎨', '繁重|fánzhòng|Nặng nhọc|🎨',
+    '秀美|xiùměi|Xinh đẹp dịu dàng|🎨', '细腻|xìnì|Mịn màng, tinh tế|🎨', '耀眼|yàoyǎn|Chói lóa|🎨', '标致|biāozhì|Xinh xắn|🎨',
+    '沉甸甸|chéndiàndiàn|Nặng trĩu|🎨', '粗略|cūlüè|Sơ lược|🎨', '第一手|dìyīshǒu|Trực tiếp, đầu tay|🎨', '繁重|fánzhòng|Nặng nhọc|🎨',
     '古朴|gǔpǔ|Cổ kính mộc mạc|🎨', '海量|hǎiliàng|Khối lượng khổng lồ|🎨', '混浊|hùnzhuó|Đục ngầu|🎨', '尖锐|jiānruì|Sắc nhọn, gay gắt|🎨',
     '洁净|jiéjìng|Tinh khiết|🎨', '绝|jué|Tuyệt, dứt|🎨', '宽泛|kuānfàn|Bao quát, rộng|🎨', '亮丽|liànglì|Rạng rỡ|🎨',
     '美妙|měimiào|Tuyệt vời|🎨', '逆|nì|Ngược|🎨', '奇特|qítè|Lạ thường|🎨', '全方位|quánfāngwèi|Mọi phương diện|🎨',
@@ -1987,7 +1987,7 @@ addHsk('h6_56', [
     '接班人|jiēbānrén|Người kế nhiệm|💼', '敬业|jìngyè|Tận tụy với nghề|💼', '劳务|láowù|Dịch vụ lao động|💼', '忙乱|mángluàn|Bận rối lên|💼',
     '聘|pìn|Mời, tuyển|💼', '前任|qiánrèn|Người tiền nhiệm / Người yêu cũ|💼', '任命|rènmìng|Bổ nhiệm|💼', '上任|shàngrèn|Bắt đầu nhận chức|💼',
     '使唤|shǐhuan|Sai khiến|💼', '首席|shǒuxí|Trưởng, hàng đầu|💼', '通报|tōngbào|Thông báo (nội bộ)|💼', '席位|xíwèi|Ghế (nghị viện, họp)|💼',
-    '协同|xiétóng|Phối hợp cùng|💼', '一线|yíxiàn|Tuyến đầu|💼', '运作|yùnzuò|Vận hành (tổ chức)|💼', '照办|zhàobàn|Cứ thế mà làm|💼',
+    '协同|xiétóng|Phối hợp cùng|💼', '一线|yīxiàn|Tuyến đầu|💼', '运作|yùnzuò|Vận hành (tổ chức)|💼', '照办|zhàobàn|Cứ thế mà làm|💼',
     '指南|zhǐnán|Cẩm nang|💼', '自理|zìlǐ|Tự lo liệu|💼'
   ], [
     '他已经跳槽了。|Tā yǐjīng tiàocáo le.|Anh ấy đã nhảy việc rồi.|他 已经 跳槽 了',
@@ -1999,7 +1999,7 @@ addHsk('h6_56', [
     '产值|chǎnzhí|Giá trị sản lượng|💰', '赤字|chìzì|Thâm hụt|💰', '担保|dānbǎo|Bảo lãnh|💰', '订购|dìnggòu|Đặt mua|💰',
     '分红|fēnhóng|Chia lợi tức|💰', '高涨|gāozhǎng|Dâng cao|💰', '股东|gǔdōng|Cổ đông|💰', '柜台|guìtái|Quầy|💰',
     '活期|huóqī|Không kỳ hạn|💰', '减免|jiǎnmiǎn|Miễn giảm|💰', '结算|jiésuàn|Quyết toán|💰', '精品|jīngpǐn|Hàng tinh phẩm|💰',
-    '口碑|kǒubēi|Tiếng lành, đánh giá truyền miệng|💰', '老字号|lǎozìhào|Thương hiệu lâu đời|💰', '募捐|mùjuān|Quyên góp|💰', '洽谈|qiàtán|Bàn bạc (hợp tác)|💰',
+    '口碑|kǒubēi|Tiếng lành, đánh giá truyền miệng|💰', '老字号|lǎozìhao|Thương hiệu lâu đời|💰', '募捐|mùjuān|Quyên góp|💰', '洽谈|qiàtán|Bàn bạc (hợp tác)|💰',
     '身价|shēnjià|Giá trị bản thân|💰', '手头|shǒutóu|Trong tay, túi tiền|💰', '衰退|shuāituì|Suy thoái|💰', '算账|suànzhàng|Tính sổ|💰',
     '外币|wàibì|Ngoại tệ|💰', '下跌|xiàdiē|Sụt giá|💰', '信誉|xìnyù|Uy tín kinh doanh|💰', '硬币|yìngbì|Đồng xu|💰',
     '增值|zēngzhí|Gia tăng giá trị|💰', '折合|zhéhé|Quy đổi|💰', '资助|zīzhù|Giúp vốn, tài trợ|💰'
@@ -2064,7 +2064,7 @@ addHsk('h6_56', [
   ], [
     '公司正在转型。|Gōngsī zhèngzài zhuǎnxíng.|Công ty đang chuyển đổi.|公司 正在 转型',
     '这个办法奏效了。|Zhège bànfǎ zòuxiào le.|Cách này đã có tác dụng.|这个 办法 奏效 了',
-    '别让别人拖累你。|Bié ràng biéren tuōlěi nǐ.|Đừng để người khác làm vướng bạn.|别 让 别人 拖累 你'
+    '别让别人拖累你。|Bié ràng biérén tuōlěi nǐ.|Đừng để người khác làm vướng bạn.|别 让 别人 拖累 你'
   ]),
   unit('h7_146', 'HSK 7–9: Khái niệm trừu tượng 6', 'Tình thế, giá trị, tinh thần', '🧩', '#3B82F6', [
     '支柱|zhīzhù|Trụ cột|🧩', '转折点|zhuǎnzhédiǎn|Bước ngoặt|🧩', '隐患|yǐnhuàn|Mối nguy tiềm ẩn|🧩', '变故|biàngù|Biến cố|🧩',
@@ -2072,7 +2072,7 @@ addHsk('h6_56', [
     '风尚|fēngshàng|Phong trào, nếp sống đẹp|🧩', '高潮|gāocháo|Cao trào|🧩', '关头|guāntóu|Thời khắc then chốt|🧩', '鬼|guǐ|Ma|🧩',
     '幻影|huànyǐng|Ảo ảnh|🧩', '间隙|jiànxì|Khe hở|🧩', '精华|jīnghuá|Tinh hoa|🧩', '空隙|kòngxì|Kẽ hở|🧩',
     '来历|láilì|Lai lịch|🧩', '裂缝|lièfèng|Khe nứt|🧩', '落差|luòchā|Độ chênh|🧩', '苗头|miáotou|Mầm mống|🧩',
-    '难处|nánchu|Chỗ khó|🧩', '去向|qùxiàng|Hướng đi, tung tích|🧩', '弱势|ruòshì|Yếu thế|🧩', '生死|shēngsǐ|Sống chết|🧩',
+    '难处|nánchù|Chỗ khó|🧩', '去向|qùxiàng|Hướng đi, tung tích|🧩', '弱势|ruòshì|Yếu thế|🧩', '生死|shēngsǐ|Sống chết|🧩',
     '实况|shíkuàng|Tình hình thực tế / Trực tiếp|🧩', '下场|xiàchǎng|Kết cục (xấu) / Rời sân|🧩', '天堂|tiāntáng|Thiên đường|🧩', '下落|xiàluò|Tung tích|🧩',
     '一体|yìtǐ|Một khối|🧩', '韵味|yùnwèi|Ý vị, nét duyên|🧩', '症结|zhēngjié|Mấu chốt vấn đề|🧩', '纵深|zòngshēn|Chiều sâu|🧩'
   ], [
@@ -2083,7 +2083,7 @@ addHsk('h6_56', [
   unit('h7_147', 'HSK 7–9: Cơ thể & y tế 7', 'Bệnh, thuốc, khám chữa', '🩺', '#1FA99A', [
     '输液|shūyè|Truyền dịch|🩺', '疫苗|yìmiáo|Vắc-xin|🩺', '皱纹|zhòuwén|Nếp nhăn|🩺', '辫子|biànzi|Bím tóc|🩺',
     '床位|chuángwèi|Giường (bệnh, trọ)|🩺', '哆嗦|duōsuo|Run lẩy bẩy|🩺', '防疫|fángyì|Phòng dịch|🩺', '敷|fū|Đắp, bôi|🩺',
-    '关节|guānjié|Khớp|🩺', '呵|hē|Hà hơi|🩺', '胶囊|jiāonáng|Viên con nhộng|🩺', '脊梁|jǐliang|Sống lưng|🩺',
+    '关节|guānjié|Khớp|🩺', '呵|hē|Hà hơi|🩺', '胶囊|jiāonáng|Viên con nhộng|🩺', '脊梁|jǐliáng|Sống lưng|🩺',
     '疗效|liáoxiào|Hiệu quả chữa trị|🩺', '麻痹|mábì|Tê liệt, lơ là|🩺', '沐浴|mùyù|Tắm gội|🩺', '气色|qìsè|Sắc diện|🩺',
     '确诊|quèzhěn|Chẩn đoán xác định|🩺', '伤痕|shānghén|Vết thương để lại, vết bầm|🩺', '神态|shéntài|Thần thái|🩺', '手脚|shǒujiǎo|Tay chân|🩺',
     '胎|tāi|Thai|🩺', '体质|tǐzhì|Thể chất|🩺', '卧|wò|Nằm|🩺', '性命|xìngmìng|Tính mạng|🩺',
@@ -2167,7 +2167,7 @@ addHsk('h6_56', [
   unit('h7_153', 'HSK 7–9: Tính chất & trạng thái 10', 'Từ miêu tả sự vật, cảnh vật', '🎨', '#14B8A6', [
     '悦耳|yuè\'ěr|Êm tai|🎨', '整洁|zhěngjié|Gọn gàng sạch sẽ|🎨', '壮观|zhuàngguān|Tráng lệ, ngoạn mục|🎨', '别致|biézhì|Độc đáo, lạ mắt|🎨',
     '驰名|chímíng|Nổi tiếng gần xa|🎨', '翠绿|cuìlǜ|Xanh ngọc|🎨', '调和|tiáohé|Hài hòa, hòa giải|🎨', '反常|fǎncháng|Khác thường|🎨',
-    '固有|gùyǒu|Vốn có|🎨', '红火|hónghuǒ|Phát đạt, sôi động|🎨', '火辣辣|huǒlàlà|Nóng rát|🎨', '坚实|jiānshí|Vững chắc|🎨',
+    '固有|gùyǒu|Vốn có|🎨', '红火|hónghuo|Phát đạt, sôi động|🎨', '火辣辣|huǒlàlà|Nóng rát|🎨', '坚实|jiānshí|Vững chắc|🎨',
     '紧凑|jǐncòu|Chặt chẽ, sít sao|🎨', '均衡|jūnhéng|Cân đối|🎨', '宽广|kuānguǎng|Rộng mở|🎨', '辽阔|liáokuò|Bao la|🎨',
     '朦胧|ménglóng|Mờ ảo|🎨', '黏|nián|Dính|🎨', '气派|qìpài|Bề thế|🎨', '确切|quèqiè|Chính xác, đích xác|🎨',
     '盛大|shèngdà|Long trọng hoành tráng|🎨', '通红|tōnghóng|Đỏ bừng|🎨', '旺|wàng|Vượng, đông khách|🎨', '无敌|wúdí|Vô địch|🎨',

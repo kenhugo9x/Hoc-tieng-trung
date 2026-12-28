@@ -40,10 +40,12 @@
   };
   // Chặng bổ sung (u.extra, hsk.js) không khóa lại chặng cũ: bài cũ vẫn mở nếu bài cũ liền trước đã xong
   const prevCore = l => { let i = l.idx - 1; while (i >= 0 && LES[i].u.extra) i--; return LES[i]; };
-  const unlocked = l => isDone(l) || ((l.idx === 0 || isDone(LES[l.idx - 1]) || (!l.u.extra && isDone(prevCore(l)))) && (H.full() || l.idx < H.TRIAL));
+  // Chặng u.late (hsk-bs.js) thêm sau vào cuối cấp: không khóa chặng kế tiếp, không kéo "Tiếp tục" của người đã học xa hơn quay lại
+  const prevOld = l => { let i = l.idx - 1; while (i > 0 && LES[i].u.late) i--; return LES[i]; };
+  const unlocked = l => isDone(l) || ((l.idx === 0 || isDone(LES[l.idx - 1]) || (!l.u.late && isDone(prevOld(l))) || (!l.u.extra && isDone(prevCore(l)))) && (H.full() || l.idx < H.TRIAL));
   // Người đã học qua chặng bổ sung thì "Tiếp tục" vẫn ở chỗ đang học, không bị kéo lùi
   const currentLesson = () => {
-    const f = LES.find(l => !isDone(l));
+    const f = LES.find(l => !isDone(l) && !(l.u.late && LES.some(x => x.idx > l.idx && isDone(x)))) || LES.find(l => !isDone(l));
     if (!f || !f.u.extra || !LES.some(l => l.idx > f.idx && !l.u.extra && isDone(l))) return f;
     return LES.find(l => !l.u.extra && !isDone(l)) || f;
   };

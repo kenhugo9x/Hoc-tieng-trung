@@ -31,6 +31,7 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `audio/en/w/` | MP3 cho từ vựng IELTS, từ mẫu bảng IPA, câu SVO và câu hỏi Speaking, mỗi mục 2 giọng (`-gb`, `-us`). Danh sách mã `IE_WORDS` trong `sent-audio.js`. Từ/câu mới chưa có MP3 thì tự dùng giọng của máy |
 | `exam.js`, `exam-hsk.js`, `exam-ielts.js`, `audio/ex/` | Thi thử: máy thi và chấm điểm, đề HSK 1, đề IELTS Academic, file nghe của đề |
 | `ielts-more.js` | Nội dung IELTS bổ sung do app tự soạn (từ vựng, ngữ pháp, Listening/Reading, bài mẫu Writing/Speaking), ghép vào `IELTS_DATA` |
+| `hsk-bs.js` | 822 từ bổ sung theo đề cương HSK 3.0 bản 11/2025 (xem mục 18) |
 | `bantin.js` | Bản tin tiếng Trung theo PDF 4 kỹ năng: chặng `h3_b1`, `h4_b1`, `h7_b1` (từ, câu) và bài tập `BANTIN` |
 | `skills.js` | Màn hình "Bài 4 kỹ năng" ở tab Ôn tập (nghe, nói, đọc, viết) đọc dữ liệu từ `bantin.js` |
 | `tone.js` | Chấm thanh điệu offline |
@@ -179,6 +180,8 @@ Chỉ cập nhật khi chủ app gửi PDF, không tự soạn nội dung thay t
 - Nguồn danh sách: github.com/drkameleon/complete-hsk-vocabulary (MIT), nhãn `newest-1` … `newest-7` (7 = HSK 7–9). Nghĩa Việt và câu mẫu soạn riêng.
 - Quy tắc của chủ app: **chỉ thêm, không xóa hay sửa từ đang có; từ trùng thì bỏ qua ở mọi cấp**.
 - Đã xong HSK 1 (162 từ), HSK 2 (166), HSK 3 (422), HSK 4 (904), HSK 5 (1.499, `hsk5.js`), HSK 6 (1.651, `hsk6.js`), HSK 7–9 (4.835, `hsk7.js`). Đã đủ mọi cấp.
+- v3.11.0: đối chiếu với file đề cương HSK 3.0 (bản 11/2025, 11.000 mục), thêm 822 từ còn thiếu và 92 câu ở `hsk-bs.js` (chặng cuối của mỗi cấp, HSK 2 không thiếu từ nào). Hai mục 面条儿, 一点儿 chỉ là biến thể 儿 của từ đã có nên bỏ qua.
+- Pinyin theo đề cương: đã sửa 93 từ (cả trong câu mẫu). Chữ nhiều âm mà app dạy đúng nghĩa của một âm thì giữ nguyên, ví dụ 长 cháng, 结果 jiéguǒ, 地方 dìfang; 任性 giữ rènxìng (đề cương in rénxìng, nhiều khả năng in nhầm).
 - Mã chặng `h<cấp>_<số>`. HSK 1 đứng sau `u6`, HSK 2 sau `u13`, HSK 3 sau `n8`, HSK 4 sau `n28`, các cấp sau nối tiếp cấp trước. Chặng có `extra = true` không khóa lại và không kéo lùi người đã học xa hơn.
 - Tab Từ vựng tải dần 60 từ mỗi lần khi cuộn (`V_PAGE` trong tabs.js), tìm kiếm và bộ lọc vẫn chạy trên toàn bộ từ.
 - Tab Học gom chặng theo cấp HSK (`drawRoad` trong learn.js): mỗi lần mở một cấp, chỉ bung chặng đang học. Tab Từ vựng lọc theo cấp rồi chọn chủ đề. Chặng mới tự vào đúng cấp nhờ `hskOf`.

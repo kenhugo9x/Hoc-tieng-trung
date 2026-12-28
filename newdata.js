@@ -26,7 +26,7 @@ const DRIP = [
   ] },
   { id: 'n3', title: 'Lương & ngân hàng', sub: 'Tiền lương, thưởng, thẻ ngân hàng', ico: '💰', color: '#F59E0B', words: [
     '月薪|yuèxīn|Lương tháng|📆', '奖金|jiǎngjīn|Tiền thưởng|🎁', '加班费|jiābānfèi|Tiền tăng ca|⏱️', '银行|yínháng|Ngân hàng|🏦', '银行卡|yínhángkǎ|Thẻ ngân hàng|💳', '发工资|fā gōngzī|Phát lương|📅',
-    '工资条|gōngzītiáo|Phiếu lương|🧾', '合同|hétong|Hợp đồng|📄', '扣|kòu|Khấu trừ|➖', '税|shuì|Thuế|🧮', '转账|zhuǎnzhàng|Chuyển khoản|🔁', '余额|yú\'é|Số dư|📊'
+    '工资条|gōngzītiáo|Phiếu lương|🧾', '合同|hétóng|Hợp đồng|📄', '扣|kòu|Khấu trừ|➖', '税|shuì|Thuế|🧮', '转账|zhuǎnzhàng|Chuyển khoản|🔁', '余额|yú\'é|Số dư|📊'
   ], sents: [
     '什么时候发工资？|Shénme shíhou fā gōngzī?|Khi nào phát lương?|什么 时候 发工资',
     '这个月有加班费吗？|Zhège yuè yǒu jiābānfèi ma?|Tháng này có tiền tăng ca không?|这个 月 有 加班费 吗',
@@ -96,14 +96,14 @@ const DRIP = [
   { id: 'n10', title: 'Công việc & đời sống 07–09/12', sub: 'Tổng hợp từ HanziType 07–09/12', ico: '🗒️', color: '#8B5CF6', words: [
     '作息|zuòxī|Nhịp sinh hoạt, giờ giấc nghỉ ngơi|⏰', '采购|cǎigòu|Mua hàng, thu mua, mua sắm đồ dùng|🛒', '照顾|zhàogù|Chăm sóc, quan tâm|🤲',
     '商量|shāngliang|Bàn bạc, thương lượng|💬', '沟通|gōutōng|Trao đổi, giao tiếp|🗣️', '任务|rènwu|Nhiệm vụ công việc|🎯',
-    '总结|zǒngjié|Tổng kết, tóm tắt|📝', '配合|pèihé|Phối hợp, hỗ trợ nhau|🤝', '期限|qíxiàn|Thời hạn, deadline|⏳',
+    '总结|zǒngjié|Tổng kết, tóm tắt|📝', '配合|pèihé|Phối hợp, hỗ trợ nhau|🤝', '期限|qīxiàn|Thời hạn, deadline|⏳',
     '通知|tōngzhī|Thông báo|📢', '产能|chǎnnéng|Năng lực sản xuất, công suất chuyền|🏭', '良率|liánglǜ|Tỷ lệ đạt chuẩn, tỷ lệ hàng tốt (Yield)|💯',
     '报废|bàofèi|Phế phẩm, hủy bỏ hàng lỗi|🗑️', '点检|diǎnjiǎn|Kiểm tra đầu ca / kiểm tra điểm (Check sheet)|📋', '停机|tíngjī|Dừng máy, ngưng vận hành|🛑',
     '放行|fàngxíng|Cho phép xuất/chạy tiếp (Release/Pass)|✅'
   ], sents: [
     '虽然今天白天工作很忙，但是晚上回家我还是想先打扫房间，再好好充电休息。|Suīrán jīntiān báitiān gōngzuò hěn máng, dànshì wǎnshang huíjiā wǒ háishì xiǎng xiān dǎsǎo fángjiān, zài hǎohāo chōngdiàn xiūxi.|Tuy ban ngày hôm nay làm việc rất bận, nhưng tối về nhà tôi vẫn muốn quét dọn phòng trước, rồi nghỉ ngơi nạp lại năng lượng cho đàng hoàng.|虽然 今天 白天 工作 很 忙 但是 晚上 回家 我 还是 想 先 打扫 房间 再 好好 充电 休息',
     '周末我们要去采购生活用品，所以先跟你商量一下，顺便看看家里还有什么需要照顾的地方。|Zhōumò wǒmen yào qù cǎigòu shēnghuó yòngpǐn, suǒyǐ xiān gēn nǐ shāngliang yíxià, shùnbiàn kànkan jiālǐ hái yǒu shénme xūyào zhàogù de dìfang.|Cuối tuần chúng ta sẽ đi mua đồ sinh hoạt, nên trao đổi trước với bạn một chút, tiện thể xem trong nhà còn chỗ nào cần chăm lo, để ý không.|周末 我们 要 去 采购 生 活 用 品 所以 先 跟 你 商量 一下 顺便 看看 家里 还有 什么 需要 照顾 的 地方',
-    '为了按时完成本周的任务，各组必须加强沟通和配合，千万别等到临近期限才匆忙总结。|Wèile ànshí wánchéng běn zhōu de rènwu, gè zǔ bìxū jiāqiáng gōutōng hé pèihé, qiānwàn bié děngdào línjìn qíxiàn cái cōngmáng zǒngjié.|Để hoàn thành nhiệm vụ tuần này đúng hạn, các nhóm phải tăng cường trao đổi và phối hợp, tuyệt đối đừng đợi sát deadline mới vội vàng tổng kết.|为了 按时 完成 本 周 的 任务 各 组 必须 加强 沟通 和 配合 千 万 别 等到 临近 期限 才 匆忙 总结',
+    '为了按时完成本周的任务，各组必须加强沟通和配合，千万别等到临近期限才匆忙总结。|Wèile ànshí wánchéng běn zhōu de rènwu, gè zǔ bìxū jiāqiáng gōutōng hé pèihé, qiānwàn bié děngdào línjìn qīxiàn cái cōngmáng zǒngjié.|Để hoàn thành nhiệm vụ tuần này đúng hạn, các nhóm phải tăng cường trao đổi và phối hợp, tuyệt đối đừng đợi sát deadline mới vội vàng tổng kết.|为了 按时 完成 本 周 的 任务 各 组 必须 加强 沟通 和 配合 千 万 别 等到 临近 期限 才 匆忙 总结',
     '一旦项目时间有调整，请立刻发通知给相关人员，这样大家才能及时重新规划工作。|Yídàn xiàngmù shíjiān yǒu tiáozhěng, qǐng lìkè fā tōngzhī gěi xiāngguān rényuán, zhèyàng dàjiā cáinéng jíshí chóngxīn guīhuà gōngzuò.|Một khi thời gian dự án có điều chỉnh, hãy lập tức gửi thông báo cho những người liên quan, như vậy mọi người mới kịp sắp xếp lại công việc.|一旦 项目 时间 有 调整 请 立刻 发 通知 给 相关 人员 这样 大家 才能 及时 重新 规划 工作',
     '开线前要先做好设备点检，如果发现异常就及时处理，避免因为停机而影响今天的产能。|Kāixiàn qián yào xiān zuòhǎo shèbèi diǎnjiǎn, rúguǒ fāxiàn yìcháng jiù jíshí chǔlǐ, bìmiǎn yīnwèi tíngjī ér yǐngxiǎng jīntiān de chǎnnéng.|Trước khi mở chuyền phải làm tốt việc kiểm tra đầu ca cho thiết bị, nếu phát hiện bất thường thì xử lý kịp thời, tránh vì dừng máy mà ảnh hưởng đến năng lực sản xuất hôm nay.|开 线 前 要 先 做好 设备 点检 如果 发 现 异 常 就 及 时 处 理 避免 因为 停机 而 影响 今天 的 产能',
     '这批物料如果良率达不到标准，就不能直接放行，必须按规定隔离并确认是否报废。|Zhè pī wùliào rúguǒ liánglǜ dábúdào biāozhǔn, jiù bùnéng zhíjiē fàngxíng, bìxū àn guīdìng gélí bìng què rèn shìfǒu bàofèi.|Lô vật liệu này nếu tỷ lệ đạt chuẩn không đủ tiêu chuẩn thì không thể cho đi tiếp trực tiếp, phải cách ly theo quy định và xác nhận có báo phế hay không.|这 批 物 料 如果 良率 达 不到 标准 就 不能 直接 放行 必须 按 规 定 隔离 并 确认 是否 报废'
@@ -290,7 +290,7 @@ const DRIP = [
   ], sents: [
     '为了避免换季感冒，最近我尽量不熬夜，每天晚饭后还会出去散步并多补水。|Wèile bìmiǎn huànjì gǎnmào, zuìjìn wǒ jǐnliàng bù áoyè, měitiān wǎnfàn hòu hái huì chūqù sànbù bìng duō bǔshuǐ.|Để tránh bị cảm khi giao mùa, dạo này tôi cố gắng không thức khuya, mỗi ngày sau bữa tối còn ra ngoài đi dạo và uống thêm nhiều nước.|为了 避免 换 季 感冒 最近 我 尽量 不 熬夜 每天 晚饭 后 还 会 出去 散步 并 多 补水',
     '结账时可以直接扫码付款，记得把小票留好，万一商品有问题才方便去柜台退换。|Jiézhàng shí kěyǐ zhíjiē sǎomǎ fùkuǎn, jìde bǎ xiǎopiào liúhǎo, wànyī shāngpǐn yǒu wèntí cái fāngbiàn qù guìtái tuìhuàn.|Khi thanh toán có thể quét mã trực tiếp, nhớ giữ kỹ hóa đơn nhỏ để nhỡ sản phẩm có vấn đề thì còn tiện ra quầy đổi trả.|结账 时 可以 直接 扫码 付 款 记得 把 小票 留 好 万一 商品 有 问题 才 方便 去 柜台 退换',
-    '出发前我已经提前订房并确认好行程，只要把行李箱收拾妥当，明天就能轻松出发。|Chūfā qián wǒ yǐjīng tíqián dìngfáng bìng què rèn hǎo xíngchéng, zhǐyào bǎ xínglixiāng shōushi tuǒdang, míngtiān jiù néng qīngsōng chūfā.|Trước khi xuất phát tôi đã đặt phòng sớm và xác nhận xong lịch trình, chỉ cần thu xếp vali gọn gàng nữa là ngày mai có thể đi một cách nhẹ nhàng.|出发 前 我 已经 提前 订房 并 确认 好 行程 只要 把 行李箱 收拾 妥当 明天 就 能 轻松 出发',
+    '出发前我已经提前订房并确认好行程，只要把行李箱收拾妥当，明天就能轻松出发。|Chūfā qián wǒ yǐjīng tíqián dìngfáng bìng què rèn hǎo xíngchéng, zhǐyào bǎ xínglixiāng shōushi tuǒdàng, míngtiān jiù néng qīngsōng chūfā.|Trước khi xuất phát tôi đã đặt phòng sớm và xác nhận xong lịch trình, chỉ cần thu xếp vali gọn gàng nữa là ngày mai có thể đi một cách nhẹ nhàng.|出发 前 我 已经 提前 订房 并 确认 好 行程 只要 把 行李箱 收拾 妥当 明天 就 能 轻松 出发',
     '明天中午退房之前，我们得先去附近的银行换钱，免得路上不方便买东西。|Míngtiān zhōngwǔ tuìfáng zhīqián, wǒmen děi xiān qù fùjìn de yínháng huànqián, miǎnde lùshang bù fāngbiàn mǎi dōngxi.|Trước khi trả phòng vào trưa mai, chúng ta phải ra ngân hàng gần đây đổi tiền trước để tránh dọc đường bất tiện khi mua đồ.|明天 中午 退房 之前 我们 得 先 去 附近 的 银行 换钱 免得 路上 不 方便 买 东西'
   ] },
   { id: 'n26', title: 'Tuần 25/12: Hỏi đường, bến xe & ga', sub: 'Tổng hợp tuần 25/12/2026 — Đời sống / Công ty / Công xưởng', ico: '🚉', color: '#14B8A6', words: [
@@ -309,7 +309,7 @@ const DRIP = [
     '收尾|shōuwěi|Hoàn tất giai đoạn cuối|🏁', '盖章|gàizhāng|Đóng dấu xác nhận|🔏', '原件|yuánjiàn|Bản gốc|📄',
     '复印件|fùyìnjiàn|Bản sao, bản photo|🖨️'
   ], sents: [
-    '开会前请大家先熟悉议程，等会轮到发言时再结合月报数据进行重点说明。|Kāihuì qián qǐng dàjiā xiān shúxī yìchéng, děng huì lúndào fāyán shí zài jiéhé yuèbào shùjù jìnxíng zhòngdiǎn shuōmíng.|Trước khi họp xin mọi người xem qua nội dung cuộc họp trước, lát nữa đến lượt phát biểu thì kết hợp số liệu báo cáo tháng để trình bày trọng tâm.|开会 前 请 大家 先 熟悉 议程 等 会 轮 到 发言 时 再 结合 月报 数据 进行 重点 说明',
+    '开会前请大家先熟悉议程，等会轮到发言时再结合月报数据进行重点说明。|Kāihuì qián qǐng dàjiā xiān shúxi yìchéng, děng huì lúndào fāyán shí zài jiéhé yuèbào shùjù jìnxíng zhòngdiǎn shuōmíng.|Trước khi họp xin mọi người xem qua nội dung cuộc họp trước, lát nữa đến lượt phát biểu thì kết hợp số liệu báo cáo tháng để trình bày trọng tâm.|开会 前 请 大家 先 熟悉 议程 等 会 轮 到 发言 时 再 结合 月报 数据 进行 重点 说明',
     '既然这个任务需要加急收尾，我们就赶紧安排专人对接，避免交付时间再次延误。|Jìrán zhège rènwu xūyào jiājí shōuwěi, wǒmen jiù gǎnjǐn ānpái zhuānrén duìjiē, bìmiǎn jiāofù shíjiān zàicì yánwù.|Đã biết nhiệm vụ này cần làm gấp để hoàn tất, vậy chúng ta mau chóng cử người phụ trách kết nối trực tiếp để tránh thời gian giao hàng lại bị trễ thêm.|既然 这个 任务 需要 加急 收尾 我们 就 赶紧 安排 专 人 对接 避免 交付 时间 再次 延误',
     '提交报销单时请同时附上发票原件和盖章的复印件，这样财务审核会快很多。|Tíjiāo bàoxiāodān shí qǐng tóngshí fùshàng fāpiào yuánjiàn hé gàizhāng de fùyìnjiàn, zhèyàng cáiwù shěnhé huì kuài hěnduō.|Khi nộp phiếu thanh toán chi phí xin đính kèm cả hóa đơn gốc lẫn bản sao có đóng dấu, như vậy kế toán duyệt sẽ nhanh hơn nhiều.|提交 报销 单 时 请 同时 附 上 发票 原件 和 盖章 的 复印件 这样 财务 审核 会 快 很多'
   ] },

@@ -11,7 +11,7 @@
       '那|nà|Kia / Đó|👉', '那些|nàxiē|Những cái kia|📦', '这些|zhèxiē|Những cái này|🧺', '那儿|nàr|Ở đó (khẩu ngữ)|📍',
       '那里|nàlǐ|Ở đó|🗺️', '那边|nàbiān|Bên kia|↗️', '这儿|zhèr|Ở đây (khẩu ngữ)|📌', '这边|zhèbiān|Bên này|👈'
     ], [
-      '你们是学生吗？|Nǐmen shì xuésheng ma?|Các bạn là học sinh à?|你们 是 学生 吗',
+      '你们是学生吗？|Nǐmen shì xuéshēng ma?|Các bạn là học sinh à?|你们 是 学生 吗',
       '他们是我的朋友。|Tāmen shì wǒ de péngyou.|Họ là bạn của tôi.|他们 是 我的 朋友',
       '那是什么？|Nà shì shénme?|Kia là cái gì?|那 是 什么',
       '您在这儿工作吗？|Nín zài zhèr gōngzuò ma?|Ông làm việc ở đây ạ?|您 在 这儿 工作 吗',
@@ -224,13 +224,13 @@ addHsk('u13', [
   unit('h2_7', 'HSK 2: Thể thao & giải trí', 'Bóng đá, bơi, nhảy, lên mạng', '⚽', '#EF4444', [
     '运动|yùndòng|Vận động / Thể thao|🏋️', '球|qiú|Quả bóng|🏐', '篮球|lánqiú|Bóng rổ|🏀', '足球|zúqiú|Bóng đá|⚽',
     '踢|tī|Đá (bằng chân)|🦵', '打|dǎ|Đánh / Chơi (bóng)|👊', '游|yóu|Bơi / Dạo chơi|🌊', '游泳|yóuyǒng|Bơi lội|🏊',
-    '跳舞|tiàowǔ|Nhảy múa|💃', '上网|shàngwǎng|Lên mạng|🌐', '网上|wǎngshàng|Trên mạng|💻', '有意思|yǒuyìsi|Thú vị|🤩',
+    '跳舞|tiàowǔ|Nhảy múa|💃', '上网|shàngwǎng|Lên mạng|🌐', '网上|wǎngshang|Trên mạng|💻', '有意思|yǒuyìsi|Thú vị|🤩',
     '没意思|méiyìsi|Chán / Không thú vị|🥱', '舒服|shūfu|Thoải mái / Dễ chịu|😌', '不错|búcuò|Không tệ / Khá tốt|👌', '希望|xīwàng|Hy vọng|🌠'
   ], [
     '你会游泳吗？|Nǐ huì yóuyǒng ma?|Bạn biết bơi không?|你 会 游泳 吗',
     '周末我们去踢足球吧。|Zhōumò wǒmen qù tī zúqiú ba.|Cuối tuần chúng ta đi đá bóng nhé.|周末 我们 去 踢 足球 吧',
     '这个电影很有意思。|Zhège diànyǐng hěn yǒuyìsi.|Bộ phim này rất thú vị.|这个 电影 很 有意思',
-    '我喜欢在网上买东西。|Wǒ xǐhuan zài wǎngshàng mǎi dōngxi.|Tôi thích mua đồ trên mạng.|我 喜欢 在 网上 买 东西'
+    '我喜欢在网上买东西。|Wǒ xǐhuan zài wǎngshang mǎi dōngxi.|Tôi thích mua đồ trên mạng.|我 喜欢 在 网上 买 东西'
   ]),
   unit('h2_8', 'HSK 2: Hành động & trợ từ', 'Giúp, cầm, đợi, rửa, đừng', '✋', '#3B82F6', [
     '帮|bāng|Giúp|🤝', '拿|ná|Cầm / Lấy|🤲', '送|sòng|Tặng / Tiễn / Giao|🎁', '洗|xǐ|Rửa / Giặt|🧼',
@@ -277,12 +277,12 @@ addHsk('n8', [
     '东北|dōngběi|Đông Bắc|↗️', '东南|dōngnán|Đông Nam|↘️', '西北|xīběi|Tây Bắc|↖️', '西南|xīnán|Tây Nam|↙️',
     '东方|dōngfāng|Phương Đông|🏯', '西方|xīfāng|Phương Tây|🗽', '南方|nánfāng|Miền Nam|🌴', '北方|běifāng|Miền Bắc|🏔️',
     '方向|fāngxiàng|Phương hướng|🧭', '山|shān|Núi|⛰️', '河|hé|Sông|🏞️', '海|hǎi|Biển|🌊',
-    '世界|shìjiè|Thế giới|🌍', '太阳|tàiyang|Mặt trời|☀️', '月亮|yuèliang|Mặt trăng|🌙'
+    '世界|shìjiè|Thế giới|🌍', '太阳|tàiyáng|Mặt trời|☀️', '月亮|yuèliang|Mặt trăng|🌙'
   ], [
     '我是北方人。|Wǒ shì běifāng rén.|Tôi là người miền Bắc.|我 是 北方 人',
     '你走错方向了。|Nǐ zǒu cuò fāngxiàng le.|Bạn đi sai hướng rồi.|你 走 错 方向 了',
     '我想去看海。|Wǒ xiǎng qù kàn hǎi.|Tôi muốn đi ngắm biển.|我 想 去 看 海',
-    '今天太阳很大。|Jīntiān tàiyang hěn dà.|Hôm nay nắng to.|今天 太阳 很 大'
+    '今天太阳很大。|Jīntiān tàiyáng hěn dà.|Hôm nay nắng to.|今天 太阳 很 大'
   ]),
   unit('h3_2', 'HSK 3: Mùa & thiên nhiên', 'Xuân hạ thu đông, cây cỏ', '🌸', '#EC4899', [
     '春天|chūntiān|Mùa xuân|🌸', '夏天|xiàtiān|Mùa hè|🏖️', '秋天|qiūtiān|Mùa thu|🍁', '冬天|dōngtiān|Mùa đông|⛄',
@@ -310,13 +310,13 @@ addHsk('n8', [
   unit('h3_4', 'HSK 3: Gia đình & con người', 'Chú, dì, hàng xóm, người già', '👪', '#6366F1', [
     '阿姨|āyí|Dì / Cô|👩‍🦰', '叔叔|shūshu|Chú|👨‍🦰', '爱人|àiren|Vợ / Chồng (bạn đời)|💑', '夫妻|fūqī|Vợ chồng|👫',
     '姐妹|jiěmèi|Chị em gái|👭', '大人|dàren|Người lớn|🧑', '老人|lǎorén|Người già|👴', '男人|nánrén|Đàn ông|👨',
-    '女人|nǚrén|Phụ nữ|👩', '男生|nánshēng|Nam sinh / Con trai|👦', '女生|nǚshēng|Nữ sinh / Con gái|👧', '别人|biéren|Người khác|🧍',
+    '女人|nǚrén|Phụ nữ|👩', '男生|nánshēng|Nam sinh / Con trai|👦', '女生|nǚshēng|Nữ sinh / Con gái|👧', '别人|biérén|Người khác|🧍',
     '客人|kèrén|Khách|🛎️', '邻居|línjū|Hàng xóm|🏘️', '名人|míngrén|Người nổi tiếng|🌟', '咱们|zánmen|Chúng ta|🫂',
     '结婚|jiéhūn|Kết hôn|💍'
   ], [
     '他们结婚了。|Tāmen jiéhūn le.|Họ kết hôn rồi.|他们 结婚 了',
     '我的邻居是一位老人。|Wǒ de línjū shì yí wèi lǎorén.|Hàng xóm của tôi là một cụ già.|我 的 邻居 是 一 位 老人',
-    '别人都走了。|Biéren dōu zǒu le.|Người khác đều đi rồi.|别人 都 走 了',
+    '别人都走了。|Biérén dōu zǒu le.|Người khác đều đi rồi.|别人 都 走 了',
     '咱们走吧！|Zánmen zǒu ba!|Chúng ta đi thôi!|咱们 走 吧'
   ]),
   unit('h3_5', 'HSK 3: Cơ thể & ngoại hình', 'Tai, chân, cao thấp, béo gầy', '🧍', '#F97316', [
@@ -396,7 +396,7 @@ addHsk('n8', [
     '段|duàn|Đoạn|📃', '页|yè|Trang|📄', '遍|biàn|Lượt / Lần (từ đầu đến cuối)|🔁', '回答|huídá|Trả lời|🙋',
     '对话|duìhuà|Hội thoại|👥', '讲|jiǎng|Nói / Giảng|🧑‍🏫', '练|liàn|Luyện|💪', '懂得|dǒngde|Hiểu được|💡',
     '水平|shuǐpíng|Trình độ|📊', '提高|tígāo|Nâng cao|📈', '努力|nǔlì|Nỗ lực / Chăm chỉ|🔥', '认真|rènzhēn|Nghiêm túc / Chăm chú|🧐',
-    '聪明|cōngming|Thông minh|🧠', '难|nán|Khó|🧩', '难题|nántí|Vấn đề khó|🤯', '容易|róngyì|Dễ|🍃',
+    '聪明|cōngmíng|Thông minh|🧠', '难|nán|Khó|🧩', '难题|nántí|Vấn đề khó|🤯', '容易|róngyì|Dễ|🍃',
     '简单|jiǎndān|Đơn giản|👌', '留学|liúxué|Du học|🎓', '留学生|liúxuéshēng|Du học sinh|🧑‍🎓'
   ], [
     '请再说一遍。|Qǐng zài shuō yí biàn.|Làm ơn nói lại một lần nữa.|请 再 说 一 遍',
@@ -458,7 +458,7 @@ addHsk('n8', [
     '认为|rènwéi|Cho rằng|🧐', '以为|yǐwéi|Cứ tưởng|😅', '相信|xiāngxìn|Tin tưởng|🤞', '决定|juédìng|Quyết định|⚖️',
     '打算|dǎsuàn|Dự định|📝', '选|xuǎn|Chọn|👆', '选择|xuǎnzé|Lựa chọn|🔀', '同意|tóngyì|Đồng ý|👍',
     '愿意|yuànyì|Sẵn lòng|🙂', '了解|liǎojiě|Hiểu rõ / Tìm hiểu|📖', '认得|rènde|Nhận ra|👤', '记|jì|Ghi / Nhớ|🖊️',
-    '忘记|wàngjì|Quên mất|🫥', '清楚|qīngchu|Rõ ràng|🔎', '看来|kànlai|Xem ra|👀', '听说|tīngshuō|Nghe nói|👂',
+    '忘记|wàngjì|Quên mất|🫥', '清楚|qīngchu|Rõ ràng|🔎', '看来|kànlái|Xem ra|👀', '听说|tīngshuō|Nghe nói|👂',
     '试|shì|Thử|🧪', '查|chá|Tra / Kiểm tra|🔍', '影响|yǐngxiǎng|Ảnh hưởng|🌊'
   ], [
     '你打算什么时候回国？|Nǐ dǎsuàn shénme shíhou huíguó?|Bạn định khi nào về nước?|你 打算 什么 时候 回国',
@@ -470,7 +470,7 @@ addHsk('n8', [
     '担心|dānxīn|Lo lắng|😟', '放心|fàngxīn|Yên tâm|😌', '着急|zháojí|Sốt ruột|😫', '急|jí|Gấp / Vội|🏃',
     '怕|pà|Sợ|😨', '满意|mǎnyì|Hài lòng|😊', '热情|rèqíng|Nhiệt tình|🔥', '关心|guānxīn|Quan tâm|💗',
     '感到|gǎndào|Cảm thấy|💭', '感兴趣|gǎnxìngqù|Có hứng thú|🤩', '兴趣|xìngqù|Sở thích / Hứng thú|🎯', '喜爱|xǐ\'ài|Yêu thích|💖',
-    '奇怪|qíguài|Kỳ lạ|👽', '安静|ānjìng|Yên tĩnh|🤫', '心里|xīnli|Trong lòng|💓', '生活|shēnghuó|Cuộc sống|🏡',
+    '奇怪|qíguài|Kỳ lạ|👽', '安静|ānjìng|Yên tĩnh|🤫', '心里|xīnlǐ|Trong lòng|💓', '生活|shēnghuó|Cuộc sống|🏡',
     '声|shēng|Tiếng (lượng từ âm thanh)|🔈', '声音|shēngyīn|Âm thanh / Giọng nói|🔊', '突然|tūrán|Đột nhiên|💥'
   ], [
     '别担心，没问题。|Bié dānxīn, méi wèntí.|Đừng lo, không vấn đề gì.|别 担心 没 问题',
@@ -483,7 +483,7 @@ addHsk('n8', [
     '起|qǐ|Dậy / Lên / Bắt đầu|⬆️', '干|gàn|Làm (việc)|🛠️', '卡|kǎ|Thẻ|💳', '受|shòu|Chịu / Nhận|🫴',
     '受到|shòudào|Nhận được / Bị (tác động)|🎯', '得到|dédào|Đạt được / Có được|🏅', '出生|chūshēng|Sinh ra|👶', '来自|láizì|Đến từ|🌏',
     '不见|bújiàn|Không gặp / Biến mất|🫥', '像|xiàng|Giống như|🪞', '好像|hǎoxiàng|Hình như|🤔', '有关|yǒuguān|Có liên quan|🔗',
-    '关系|guānxi|Quan hệ|🤝', '面前|miànqián|Trước mặt|👁️', '身边|shēnbiān|Bên cạnh mình|🧑‍🤝‍🧑', '电|diàn|Điện|⚡'
+    '关系|guānxì|Quan hệ|🤝', '面前|miànqián|Trước mặt|👁️', '身边|shēnbiān|Bên cạnh mình|🧑‍🤝‍🧑', '电|diàn|Điện|⚡'
   ], [
     '请关门。|Qǐng guān mén.|Làm ơn đóng cửa.|请 关 门',
     '我来自越南。|Wǒ láizì Yuènán.|Tôi đến từ Việt Nam.|我 来自 越南',
@@ -580,17 +580,17 @@ addHsk('n28', [
     '护士，我的胳膊很痛。|Hùshi, wǒ de gēbo hěn tòng.|Y tá ơi, cánh tay tôi rất đau.|护士 我 的 胳膊 很 痛'
   ]),
   unit('h4_4', 'HSK 4: Tính cách', 'Thật thà, chăm lười, ưu nhược điểm', '🎭', '#F97316', [
-    '性格|xìnggé|Tính cách|🎭', '脾气|píqi|Tính khí|😤', '态度|tàidu|Thái độ|🙂', '优点|yōudiǎn|Ưu điểm|➕',
+    '性格|xìnggé|Tính cách|🎭', '脾气|píqi|Tính khí|😤', '态度|tàidù|Thái độ|🙂', '优点|yōudiǎn|Ưu điểm|➕',
     '缺点|quēdiǎn|Khuyết điểm|➖', '优秀|yōuxiù|Xuất sắc|🏅', '诚实|chéngshí|Thành thật|🤞', '细心|xìxīn|Cẩn thận / Tỉ mỉ|🔍',
-    '粗心|cūxīn|Cẩu thả|🫠', '耐心|nàixīn|Kiên nhẫn|⏳', '积极|jījí|Tích cực|🙋', '活泼|huópo|Hoạt bát|🤸',
+    '粗心|cūxīn|Cẩu thả|🫠', '耐心|nàixīn|Kiên nhẫn|⏳', '积极|jījí|Tích cực|🙋', '活泼|huópō|Hoạt bát|🤸',
     '幽默|yōumò|Hài hước|😄', '勇敢|yǒnggǎn|Dũng cảm|🦸', '骄傲|jiāo\'ào|Kiêu ngạo / Tự hào|🦚', '自信|zìxìn|Tự tin|😎',
     '害羞|hàixiū|Ngại ngùng|☺️', '懒|lǎn|Lười|🦥', '笨|bèn|Ngốc / Vụng|🐌', '礼貌|lǐmào|Lễ phép / Phép lịch sự|🙇',
     '友好|yǒuhǎo|Thân thiện|👋'
   ], [
-    '她的性格很活泼。|Tā de xìnggé hěn huópo.|Tính cách cô ấy rất hoạt bát.|她 的 性格 很 活泼',
+    '她的性格很活泼。|Tā de xìnggé hěn huópō.|Tính cách cô ấy rất hoạt bát.|她 的 性格 很 活泼',
     '他工作很细心。|Tā gōngzuò hěn xìxīn.|Anh ấy làm việc rất cẩn thận.|他 工作 很 细心',
     '每个人都有优点和缺点。|Měi gè rén dōu yǒu yōudiǎn hé quēdiǎn.|Ai cũng có ưu điểm và khuyết điểm.|每 个 人 都 有 优点 和 缺点',
-    '老师对学生很有耐心。|Lǎoshī duì xuésheng hěn yǒu nàixīn.|Giáo viên rất kiên nhẫn với học sinh.|老师 对 学生 很 有 耐心'
+    '老师对学生很有耐心。|Lǎoshī duì xuéshēng hěn yǒu nàixīn.|Giáo viên rất kiên nhẫn với học sinh.|老师 对 学生 很 有 耐心'
   ]),
   unit('h4_5', 'HSK 4: Cảm xúc', 'Hào hứng, buồn, căng thẳng, chán', '😊', '#EF4444', [
     '心|xīn|Trái tim / Tấm lòng|❤️', '心情|xīnqíng|Tâm trạng|🌈', '内心|nèixīn|Nội tâm|💗', '激动|jīdòng|Xúc động / Kích động|😆',
@@ -620,7 +620,7 @@ addHsk('n28', [
   unit('h4_7', 'HSK 4: Đồ ăn thức uống', 'Bánh, trà, sữa chua, cà chua', '🍪', '#1FA99A', [
     '食物|shíwù|Thức ăn|🍱', '食品|shípǐn|Thực phẩm|🥫', '美食|měishí|Món ngon / Ẩm thực|😋', '小吃|xiǎochī|Món ăn vặt đường phố|🍢',
     '零食|língshí|Đồ ăn vặt|🍿', '快餐|kuàicān|Đồ ăn nhanh|🍔', '馒头|mántou|Bánh màn thầu|🥯', '饼干|bǐnggān|Bánh quy|🍪',
-    '巧克力|qiǎokèlì|Sô-cô-la|🍫', '月饼|yuèbǐng|Bánh trung thu|🥮', '葡萄|pútao|Quả nho|🍇', '西红柿|xīhóngshì|Cà chua|🍅',
+    '巧克力|qiǎokèlì|Sô-cô-la|🍫', '月饼|yuèbing|Bánh trung thu|🥮', '葡萄|pútao|Quả nho|🍇', '西红柿|xīhóngshì|Cà chua|🍅',
     '果汁|guǒzhī|Nước ép trái cây|🧃', '汽水|qìshuǐ|Nước ngọt có ga|🥤', '酸奶|suānnǎi|Sữa chua|🥛', '茶叶|cháyè|Lá trà / Chè khô|🍃',
     '白酒|báijiǔ|Rượu trắng|🍶', '葡萄酒|pútaojiǔ|Rượu vang|🍷', '汤|tāng|Canh|🍲', '盐|yán|Muối|🧂',
     '油|yóu|Dầu ăn / Dầu|🛢️'
@@ -631,13 +631,13 @@ addHsk('n28', [
     '这里的小吃很有名。|Zhèlǐ de xiǎochī hěn yǒumíng.|Món ăn vặt ở đây rất nổi tiếng.|这里 的 小吃 很 有名'
   ]),
   unit('h4_8', 'HSK 4: Hương vị & nhà bếp', 'Chua cay mặn, bữa ăn, đầu bếp', '🌶️', '#0EA5E9', [
-    '味道|wèidao|Mùi vị|👅', '酸|suān|Chua|🍋', '苦|kǔ|Đắng / Khổ|☕', '辣|là|Cay|🌶️',
+    '味道|wèidào|Mùi vị|👅', '酸|suān|Chua|🍋', '苦|kǔ|Đắng / Khổ|☕', '辣|là|Cay|🌶️',
     '咸|xián|Mặn|🧂', '香|xiāng|Thơm|🌼', '鲜|xiān|Tươi ngon|🦐', '熟|shú|Chín / Quen thuộc|🍗',
     '凉|liáng|Mát / Nguội|🧊', '闻|wén|Ngửi|👃', '烤|kǎo|Nướng|🍖', '火|huǒ|Lửa|🔥',
     '刀|dāo|Con dao|🔪', '桶|tǒng|Cái thùng / Xô|🪣', '餐厅|cāntīng|Nhà hàng|🍽️', '厨房|chúfáng|Nhà bếp|🍳',
     '厨师|chúshī|Đầu bếp|👨‍🍳', '中餐|zhōngcān|Món Trung / Bữa trưa|🥡', '午餐|wǔcān|Bữa trưa (trang trọng)|🍱', '晚餐|wǎncān|Bữa tối (trang trọng)|🕯️'
   ], [
-    '这个菜味道怎么样？|Zhège cài wèidao zěnmeyàng?|Món này mùi vị thế nào?|这个 菜 味道 怎么样',
+    '这个菜味道怎么样？|Zhège cài wèidào zěnmeyàng?|Món này mùi vị thế nào?|这个 菜 味道 怎么样',
     '我不能吃辣。|Wǒ bù néng chī là.|Tôi không ăn được cay.|我 不 能 吃 辣',
     '妈妈在厨房做饭。|Māma zài chúfáng zuòfàn.|Mẹ đang nấu cơm trong bếp.|妈妈 在 厨房 做饭',
     '面包闻起来很香。|Miànbāo wén qǐlái hěn xiāng.|Bánh mì ngửi rất thơm.|面包 闻 起来 很 香'
@@ -669,9 +669,9 @@ addHsk('n28', [
   ]),
   unit('h4_11', 'HSK 4: Mua sắm & tiền bạc', 'Giá cả, giảm giá, trả tiền', '🛍️', '#10B981', [
     '购买|gòumǎi|Mua (trang trọng)|🛒', '购物|gòuwù|Mua sắm|🛍️', '逛|guàng|Dạo phố / Đi dạo|🚶‍♀️', '商品|shāngpǐn|Hàng hóa / Sản phẩm|📦',
-    '货|huò|Hàng (hóa)|🚚', '顾客|gùkè|Khách hàng|🧑‍💼', '价格|jiàgé|Giá cả|💲', '价钱|jiàqian|Giá tiền|💵',
+    '货|huò|Hàng (hóa)|🚚', '顾客|gùkè|Khách hàng|🧑‍💼', '价格|jiàgé|Giá cả|💲', '价钱|jiàqián|Giá tiền|💵',
     '降价|jiàngjià|Giảm giá|📉', '低价|dījià|Giá thấp|🔻', '高价|gāojià|Giá cao|🔺', '免费|miǎnfèi|Miễn phí|🆓',
-    '付|fù|Trả (tiền)|💸', '支付|zhīfù|Thanh toán|💳', '费|fèi|Phí / Tốn|🧾', '费用|fèiyòng|Chi phí|📊',
+    '付|fù|Trả (tiền)|💸', '支付|zhīfù|Thanh toán|💳', '费|fèi|Phí / Tốn|🧾', '费用|fèiyong|Chi phí|📊',
     '收费|shōufèi|Thu phí|🪙', '零钱|língqián|Tiền lẻ|👛', '零花钱|línghuāqián|Tiền tiêu vặt|🐷', '质量|zhìliàng|Chất lượng|🔎',
     '赚|zhuàn|Kiếm (tiền) / Lãi|🤑'
   ], [
@@ -697,13 +697,13 @@ addHsk('n28', [
     '气候|qìhòu|Khí hậu|🌦️', '气温|qìwēn|Nhiệt độ không khí|🌡️', '高温|gāowēn|Nhiệt độ cao|🥵', '低温|dīwēn|Nhiệt độ thấp|🥶',
     '降温|jiàngwēn|Hạ nhiệt|📉', '下降|xiàjiàng|Giảm xuống|⬇️', '寒冷|hánlěng|Giá lạnh|❄️', '摄氏度|shèshìdù|Độ C|🌡️',
     '零下|língxià|Dưới 0 độ|🧊', '吹|chuī|Thổi|💨', '寒假|hánjià|Nghỉ đông|⛄', '暑假|shǔjià|Nghỉ hè|🏖️',
-    '早晨|zǎochén|Sáng sớm|🌅', '夜|yè|Đêm|🌃', '夜晚|yèwǎn|Ban đêm|🌙', '日子|rìzi|Ngày / Cuộc sống|📆',
+    '早晨|zǎochen|Sáng sớm|🌅', '夜|yè|Đêm|🌃', '夜晚|yèwǎn|Ban đêm|🌙', '日子|rìzi|Ngày / Cuộc sống|📆',
     '日期|rìqī|Ngày tháng|📅', '月份|yuèfèn|Tháng|🗓️', '世纪|shìjì|Thế kỷ|🏛️', '秒|miǎo|Giây|⏱️'
   ], [
     '今天的气温是三十摄氏度。|Jīntiān de qìwēn shì sān shí shèshìdù.|Nhiệt độ hôm nay là 30 độ C.|今天 的 气温 是 三 十 摄氏度',
     '暑假你打算做什么？|Shǔjià nǐ dǎsuàn zuò shénme?|Nghỉ hè bạn định làm gì?|暑假 你 打算 做 什么',
     '明天要降温，多穿衣服。|Míngtiān yào jiàngwēn, duō chuān yīfu.|Mai trời trở lạnh, mặc nhiều áo vào.|明天 要 降温 多 穿 衣服',
-    '早晨我喜欢跑步。|Zǎochén wǒ xǐhuan pǎobù.|Sáng sớm tôi thích chạy bộ.|早晨 我 喜欢 跑步'
+    '早晨我喜欢跑步。|Zǎochen wǒ xǐhuan pǎobù.|Sáng sớm tôi thích chạy bộ.|早晨 我 喜欢 跑步'
   ]),
   unit('h4_14', 'HSK 4: Du lịch & tham quan', 'Cảnh đẹp, visa, lối vào', '🏝️', '#6366F1', [
     '旅行|lǚxíng|Đi du lịch|🧳', '旅馆|lǚguǎn|Nhà nghỉ|🏨', '旅客|lǚkè|Hành khách / Lữ khách|🧍', '导游|dǎoyóu|Hướng dẫn viên du lịch|🚩',
@@ -899,7 +899,7 @@ addHsk('n28', [
     '说法|shuōfǎ|Cách nói|🗨️', '叫作|jiàozuò|Gọi là|🏷️', '提|tí|Nhấc / Nêu ra|👜', '提出|tíchū|Đưa ra (ý kiến)|🙋',
     '提到|tídào|Nhắc đến|💬', '提供|tígōng|Cung cấp|🤲', '指|zhǐ|Chỉ (vào)|👉', '指出|zhǐchū|Chỉ ra|☝️',
     '解释|jiěshì|Giải thích|🧑‍🏫', '表示|biǎoshì|Biểu thị / Bày tỏ|🪧', '表现|biǎoxiàn|Thể hiện / Biểu hiện|🎭', '保证|bǎozhèng|Bảo đảm|🤝',
-    '喊|hǎn|Hét / Gọi to|📢', '响|xiǎng|Vang / Reo|🔔', '嗯|èn|Ừ|🙂', '点头|diǎntóu|Gật đầu|🙆',
+    '喊|hǎn|Hét / Gọi to|📢', '响|xiǎng|Vang / Reo|🔔', '嗯|ǹg|Ừ|🙂', '点头|diǎntóu|Gật đầu|🙆',
     '抬头|táitóu|Ngẩng đầu|🙄', '对方|duìfāng|Đối phương|🧑', '互相|hùxiāng|Lẫn nhau|🔄', '相互|xiānghù|Qua lại lẫn nhau|🔁'
   ], [
     '请你解释一下。|Qǐng nǐ jiěshì yíxià.|Xin bạn giải thích một chút.|请 你 解释 一下',
@@ -910,7 +910,7 @@ addHsk('n28', [
   unit('h4_30', 'HSK 4: Suy nghĩ & so sánh', 'Cân nhắc, đoán, khác nhau', '🤔', '#0EA5E9', [
     '看法|kànfǎ|Quan điểm|👓', '想法|xiǎngfǎ|Suy nghĩ / Ý tưởng|💭', '主意|zhǔyi|Ý hay / Chủ ý|💡', '考虑|kǎolǜ|Cân nhắc|🤔',
     '估计|gūjì|Ước tính|📐', '判断|pànduàn|Phán đoán|⚖️', '猜|cāi|Đoán|🎲', '理解|lǐjiě|Hiểu / Thông cảm|🫶',
-    '熟悉|shúxī|Quen thuộc / Thạo|🗝️', '肯定|kěndìng|Khẳng định / Chắc chắn|✔️', '确实|quèshí|Quả thực|☑️', '重视|zhòngshì|Coi trọng|📌',
+    '熟悉|shúxi|Quen thuộc / Thạo|🗝️', '肯定|kěndìng|Khẳng định / Chắc chắn|✔️', '确实|quèshí|Quả thực|☑️', '重视|zhòngshì|Coi trọng|📌',
     '故意|gùyì|Cố ý|😈', '算|suàn|Tính / Coi như|🧮', '相比|xiāngbǐ|So với nhau|🆚', '相同|xiāngtóng|Tương đồng / Như nhau|🟰',
     '同样|tóngyàng|Tương tự / Cũng vậy|👯', '相反|xiāngfǎn|Trái ngược|🔃', '区别|qūbié|Sự khác biệt|🔀', '方式|fāngshì|Phương thức|🛠️',
     '方面|fāngmiàn|Phương diện / Mặt|🧊', '做法|zuòfǎ|Cách làm|📋'
@@ -936,7 +936,7 @@ addHsk('n28', [
   unit('h4_32', 'HSK 4: Thao tác thường ngày', 'Lấy, giữ, đặt, thuê, giao nộp', '🤲', '#F59E0B', [
     '拍|pāi|Vỗ / Chụp|📸', '掉|diào|Rơi / Mất|🍂', '落|luò|Rơi xuống|🍁', '倒|dào|Đổ / Rót / Ngược|🫗',
     '取|qǔ|Lấy (rút tiền, nhận đồ)|🏧', '存|cún|Gửi (tiền) / Lưu|💾', '交|jiāo|Nộp / Giao|📤', '留|liú|Ở lại / Để lại|📌',
-    '留下|liúxià|Lưu lại|👣', '剩|shèng|Còn thừa|🥡', '装|zhuāng|Đựng / Lắp đặt|📦', '弄|nòng|Làm / Nghịch|🔧',
+    '留下|liúxia|Lưu lại|👣', '剩|shèng|Còn thừa|🥡', '装|zhuāng|Đựng / Lắp đặt|📦', '弄|nòng|Làm / Nghịch|🔧',
     '流|liú|Chảy|💧', '压|yā|Ép / Đè|🗜️', '使|shǐ|Khiến cho|👉', '使用|shǐyòng|Sử dụng|🔌',
     '用来|yònglái|Dùng để|🧰', '用于|yòngyú|Dùng cho|🏷️', '订|dìng|Đặt trước|📞', '定|dìng|Định / Quyết|📅',
     '租|zū|Thuê|🔑', '出租|chūzū|Cho thuê|🏠'
@@ -987,13 +987,13 @@ addHsk('n28', [
   unit('h4_36', 'HSK 4: Tình hình & nguyên nhân', 'Lợi hại, điều kiện, then chốt', '🧭', '#6366F1', [
     '情况|qíngkuàng|Tình hình|📋', '条件|tiáojiàn|Điều kiện|📜', '原因|yuányīn|Nguyên nhân|🔍', '困难|kùnnan|Khó khăn|🧗',
     '关键|guānjiàn|Then chốt|🔑', '重点|zhòngdiǎn|Trọng điểm|📍', '特点|tèdiǎn|Đặc điểm|⭐', '作用|zuòyòng|Tác dụng|⚙️',
-    '好处|hǎochu|Lợi ích|👍', '坏处|huàichu|Tác hại|👎', '标准|biāozhǔn|Tiêu chuẩn|📏', '基础|jīchǔ|Nền tảng|🧱',
-    '基本|jīběn|Cơ bản|🔤', '基本上|jīběnshang|Về cơ bản|📊', '顺序|shùnxù|Thứ tự|🔢', '部分|bùfen|Bộ phận / Phần|🧩',
+    '好处|hǎochù|Lợi ích|👍', '坏处|huàichù|Tác hại|👎', '标准|biāozhǔn|Tiêu chuẩn|📏', '基础|jīchǔ|Nền tảng|🧱',
+    '基本|jīběn|Cơ bản|🔤', '基本上|jīběnshàng|Về cơ bản|📊', '顺序|shùnxù|Thứ tự|🔢', '部分|bùfen|Bộ phận / Phần|🧩',
     '项|xiàng|Hạng mục (lượng từ)|☑️', '实际|shíjì|Thực tế|🌍', '实际上|shíjìshàng|Trên thực tế|🧐', '真正|zhēnzhèng|Chân chính / Thật sự|💎'
   ], [
     '现在情况怎么样？|Xiànzài qíngkuàng zěnmeyàng?|Bây giờ tình hình thế nào?|现在 情况 怎么样',
     '我们要找出原因。|Wǒmen yào zhǎo chū yuányīn.|Chúng ta phải tìm ra nguyên nhân.|我们 要 找 出 原因',
-    '运动对身体有好处。|Yùndòng duì shēntǐ yǒu hǎochu.|Vận động có lợi cho sức khỏe.|运动 对 身体 有 好处',
+    '运动对身体有好处。|Yùndòng duì shēntǐ yǒu hǎochù.|Vận động có lợi cho sức khỏe.|运动 对 身体 有 好处',
     '如果有困难，请告诉我。|Rúguǒ yǒu kùnnan, qǐng gàosu wǒ.|Nếu có khó khăn, hãy nói với tôi.|如果 有 困难 请 告诉 我'
   ]),
   unit('h4_37', 'HSK 4: Thời gian (1)', 'Mãi mãi, hiện nay, trước sau', '🕰️', '#F97316', [
@@ -1076,12 +1076,12 @@ addHsk('n28', [
     '任何|rènhé|Bất kỳ|🃏', '整|zhěng|Cả / Tròn / Chẵn|🌕', '整个|zhěnggè|Toàn bộ (cả cái)|🍎', '全|quán|Toàn / Đủ|💯',
     '全都|quándōu|Đều hết cả|👥', '共|gòng|Tổng cộng / Chung|➕', '共同|gòngtóng|Cùng chung|🤝', '组|zǔ|Tổ / Nhóm|👨‍👩‍👧‍👦',
     '小组|xiǎozǔ|Nhóm nhỏ|👥', '人员|rényuán|Nhân sự / Nhân viên|🧑‍💼', '者|zhě|Người (hậu tố)|🧑', '无|wú|Không có (văn viết)|⭕',
-    '无法|wúfǎ|Không có cách nào|🚧', '值|zhí|Đáng (giá) / Trị giá|💎', '值得|zhíde|Xứng đáng|🏅', '便于|biànyú|Tiện cho việc|👌',
+    '无法|wúfǎ|Không có cách nào|🚧', '值|zhí|Đáng (giá) / Trị giá|💎', '值得|zhídé|Xứng đáng|🏅', '便于|biànyú|Tiện cho việc|👌',
     '面对|miànduì|Đối mặt|🪞', '待|dài|Đối đãi / Chờ|⏲️', '现有|xiànyǒu|Hiện có|📦', '有着|yǒuzhe|Có (mang đặc điểm)|🏷️'
   ], [
     '各位同事，早上好！|Gèwèi tóngshì, zǎoshang hǎo!|Chào buổi sáng các đồng nghiệp!|各位 同事 早上 好',
     '如果有任何问题，请告诉我。|Rúguǒ yǒu rènhé wèntí, qǐng gàosu wǒ.|Nếu có bất kỳ vấn đề gì, hãy nói với tôi.|如果 有 任何 问题 请 告诉 我',
     '我们小组有五个人。|Wǒmen xiǎozǔ yǒu wǔ gè rén.|Nhóm chúng tôi có năm người.|我们 小组 有 五 个 人',
-    '这本书很值得看。|Zhè běn shū hěn zhíde kàn.|Quyển sách này rất đáng đọc.|这 本 书 很 值得 看'
+    '这本书很值得看。|Zhè běn shū hěn zhídé kàn.|Quyển sách này rất đáng đọc.|这 本 书 很 值得 看'
   ])
 ]);

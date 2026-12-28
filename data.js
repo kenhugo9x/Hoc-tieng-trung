@@ -27,7 +27,7 @@ const UNITS = [
   unit('u2', 'Làm quen', 'Tên, quốc tịch, nghề nghiệp', '🤝', '#3B82F6', [
     '他|tā|Anh ấy|👨', '她|tā|Cô ấy|👩', '我们|wǒmen|Chúng tôi|👥', '叫|jiào|Tên là / Gọi là|🏷️',
     '名字|míngzi|Tên|📛', '什么|shénme|Cái gì|❓', '人|rén|Người|🧍', '越南|Yuènán|Việt Nam|🇻🇳',
-    '中国|Zhōngguó|Trung Quốc|🇨🇳', '学生|xuésheng|Học sinh|🎒', '老师|lǎoshī|Giáo viên|👩‍🏫',
+    '中国|Zhōngguó|Trung Quốc|🇨🇳', '学生|xuéshēng|Học sinh|🎒', '老师|lǎoshī|Giáo viên|👩‍🏫',
     '朋友|péngyou|Bạn bè|🧑‍🤝‍🧑', '认识|rènshi|Quen biết|🪪', '高兴|gāoxìng|Vui mừng|😄', '的|de|(của)|🔗'
   ], [
     '你叫什么名字？|Nǐ jiào shénme míngzi?|Bạn tên là gì?|你 叫 什么 名字',
@@ -50,7 +50,7 @@ const UNITS = [
     '我二十五岁。|Wǒ èrshíwǔ suì.|Tôi hai mươi lăm tuổi.|我 二 十 五 岁',
     '你有几个朋友？|Nǐ yǒu jǐ gè péngyou?|Bạn có mấy người bạn?|你 有 几 个 朋友',
     '他有两个朋友。|Tā yǒu liǎng gè péngyou.|Anh ấy có hai người bạn.|他 有 两 个 朋友',
-    '我有一百个学生。|Wǒ yǒu yìbǎi gè xuésheng.|Tôi có một trăm học sinh.|我 有 一 百 个 学生'
+    '我有一百个学生。|Wǒ yǒu yìbǎi gè xuéshēng.|Tôi có một trăm học sinh.|我 有 一 百 个 学生'
   ]),
 
   unit('u4', 'Ăn uống', 'Món ăn, đồ uống, gọi món', '🍜', '#F59E0B', [
@@ -217,7 +217,7 @@ const DIALOGS = [
       opts: [o('我叫阿明，很高兴认识你。', 'Wǒ jiào Āmíng, hěn gāoxìng rènshi nǐ.', 'Tôi là A Minh, rất vui được quen bạn.', 1), o('我想吃米饭。', 'Wǒ xiǎng chī mǐfàn.', 'Tôi muốn ăn cơm.'), o('再见，明天见。', 'Zàijiàn, míngtiān jiàn.', 'Tạm biệt, mai gặp.')] },
     { zh: '你是中国人吗？', py: 'Nǐ shì Zhōngguó rén ma?', vi: 'Bạn là người Trung Quốc à?',
       opts: [o('不是，我是越南人。', 'Bú shì, wǒ shì Yuènán rén.', 'Không, tôi là người Việt Nam.', 1), o('我有两个哥哥。', 'Wǒ yǒu liǎng gè gēge.', 'Tôi có hai anh trai.'), o('这个多少钱？', 'Zhège duōshao qián?', 'Cái này bao nhiêu tiền?')] },
-    { zh: '你是学生吗？', py: 'Nǐ shì xuésheng ma?', vi: 'Bạn là học sinh à?',
+    { zh: '你是学生吗？', py: 'Nǐ shì xuéshēng ma?', vi: 'Bạn là học sinh à?',
       opts: [o('不是，我在工厂工作。', 'Bú shì, wǒ zài gōngchǎng gōngzuò.', 'Không, tôi làm việc ở nhà máy.', 1), o('谢谢，不客气。', 'Xièxie, bú kèqi.', 'Cảm ơn, không có gì.'), o('现在八点。', 'Xiànzài bā diǎn.', 'Bây giờ là 8 giờ.')] }
   ]),
   dlg('d2', 'Gọi món ở quán ăn', '🍜', [
