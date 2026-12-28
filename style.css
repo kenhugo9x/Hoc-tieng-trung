@@ -447,3 +447,5 @@ body.dark { --line: #94713A; --lip: #4B3A1D; }
 .lv-head { box-shadow: 0 4px 0 var(--lip); }
 .list-btn, .vocab-card, .pinyin-card { box-shadow: 0 3px 0 var(--lip); }
 .rv-card { box-shadow: 0 5px 0 var(--lip); }
+/* Trò chơi tiếng Anh */
+.ig-opt { min-height: 92px; font-size: 24px; } .ig-cmp { display: flex; gap: 8px; justify-content: center; margin: 6px 0; } .ig-slot { min-height: 64px; margin-bottom: 14px; }
