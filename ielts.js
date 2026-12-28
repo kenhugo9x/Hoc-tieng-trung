@@ -64,7 +64,7 @@
       const p = mp.play(); if (p) p.catch(e => { if (e.name === 'NotAllowedError') H.toast('Bấm ▶ Phát lần nữa để nghe'); else if (e.name !== 'AbortError') back(); });
     });
   };
-  /* Từ vựng và IPA: audio/en/w/<mã từ>-gb|us.mp3 (danh sách IE_WORDS). Từ chưa có MP3, mạng chậm quá 2,5 giây hoặc lỗi thì dùng giọng của máy. */
+  /* Từ vựng, IPA, câu SVO, câu hỏi Speaking: audio/en/w/<mã từ>-gb|us.mp3 (danh sách IE_WORDS). Từ chưa có MP3, mạng chậm quá 2,5 giây hoặc lỗi thì dùng giọng của máy. */
   const wHas = new Set((window.IE_WORDS || '').split(' '));
   const wSrc = (t, accent) => { const c = H._voice.code(t); return wHas.has(c) ? 'audio/en/w/' + c + ((accent || ST.accent) === 'en-US' ? '-us' : '-gb') + '.mp3' : ''; };
   const say = (t, accent, rate) => {

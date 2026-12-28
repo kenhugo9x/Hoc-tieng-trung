@@ -27,7 +27,7 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `listen.js`, `audio/` | Bài nghe và video hội thoại (hoạt hình SVG), dùng 36 file MP3 trong `audio/`. Nguồn giọng: `audio/NGUON.txt` |
 | `voice.js`, `sent-audio.js`, `audio/s/` | MP3 cho câu mẫu HSK 1–2. Tên file là mã của câu, danh sách mã ở `sent-audio.js`. Câu chưa có MP3 hoặc đã bị sửa chữ thì tự dùng giọng của máy |
 | `audio/en/` | MP3 cho bài Listening IELTS, mỗi bài 2 giọng (`-gb`, `-us`). Danh sách mã `IE_AUDIO` trong `sent-audio.js`. Bài Listening mới chưa có MP3 thì tự dùng giọng của máy |
-| `audio/en/w/` | MP3 cho từ vựng IELTS và từ mẫu bảng IPA, mỗi từ 2 giọng (`-gb`, `-us`). Danh sách mã `IE_WORDS` trong `sent-audio.js`. Từ mới chưa có MP3 thì tự dùng giọng của máy |
+| `audio/en/w/` | MP3 cho từ vựng IELTS, từ mẫu bảng IPA, câu SVO và câu hỏi Speaking, mỗi mục 2 giọng (`-gb`, `-us`). Danh sách mã `IE_WORDS` trong `sent-audio.js`. Từ/câu mới chưa có MP3 thì tự dùng giọng của máy |
 | `tone.js` | Chấm thanh điệu offline |
 | `sw.js` | Service worker (chạy offline, cập nhật) |
 | `nhac-viec.json`, `.github/workflows/nhac-viec.yml` | Tự tạo Issue nhắc việc (GitHub gửi email cho bạn) |

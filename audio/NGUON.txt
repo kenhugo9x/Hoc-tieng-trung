@@ -16,5 +16,5 @@ Mô hình: Kokoro-82M v1.0 (hexgrad), giấy phép Apache 2.0. Phân tích phát
 Mỗi bài có 2 bản: -gb (Anh-Anh: nữ bf_emma, nam bm_george) và -us (Anh-Mỹ: nữ af_heart, nam am_michael). Mono, 24 kHz, 48 kbps.
 Bài hội thoại có 2 người đọc, không đọc nhãn tên ("Anna:", "Ben:").
 Tên file là mã của nội dung bài (hàm code trong voice.js), danh sách mã ở IE_AUDIO trong sent-audio.js.
-en/w/: 166 từ (từ vựng 5 chặng + từ mẫu bảng IPA). Bản -gb đọc theo đúng phiên âm ghi trong ielts-data.js. Danh sách mã ở IE_WORDS.
+en/w/: 166 từ (từ vựng 5 chặng + từ mẫu bảng IPA), 8 câu SVO, 41 câu hỏi Speaking. Bản -gb đọc theo đúng phiên âm ghi trong ielts-data.js. Danh sách mã ở IE_WORDS.
 Đã kiểm bằng nhận giọng nói tự động (NVIDIA Parakeet). Chưa có người bản xứ nghe duyệt.

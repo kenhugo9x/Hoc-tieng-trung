@@ -248,7 +248,7 @@ window.IELTS_DATA = { stages: [
       { w: 'proliferation', p: 'prəˌlɪfəˈreɪʃn', vi: 'sự gia tăng nhanh', ex: 'The proliferation of apps is striking.' }, { w: 'underpin', p: 'ˌʌndəˈpɪn', vi: 'làm nền tảng cho', ex: 'Trust underpins every economy.' },
       { w: 'nuanced', p: 'ˈnjuːɑːnst', vi: 'tinh tế, nhiều sắc thái', ex: 'We need a more nuanced debate.' }, { w: 'detrimental', p: 'ˌdetrɪˈmentl', vi: 'có hại', ex: 'Noise is detrimental to learning.' },
       { w: 'advocate', p: 'ˈædvəkeɪt', vi: 'ủng hộ, biện hộ', ex: 'Many experts advocate shorter hours.' }, { w: 'plausible', p: 'ˈplɔːzəbl', vi: 'hợp lý, có vẻ đúng', ex: 'That is a plausible explanation.' },
-      { w: 'at the expense of', p: 'æt ðə ɪkˈspens əv', vi: 'đánh đổi bằng, gây thiệt cho', ex: 'Growth came at the expense of nature.' }
+      { w: 'at the expense of', p: 'æt ði ɪkˈspens əv', vi: 'đánh đổi bằng, gây thiệt cho', ex: 'Growth came at the expense of nature.' }
     ],
     listening: [
       { id: 'l1', title: 'Bài giảng về kinh tế hành vi', accent: 'en-GB', text: 'Behavioural economics challenges the assumption that people always act rationally. Consider the so-called default effect: when employees are automatically enrolled in a pension scheme, participation rises from roughly forty percent to over ninety percent, even though they remain free to opt out. This suggests that inertia, rather than conscious preference, drives many decisions. Critics argue that such nudges are manipulative; proponents counter that every choice environment is designed by someone, so it is better to design it deliberately and transparently.',
