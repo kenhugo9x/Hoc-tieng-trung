@@ -213,5 +213,5 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden && G) { if (G.playing) stopAll(); else hush(); } });
   const old = H.refreshOv;
   H.refreshOv = () => { if (G && $('#lsB')) { if (G.mode === 'play') drawPlay(); else if (G.mode === 'video') drawVideo(); else if (G.mode === 'quiz') drawQ(); } else if (old) old(); };
-  H._LS = { get G() { return G; }, au, ALL, ready };
+  H._LS = { get G() { return G; }, au, ALL, ready, person };
 })();

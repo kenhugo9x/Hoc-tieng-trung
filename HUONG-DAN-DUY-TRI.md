@@ -28,6 +28,8 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `ielts-lex.js` | Kho 7.194 từ tiếng Anh A1–C1 chia 162 chủ đề (từ, phiên âm, nghĩa) và 215 câu ví dụ |
 | `ielts-words.js` | Bài học từ theo chủ đề (12 từ/bài), ôn ngắt quãng, tra cứu trong tab Từ vựng IELTS |
 | `ielts-play.js` | Trò chơi tiếng Anh: Lật thẻ nhớ, Đấu trùm cuối chặng |
+| `ielts-dialogs.js`, `audio/en/d/` | 15 đoạn hội thoại tiếng Anh (3 đoạn mỗi chặng) và MP3 từng câu, 2 giọng (`-gb`, `-us`) |
+| `ielts-talk.js` | Video hội thoại tiếng Anh: hoạt hình, phụ đề, đóng vai, bài tập nghe |
 | `listen.js`, `audio/` | Bài nghe và video hội thoại (hoạt hình SVG), dùng 36 file MP3 trong `audio/`. Nguồn giọng: `audio/NGUON.txt` |
 | `voice.js`, `sent-audio.js`, `audio/s/` | MP3 cho câu mẫu HSK 1–2 và các câu của bản tin 28/12 (`bantin.js`). Tên file là mã của câu, danh sách mã ở `sent-audio.js`. Câu chưa có MP3 hoặc đã bị sửa chữ thì tự dùng giọng của máy |
 | `audio/en/` | MP3 cho bài Listening IELTS và bài mẫu Writing/Speaking (từ v3.9.1), mỗi bài 2 giọng (`-gb`, `-us`). Danh sách mã `IE_AUDIO` trong `sent-audio.js`. Bài Listening mới chưa có MP3 thì tự dùng giọng của máy |
@@ -155,6 +157,7 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
   - Tiến độ ở localStorage `ielts_lex`: `done` theo khóa `cấp:tên chủ đề` và số bài, `srs` theo từ `[bậc, ngày đến hạn]` (giãn 1, 3, 7, 14, 30, 60, 120 ngày). Có trong mã sao lưu (`ie.lex`). Vì vậy KHÔNG đổi tên chủ đề, thêm từ thì thêm vào CUỐI chủ đề.
   - Bài từ vựng không nằm trong `idsOf()` nên không đổi điều kiện mở chặng. XP: bài mới 12, học lại 4, ôn tập 10 (mỗi loại 1 lần/ngày); trò chơi tối đa 10 mỗi ván, lần đầu hạ trùm +20 💎.
   - Từ mới chưa có MP3, đọc bằng giọng của máy. Muốn có MP3 thì tạo file và thêm mã vào `IE_WORDS` như các từ cũ.
+- **Hội thoại tiếng Anh (v3.13.0)**: tự soạn, nội dung ở `ielts-dialogs.js` (cách ghi có ở đầu file). Nhân vật dùng chung hàm `person` trong `listen.js`. File giọng: `audio/en/d/<mã đoạn>/<số câu>-gb|us.mp3`; sửa chữ tiếng Anh thì phải tạo lại MP3 câu đó và tăng `AUDIO` trong `sw.js`. Thêm đoạn mới: thêm một mục vào mảng + thư mục MP3; chưa có MP3 thì app tạm đọc bằng giọng của máy. Điểm cao nhất lưu ở `S.game.ie.dl`. XP 12 lần đầu đạt 60%, làm lại 4. Không tính vào điều kiện mở chặng.
 
 ## 17. Quy trình cập nhật hằng tuần theo PDF (từ 27/12/2026)
 

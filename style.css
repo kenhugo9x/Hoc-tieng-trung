@@ -462,3 +462,5 @@ body.dark { --line: #94713A; --lip: #4B3A1D; }
 /* Từ vựng IELTS theo chủ đề + trò chơi từ vựng */
 .iw-th > summary { display: flex; align-items: center; gap: 10px; } .iw-ls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; } .iw-card h2 { font-size: 30px; margin: 8px 0 2px; overflow-wrap: anywhere; } .iw-vi { font-size: 20px; font-weight: 800; margin: 12px 0 6px; } .ie-qb h3.iw-q { font-size: 23px; margin: 6px 0 10px; } .iw-o { display: grid; gap: 10px; margin-top: 12px; } .iw-o .opt { text-align: left; } .iw-card [data-act=ie_save], #iwFb .card [data-act=ie_save] { margin-top: 10px; } .iw-fb { font-weight: 800; margin: 12px 0 8px; }
 .gm-card b.ip-w { font-size: 17px; } .gm-card b.ip-s { font-size: 13px; } .gm-cards.ip-cards { grid-template-columns: repeat(3, 1fr); }
+/* Video hội thoại tiếng Anh */
+.it-en { font-size: 19px; font-weight: 800; line-height: 1.35; } .it-gap { font-size: 18px; } .it-lock { opacity: .6; } .it-tx { max-height: 56vh; overflow-y: auto; text-align: left; margin-bottom: 10px; }

@@ -152,7 +152,7 @@
     return `<button class="btn btn-out btn-sm" data-act="ie_tab" data-k="home">← Các chặng</button>
       <div class="card" style="margin-top:10px;border-color:${s.color}"><h3>${s.ico} ${esc(s.name)} <small>Band ${esc(s.band)}</small></h3><p class="small">${esc(s.goal)}</p>${bandBar(vStage)}
         <div class="small muted" style="margin-top:6px">🎓 Gia sư chặng này: <b>${esc(s.role.name)}</b></div></div>` +
-      (H.ieLex ? H.ieLex.stage(vStage) : '') + actsOf(vStage).map(a => `<button class="ie-act ${isDone(vStage, a.id) ? 'done' : ''}" data-act="ie_open" data-i="${vStage}" data-id="${a.id}"><span class="ie-ico">${a.ico}</span><span style="flex:1;text-align:left"><b>${esc(a.t)}</b><br><small>${esc(a.sub)}</small></span><span>${isDone(vStage, a.id) ? '✅' : '▶'}</span></button>`).join('');
+      (H.ieLex ? H.ieLex.stage(vStage) : '') + (H.ieTalk ? H.ieTalk.stage(vStage) : '') + actsOf(vStage).map(a => `<button class="ie-act ${isDone(vStage, a.id) ? 'done' : ''}" data-act="ie_open" data-i="${vStage}" data-id="${a.id}"><span class="ie-ico">${a.ico}</span><span style="flex:1;text-align:left"><b>${esc(a.t)}</b><br><small>${esc(a.sub)}</small></span><span>${isDone(vStage, a.id) ? '✅' : '▶'}</span></button>`).join('');
   }
 
   /* ---------- Overlay chung ---------- */

@@ -21,3 +21,4 @@ en/w/: 166 từ (từ vựng 5 chặng + từ mẫu bảng IPA), 8 câu SVO, 41 
 Đã kiểm bằng nhận giọng nói tự động (NVIDIA Parakeet). Chưa có người bản xứ nghe duyệt.
 Bổ sung 28/12/2026 (ielts-more.js): thêm 112 từ vào en/w/ và 5 bài Listening vào en/, cùng mô hình và giọng.
 Bổ sung 28/12/2026: 60 bài mẫu Writing/Speaking và 13 câu hỏi Speaking của đề thi thử vào en/ (32 kbps); ex/ là 8 file nghe của đề thi thử HSK 1 và IELTS (32 kbps). Lời đọc tự soạn, cùng mô hình và giọng như trên.
+Bổ sung 29/12/2026: en/d/ là 141 câu hội thoại tiếng Anh e01–e15 (ielts-dialogs.js), mỗi câu 2 giọng, 32 kbps. Lời tự soạn, cùng mô hình và giọng như trên. Đã đối chiếu chữ bằng nhận giọng nói tự động. Chưa có người bản xứ nghe duyệt.
