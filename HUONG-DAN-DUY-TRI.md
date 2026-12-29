@@ -25,6 +25,9 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `lb.js`, `config.js` | Bảng xếp hạng thật (Firebase) |
 | `games.js` | Trò chơi: Nghe – bắt chữ, Xếp câu đua giờ, Lật thẻ nhớ, Đấu trùm cuối cấp (tab Ôn tập). Từ và câu lấy tự động từ dữ liệu bài học |
 | `ielts-games.js` | Trò chơi tiếng Anh: Nghe – chọn từ, Nghe – xếp câu (cuối Lộ trình IELTS). Cặp từ lấy từ `IELTS_IPA`, câu lấy từ `svo` và câu hỏi Speaking trong `ielts-data.js` |
+| `ielts-lex.js` | Kho 7.194 từ tiếng Anh A1–C1 chia 162 chủ đề (từ, phiên âm, nghĩa) và 215 câu ví dụ |
+| `ielts-words.js` | Bài học từ theo chủ đề (12 từ/bài), ôn ngắt quãng, tra cứu trong tab Từ vựng IELTS |
+| `ielts-play.js` | Trò chơi tiếng Anh: Lật thẻ nhớ, Đấu trùm cuối chặng |
 | `listen.js`, `audio/` | Bài nghe và video hội thoại (hoạt hình SVG), dùng 36 file MP3 trong `audio/`. Nguồn giọng: `audio/NGUON.txt` |
 | `voice.js`, `sent-audio.js`, `audio/s/` | MP3 cho câu mẫu HSK 1–2 và các câu của bản tin 28/12 (`bantin.js`). Tên file là mã của câu, danh sách mã ở `sent-audio.js`. Câu chưa có MP3 hoặc đã bị sửa chữ thì tự dùng giọng của máy |
 | `audio/en/` | MP3 cho bài Listening IELTS và bài mẫu Writing/Speaking (từ v3.9.1), mỗi bài 2 giọng (`-gb`, `-us`). Danh sách mã `IE_AUDIO` trong `sent-audio.js`. Bài Listening mới chưa có MP3 thì tự dùng giọng của máy |
@@ -148,6 +151,10 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
 - Chấm Writing chỉ là ước lượng tự động (đếm từ, từ nối, đa dạng từ vựng, cấu trúc câu), có ghi chú trong giao diện.
 - **XP tiếng Anh (v3.8.0)**: cộng chung vào XP, mục tiêu ngày và bảng xếp hạng của app qua `H.addXp`. Hàm `win()` trong `ielts.js`: từ vựng/IPA/SVO và Speaking 12, Listening/Reading 15 (cần đạt 60%), Writing ngắn 12, Writing đầy đủ 20. Làm lại bài có chấm điểm được 4 XP; mỗi bài chỉ tính 1 lần mỗi ngày. Trò chơi tiếng Anh tối đa 10 XP mỗi ván. Bài đã xong trước bản này không cộng bù.
 - **Bổ sung v3.9.0** (`ielts-more.js`, tự soạn, không phải đề thi thật): mỗi chặng thêm 2 bài ngữ pháp (`g1`, `g2`), 1 Listening (`lm1`), 1 Reading có điền từ (`rm1`, từ Stage 2 có thêm chọn tiêu đề), 1 bài Kiểm tra cuối chặng (`t`, trộn tự động 20 câu, 20 XP); từ vựng Stage 0, 1, 2, 4 lên 45–49 từ. Writing có bài mẫu (`sample`, chỉ hiện sau khi nộp), Speaking có nghĩa Việt, câu trả lời mẫu và ghi âm nghe lại (không lưu, không gửi đi). Tất cả là phần bổ sung, số hoạt động cần để mở chặng không đổi.
+- **Từ vựng theo chủ đề (v3.12.0)**: danh sách từ và cấp A1–B2 lấy từ *The CEFR-J Wordlist Version 1.5, compiled by Yukio Tono, Tokyo University of Foreign Studies, http://www.cefr-j.org/download.html* (được dùng thương mại nếu ghi nguồn, giữ dòng ghi nguồn ở cuối màn chủ đề); phiên âm từ `ipa-dict` (MIT). Từ C1, nghĩa Việt, câu ví dụ tự soạn. Từ nào đã có ở `ielts-data.js` thì không lặp lại ở `ielts-lex.js`.
+  - Tiến độ ở localStorage `ielts_lex`: `done` theo khóa `cấp:tên chủ đề` và số bài, `srs` theo từ `[bậc, ngày đến hạn]` (giãn 1, 3, 7, 14, 30, 60, 120 ngày). Có trong mã sao lưu (`ie.lex`). Vì vậy KHÔNG đổi tên chủ đề, thêm từ thì thêm vào CUỐI chủ đề.
+  - Bài từ vựng không nằm trong `idsOf()` nên không đổi điều kiện mở chặng. XP: bài mới 12, học lại 4, ôn tập 10 (mỗi loại 1 lần/ngày); trò chơi tối đa 10 mỗi ván, lần đầu hạ trùm +20 💎.
+  - Từ mới chưa có MP3, đọc bằng giọng của máy. Muốn có MP3 thì tạo file và thêm mã vào `IE_WORDS` như các từ cũ.
 
 ## 17. Quy trình cập nhật hằng tuần theo PDF (từ 27/12/2026)
 

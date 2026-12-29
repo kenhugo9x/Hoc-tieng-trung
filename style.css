@@ -458,3 +458,7 @@ body.dark { --line: #94713A; --lip: #4B3A1D; }
 .ex-tb { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 8px 0; } .ex-tb th, .ex-tb td { border: 1px solid var(--border); padding: 6px; text-align: center; } .ex-tb td:first-child, .ex-tb th:first-child { text-align: left; }
 #exClock.low { color: #DC2626; } .ex-r.no { border-color: var(--danger); } #exRev.only .ex-r.ok { display: none; } .ex-u { margin-bottom: 8px; } .ex-u .ie-act { margin-bottom: 4px; }
 .ex-in { width: 100%; box-sizing: border-box; margin: 0; font: inherit; }
+
+/* Từ vựng IELTS theo chủ đề + trò chơi từ vựng */
+.iw-th > summary { display: flex; align-items: center; gap: 10px; } .iw-ls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; } .iw-card h2 { font-size: 30px; margin: 8px 0 2px; overflow-wrap: anywhere; } .iw-vi { font-size: 20px; font-weight: 800; margin: 12px 0 6px; } .ie-qb h3.iw-q { font-size: 23px; margin: 6px 0 10px; } .iw-o { display: grid; gap: 10px; margin-top: 12px; } .iw-o .opt { text-align: left; } .iw-card [data-act=ie_save], #iwFb .card [data-act=ie_save] { margin-top: 10px; } .iw-fb { font-weight: 800; margin: 12px 0 8px; }
+.gm-card b.ip-w { font-size: 17px; } .gm-card b.ip-s { font-size: 13px; } .gm-cards.ip-cards { grid-template-columns: repeat(3, 1fr); }

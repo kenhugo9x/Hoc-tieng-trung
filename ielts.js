@@ -93,7 +93,7 @@
   /* Trình duyệt chỉ cho phát tiếng sau khi người dùng chạm: mở khóa ở lần chạm đầu */
   document.addEventListener('click', () => { if (mp.src) return; mp.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA='; const p = mp.play(); if (p) p.catch(() => { }); }, { once: true, capture: true });
   const stopSpeak = () => { mpStop(); try { clearTimeout(spT); speechSynthesis.cancel(); } catch (e) { } };
-  H._ie = { get ST() { return ST; }, say, preSay, stop: stopSpeak, unlocked: i => unlocked(i), setAccent: v => { ST.accent = v; saveS(); } };
+  H._ie = { get ST() { return ST; }, say, preSay, stop: stopSpeak, unlocked: i => unlocked(i), setAccent: v => { ST.accent = v; saveS(); }, winDay: (k, n) => winDay(k, n), addMis: (...a) => addMis(...a), saved: w => saved(w), wordRow: x => wordRow(x) };
   H._ieMp = { mp, mpSrc, wSrc, open: (si, id) => paperOpen(si, id, 'l') };
 
   /* ---------- Bộ đếm giờ ---------- */
@@ -130,7 +130,7 @@
   const bandBar = (si) => { const a = doneN(si), t = idsOf(si).length; return `<div class="goal-track"><div class="goal-fill" style="width:${Math.round(a / t * 100)}%"></div></div><div class="muted small">${a}/${t} hoạt động • mở chặng sau khi đạt ${needN(si)}</div>`; };
   const oneLine = t => { const i = t.indexOf('.'); return i > 0 ? t.slice(0, i + 1) : t; };
   function vHome() {
-    return D.map((s, i) => { const un = unlocked(i), cur = (P.cur || 0) === i; return `<div class="card ie-stage ${un ? '' : 'locked'}" style="border-color:${un ? s.color : 'var(--border)'}">
+    return (H.ieLex ? H.ieLex.rev() : '') + D.map((s, i) => { const un = unlocked(i), cur = (P.cur || 0) === i; return `<div class="card ie-stage ${un ? '' : 'locked'}" style="border-color:${un ? s.color : 'var(--border)'}">
         <div class="ie-stage-h"><span style="font-size:${un ? 26 : 20}px">${s.ico}</span><div style="flex:1"><b>${esc(s.name)}</b>${cur && un ? ' <span class="okpill">Đang học</span>' : ''}<div class="muted small">Band ${esc(s.band)} • ${esc(oneLine(s.goal))}</div></div>${un ? '' : '<span title="Đang khóa">🔒</span>'}</div>
         ${bandBar(i)}
         ${un ? `<button class="btn ${cur ? 'btn-primary' : 'btn-outline'} btn-full" data-act="ie_stage" data-i="${i}">${cur ? '▶ Học tiếp' : 'Mở chặng'}</button>` : `<button class="ie-lockbtn" data-act="ie_stage" data-i="${i}">🔒 Chặng khóa — chạm để xem cách mở</button>`}</div>`; }).join('') + (H.exCard ? H.exCard() : '') + (H.ieGames ? H.ieGames() : '');
@@ -152,7 +152,7 @@
     return `<button class="btn btn-out btn-sm" data-act="ie_tab" data-k="home">← Các chặng</button>
       <div class="card" style="margin-top:10px;border-color:${s.color}"><h3>${s.ico} ${esc(s.name)} <small>Band ${esc(s.band)}</small></h3><p class="small">${esc(s.goal)}</p>${bandBar(vStage)}
         <div class="small muted" style="margin-top:6px">🎓 Gia sư chặng này: <b>${esc(s.role.name)}</b></div></div>` +
-      actsOf(vStage).map(a => `<button class="ie-act ${isDone(vStage, a.id) ? 'done' : ''}" data-act="ie_open" data-i="${vStage}" data-id="${a.id}"><span class="ie-ico">${a.ico}</span><span style="flex:1;text-align:left"><b>${esc(a.t)}</b><br><small>${esc(a.sub)}</small></span><span>${isDone(vStage, a.id) ? '✅' : '▶'}</span></button>`).join('');
+      (H.ieLex ? H.ieLex.stage(vStage) : '') + actsOf(vStage).map(a => `<button class="ie-act ${isDone(vStage, a.id) ? 'done' : ''}" data-act="ie_open" data-i="${vStage}" data-id="${a.id}"><span class="ie-ico">${a.ico}</span><span style="flex:1;text-align:left"><b>${esc(a.t)}</b><br><small>${esc(a.sub)}</small></span><span>${isDone(vStage, a.id) ? '✅' : '▶'}</span></button>`).join('');
   }
 
   /* ---------- Overlay chung ---------- */
@@ -324,7 +324,7 @@
   function vVocab() {
     const tabs = [['saved', '⭐ Đã lưu (' + VOC.length + ')']].concat(D.map((s, i) => [String(i), 'Stage ' + i]));
     return `<div class="chip-row">${tabs.map(t => `<button class="chip ${vocTab === t[0] ? 'active' : ''}" data-act="ie_vtab" data-k="${t[0]}">${t[1]}</button>`).join('')}</div>` +
-      (vocTab === 'saved' ? (VOC.length ? (VOC.filter(x => x.vi).length >= 4 ? '<button class="btn btn-primary btn-full" style="margin-bottom:12px" data-act="ie_sv">🧠 ÔN TỪ ĐÃ LƯU</button>' : '') + VOC.map(wordRow).join('') : '<div class="card muted">Chưa có từ nào. Bấm ☆ ở bất kỳ từ nào (hoặc chạm từ trong bài Reading) để lưu.</div>') : D[+vocTab].vocab.map(wordRow).join(''));
+      (vocTab === 'saved' ? (VOC.length ? (VOC.filter(x => x.vi).length >= 4 ? '<button class="btn btn-primary btn-full" style="margin-bottom:12px" data-act="ie_sv">🧠 ÔN TỪ ĐÃ LƯU</button>' : '') + VOC.map(wordRow).join('') : '<div class="card muted">Chưa có từ nào. Bấm ☆ ở bất kỳ từ nào (hoặc chạm từ trong bài Reading) để lưu.</div>') : H.ieLexTab ? H.ieLexTab(+vocTab) : D[+vocTab].vocab.map(wordRow).join(''));
   }
   function vMist() {
     return `<div class="card"><h3>❌ Lỗi sai gần đây <small>${MIS.length} mục</small></h3><p class="small muted">Câu làm sai được lưu tự động để ôn lại.</p>${MIS.length ? '<button class="btn btn-outline btn-sm" data-act="ie_mclear">Xoá tất cả</button>' : ''}</div>` +
@@ -451,7 +451,7 @@
     ie_ask: el => { const inp = $('#ieAsk'), q = el && el.dataset.q ? el.dataset.q : (inp ? inp.value : ''); if (inp) inp.value = ''; ask(q); },
     ie_sacc: el => { ST.accent = el.dataset.v; saveS(); draw(); },
     ie_reset: () => H.modal('<h3>Xoá dữ liệu IELTS?</h3><p class="muted">Tiến độ, lỗi sai, từ đã lưu và cài đặt IELTS sẽ bị xoá. Tiếng Trung không bị ảnh hưởng.</p><button class="btn btn-out btn-full" data-act="closeModal">GIỮ LẠI</button><button class="btn btn-danger btn-full" data-act="ie_resetok">XOÁ DỮ LIỆU IELTS</button>'),
-    ie_resetok: () => { [K.prog, K.mist, K.voc, K.set].forEach(k => { try { localStorage.removeItem(k); } catch (e) { } }); P = { done: {}, cur: 0, drafts: {}, best: {} }; MIS = []; VOC = []; ST = { accent: 'en-GB', rate: 1, transcript: true }; T = []; view = 'home'; vStage = 0; H.closeModal(); draw(); H.toast('Đã xoá dữ liệu IELTS'); }
+    ie_resetok: () => { [K.prog, K.mist, K.voc, K.set].forEach(k => { try { localStorage.removeItem(k); } catch (e) { } }); P = { done: {}, cur: 0, drafts: {}, best: {} }; MIS = []; VOC = []; ST = { accent: 'en-GB', rate: 1, transcript: true }; T = []; view = 'home'; vStage = 0; if (H.ieLex) H.ieLex.reset(); H.closeModal(); draw(); H.toast('Đã xoá dữ liệu IELTS'); }
   });
 
   document.addEventListener('input', e => {
@@ -467,12 +467,12 @@
   document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target && e.target.id === 'ieAsk') { const q = e.target.value; e.target.value = ''; ask(q); } });
 
   /* Sao lưu cùng tài khoản (tabs.js): không gồm lỗi sai và bản nháp để mã không quá dài */
-  H.iePack = () => ({ prog: Object.assign({}, P, { drafts: {} }), voc: VOC, set: ST });
+  H.iePack = () => ({ prog: Object.assign({}, P, { drafts: {} }), voc: VOC, set: ST, lex: H.ieLex && H.ieLex.pack() });
   H.ieLoad = o => {
     if (!o || typeof o !== 'object' || !o.prog || typeof o.prog !== 'object') return;
     P = Object.assign({ done: {}, cur: 0, drafts: {}, best: {} }, o.prog); delete P.unlockAll; if (!P.done || typeof P.done !== 'object') P.done = {}; P.cur = D[P.cur] ? P.cur : 0; while (P.cur > 0 && !unlocked(P.cur)) P.cur--;
     VOC = Array.isArray(o.voc) ? o.voc.filter(x => x && typeof x.w === 'string') : []; ST = Object.assign({ accent: 'en-GB', rate: 1, transcript: true }, o.set);
-    saveP(); saveV(); saveS(); view = 'home'; vStage = P.cur; draw();
+    if (H.ieLex) H.ieLex.load(o.lex); saveP(); saveV(); saveS(); view = 'home'; vStage = P.cur; draw();
   };
   H.IELTS = { stages: D, state: () => ({ P, MIS, VOC, ST }), grade: gradeWriting, unlocked, doneN, needN, setCourse };
   setCourse(course());
