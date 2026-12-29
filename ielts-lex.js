@@ -27,13 +27,13 @@ hers|hɜːz|cái của cô ấy
 ours|ˈaʊəz|cái của chúng ta
 yourself|jɔːˈself|chính bạn
 self|self|bản thân
-someone|ˈsʌmwɒn|ai đó
+someone|ˈsʌmwʌn|ai đó
 something|ˈsʌmθɪŋ|cái gì đó
 anybody|ˈenɪbɒdi|bất kỳ ai
-anyone|ˈenɪwɒn|bất cứ ai
+anyone|ˈeniwʌn|bất cứ ai
 anything|ˈenɪθɪŋ|bất cứ cái gì
 everybody|ˈevrɪbɒdi|mọi người
-everyone|ˈevrɪwɒn|tất cả mọi người
+everyone|ˈevriwʌn|tất cả mọi người
 everything|ˈevrɪθɪŋ|mọi thứ
 everywhere|ˈevrɪweə|khắp mọi nơi`],
   [1, "Từ để hỏi & chỉ định", '❓', `what|wɒt|cái gì
@@ -53,12 +53,12 @@ another|əˈnʌðə|một cái khác
 other|ˈʌðə|khác
 same|seɪm|giống nhau
 each|iːtʃ|mỗi
-each other|iːtʃ ˈʌðə|lẫn nhau
+each other|ˌiːtʃ ˈʌðə|lẫn nhau
 every|ˈevri|mọi, mỗi
 all|ɔːl|tất cả
 both|bəʊθ|cả hai
 half|hɑːf|một nửa
-some|səm|một vài, một ít
+some|sʌm|một vài, một ít
 any|ˈeni|bất kỳ, chút nào
 more|mɔː|nhiều hơn
 most|məʊst|nhiều nhất, hầu hết
@@ -84,8 +84,8 @@ by|baɪ|bởi, bằng, cạnh
 for|fɔː|cho, dành cho
 from|frɒm|từ
 in|ɪn|ở trong
-inside|ɪnˈsaɪd|bên trong
-into|ˈɪntʊ|vào trong
+inside|ˌɪnˈsaɪd|bên trong
+into|ˈɪntuː|vào trong
 near|nɪə|gần
 of|ɒv|của
 off|ɒf|tắt, rời khỏi
@@ -96,7 +96,7 @@ over|ˈəʊvə|qua, bên trên
 through|θruː|xuyên qua
 to|tuː|đến, tới
 under|ˈʌndə|ở dưới
-until|ˌʌnˈtɪl|cho đến khi
+until|ənˈtɪl|cho đến khi
 up|ʌp|lên
 down|daʊn|xuống
 with|wɪð|với, cùng
@@ -112,15 +112,15 @@ corner|ˈkɔːnə|góc`],
   [1, "Liên từ, trạng từ hay dùng", '🔗', `and|ænd|và
 but|bʌt|nhưng
 or|ɔː|hoặc
-because|bɪˈkʌz|bởi vì
+because|bɪˈkɒz|bởi vì
 so|səʊ|vì vậy
 if|ɪf|nếu
-than|ðən|hơn (so sánh)
+than|ðæn|hơn (so sánh)
 as|æz|như, với tư cách
 not|nɒt|không
 yes|jes|vâng, có
 no|nəʊ|không
-also|ˈɒlsəʊ|cũng
+also|ˈɔːlsəʊ|cũng
 too|tuː|cũng, quá
 very|ˈveri|rất
 just|dʒʌst|chỉ, vừa mới
@@ -139,7 +139,7 @@ always|ˈɔːlweɪz|luôn luôn
 often|ˈɒfən|thường xuyên
 ever|ˈevə|từng, bao giờ
 never|ˈnevə|không bao giờ
-once|wɒns|một lần
+once|wʌns|một lần
 quickly|ˈkwɪkli|nhanh chóng
 hard|hɑːd|chăm chỉ, cứng, khó
 well|wel|tốt, giỏi
@@ -151,7 +151,7 @@ even|ˈiːvən|thậm chí`],
   [1, "Chào hỏi & giao tiếp", '👋', `hi|haɪ|chào (thân mật)
 bye|baɪ|tạm biệt
 goodbye|ɡʊdˈbaɪ|tạm biệt
-welcome|ˈwelkʌm|chào mừng
+welcome|ˈwelkəm|chào mừng
 good morning|ɡʊd ˈmɔːnɪŋ|chào buổi sáng
 good afternoon|ɡʊd ˌɑːftəˈnuːn|chào buổi chiều
 good night|ˌɡʊd ˈnaɪt|chúc ngủ ngon
@@ -184,8 +184,8 @@ eleven|ɪˈlevən|mười một
 twelve|twelv|mười hai
 thirteen|θɜːˈtiːn|mười ba
 fourteen|fɔːˈtiːn|mười bốn
-fifteen|fɪfˈtiːn|mười lăm
-sixteen|sɪkˈstiːn|mười sáu
+fifteen|ˌfɪfˈtiːn|mười lăm
+sixteen|ˌsɪkˈstiːn|mười sáu
 seventeen|ˌsevənˈtiːn|mười bảy
 eighteen|eɪˈtiːn|mười tám
 nineteen|naɪnˈtiːn|mười chín
@@ -195,7 +195,7 @@ forty|ˈfɔːti|bốn mươi
 fifty|ˈfɪfti|năm mươi
 sixty|ˈsɪksti|sáu mươi
 seventy|ˈsevənti|bảy mươi
-eighty|ˈeəti|tám mươi
+eighty|ˈeɪti|tám mươi
 ninety|ˈnaɪnti|chín mươi
 first|fɜːst|đầu tiên, thứ nhất
 second|ˈsekənd|thứ hai, giây
@@ -203,7 +203,7 @@ third|θɜːd|thứ ba
 number|ˈnʌmbə|con số
 last|lɑːst|cuối cùng, vừa qua
 next|nekst|tiếp theo
-sum|səm|tổng
+sum|sʌm|tổng
 quarter|ˈkwɔːtə|một phần tư, 15 phút
 pair|peə|một đôi`],
   [1, "Ngày trong tuần & tháng", '📅', `Monday|ˈmʌndeɪ|thứ Hai
@@ -241,7 +241,7 @@ ago|əˈɡəʊ|cách đây
 age|eɪdʒ|tuổi, thời đại
 spring|sprɪŋ|mùa xuân
 summer|ˈsʌmə|mùa hè
-autumn|ˈɔːtʌm|mùa thu
+autumn|ˈɔːtəm|mùa thu
 winter|ˈwɪntə|mùa đông
 season|ˈsiːzn|mùa
 future|ˈfjuːtʃə|tương lai
@@ -265,7 +265,7 @@ sister|ˈsɪstə|chị em gái
 son|sʌn|con trai
 daughter|ˈdɔːtə|con gái
 baby|ˈbeɪbi|em bé
-husband|ˈhʌsbənd|chồng
+husband|ˈhʌzbənd|chồng
 wife|waɪf|vợ
 uncle|ˈʌŋkl|chú, bác, cậu
 aunt|ɑːnt|cô, dì, bác gái
@@ -293,7 +293,7 @@ guest|ɡest|khách
 classmate|ˈklɑːsmeɪt|bạn cùng lớp
 foreigner|ˈfɒrənə|người nước ngoài
 nationality|ˌnæʃəˈnæləti|quốc tịch
-last name|lɑːst neɪm|họ
+last name|ˈlɑːst neɪm|họ
 king|kɪŋ|vua
 queen|kwiːn|nữ hoàng
 prince|prɪns|hoàng tử
@@ -410,7 +410,7 @@ smart|smɑːt|thông minh
 lucky|ˈlʌki|may mắn
 luck|lʌk|vận may
 handsome|ˈhænsəm|đẹp trai
-pretty|ˈprəti|xinh đẹp
+pretty|ˈprɪti|xinh đẹp
 beautiful|ˈbjuːtɪfl|đẹp
 ugly|ˈʌɡli|xấu xí`],
   [1, "Tính từ mô tả 1", '📏', `good|ɡʊd|tốt
@@ -421,7 +421,7 @@ wonderful|ˈwʌndəfl|tuyệt diệu
 terrible|ˈterəbl|kinh khủng
 super|ˈsuːpə|siêu, tuyệt
 fine|faɪn|ổn, khỏe
-perfect|ˈpriːfekt|hoàn hảo
+perfect|ˈpɜːfɪkt|hoàn hảo
 special|ˈspeʃl|đặc biệt
 large|lɑːdʒ|rộng lớn
 tiny|ˈtaɪni|bé xíu
@@ -551,13 +551,13 @@ block|blɒk|khối, dãy nhà`],
   [1, "Quần áo", '👕', `clothes|kləʊðz|quần áo
 cloth|klɒθ|vải
 shirt|ʃɜːt|áo sơ mi
-T-shirt|tiː ʃɜːt|áo thun
+T-shirt|ˈtiː ʃɜːt|áo thun
 coat|kəʊt|áo khoác dài
 jacket|ˈdʒækɪt|áo khoác
 dress|dres|váy liền
 skirt|skɜːt|chân váy
-trousers|ˈtraʊsəz|quần dài (Anh-Anh)
-pants|pɑːnts|quần dài (Anh-Mỹ)
+trousers|ˈtraʊzəz|quần dài (Anh-Anh)
+pants|pænts|quần dài (Anh-Mỹ)
 jeans|dʒiːnz|quần bò
 shoe|ʃuː|giày
 sock|sɒk|tất
@@ -591,7 +591,7 @@ chocolate|ˈtʃɒklət|sô-cô-la
 candy|ˈkændi|kẹo
 sugar|ˈʃʊɡə|đường
 salt|sɒlt|muối
-yogurt|ˈjɒɡɜːt|sữa chua
+yogurt|ˈjɒɡət|sữa chua
 meal|miːl|bữa ăn
 lunch|lʌntʃ|bữa trưa
 dinner|ˈdɪnə|bữa tối
@@ -610,7 +610,7 @@ tomato|təˈmɑːtəʊ|cà chua
 potato|pəˈteɪtəʊ|khoai tây
 corn|kɔːn|ngô
 bean|biːn|hạt đậu
-onion|ˈʌniən|củ hành
+onion|ˈʌnjən|củ hành
 tea|tiː|trà
 coffee|ˈkɒfi|cà phê
 coke|kəʊk|nước ngọt coca
@@ -632,7 +632,7 @@ duck|dʌk|con vịt
 bear|beə|con gấu
 lion|ˈlaɪən|sư tử
 tiger|ˈtaɪɡə|con hổ
-monkey|ˈmʌnki|con khỉ
+monkey|ˈmʌŋki|con khỉ
 elephant|ˈelɪfənt|con voi
 snake|sneɪk|con rắn
 frog|frɒɡ|con ếch
@@ -671,7 +671,7 @@ leaf|liːf|chiếc lá
 grass|ɡrɑːs|cỏ
 rose|rəʊz|hoa hồng
 lily|ˈlɪli|hoa loa kèn
-plant|plænt|cây cối, trồng
+plant|plɑːnt|cây cối, trồng
 ground|ɡraʊnd|mặt đất
 stone|stəʊn|hòn đá
 fire|ˈfaɪə|lửa
@@ -688,7 +688,7 @@ grade|ɡreɪd|điểm số, khối lớp
 question|ˈkwestʃn|câu hỏi
 answer|ˈɑːnsə|câu trả lời
 problem|ˈprɒbləm|vấn đề, bài toán
-subject|ˈsʌbdʒɪkt|môn học
+subject|ˈsʌbdʒekt|môn học
 math|mæθ|môn toán
 science|ˈsaɪəns|khoa học
 art|ɑːt|nghệ thuật
@@ -697,7 +697,7 @@ grammar|ˈɡræmə|ngữ pháp
 word|wɜːd|từ
 sentence|ˈsentəns|câu
 letter|ˈletə|chữ cái, lá thư
-paragraph|ˈpærəɡræf|đoạn văn
+paragraph|ˈpærəɡrɑːf|đoạn văn
 page|peɪdʒ|trang
 dictionary|ˈdɪkʃənəri|từ điển
 notebook|ˈnəʊtbʊk|vở
@@ -756,7 +756,7 @@ sing|sɪŋ|hát
 guitar|ɡɪˈtɑː|đàn ghi-ta
 piano|pɪˈænəʊ|đàn piano
 drum|drʌm|cái trống
-violin|vaɪəˈlɪn|đàn vi-ô-lông
+violin|ˌvaɪəˈlɪn|đàn vi-ô-lông
 pop|pɒp|nhạc pop
 cartoon|kɑːˈtuːn|phim hoạt hình
 drama|ˈdrɑːmə|kịch
@@ -821,7 +821,7 @@ airport|ˈeəpɔːt|sân bay
 wheel|wiːl|bánh xe
 drive|draɪv|lái xe
 trip|trɪp|chuyến đi
-vacation|veɪˈkeɪʃn|kỳ nghỉ (Anh-Mỹ)
+vacation|vəˈkeɪʃn|kỳ nghỉ (Anh-Mỹ)
 visit|ˈvɪzɪt|thăm
 pack|pæk|đóng gói
 passport|ˈpɑːspɔːt|hộ chiếu
@@ -1006,7 +1006,7 @@ smell|smel|mùi, ngửi
 noise|nɔɪz|tiếng ồn
 voice|vɔɪs|giọng nói
 speech|spiːtʃ|bài phát biểu
-conversation|kɒnvəˈseɪʃn|cuộc trò chuyện
+conversation|ˌkɒnvəˈseɪʃn|cuộc trò chuyện
 article|ˈɑːtɪkl|bài báo
 review|rɪˈvjuː|đánh giá, ôn tập
 summary|ˈsʌməri|bản tóm tắt
@@ -1035,7 +1035,7 @@ successful|səkˈsesfl|thành công
 interesting|ˈɪntrəstɪŋ|thú vị
 exciting|ɪkˈsaɪtɪŋ|hấp dẫn
 boring|ˈbɔːrɪŋ|nhàm chán`],
-  [2, "Từ nối & trạng từ 1", '🔗', `although|ɒlˈðəʊ|mặc dù
+  [2, "Từ nối & trạng từ 1", '🔗', `although|ɔːlˈðəʊ|mặc dù
 though|ðəʊ|dù, tuy nhiên
 however|haʊˈevə|tuy nhiên
 while|waɪl|trong khi
@@ -1045,16 +1045,16 @@ besides|bɪˈsaɪdz|ngoài ra
 except|ɪkˈsept|ngoại trừ
 without|wɪˈðaʊt|không có
 within|wɪˈðɪn|trong vòng
-during|ˈdjɔːrɪŋ|trong suốt
+during|ˈdjʊərɪŋ|trong suốt
 among|əˈmʌŋ|trong số
 across|əˈkrɒs|ngang qua
-toward|tʊˈwɔːd|về phía
+toward|təˈwɔːd|về phía
 upon|əˈpɒn|trên, ngay khi
 per|pɜː|mỗi
 plus|plʌs|cộng
 beyond|bɪˈjɒnd|vượt quá
-out of|aʊt əv|ra khỏi, hết
-next to|nekst tə|ngay cạnh
+out of|ˈaʊt əv|ra khỏi, hết
+next to|ˈnekst tə|ngay cạnh
 via|ˈvaɪə|qua
 nor|nɔː|cũng không
 rather|ˈrɑːðə|khá, đúng hơn
@@ -1074,11 +1074,11 @@ abroad|əˈbrɔːd|ở nước ngoài
 overseas|ˌəʊvəˈsiːz|ở hải ngoại
 upstairs|ˌʌpˈsteəz|trên lầu
 downstairs|ˌdaʊnˈsteəz|dưới lầu
-downtown|ˈdaʊntaʊn|trung tâm thành phố
+downtown|ˌdaʊnˈtaʊn|trung tâm thành phố
 indoor|ˈɪndɔː|trong nhà
 anywhere|ˈenɪweə|bất cứ đâu
 somewhere|ˈsʌmweə|đâu đó
-elsewhere|ˈelsweə|nơi khác
+elsewhere|ˌelsˈweə|nơi khác
 nowadays|ˈnaʊədeɪz|ngày nay
 someday|ˈsʌmdeɪ|một ngày nào đó
 forever|fəˈrevə|mãi mãi
@@ -1132,11 +1132,11 @@ human|ˈhjuːmən|con người
 stranger|ˈstreɪndʒə|người lạ
 pal|pæl|bạn thân
 penfriend|ˈpenfrend|bạn qua thư
-first name|fɜːst neɪm|tên (gọi)
+first name|ˈfɜːst neɪm|tên (gọi)
 surname|ˈsɜːneɪm|họ
 anniversary|ˌænɪˈvɜːsəri|ngày kỷ niệm
 reunion|ˌriːˈjuːniən|cuộc đoàn tụ
-grandchildren|ˈɡrændtʃɪldrən|các cháu`],
+grandchildren|ˈɡræntʃɪldrən|các cháu`],
   [2, "Nghề nghiệp 1", '👨‍🍳', `astronaut|ˈæstrənɔːt|phi hành gia
 athlete|ˈæθliːt|vận động viên
 author|ˈɔːθə|tác giả
@@ -1173,7 +1173,7 @@ secretary|ˈsekrətri|thư ký
 shop assistant|ʃɒp əˈsɪstənt|nhân viên bán hàng
 soldier|ˈsəʊldʒə|người lính
 superstar|ˈsuːpəstɑː|siêu sao
-tour guide|tɔː ɡaɪd|hướng dẫn viên du lịch
+tour guide|ˈtʊə ɡaɪd|hướng dẫn viên du lịch
 trainer|ˈtreɪnə|huấn luyện viên
 assistant|əˈsɪstənt|trợ lý
 boss|bɒs|sếp
@@ -1186,7 +1186,7 @@ department|dɪˈpɑːtmənt|phòng ban
 agency|ˈeɪdʒənsi|cơ quan, đại lý
 agent|ˈeɪdʒənt|người đại diện
 branch|brɑːntʃ|chi nhánh, cành cây
-industry|ˈɪndʌstri|ngành công nghiệp
+industry|ˈɪndəstri|ngành công nghiệp
 trade|treɪd|buôn bán
 career|kəˈrɪə|sự nghiệp
 occupation|ˌɒkjʊˈpeɪʃn|nghề nghiệp
@@ -1221,7 +1221,7 @@ bill|bɪl|hóa đơn
 cash|kæʃ|tiền mặt
 coin|kɔɪn|đồng xu
 cent|sent|xu
-euro|ˈjɔːrəʊ|đồng euro
+euro|ˈjʊərəʊ|đồng euro
 pound|paʊnd|bảng Anh
 fee|fiː|phí
 fare|feə|tiền vé (xe)
@@ -1234,15 +1234,15 @@ rent|rent|thuê, tiền thuê
 return|rɪˈtɜːn|trả lại, trở về
 refund|ˈriːfʌnd|hoàn tiền
 bargain|ˈbɑːɡɪn|món hời, mặc cả
-half-price|hɑːf praɪs|nửa giá
-inexpensive|ˌɪnekˈspensɪv|không đắt
+half-price|ˌhɑːf ˈpraɪs|nửa giá
+inexpensive|ˌɪnɪkˈspensɪv|không đắt
 value|ˈvæljuː|giá trị
 wealth|welθ|sự giàu có
 worth|wɜːθ|đáng giá
 fortune|ˈfɔːtʃuːn|gia tài, vận may
 tax|tæks|thuế
 charge|tʃɑːdʒ|tính phí
-exchange|eksˈtʃeɪndʒ|trao đổi
+exchange|ɪksˈtʃeɪndʒ|trao đổi
 cheque|tʃek|séc (Anh-Anh)
 wallet|ˈwɒlɪt|ví nam
 purse|pɜːs|ví nữ
@@ -1271,11 +1271,11 @@ napkin|ˈnæpkɪn|khăn ăn
 perfume|ˈpɜːfjuːm|nước hoa
 shampoo|ʃæmˈpuː|dầu gội
 soap|səʊp|xà phòng
-make-up|meɪk ʌp|đồ trang điểm
+make-up|ˈmeɪk ʌp|đồ trang điểm
 tape|teɪp|băng dính`],
   [2, "Nhà cửa & nội thất", '🛋️', `apartment|əˈpɑːtmənt|căn hộ (Anh-Mỹ)
 balcony|ˈbælkəni|ban công
-garage|ˈɡærɪdʒ|nhà để xe
+garage|ˈɡærɑːʒ|nhà để xe
 hall|hɔːl|sảnh
 stair|steə|bậc thang
 fence|fens|hàng rào
@@ -1317,7 +1317,7 @@ drill|drɪl|máy khoan
 hammer|ˈhæmə|búa
 saw|sɔː|cái cưa
 screw|skruː|ốc vít
-scissors|ˈsɪsəz|cái kéo
+scissors|ˈsɪzəz|cái kéo
 rope|rəʊp|dây thừng
 string|strɪŋ|sợi dây
 chain|tʃeɪn|dây xích
@@ -1332,7 +1332,7 @@ metal|ˈmetl|kim loại
 silver|ˈsɪlvə|bạc
 golden|ˈɡəʊldn|bằng vàng
 diamond|ˈdaɪəmənd|kim cương
-plastic|ˈplɑːstɪk|nhựa
+plastic|ˈplæstɪk|nhựa
 leather|ˈleðə|da thuộc
 wool|wʊl|len
 cotton|ˈkɒtn|vải bông
@@ -1363,13 +1363,13 @@ bra|brɑː|áo ngực
 swimsuit|ˈswɪmsuːt|đồ bơi
 swimming costume|ˈswɪmɪŋ ˈkɒstjuːm|đồ bơi (Anh-Anh)
 costume|ˈkɒstjuːm|trang phục
-sunglasses|ˈsʌŋɡlɑːsɪz|kính râm
+sunglasses|ˈsʌnɡlɑːsɪz|kính râm
 pattern|ˈpætn|hoa văn, mẫu
 loose|luːs|rộng, lỏng
 fancy|ˈfænsi|cầu kỳ, sang
 colorful|ˈkʌləfl|nhiều màu sắc
 blonde|blɒnd|tóc vàng
-good-looking|ɡʊd ˈlʊkɪŋ|ưa nhìn
+good-looking|ˌɡʊd ˈlʊkɪŋ|ưa nhìn
 slim|slɪm|mảnh mai
 attractive|əˈtræktɪv|hấp dẫn
 beauty|ˈbjuːti|vẻ đẹp
@@ -1381,7 +1381,7 @@ steak|steɪk|bít tết
 bacon|ˈbeɪkən|thịt xông khói
 seafood|ˈsiːfuːd|hải sản
 spaghetti|spəˈɡeti|mì Ý
-pasta|ˈpɑːstə|mì ống
+pasta|ˈpæstə|mì ống
 omelet|ˈɒmlət|trứng tráng
 curry|ˈkʌri|cà ri
 sauce|sɔːs|nước xốt
@@ -1393,8 +1393,8 @@ jelly|ˈdʒeli|thạch
 crisp|krɪsp|giòn, khoai lát
 snack|snæk|đồ ăn vặt
 dessert|dɪˈzɜːt|món tráng miệng
-main course|meɪn kɔːs|món chính
-fast food|fɑːst fuːd|đồ ăn nhanh
+main course|ˌmeɪn ˈkɔːs|món chính
+fast food|ˌfɑːst ˈfuːd|đồ ăn nhanh
 supper|ˈsʌpə|bữa ăn tối nhẹ
 toast|təʊst|bánh mì nướng
 barbecue|ˈbɑːbɪkjuː|tiệc nướng ngoài trời
@@ -1430,7 +1430,7 @@ cola|ˈkəʊlə|nước cola
 soda|ˈsəʊdə|nước ngọt có ga
 lemonade|ˌleməˈneɪd|nước chanh
 mineral water|ˈmɪnərəl ˈwɔːtə|nước khoáng
-soft drink|sɒft drɪŋk|nước ngọt
+soft drink|ˌsɒft ˈdrɪŋk|nước ngọt
 beer|bɪə|bia
 wine|waɪn|rượu vang
 champagne|ʃæmˈpeɪn|rượu sâm panh
@@ -1479,8 +1479,8 @@ wheelchair|ˈwiːltʃeə|xe lăn
 suffer|ˈsʌfə|chịu đựng
 toothbrush|ˈtuːθbrʌʃ|bàn chải đánh răng
 weep|wiːp|khóc (văn viết)`],
-  [2, "Cảm xúc", '😟', `anxious|ˈæŋʃəs|lo âu
-amused|əˈmjuːsd|thấy buồn cười
+  [2, "Cảm xúc", '😟', `anxious|ˈæŋkʃəs|lo âu
+amused|əˈmjuːzd|thấy buồn cười
 annoy|əˈnɔɪ|làm khó chịu
 awful|ˈɔːfl|tồi tệ
 calm|kɑːm|bình tĩnh
@@ -1497,7 +1497,7 @@ joy|dʒɔɪ|niềm vui
 mad|mæd|tức điên, điên
 mood|muːd|tâm trạng
 panic|ˈpænɪk|hoảng loạn
-pity|ˈpəti|sự thương hại, đáng tiếc
+pity|ˈpɪti|sự thương hại, đáng tiếc
 pride|praɪd|niềm tự hào
 regret|rɪˈɡret|hối tiếc
 relax|rɪˈlæks|thư giãn
@@ -1516,7 +1516,7 @@ sense|sens|giác quan, cảm nhận
 admire|ədˈmaɪə|ngưỡng mộ
 respect|rɪˈspekt|tôn trọng`],
   [2, "Tính cách & phẩm chất", '🧠', `creative|kriːˈeɪtɪv|sáng tạo
-curious|ˈkjʊriəs|tò mò
+curious|ˈkjʊəriəs|tò mò
 dishonest|dɪˈsɒnɪst|không trung thực
 energetic|ˌenəˈdʒetɪk|năng động
 frank|fræŋk|thẳng thắn
@@ -1527,7 +1527,7 @@ independent|ˌɪndɪˈpendənt|độc lập
 intelligent|ɪnˈtelɪdʒənt|thông minh
 intelligence|ɪnˈtelɪdʒəns|trí thông minh
 wise|waɪz|khôn ngoan
-wisdom|ˈwɪsdəm|sự khôn ngoan
+wisdom|ˈwɪzdəm|sự khôn ngoan
 playful|ˈpleɪfl|tinh nghịch
 silly|ˈsɪli|ngớ ngẩn
 violent|ˈvaɪələnt|bạo lực
@@ -1550,7 +1550,7 @@ brilliant|ˈbrɪliənt|xuất chúng, rực rỡ`],
   [2, "Động vật & thực vật", '🐘', `insect|ˈɪnsekt|côn trùng
 creature|ˈkriːtʃə|sinh vật
 bug|bʌɡ|con bọ, lỗi phần mềm
-chimpanzee|ˌtʃɪmpənˈziː|tinh tinh
+chimpanzee|ˌtʃɪmpænˈziː|tinh tinh
 dinosaur|ˈdaɪnəsɔː|khủng long
 camel|ˈkæməl|lạc đà
 dolphin|ˈdɒlfɪn|cá heo
@@ -1571,7 +1571,7 @@ flea|fliː|bọ chét
 chirp|tʃɜːp|kêu chiêm chiếp
 hunt|hʌnt|săn bắn
 endangered|ɪnˈdeɪndʒəd|có nguy cơ tuyệt chủng
-species|ˈspiːsiːz|loài
+species|ˈspiːʃiːz|loài
 harvest|ˈhɑːvɪst|thu hoạch
 crop|krɒp|vụ mùa, cây trồng`],
   [2, "Thiên nhiên & thời tiết", '🌋', `nature|ˈneɪtʃə|thiên nhiên
@@ -1588,7 +1588,7 @@ heat|hiːt|hơi nóng
 freeze|friːz|đóng băng
 flood|flʌd|lũ lụt
 earthquake|ˈɜːθkweɪk|động đất
-disaster|dɪˈsɑːstə|thảm họa
+disaster|dɪˈzɑːstə|thảm họa
 sunlight|ˈsʌnlaɪt|ánh mặt trời
 ray|reɪ|tia sáng
 shadow|ˈʃædəʊ|cái bóng
@@ -1631,7 +1631,7 @@ countryside|ˈkʌntrɪsaɪd|vùng nông thôn
 nation|ˈneɪʃn|quốc gia
 national|ˈnæʃənəl|thuộc quốc gia
 international|ˌɪntəˈnæʃənəl|quốc tế
-worldwide|ˈwɜːldwaɪd|trên toàn thế giới
+worldwide|ˌwɜːldˈwaɪd|trên toàn thế giới
 border|ˈbɔːdə|biên giới
 capital|ˈkæpɪtl|thủ đô
 area|ˈeəriə|khu vực
@@ -1651,14 +1651,14 @@ square|skweə|hình vuông, quảng trường
 round|raʊnd|tròn
 narrow|ˈnærəʊ|hẹp
 direct|daɪˈrekt|trực tiếp
-opposite|ˈɒpəsɪt|đối diện, trái ngược
+opposite|ˈɒpəzɪt|đối diện, trái ngược
 remote|rɪˈməʊt|xa xôi
 edge|edʒ|mép, rìa
 crowd|kraʊd|đám đông
 path|pɑːθ|lối đi
 route|ruːt|tuyến đường`],
   [2, "Giao thông", '🚦', `transport|ˈtrænspɔːt|vận tải
-vehicle|ˈvɪəkl|phương tiện
+vehicle|ˈviːəkl|phương tiện
 ambulance|ˈæmbjʊləns|xe cứu thương
 tram|træm|tàu điện
 cab|kæb|xe taxi
@@ -1667,16 +1667,16 @@ ferry|ˈferi|phà
 flight|flaɪt|chuyến bay
 passenger|ˈpæsɪndʒə|hành khách
 platform|ˈplætfɔːm|sân ga
-bus stop|bʌs stɒp|trạm xe buýt
+bus stop|ˈbʌs stɒp|trạm xe buýt
 bus station|bʌs ˈsteɪʃn|bến xe buýt
-car park|kɑː pɑːk|bãi đỗ xe (Anh-Anh)
+car park|ˈkɑː pɑːk|bãi đỗ xe (Anh-Anh)
 petrol station|ˈpetrəl ˈsteɪʃn|trạm xăng
 traffic light|ˈtræfɪk laɪt|đèn giao thông
 highway|ˈhaɪweɪ|quốc lộ
 motorway|ˈməʊtəweɪ|đường cao tốc
 roundabout|ˈraʊndəbaʊt|vòng xoay
 lane|leɪn|làn đường
-aisle|ˈaɪəl|lối đi giữa hai hàng
+aisle|aɪl|lối đi giữa hai hàng
 track|træk|đường ray, đường đua
 brake|breɪk|phanh
 engine|ˈendʒɪn|động cơ
@@ -1692,9 +1692,9 @@ reach|riːtʃ|đạt tới
 pass|pɑːs|đi qua, đỗ
 escalator|ˈeskəleɪtə|thang cuốn
 elevator|ˈelɪveɪtə|thang máy`],
-  [2, "Du lịch", '🧳', `tour|tɔː|chuyến tham quan
-tourist|ˈtɔːrɪst|khách du lịch
-tourism|ˈtɔːrɪzəm|ngành du lịch
+  [2, "Du lịch", '🧳', `tour|tʊə|chuyến tham quan
+tourist|ˈtʊərɪst|khách du lịch
+tourism|ˈtʊərɪzəm|ngành du lịch
 traveler|ˈtrævələ|người đi du lịch
 visitor|ˈvɪzɪtə|khách tham quan
 journey|ˈdʒɜːni|hành trình
@@ -1718,7 +1718,7 @@ departure|dɪˈpɑːtʃə|sự khởi hành
 castle|ˈkɑːsl|lâu đài
 statue|ˈstætʃuː|bức tượng
 gallery|ˈɡæləri|phòng tranh
-exhibition|eksɪˈbɪʃn|triển lãm
+exhibition|ˌeksɪˈbɪʃn|triển lãm
 mosque|mɒsk|nhà thờ Hồi giáo
 theme|θiːm|chủ đề
 stadium|ˈsteɪdiəm|sân vận động
@@ -1726,21 +1726,21 @@ sports center|spɔːts ˈsentə|trung tâm thể thao
 playground|ˈpleɪɡraʊnd|sân chơi
 campus|ˈkæmpəs|khuôn viên trường
 entrance|ˈentrəns|lối vào
-exit|ˈeɡzɪt|lối ra
+exit|ˈeksɪt|lối ra
 souvenir|ˌsuːvəˈnɪə|quà lưu niệm
 pilgrim|ˈpɪlɡrɪm|người hành hương
 fascinating|ˈfæsɪneɪtɪŋ|cuốn hút`],
   [2, "Trường học & học tập", '🎓', `university|ˌjuːnɪˈvɜːsəti|trường đại học
-high school|haɪ skuːl|trường trung học
+high school|ˈhaɪ skuːl|trường trung học
 semester|səˈmestə|học kỳ
 schoolwork|ˈskuːlwɜːk|bài vở ở trường
 schoolchild|ˈskuːltʃaɪld|học sinh nhỏ
-educational|ˌedʒuːˈkeɪʃənəl|mang tính giáo dục
+educational|ˌedʒuˈkeɪʃənəl|mang tính giáo dục
 knowledge|ˈnɒlɪdʒ|kiến thức
 learner|ˈlɜːnə|người học
 beginner|bɪˈɡɪnə|người mới bắt đầu
-advanced|ədˈvænst|nâng cao
-graduate|ˈɡrædʒuət|tốt nghiệp
+advanced|ədˈvɑːnst|nâng cao
+graduate|ˈɡrædʒueɪt|tốt nghiệp
 exam|ɪɡˈzæm|kỳ thi
 quiz|kwɪz|câu đố, bài kiểm tra ngắn
 score|skɔː|điểm số
@@ -1752,17 +1752,17 @@ timetable|ˈtaɪmteɪbl|thời khóa biểu
 unit|ˈjuːnɪt|đơn vị, bài
 chapter|ˈtʃæptə|chương
 passage|ˈpæsɪdʒ|đoạn văn
-column|ˈkɒlʌm|cột
+column|ˈkɒləm|cột
 gap|ɡæp|khoảng trống
 error|ˈerə|lỗi
 mistake|mɪˈsteɪk|sai lầm
 translate|trænˈsleɪt|dịch
 research|rɪˈsɜːtʃ|nghiên cứu
 experiment|ɪkˈsperɪmənt|thí nghiệm
-explanation|ekspləˈneɪʃn|lời giải thích
+explanation|ˌekspləˈneɪʃn|lời giải thích
 instruction|ɪnˈstrʌkʃn|lời hướng dẫn
 method|ˈmeθəd|phương pháp
-scientific|saɪənˈtɪfɪk|thuộc khoa học
+scientific|ˌsaɪənˈtɪfɪk|thuộc khoa học
 chemical|ˈkemɪkl|hóa chất
 physical|ˈfɪzɪkl|thuộc thể chất
 atom|ˈætəm|nguyên tử
@@ -1776,7 +1776,7 @@ pronounce|prəˈnaʊns|phát âm
 noun|naʊn|danh từ
 verb|vɜːb|động từ
 adjective|ˈædʒɪktɪv|tính từ
-plural|ˈplɔːrəl|số nhiều
+plural|ˈplʊərəl|số nhiều
 singular|ˈsɪŋɡjʊlə|số ít
 comparative|kəmˈpærətɪv|so sánh hơn
 superlative|suːˈpɜːlətɪv|so sánh nhất
@@ -1799,7 +1799,7 @@ skate|skeɪt|trượt băng, giày trượt
 skateboarding|ˈskeɪtbɔːdɪŋ|trượt ván
 snowboarding|ˈsnəʊbɔːdɪŋ|trượt ván tuyết
 chess|tʃes|cờ vua
-board game|bɔːd ɡeɪm|trò chơi trên bàn
+board game|ˈbɔːd ɡeɪm|trò chơi trên bàn
 video game|ˈvɪdiəʊ ɡeɪm|trò chơi điện tử
 puzzle|ˈpʌzl|trò chơi ghép hình, câu đố
 racket|ˈrækɪt|vợt
@@ -1824,7 +1824,7 @@ bend|bend|uốn cong, cúi
 shoot|ʃuːt|bắn
 beat|biːt|đánh bại
 leisure|ˈleʒə|thời gian rảnh
-amusement|əˈmjuːsmənt|sự giải trí`],
+amusement|əˈmjuːzmənt|sự giải trí`],
   [2, "Âm nhạc, phim, sách", '🎻', `film|fɪlm|phim
 audience|ˈɔːdiəns|khán giả
 scene|siːn|cảnh
@@ -1840,7 +1840,7 @@ mystery|ˈmɪstəri|điều bí ẩn
 magic|ˈmædʒɪk|phép thuật
 instrument|ˈɪnstrəmənt|nhạc cụ, dụng cụ
 rap|ræp|nhạc rap
-hip hop|hɪp hɒp|nhạc hip hop
+hip hop|ˈhɪp hɒp|nhạc hip hop
 classical music|ˈklæsɪkl ˈmjuːzɪk|nhạc cổ điển
 symphony|ˈsɪmfəni|bản giao hưởng
 harmony|ˈhɑːməni|sự hài hòa
@@ -1850,9 +1850,9 @@ lyric|ˈlɪrɪk|lời bài hát
 musical|ˈmjuːzɪkl|thuộc âm nhạc, nhạc kịch
 disco|ˈdɪskəʊ|nhạc disco
 portrait|ˈpɔːtreɪt|chân dung
-photograph|ˈfəʊtəɡræf|bức ảnh
+photograph|ˈfəʊtəɡrɑːf|bức ảnh
 photography|fəˈtɒɡrəfi|nhiếp ảnh
-creativity|kriːˌeɪˈtɪvəti|sự sáng tạo
+creativity|ˌkriːeɪˈtɪvəti|sự sáng tạo
 imagination|ɪˌmædʒɪˈneɪʃn|trí tưởng tượng
 inspiration|ˌɪnspəˈreɪʃn|nguồn cảm hứng
 masterpiece|ˈmɑːstəpiːs|kiệt tác
@@ -1864,9 +1864,9 @@ digital camera|ˈdɪdʒɪtl ˈkæmrə|máy ảnh số
 software|ˈsɒftweə|phần mềm
 download|ˈdaʊnləʊd|tải xuống
 click|klɪk|nhấp chuột
-online|ˈɒnlaɪn|trực tuyến
+online|ˌɒnˈlaɪn|trực tuyến
 web|web|mạng web
-web page|web peɪdʒ|trang web (một trang)
+web page|ˈweb peɪdʒ|trang web (một trang)
 website|ˈwebsaɪt|trang web
 chat|tʃæt|trò chuyện
 text message|tekst ˈmesɪdʒ|tin nhắn văn bản
@@ -1915,7 +1915,7 @@ military|ˈmɪlɪtəri|thuộc quân đội
 invade|ɪnˈveɪd|xâm lược
 force|fɔːs|lực, ép buộc
 bomb|bɒm|bom
-escape|eˈskeɪp|trốn thoát
+escape|ɪˈskeɪp|trốn thoát
 protect|prəˈtekt|bảo vệ
 rescue|ˈreskjuː|giải cứu
 survive|səˈvaɪv|sống sót
@@ -1944,12 +1944,12 @@ official|əˈfɪʃl|chính thức, quan chức
 private|ˈpraɪvət|riêng tư
 charity|ˈtʃærəti|từ thiện
 pollute|pəˈluːt|gây ô nhiễm
-recycle|rɪˈsaɪkl|tái chế
+recycle|ˌriːˈsaɪkl|tái chế
 energy|ˈenədʒi|năng lượng
 issue|ˈɪʃuː|vấn đề, số báo
 impact|ˈɪmpækt|tác động
 influence|ˈɪnfluəns|ảnh hưởng
-situation|ˌsɪtʃuːˈeɪʃn|tình huống
+situation|ˌsɪtʃuˈeɪʃn|tình huống
 affair|əˈfeə|việc, vụ việc
 equal|ˈiːkwəl|bình đẳng, bằng
 progressive|prəˈɡresɪv|tiến bộ
@@ -1964,7 +1964,7 @@ admit|ədˈmɪt|thừa nhận
 announce|əˈnaʊns|thông báo
 apologize|əˈpɒlədʒaɪz|xin lỗi
 argue|ˈɑːɡjuː|tranh luận
-argument|ˈɑːɡjuːmənt|cuộc tranh cãi
+argument|ˈɑːɡjumənt|cuộc tranh cãi
 blame|bleɪm|đổ lỗi
 complain|kəmˈpleɪn|phàn nàn
 complaint|kəmˈpleɪnt|lời phàn nàn
@@ -2085,7 +2085,7 @@ trick|trɪk|trò lừa, mẹo
 trust|trʌst|tin tưởng
 wander|ˈwɒndə|đi lang thang
 wrap|ræp|gói, bọc
-wake up|weɪk ʌp|thức dậy
+wake up|ˌweɪk ˈʌp|thức dậy
 establish|ɪˈstæblɪʃ|thành lập
 base|beɪs|nền tảng, dựa vào`],
   [2, "Tính từ mô tả", '🌟', `acceptable|əkˈseptəbl|chấp nhận được
@@ -2104,7 +2104,7 @@ entire|ɪnˈtaɪə|toàn bộ
 exact|ɪɡˈzækt|chính xác
 extra|ˈekstrə|thêm
 familiar|fəˈmɪliə|quen thuộc
-fantastic|fɑːnˈtæstɪk|tuyệt vời
+fantastic|fænˈtæstɪk|tuyệt vời
 huge|hjuːdʒ|to lớn
 ideal|aɪˈdɪəl|lý tưởng
 impossible|ɪmˈpɒsəbl|không thể
@@ -2142,7 +2142,7 @@ total|ˈtəʊtl|tổng cộng
 useful|ˈjuːsfl|hữu ích
 usual|ˈjuːʒuəl|thông thường
 various|ˈveəriəs|đa dạng
-well-known|wel nəʊn|nổi tiếng
+well-known|ˌwel ˈnəʊn|nổi tiếng
 worse|wɜːs|tệ hơn
 worst|wɜːst|tệ nhất`],
   [2, "Từ có tiền tố un-", '🚫', `uncertain|ˌʌnˈsɜːtn|không chắc chắn
@@ -2171,7 +2171,7 @@ convenience|kənˈviːniəns|sự tiện lợi
 depth|depθ|chiều sâu
 description|dɪˈskrɪpʃn|sự miêu tả
 detail|ˈdiːteɪl|chi tiết
-difficulty|ˈdɪfɪkʌlti|khó khăn
+difficulty|ˈdɪfɪkəlti|khó khăn
 discovery|dɪˈskʌvəri|sự khám phá
 effort|ˈefət|nỗ lực
 element|ˈelɪmənt|yếu tố
@@ -2192,7 +2192,7 @@ level|ˈlevl|mức, cấp độ
 limit|ˈlɪmɪt|giới hạn
 loss|lɒs|sự mất mát
 mark|mɑːk|dấu, điểm
-object|ˈɒbdʒɪkt|đồ vật
+object|ˈɒbdʒekt|đồ vật
 option|ˈɒpʃn|lựa chọn
 pace|peɪs|nhịp độ
 position|pəˈzɪʃn|vị trí
@@ -2265,8 +2265,8 @@ hug|hʌɡ|ôm
 ID card|ˌaɪˈdiː kɑːd|thẻ căn cước
 inner|ˈɪnə|bên trong
 killer|ˈkɪlə|kẻ giết người
-left-hand|left hænd|bên tay trái
-right-hand|raɪt hænd|bên tay phải
+left-hand|ˌleft ˈhænd|bên tay trái
+right-hand|ˌraɪt ˈhænd|bên tay phải
 logical|ˈlɒdʒɪkl|hợp lý, lô-gic
 notice|ˈnəʊtɪs|để ý, thông báo
 Olympic|əˈlɪmpɪk|thuộc Olympic
@@ -2282,10 +2282,10 @@ otherwise|ˈʌðəwaɪz|nếu không thì
 thus|ðʌs|do đó
 unless|ˌʌnˈles|trừ khi
 whether|ˈweðə|liệu có hay không
-whenever|weˈnevə|bất cứ khi nào
-wherever|weəˈrevə|bất cứ nơi đâu
+whenever|wenˈevə|bất cứ khi nào
+wherever|weərˈevə|bất cứ nơi đâu
 meanwhile|ˈmiːnwaɪl|trong lúc đó
-because of|bɪˈkʌz əv|bởi vì (+ danh từ)
+because of|bɪˈkɒz əv|bởi vì (+ danh từ)
 instead of|ɪnˈsted əv|thay vì
 throughout|θruːˈaʊt|trong khắp, suốt
 underneath|ˌʌndəˈniːθ|bên dưới
@@ -2299,17 +2299,17 @@ alike|əˈlaɪk|giống nhau
 afterwards|ˈɑːftəwədz|sau đó
 eventually|ɪˈventʃuəli|cuối cùng thì
 constantly|ˈkɒnstəntli|liên tục
-primarily|praɪˈmerəli|chủ yếu
+primarily|ˈpraɪmərəli|chủ yếu
 particularly|pəˈtɪkjʊləli|đặc biệt là
 increasingly|ɪnˈkriːsɪŋli|ngày càng
 extensively|ɪkˈstensɪvli|một cách rộng rãi
-supposedly|sʌˈpəʊzɪdli|được cho là
+supposedly|səˈpəʊzɪdli|được cho là
 simultaneously|ˌsɪməlˈteɪniəsli|đồng thời
 sometimes|ˈsʌmtaɪmz|thỉnh thoảng
 sometime|ˈsʌmtaɪm|một lúc nào đó
 somehow|ˈsʌmhaʊ|bằng cách nào đó
 nowhere|ˈnəʊweə|không nơi nào
-versus|ˈvɜːsɪz|đấu với, so với`],
+versus|ˈvɜːsəs|đấu với, so với`],
   [3, "Phân tích & lập luận", '🧮', `analysis|əˈnæləsɪs|sự phân tích
 analyze|ˈænəlaɪz|phân tích
 approach|əˈprəʊtʃ|cách tiếp cận
@@ -2341,7 +2341,7 @@ estimate|ˈestɪmeɪt|ước tính
 evident|ˈevɪdənt|hiển nhiên
 factor|ˈfæktə|nhân tố
 identify|aɪˈdentɪfaɪ|nhận dạng
-incorrect|ɪnkəˈrekt|không chính xác
+incorrect|ˌɪnkəˈrekt|không chính xác
 insight|ˈɪnsaɪt|sự thấu hiểu
 investigation|ɪnˌvestɪˈɡeɪʃn|cuộc điều tra
 judgment|ˈdʒʌdʒmənt|sự phán xét
@@ -2349,9 +2349,9 @@ logic|ˈlɒdʒɪk|lô-gic
 measure|ˈmeʒə|đo lường, biện pháp
 measurement|ˈmeʒəmənt|số đo
 notion|ˈnəʊʃn|khái niệm, ý niệm
-objective|ɒbˈdʒektɪv|mục tiêu, khách quan
+objective|əbˈdʒektɪv|mục tiêu, khách quan
 observation|ɒbzəˈveɪʃn|sự quan sát
-observe|ɒbˈzɜːv|quan sát
+observe|əbˈzɜːv|quan sát
 obvious|ˈɒbviəs|rõ ràng
 perspective|pəˈspektɪv|góc nhìn
 principle|ˈprɪnsɪpl|nguyên tắc
@@ -2383,7 +2383,7 @@ fourth|fɔːθ|thứ tư (thứ tự)
 frequency|ˈfriːkwənsi|tần suất
 frequent|ˈfriːkwənt|thường xuyên
 gallon|ˈɡælən|ga-lông
-graph|ɡræf|đồ thị
+graph|ɡrɑːf|đồ thị
 diagram|ˈdaɪəɡræm|sơ đồ
 height|haɪt|chiều cao
 improvement|ɪmˈpruːvmənt|sự cải thiện
@@ -2397,7 +2397,7 @@ minor|ˈmaɪnə|nhỏ, thứ yếu
 multiple|ˈmʌltɪpl|nhiều
 numerous|ˈnjuːmərəs|rất nhiều
 partial|ˈpɑːʃl|một phần
-per cent|pɜː sent|phần trăm
+per cent|pə ˈsent|phần trăm
 percent|pəˈsent|phần trăm
 proportion|prəˈpɔːʃn|tỉ lệ
 quantity|ˈkwɒntəti|số lượng
@@ -2418,7 +2418,7 @@ vary|ˈveəri|thay đổi, khác nhau
 vast|vɑːst|bao la`],
   [3, "Giáo dục", '🎓', `academic|ˌækəˈdemɪk|thuộc học thuật
 academy|əˈkædəmi|học viện
-arithmetic|əˈrɪθmətɪk|số học
+arithmetic|ˌəˈrɪθmətɪk|số học
 assignment|əˈsaɪnmənt|bài tập được giao
 biology|baɪˈɒlədʒi|sinh học
 biochemistry|ˌbaɪəʊˈkemɪstri|hóa sinh
@@ -2430,15 +2430,15 @@ economics|ˌiːkəˈnɒmɪks|kinh tế học
 mathematics|ˌmæθɪˈmætɪks|toán học
 philosophy|fɪˈlɒsəfi|triết học
 literature|ˈlɪtrɪtʃə|văn học
-curriculum|kʌˈrɪkjʊləm|chương trình học
+curriculum|kəˈrɪkjələm|chương trình học
 diploma|dɪˈpləʊmə|văn bằng
-educate|ˈedʒuːkeɪt|giáo dục (động từ)
-encyclopedia|enˌsaɪkləʊˈpiːdiə|bách khoa toàn thư
-examination|eɡˌzæmɪˈneɪʃn|kỳ thi, sự kiểm tra
+educate|ˈedʒukeɪt|giáo dục (động từ)
+encyclopedia|ɪnˌsaɪkləˈpiːdiə|bách khoa toàn thư
+examination|ɪɡˌzæmɪˈneɪʃn|kỳ thi, sự kiểm tra
 examiner|ɪɡˈzæmɪnə|giám khảo
 freshman|ˈfreʃmən|sinh viên năm nhất
 sophomore|ˈsɒfəmɔː|sinh viên năm hai
-graduation|ˌɡrædjuːˈeɪʃn|lễ tốt nghiệp
+graduation|ˌɡrædʒuˈeɪʃn|lễ tốt nghiệp
 handwriting|ˈhændraɪtɪŋ|chữ viết tay
 highlight|ˈhaɪlaɪt|làm nổi bật
 institute|ˈɪnstɪtjuːt|viện
@@ -2449,7 +2449,7 @@ kindergarten|ˈkɪndəɡɑːtn|trường mẫu giáo
 laboratory|ləˈbɒrətri|phòng thí nghiệm
 lab|læb|phòng thí nghiệm (ngắn gọn)
 lecture|ˈlektʃə|bài giảng
-memorize|ˈmemɔːraɪz|ghi nhớ
+memorize|ˈmeməraɪz|ghi nhớ
 outline|ˈaʊtlaɪn|dàn ý
 preschool|ˈpriːskuːl|trường mầm non
 primary school|ˈpraɪməri skuːl|trường tiểu học
@@ -2470,8 +2470,8 @@ schoolteacher|ˈskuːltiːtʃə|giáo viên phổ thông
 summarize|ˈsʌməraɪz|tóm tắt
 workshop|ˈwɜːkʃɒp|hội thảo, xưởng
 noticeboard|ˈnəʊtɪsbɔːd|bảng thông báo
-trainee|ˈtreɪniː|thực tập sinh`],
-  [3, "Ngôn ngữ & văn bản", '📝', `accent|ˈæksent|giọng (vùng miền)
+trainee|ˌtreɪˈniː|thực tập sinh`],
+  [3, "Ngôn ngữ & văn bản", '📝', `accent|ˈæksənt|giọng (vùng miền)
 alphabet|ˈælfəbet|bảng chữ cái
 adverb|ˈædvɜːb|trạng từ
 pronoun|ˈprəʊnaʊn|đại từ
@@ -2486,9 +2486,9 @@ stem|stem|gốc từ, thân cây
 phrase|freɪz|cụm từ
 phrasal verb|ˌfreɪzl ˈvɜːb|cụm động từ
 modal verb|ˈməʊdl vɜːb|động từ khuyết thiếu
-auxiliary|ɔːkˈsɪliəri|trợ động từ
+auxiliary|ɔːɡˈzɪliəri|trợ động từ
 infinitive|ɪnˈfɪnɪtɪv|động từ nguyên mẫu
-participle|pɑːˈtɪsɪpl|phân từ
+participle|ˈpɑːtɪsɪpl|phân từ
 idiom|ˈɪdiəm|thành ngữ
 proverb|ˈprɒvɜːb|tục ngữ
 slang|slæŋ|tiếng lóng
@@ -2496,7 +2496,7 @@ tense|tens|căng thẳng, thì (ngữ pháp)
 dialog|ˈdaɪəlɒɡ|đoạn hội thoại
 compound|ˈkɒmpaʊnd|từ ghép, hợp chất
 question mark|ˈkwestʃn mɑːk|dấu chấm hỏi
-full stop|fʊl stɒp|dấu chấm (Anh-Anh)
+full stop|ˌfʊl ˈstɒp|dấu chấm (Anh-Anh)
 comma|ˈkɒmə|dấu phẩy
 dot|dɒt|dấu chấm nhỏ
 format|ˈfɔːmæt|định dạng
@@ -2532,7 +2532,7 @@ gossip|ˈɡɒsɪp|chuyện ngồi lê đôi mách
 headline|ˈhedlaɪn|tiêu đề báo
 journal|ˈdʒɜːnəl|tạp chí chuyên ngành
 journalist|ˈdʒɜːnəlɪst|nhà báo
-chat show|tʃæt ʃəʊ|chương trình trò chuyện
+chat show|ˈtʃæt ʃəʊ|chương trình trò chuyện
 soap opera|səʊp ˈɒpərə|phim truyền hình dài tập
 science fiction|ˈsaɪəns ˈfɪkʃn|khoa học viễn tưởng
 novelist|ˈnɒvɪlɪst|tiểu thuyết gia
@@ -2559,10 +2559,10 @@ delete|dɪˈliːt|xóa
 electrical|ɪˈlektrɪkl|thuộc về điện
 electricity|ɪlekˈtrɪsəti|điện
 electron|ɪˈlektrɒn|hạt điện tử
-electronic|ˌelɪkˈtrɒnɪk|điện tử
+electronic|ɪˌlekˈtrɒnɪk|điện tử
 gene|dʒiːn|gen
-genetic|dʒeˈnetɪk|thuộc di truyền
-genetics|dʒeˈnetɪks|di truyền học
+genetic|dʒəˈnetɪk|thuộc di truyền
+genetics|dʒəˈnetɪks|di truyền học
 graphic|ˈɡræfɪk|đồ họa
 innovation|ˌɪnəˈveɪʃn|sự đổi mới
 innovator|ˈɪnəveɪtə|người đổi mới
@@ -2630,15 +2630,15 @@ dioxide|daɪˈɒksaɪd|đi-ô-xít
 dirt|dɜːt|đất, bụi bẩn
 drought|draʊt|hạn hán
 dusty|ˈdʌsti|đầy bụi
-ecological|ˌekəˈlɒdʒɪkl|thuộc sinh thái
-ecology|eˈkɒlədʒi|sinh thái học
+ecological|ˌiːkəˈlɒdʒɪkl|thuộc sinh thái
+ecology|iˈkɒlədʒi|sinh thái học
 ecosystem|ˈiːkəʊsɪstəm|hệ sinh thái
 endanger|ɪnˈdeɪndʒə|gây nguy hiểm
-environmental|enˌvaɪrənˈmentl|thuộc môi trường
-environmentalist|enˌvaɪrənˈmentəlɪst|nhà hoạt động môi trường
+environmental|ɪnˌvaɪrənˈmentl|thuộc môi trường
+environmentalist|ɪnˌvaɪrənˈmentəlɪst|nhà hoạt động môi trường
 extinct|ɪkˈstɪŋkt|tuyệt chủng
 extinction|ɪkˈstɪŋkʃn|sự tuyệt chủng
-farmland|ˈfɑːmlənd|đất nông nghiệp
+farmland|ˈfɑːmlænd|đất nông nghiệp
 flow|fləʊ|dòng chảy
 frost|frɒst|sương giá
 frozen|ˈfrəʊzn|đông cứng, đông lạnh
@@ -2648,8 +2648,8 @@ habitat|ˈhæbɪtæt|môi trường sống
 horizon|həˈraɪzn|chân trời
 humid|ˈhjuːmɪd|ẩm
 humidity|hjuːˈmɪdəti|độ ẩm
-hurricane|ˈhʌrɪkeɪn|bão lớn
-isle|ˈaɪəl|hòn đảo nhỏ
+hurricane|ˈhʌrɪkən|bão lớn
+isle|aɪl|hòn đảo nhỏ
 leak|liːk|rò rỉ
 marine|məˈriːn|thuộc biển
 marsh|mɑːʃ|đầm lầy
@@ -2662,8 +2662,8 @@ mud|mʌd|bùn
 polar|ˈpəʊlə|thuộc địa cực
 pollutant|pəˈluːtənt|chất gây ô nhiễm
 pond|pɒnd|cái ao
-preservation|prɪsəˈveɪʃn|sự gìn giữ
-preserve|prɪˈsɜːv|gìn giữ
+preservation|ˌprezəˈveɪʃn|sự gìn giữ
+preserve|prɪˈzɜːv|gìn giữ
 rainfall|ˈreɪnfɔːl|lượng mưa
 rainforest|ˈreɪnfɒrɪst|rừng mưa nhiệt đới
 reef|riːf|rạn san hô
@@ -2728,19 +2728,19 @@ cashpoint|ˈkæʃpɔɪnt|máy rút tiền
 checkout|ˈtʃekaʊt|quầy thanh toán
 commercial|kəˈmɜːʃl|thuộc thương mại
 consume|kənˈsuːm|tiêu thụ
-consumer|kənˈsuːmə|người tiêu dùng
+consumer|kənˈsjuːmə|người tiêu dùng
 consumption|kənˈsʌmpʃn|sự tiêu thụ
 currency|ˈkʌrənsi|tiền tệ
 dealer|ˈdiːlə|người buôn bán
 delivery|dɪˈlɪvəri|sự giao hàng
 deliver|dɪˈlɪvə|giao hàng
 demand|dɪˈmɑːnd|nhu cầu, đòi hỏi
-distribute|ˈdɪstrɪbjuːt|phân phối
+distribute|dɪˈstrɪbjuːt|phân phối
 distribution|ˌdɪstrɪˈbjuːʃn|sự phân phối
-duty-free|ˈdjuːti friː|miễn thuế
+duty-free|ˌdjuːti ˈfriː|miễn thuế
 economic|ˌiːkəˈnɒmɪk|thuộc kinh tế
 economy|ɪˈkɒnəmi|nền kinh tế
-exchange rate|eksˈtʃeɪndʒ reɪt|tỉ giá hối đoái
+exchange rate|ɪksˈtʃeɪndʒ reɪt|tỉ giá hối đoái
 expense|ɪkˈspens|chi phí
 finance|ˈfaɪnæns|tài chính
 financial|faɪˈnænʃl|thuộc tài chính
@@ -2748,7 +2748,7 @@ fund|fʌnd|quỹ
 gain|ɡeɪn|đạt được, lợi ích
 grant|ɡrɑːnt|khoản trợ cấp, ban cho
 industrial|ɪnˈdʌstriəl|thuộc công nghiệp
-insurance|ɪnˈʃɔːrəns|bảo hiểm
+insurance|ɪnˈʃʊərəns|bảo hiểm
 invest|ɪnˈvest|đầu tư
 lottery|ˈlɒtəri|xổ số
 luxury|ˈlʌkʃəri|sự xa xỉ
@@ -2761,7 +2761,7 @@ possess|pəˈzes|sở hữu
 possession|pəˈzeʃn|tài sản
 poverty|ˈpɒvəti|sự nghèo đói
 property|ˈprɒpəti|tài sản, bất động sản
-prosperity|prəˈsperəti|sự thịnh vượng
+prosperity|prɒˈsperəti|sự thịnh vượng
 prosperous|ˈprɒspərəs|thịnh vượng
 repay|rɪˈpeɪ|trả lại (nợ)
 retail|ˈriːteɪl|bán lẻ
@@ -2770,7 +2770,7 @@ second-hand|ˌsekənd ˈhænd|đồ cũ, đã qua sử dụng
 shopper|ˈʃɒpə|người mua sắm
 valuable|ˈvæljuəbl|có giá trị
 warranty|ˈwɒrənti|bảo hành
-guarantee|ˌɡærɑːnˈtiː|bảo đảm`],
+guarantee|ˌɡærənˈtiː|bảo đảm`],
   [3, "Công việc", '💼', `accountant|əˈkaʊntənt|kế toán
 agenda|əˈdʒendə|chương trình họp
 application|ˌæplɪˈkeɪʃn|đơn xin, ứng dụng
@@ -2796,8 +2796,8 @@ employment|ɪmˈplɔɪmənt|việc làm
 entertainer|ˌentəˈteɪnə|nghệ sĩ giải trí
 farming|ˈfɑːmɪŋ|nghề nông
 firefighter|ˈfaɪəfaɪtə|lính cứu hỏa
-full-time|fʊl taɪm|toàn thời gian
-part-time|pɑːt taɪm|bán thời gian
+full-time|ˌfʊl ˈtaɪm|toàn thời gian
+part-time|ˌpɑːt ˈtaɪm|bán thời gian
 groom|ɡruːm|chú rể
 hairdresser|ˈheədresə|thợ làm tóc
 historian|hɪˈstɔːriən|nhà sử học
@@ -2826,7 +2826,7 @@ surgeon|ˈsɜːdʒn|bác sĩ phẫu thuật
 tailor|ˈteɪlə|thợ may
 technician|tekˈnɪʃn|kỹ thuật viên
 travel agent|ˈtrævl ˈeɪdʒənt|đại lý du lịch
-unemployed|ˌʌnemˈplɔɪd|thất nghiệp
+unemployed|ˌʌnɪmˈplɔɪd|thất nghiệp
 vacancy|ˈveɪkənsi|chỗ trống, vị trí tuyển
 vet|vet|bác sĩ thú y
 volunteer|ˌvɒlənˈtɪə|tình nguyện viên
@@ -2849,7 +2849,7 @@ bump|bʌmp|vết sưng, va phải
 cancer|ˈkænsə|ung thư
 capsule|ˈkæpsjuːl|viên con nhộng
 cough|kɒf|ho
-cure|kjɔː|chữa khỏi
+cure|kjʊə|chữa khỏi
 deaf|def|điếc
 disability|ˌdɪsəˈbɪləti|khuyết tật
 disease|dɪˈziːz|bệnh
@@ -2919,7 +2919,7 @@ wrist|rɪst|cổ tay
 waist|weɪst|eo
 middle-aged|ˌmɪdl ˈeɪdʒd|trung niên
 stylish|ˈstaɪlɪʃ|sành điệu
-well-dressed|wel drest|ăn mặc đẹp
+well-dressed|ˌwel ˈdrest|ăn mặc đẹp
 gorgeous|ˈɡɔːdʒəs|lộng lẫy
 graceful|ˈɡreɪsfl|duyên dáng
 adorable|əˈdɔːrəbl|đáng yêu
@@ -2930,7 +2930,7 @@ bracelet|ˈbreɪslət|vòng tay
 collar|ˈkɒlə|cổ áo
 garment|ˈɡɑːmənt|quần áo (trang trọng)
 gown|ɡaʊn|áo choàng, váy dài
-handkerchief|ˈhændkətʃiːf|khăn tay
+handkerchief|ˈhæŋkətʃɪf|khăn tay
 helmet|ˈhelmɪt|mũ bảo hiểm
 jewel|ˈdʒuəl|đá quý
 jumper|ˈdʒʌmpə|áo len chui đầu
@@ -2941,11 +2941,11 @@ silk|sɪlk|lụa
 sleeve|sliːv|tay áo
 sweatshirt|ˈswetʃɜːt|áo nỉ
 tracksuit|ˈtræksuːt|bộ đồ thể thao
-underpants|ˌʌndəˈpɑːnts|quần lót
+underpants|ˈʌndəpænts|quần lót
 wristwatch|ˈrɪstwɒtʃ|đồng hồ đeo tay
 stripe|straɪp|kẻ sọc
 knit|nɪt|đan len
-dress up|dres ʌp|ăn diện
+dress up|ˌdres ˈʌp|ăn diện
 undress|ˌʌnˈdres|cởi quần áo
 worn|wɔːn|mòn, cũ
 razor|ˈreɪzə|dao cạo
@@ -2959,10 +2959,10 @@ bitter|ˈbɪtə|đắng
 blend|blend|pha trộn
 broccoli|ˈbrɒkəli|bông cải xanh
 cabbage|ˈkæbɪdʒ|bắp cải
-chewing gum|ˈtʃjuːɪŋ ɡʌm|kẹo cao su
+chewing gum|ˈtʃuːɪŋ ɡʌm|kẹo cao su
 chop|tʃɒp|chặt, thái
 cod|kɒd|cá tuyết
-courgette|kɜːˈdʒet|bí ngòi
+courgette|kɔːˈʒet|bí ngòi
 cucumber|ˈkjuːkʌmbə|dưa chuột
 feast|fiːst|bữa tiệc lớn
 flavor|ˈfleɪvə|hương vị
@@ -2989,7 +2989,7 @@ peanut|ˈpiːnʌt|đậu phộng
 pie|paɪ|bánh nướng nhân
 popcorn|ˈpɒpkɔːn|bỏng ngô
 pork|pɔːk|thịt lợn
-raspberry|ˈrɑːsbəri|quả mâm xôi
+raspberry|ˈrɑːzbəri|quả mâm xôi
 refreshments|rɪˈfreʃmənts|đồ ăn nhẹ
 ripe|raɪp|chín
 rotten|ˈrɒtn|thối, hỏng
@@ -3006,7 +3006,7 @@ tasty|ˈteɪsti|ngon
 alcohol|ˈælkəhɒl|rượu cồn
 alcoholic|ˌælkəˈhɒlɪk|có cồn
 pub|pʌb|quán rượu
-canteen|kɑːnˈtiːn|nhà ăn
+canteen|kænˈtiːn|nhà ăn
 appetite|ˈæpɪtaɪt|sự thèm ăn
 starve|stɑːv|chết đói
 powder|ˈpaʊdə|bột`],
@@ -3023,8 +3023,8 @@ dishwasher|ˈdɪʃwɒʃə|máy rửa bát
 dustbin|ˈdʌstbɪn|thùng rác
 bin|bɪn|thùng rác (ngắn gọn)
 duvet|ˈduːveɪ|chăn bông
-first floor|fɜːst flɔː|tầng một (Anh), tầng trệt (Mỹ)
-ground floor|ɡraʊnd flɔː|tầng trệt
+first floor|ˌfɜːst ˈflɔː|tầng một (Anh), tầng trệt (Mỹ)
+ground floor|ˌɡraʊnd ˈflɔː|tầng trệt
 furnish|ˈfɜːnɪʃ|trang bị nội thất
 heater|ˈhiːtə|máy sưởi
 household|ˈhaʊshəʊld|hộ gia đình
@@ -3099,12 +3099,12 @@ baggage|ˈbæɡɪdʒ|hành lý (Anh-Mỹ)
 bound|baʊnd|đi đến, bị buộc
 campsite|ˈkæmpsaɪt|khu cắm trại
 carriage|ˈkærɪdʒ|toa tàu, cỗ xe
-check-in desk|tʃek ɪn desk|quầy làm thủ tục
+check-in desk|ˈtʃek ɪn desk|quầy làm thủ tục
 crossroads|ˈkrɒsrəʊdz|ngã tư
 customs|ˈkʌstəmz|hải quan
 destination|ˌdestɪˈneɪʃn|điểm đến
 district|ˈdɪstrɪkt|quận, huyện
-exploration|eksplɔːˈreɪʃn|sự thám hiểm
+exploration|ˌekspləˈreɪʃn|sự thám hiểm
 fire station|ˈfaɪə ˈsteɪʃn|trạm cứu hỏa
 harbor|ˈhɑːbə|bến cảng
 port|pɔːt|cảng
@@ -3113,7 +3113,7 @@ lodge|lɒdʒ|nhà nghỉ
 monument|ˈmɒnjuːmənt|tượng đài
 mount|maʊnt|núi, leo lên
 motorcycle|ˈməʊtəsaɪkl|xe mô tô
-nearby|nɪəˈbaɪ|gần đó
+nearby|ˌnɪəˈbaɪ|gần đó
 railway|ˈreɪlweɪ|đường sắt
 railroad|ˈreɪlrəʊd|đường sắt (Anh-Mỹ)
 resort|rɪˈzɔːt|khu nghỉ dưỡng
@@ -3124,12 +3124,12 @@ scenic|ˈsiːnɪk|có cảnh đẹp
 sidewalk|ˈsaɪdwɔːk|vỉa hè (Anh-Mỹ)
 signpost|ˈsaɪnpəʊst|biển chỉ đường
 skyscraper|ˈskaɪskreɪpə|tòa nhà chọc trời
-submarine|ˈsʌbməriːn|tàu ngầm
+submarine|ˌsʌbməˈriːn|tàu ngầm
 suburb|ˈsʌbɜːb|ngoại ô
 takeoff|ˈteɪkɒf|sự cất cánh
 traffic jam|ˈtræfɪk dʒæm|tắc đường
 trail|treɪl|đường mòn
-transportation|trænspɔːˈteɪʃn|sự vận chuyển
+transportation|ˌtrænspɔːˈteɪʃn|sự vận chuyển
 van|væn|xe tải nhỏ
 lorry|ˈlɒri|xe tải (Anh-Anh)
 visa|ˈviːzə|thị thực
@@ -3141,14 +3141,14 @@ eastern|ˈiːstn|phía đông (tính từ)
 southern|ˈsʌðən|phía nam (tính từ)
 western|ˈwestn|phía tây (tính từ)
 northeast|ˈnɔːθiːst|đông bắc
-northwest|nɔːˈθwest|tây bắc
+northwest|ˌnɔːθˈwest|tây bắc
 southeast|ˈsaʊθiːst|đông nam
-southwest|saʊˈθwest|tây nam
+southwest|ˌsaʊθˈwest|tây nam
 location|ləʊˈkeɪʃn|địa điểm
 locate|ləʊˈkeɪt|xác định vị trí
 motorist|ˈməʊtərɪst|người lái xe
 overnight|ˌəʊvəˈnaɪt|qua đêm
-jet lag|dʒet læɡ|lệch múi giờ`],
+jet lag|ˈdʒet læɡ|lệch múi giờ`],
   [3, "Thể thao & giải trí", '🏅', `athletic|æθˈletɪk|thuộc điền kinh, khỏe khoắn
 balance|ˈbæləns|thăng bằng
 bet|bet|cá cược
@@ -3162,7 +3162,7 @@ extreme sports|ɪkˈstriːm spɔːts|thể thao mạo hiểm
 goalkeeper|ˈɡəʊlkiːpə|thủ môn
 golfer|ˈɡɒlfə|người chơi gôn
 gym|dʒɪm|phòng tập
-gymnastics|dʒɪmˈnɑːstɪks|thể dục dụng cụ
+gymnastics|dʒɪmˈnæstɪks|thể dục dụng cụ
 handball|ˈhændbɔːl|bóng ném
 ice hockey|aɪs ˈhɒki|khúc côn cầu trên băng
 ice skating|aɪs ˈskeɪtɪŋ|trượt băng
@@ -3178,7 +3178,7 @@ snowboard|ˈsnəʊbɔːd|ván trượt tuyết
 spectator|spekˈteɪtə|khán giả (thể thao)
 sportsmanship|ˈspɔːtsmənʃɪp|tinh thần thể thao
 swimmer|ˈswɪmə|người bơi
-tournament|ˈtɔːnəmənt|giải đấu
+tournament|ˈtʊənəmənt|giải đấu
 triumph|ˈtraɪʌmf|chiến thắng lớn
 victory|ˈvɪktəri|chiến thắng
 windsurfing|ˈwɪndsɜːfɪŋ|lướt ván buồm
@@ -3206,7 +3206,7 @@ empire|ˈempaɪə|đế chế
 epic|ˈepɪk|sử thi, hoành tráng
 era|ˈɪərə|kỷ nguyên
 fable|ˈfeɪbl|truyện ngụ ngôn
-fantasy|ˈfɑːntəsi|ảo tưởng, thể loại kỳ ảo
+fantasy|ˈfæntəsi|ảo tưởng, thể loại kỳ ảo
 fairy tale|ˈfeəri teɪl|truyện cổ tích
 graphics|ˈɡræfɪks|đồ họa (danh từ)
 guitarist|ɡɪˈtɑːrɪst|nghệ sĩ ghi-ta
@@ -3218,8 +3218,8 @@ jazz|dʒæz|nhạc jazz
 legend|ˈledʒənd|huyền thoại
 monster|ˈmɒnstə|quái vật
 myth|mɪθ|thần thoại, lầm tưởng
-orchestra|ˈɔːkestrə|dàn nhạc
-phantom|ˈfɑːntəm|bóng ma
+orchestra|ˈɔːkɪstrə|dàn nhạc
+phantom|ˈfæntəm|bóng ma
 phoenix|ˈfiːnɪks|phượng hoàng
 plot|plɒt|cốt truyện
 primitive|ˈprɪmɪtɪv|nguyên thủy
@@ -3234,7 +3234,7 @@ witch|wɪtʃ|phù thủy (nữ)
 idol|ˈaɪdl|thần tượng
 rhyme|raɪm|vần`],
   [3, "Pháp luật & tội phạm", '⚖️', `accuse|əˈkjuːz|buộc tội
-authority|əˈθɒrəti|chính quyền, thẩm quyền
+authority|ɔːˈθɒrəti|chính quyền, thẩm quyền
 burglar|ˈbɜːɡlə|kẻ trộm đột nhập
 criminal|ˈkrɪmɪnəl|tội phạm
 damage|ˈdæmɪdʒ|thiệt hại
@@ -3253,7 +3253,7 @@ offense|əˈfens|hành vi phạm tội
 offensive|əˈfensɪv|xúc phạm
 permit|pəˈmɪt|cho phép, giấy phép
 prisoner|ˈprɪzənə|tù nhân
-prohibition|prəhɪˈbɪʃn|sự cấm đoán
+prohibition|ˌprəʊɪˈbɪʃn|sự cấm đoán
 protective|prəˈtektɪv|bảo vệ (tính từ)
 protection|prəˈtekʃn|sự bảo vệ
 punish|ˈpʌnɪʃ|trừng phạt
@@ -3262,8 +3262,8 @@ regulation|ˌreɡjuːˈleɪʃn|quy định
 restrict|rɪˈstrɪkt|hạn chế
 safeguard|ˈseɪfɡɑːd|biện pháp bảo vệ
 safety|ˈseɪfti|sự an toàn
-security|sɪˈkjɔːrəti|an ninh
-secure|sɪˈkjɔː|an toàn, bảo đảm
+security|sɪˈkjʊərəti|an ninh
+secure|sɪˈkjʊə|an toàn, bảo đảm
 sheriff|ˈʃerɪf|cảnh sát trưởng
 shoplifting|ˈʃɒplɪftɪŋ|trộm đồ cửa hàng
 suspect|səˈspekt|nghi phạm, nghi ngờ
@@ -3278,7 +3278,7 @@ detect|dɪˈtekt|phát hiện
 outlaw|ˈaʊtlɔː|kẻ ngoài vòng pháp luật
 patrol|pəˈtrəʊl|tuần tra
 privacy|ˈprɪvəsi|sự riêng tư`],
-  [3, "Chính trị & chiến tranh", '🪖', `air force|eə fɔːs|không quân
+  [3, "Chính trị & chiến tranh", '🪖', `air force|ˈeə fɔːs|không quân
 army|ˈɑːmi|quân đội
 battle|ˈbætl|trận chiến
 civil|ˈsɪvl|dân sự
@@ -3286,7 +3286,7 @@ citizenship|ˈsɪtɪzənʃɪp|quyền công dân
 colony|ˈkɒləni|thuộc địa
 command|kəˈmɑːnd|ra lệnh, chỉ huy
 conflict|ˈkɒnflɪkt|xung đột
-conquer|ˈkɒnkə|chinh phục
+conquer|ˈkɒŋkə|chinh phục
 constitution|ˌkɒnstɪˈtjuːʃn|hiến pháp
 council|ˈkaʊnsl|hội đồng
 county|ˈkaʊnti|hạt (đơn vị hành chính)
@@ -3332,7 +3332,7 @@ assist|əˈsɪst|hỗ trợ
 assistance|əˈsɪstəns|sự hỗ trợ
 ceremony|ˈserɪməni|nghi lễ
 civilian|sɪˈvɪliən|thường dân
-contribute|ˈkɒntrɪbjuːt|đóng góp
+contribute|kənˈtrɪbjuːt|đóng góp
 contribution|ˌkɒntrɪˈbjuːʃn|sự đóng góp
 cultural|ˈkʌltʃərəl|thuộc văn hóa
 discrimination|dɪˌskrɪmɪˈneɪʃn|sự phân biệt đối xử
@@ -3352,9 +3352,9 @@ immigrant|ˈɪmɪɡrənt|người nhập cư
 immigrate|ˈɪmɪɡreɪt|nhập cư
 individual|ˌɪndɪˈvɪdʒuəl|cá nhân, riêng lẻ
 inhabitant|ɪnˈhæbɪtənt|cư dân
-mankind|mæŋˈkaɪnd|loài người
+mankind|ˌmænˈkaɪnd|loài người
 marriage|ˈmærɪdʒ|hôn nhân
-motherland|ˈmʌðələnd|tổ quốc
+motherland|ˈmʌðəlænd|tổ quốc
 mourn|mɔːn|than khóc
 multicultural|ˌmʌltɪˈkʌltʃərəl|đa văn hóa
 neighborhood|ˈneɪbəhʊd|khu phố
@@ -3365,7 +3365,7 @@ participant|pɑːˈtɪsɪpənt|người tham gia
 participate|pɑːˈtɪsɪpeɪt|tham dự
 prejudice|ˈpredʒuːdɪs|định kiến
 racial|ˈreɪʃl|thuộc chủng tộc
-refugee|ˈrefjuːdʒiː|người tị nạn
+refugee|ˌrefjuˈdʒiː|người tị nạn
 religious|rɪˈlɪdʒəs|thuộc tôn giáo
 representative|ˌreprɪˈzentətɪv|người đại diện
 reputation|ˌrepjuːˈteɪʃn|danh tiếng
@@ -3412,7 +3412,7 @@ handshake|ˈhændʃeɪk|cái bắt tay
 betray|bɪˈtreɪ|phản bội`],
   [3, "Cảm xúc tích cực", '🥰', `amazed|əˈmeɪzd|kinh ngạc
 amazing|əˈmeɪzɪŋ|đáng kinh ngạc
-amusing|əˈmjuːsɪŋ|thú vị, buồn cười
+amusing|əˈmjuːzɪŋ|thú vị, buồn cười
 awesome|ˈɔːsəm|tuyệt vời
 blessed|ˈblesɪd|may mắn
 bless|bles|ban phước
@@ -3425,9 +3425,9 @@ desire|dɪˈzaɪə|khao khát
 eager|ˈiːɡə|háo hức
 ecstasy|ˈekstəsi|sự ngây ngất
 enjoyable|ɪnˈdʒɔɪəbl|thú vị
-enthusiasm|enθˈjuːzɪæzəm|sự nhiệt tình
-enthusiast|enθˈjuːzɪæst|người đam mê
-enthusiastic|enθˌjuːzɪˈæstɪk|nhiệt tình
+enthusiasm|ɪnˈθjuːziæzəm|sự nhiệt tình
+enthusiast|ɪnˈθjuːziæst|người đam mê
+enthusiastic|ɪnˌθjuːziˈæstɪk|nhiệt tình
 excitement|ɪkˈsaɪtmənt|sự phấn khích
 fascinate|ˈfæsɪneɪt|mê hoặc
 festive|ˈfestɪv|thuộc lễ hội
@@ -3487,7 +3487,7 @@ frustration|frʌˈstreɪʃn|sự thất vọng, bực bội
 fuss|fʌs|sự làm ầm ĩ
 grief|ɡriːf|nỗi đau buồn
 helpless|ˈhelpləs|bất lực
-hesitate|ˈhesɪteɪt|do dự
+hesitate|ˈhezɪteɪt|do dự
 homesick|ˈhəʊmsɪk|nhớ nhà
 hopeless|ˈhəʊpləs|vô vọng
 horrify|ˈhɒrɪfaɪ|làm kinh hãi
@@ -3528,7 +3528,7 @@ competent|ˈkɒmpɪtənt|có năng lực
 competitive|kəmˈpetɪtɪv|cạnh tranh
 conscious|ˈkɒnʃəs|có ý thức
 considerate|kənˈsɪdərət|chu đáo
-courageous|kʌˈreɪdʒəs|can đảm
+courageous|kəˈreɪdʒəs|can đảm
 courteous|ˈkɜːtiəs|nhã nhặn
 cruel|ˈkruəl|độc ác
 cunning|ˈkʌnɪŋ|xảo quyệt
@@ -3538,22 +3538,22 @@ diligent|ˈdɪlɪdʒənt|siêng năng
 dramatic|drəˈmætɪk|kịch tính
 dull|dʌl|tẻ nhạt, cùn
 earnest|ˈɜːnəst|nghiêm túc, tha thiết
-easygoing|iːˈzɪɡəʊɪŋ|dễ tính
+easygoing|ˌiːziˈɡəʊɪŋ|dễ tính
 efficient|ɪˈfɪʃənt|hiệu quả
 foolish|ˈfuːlɪʃ|dại dột
 generous|ˈdʒenərəs|hào phóng
 hard-working|hɑːd ˈwɜːkɪŋ|chăm chỉ
 honesty|ˈɒnɪsti|sự trung thực
 imaginative|ɪˈmædʒɪnətɪv|giàu trí tưởng tượng
-impolite|ɪmpəˈlaɪt|bất lịch sự
+impolite|ˌɪmpəˈlaɪt|bất lịch sự
 insane|ɪnˈseɪn|điên rồ
 liar|ˈlaɪə|kẻ nói dối
-mature|məˈtʃɔː|trưởng thành
+mature|məˈtʃʊə|trưởng thành
 merciful|ˈmɜːsɪfl|nhân từ
 moral|ˈmɒrəl|thuộc đạo đức
 naughty|ˈnɔːti|nghịch ngợm
 optimistic|ˌɒptɪˈmɪstɪk|lạc quan
-passive|ˈpɑːsɪv|thụ động
+passive|ˈpæsɪv|thụ động
 patience|ˈpeɪʃəns|sự kiên nhẫn
 respectable|rɪˈspektəbl|đáng kính
 selfish|ˈselfɪʃ|ích kỷ
@@ -3575,7 +3575,7 @@ virtue|ˈvɜːtʃuː|đức tính`],
   [3, "Tư duy & tinh thần", '🧘', `acknowledge|əkˈnɒlɪdʒ|thừa nhận, ghi nhận
 aware|əˈweə|nhận thức được
 awareness|əˈweənəs|sự nhận thức
-bear in mind|beə ɪn maɪnd|ghi nhớ
+bear in mind|ˌbeər ɪn ˈmaɪnd|ghi nhớ
 common sense|ˈkɒmən sens|lẽ thường
 concentration|ˌkɒnsənˈtreɪʃn|sự tập trung
 devotion|dɪˈvəʊʃn|sự tận tâm
@@ -3593,13 +3593,13 @@ interpret|ɪnˈtɜːprɪt|diễn giải, phiên dịch
 miracle|ˈmɪrəkl|phép màu
 miraculous|mɪˈrækjʊləs|kỳ diệu
 mislead|mɪˈsliːd|làm hiểu lầm
-misunderstanding|mɪˌsʌndəˈstændɪŋ|sự hiểu lầm
+misunderstanding|ˌmɪsʌndəˈstændɪŋ|sự hiểu lầm
 nonsense|ˈnɒnsəns|điều vô nghĩa
 paradise|ˈpærədaɪs|thiên đường
 perceive|pəˈsiːv|nhận thấy
 prayer|preə|lời cầu nguyện
 psychological|saɪkəˈlɒdʒɪkl|thuộc tâm lý
-realistic|rɪəˈlɪstɪk|thực tế
+realistic|ˌrɪəˈlɪstɪk|thực tế
 reality|rɪˈæləti|thực tại
 recall|rɪˈkɔːl|nhớ lại
 regard|rɪˈɡɑːd|xem như
@@ -3608,36 +3608,36 @@ sacred|ˈseɪkrəd|thiêng liêng (tôn giáo)
 spiritual|ˈspɪrɪtʃuəl|thuộc tâm linh
 spirit|ˈspɪrɪt|tinh thần
 subconscious|sʌbˈkɒnʃəs|tiềm thức
-suppose|sʌˈpəʊz|cho là
+suppose|səˈpəʊz|cho là
 superstition|ˌsuːpəˈstɪʃn|mê tín
 vision|ˈvɪʒn|tầm nhìn
 willing|ˈwɪlɪŋ|sẵn lòng
 willingness|ˈwɪlɪŋnəs|sự sẵn lòng
-hesitation|ˌhesɪˈteɪʃn|sự do dự
+hesitation|ˌhezɪˈteɪʃn|sự do dự
 goddess|ˈɡɒdes|nữ thần
-monk|mʌnk|nhà sư
+monk|mʌŋk|nhà sư
 devil|ˈdevl|ác quỷ
 evil|ˈiːvl|xấu xa
 bishop|ˈbɪʃəp|giám mục`],
   [3, "Động từ 1: A–C", '🅰️', `abandon|əˈbændn|bỏ rơi
-absorb|əbˈsɔːb|hấp thụ
+absorb|əbˈzɔːb|hấp thụ
 accompany|əˈkʌmpəni|đi cùng
-accomplish|əˈkɒmplɪʃ|hoàn thành (thành tựu)
+accomplish|əˈkʌmplɪʃ|hoàn thành (thành tựu)
 accustom|əˈkʌstəm|làm quen
 achievement|əˈtʃiːvmənt|thành tựu
 acquire|əˈkwaɪə|giành được, tiếp thu
 adapt|əˈdæpt|thích nghi
-advance|ədˈvæns|tiến bộ, tiến lên
+advance|ədˈvɑːns|tiến bộ, tiến lên
 aim|eɪm|nhắm, mục tiêu
 alter|ˈɒltə|thay đổi, sửa
-amuse|əˈmjuːs|làm vui
+amuse|əˈmjuːz|làm vui
 appeal|əˈpiːl|hấp dẫn, kêu gọi
 approve|əˈpruːv|chấp thuận
 approval|əˈpruːvl|sự chấp thuận
 arise|əˈraɪz|nảy sinh
 assign|əˈsaɪn|phân công
 associate|əˈsəʊsieɪt|liên kết
-assure|əʃˈjɔː|cam đoan
+assure|əˈʃʊə|cam đoan
 attach|əˈtætʃ|đính kèm
 attachment|əˈtætʃmənt|tệp đính kèm, sự gắn bó
 attain|əˈteɪn|đạt tới
@@ -3691,7 +3691,7 @@ devote|dɪˈvəʊt|cống hiến (thời gian)
 disable|dɪˈseɪbl|vô hiệu hóa
 disagreement|ˌdɪsəˈɡriːmənt|sự bất đồng
 disturbance|dɪˈstɜːbəns|sự xáo trộn
-dissolve|dɪˈsɒlv|hòa tan
+dissolve|dɪˈzɒlv|hòa tan
 dominate|ˈdɒmɪneɪt|thống trị
 doze|dəʊz|ngủ gật
 drown|draʊn|chết đuối
@@ -3700,13 +3700,13 @@ eliminate|ɪˈlɪmɪneɪt|loại bỏ
 emerge|ɪˈmɜːdʒ|xuất hiện, nổi lên
 emphasis|ˈemfəsɪs|sự nhấn mạnh
 emphasize|ˈemfəsaɪz|nhấn mạnh
-enable|eˈneɪbl|làm cho có thể
+enable|ɪˈneɪbl|làm cho có thể
 enclose|ɪnˈkləʊz|gửi kèm, vây quanh
 encounter|ɪnˈkaʊntə|chạm trán
 encouragement|ɪnˈkʌrɪdʒmənt|sự khuyến khích
-endure|ɪnˈdjɔː|chịu đựng (lâu dài)
+endure|ɪnˈdjʊə|chịu đựng (lâu dài)
 enrich|ɪnˈrɪtʃ|làm phong phú
-ensure|ɪnˈʃɔː|đảm bảo
+ensure|ɪnˈʃʊə|đảm bảo
 evolve|ɪˈvɒlv|tiến hóa
 exceed|ɪkˈsiːd|vượt quá (mức)
 execute|ˈeksɪkjuːt|thực thi
@@ -3745,9 +3745,9 @@ insist|ɪnˈsɪst|khăng khăng
 instruct|ɪnˈstrʌkt|hướng dẫn, chỉ thị
 interact|ˌɪntəˈrækt|tương tác
 interaction|ˌɪntəˈrækʃn|sự tương tác
-interrupt|ˈɪntərʌpt|ngắt lời
+interrupt|ˌɪntəˈrʌpt|ngắt lời
 introduction|ˌɪntrəˈdʌkʃn|sự giới thiệu
-invitation|ɪnvɪˈteɪʃn|lời mời
+invitation|ˌɪnvɪˈteɪʃn|lời mời
 involve|ɪnˈvɒlv|liên quan, bao gồm
 isolate|ˈaɪsəleɪt|cô lập
 isolation|ˌaɪsəˈleɪʃn|sự cô lập
@@ -3762,7 +3762,7 @@ movement|ˈmuːvmənt|sự chuyển động, phong trào
 negotiate|nɪˈɡəʊʃɪeɪt|đàm phán
 negotiation|nɪˌɡəʊʃɪˈeɪʃn|cuộc đàm phán
 nod|nɒd|gật đầu
-obtain|ɒbˈteɪn|có được
+obtain|əbˈteɪn|có được
 occupy|ˈɒkjʊpaɪ|chiếm giữ
 occur|əˈkɜː|xảy ra (trang trọng)
 oppress|əˈpres|áp bức
@@ -3778,7 +3778,7 @@ proclaim|prəˈkleɪm|công bố
 progress|ˈprəʊɡres|sự tiến bộ
 proposal|prəˈpəʊzl|đề xuất
 propose|prəˈpəʊz|đề xuất (động từ), cầu hôn
-purify|ˈpjʊrɪfaɪ|thanh lọc
+purify|ˈpjʊərɪfaɪ|thanh lọc
 nap|næp|giấc ngủ ngắn
 peel|piːl|gọt vỏ
 kneel|niːl|quỳ gối`],
@@ -3787,7 +3787,7 @@ reaction|rɪˈækʃn|sự phản ứng
 rebuild|rɪˈbɪld|xây lại
 reclaim|rɪˈkleɪm|đòi lại
 recommendation|ˌrekəmenˈdeɪʃn|lời giới thiệu
-refusal|rɪˈfjuːsl|sự từ chối
+refusal|rɪˈfjuːzl|sự từ chối
 refuse|rɪˈfjuːz|từ chối
 regain|rɪˈɡeɪn|lấy lại
 register|ˈredʒɪstə|đăng ký
@@ -3796,11 +3796,11 @@ relieve|rɪˈliːv|làm dịu
 rely|rɪˈlaɪ|dựa vào, tin cậy
 remark|rɪˈmɑːk|nhận xét
 renew|rɪˈnjuː|gia hạn, làm mới
-reproduce|rɪprəˈdjuːs|sinh sản, sao chép
+reproduce|ˌriːprəˈdjuːs|sinh sản, sao chép
 requirement|rɪˈkwaɪəmənt|yêu cầu (danh từ)
-resemble|rɪˈsembl|giống với
+resemble|rɪˈzembl|giống với
 reserve|rɪˈzɜːv|đặt trước, dự trữ
-resist|rɪˈsɪst|chống lại
+resist|rɪˈzɪst|chống lại
 resolution|ˌrezəˈluːʃn|sự giải quyết, quyết tâm
 restore|rɪˈstɔː|khôi phục
 retain|rɪˈteɪn|giữ lại
@@ -3840,7 +3840,7 @@ tighten|ˈtaɪtn|siết chặt
 toss|tɒs|tung, ném
 transfer|trænsˈfɜː|chuyển
 transform|trænsˈfɔːm|biến đổi
-transformation|trænsfɔːˈmeɪʃn|sự biến đổi
+transformation|ˌtrænsfəˈmeɪʃn|sự biến đổi
 tremble|ˈtrembl|run rẩy
 trigger|ˈtrɪɡə|kích hoạt
 trim|trɪm|cắt tỉa
@@ -3855,7 +3855,7 @@ waste|weɪst|lãng phí
 whistle|ˈwɪsl|huýt sáo
 withdraw|wɪðˈdrɔː|rút lui, rút tiền
 wither|ˈwɪðə|héo tàn`],
-  [3, "Tính từ 1: A–F", '🔆', `abnormal|əbˈnɔːməl|bất thường
+  [3, "Tính từ 1: A–F", '🔆', `abnormal|æbˈnɔːməl|bất thường
 absent|ˈæbsənt|vắng mặt
 absence|ˈæbsəns|sự vắng mặt
 absolute|ˈæbsəluːt|tuyệt đối
@@ -3868,7 +3868,7 @@ apparent|əˈpærənt|rõ ràng, có vẻ
 available|əˈveɪləbl|có sẵn
 bare|beə|trần trụi
 bent|bent|bị cong
-brand-new|brænd njuː|mới toanh
+brand-new|ˌbrænd ˈnjuː|mới toanh
 breathless|ˈbreθləs|hết hơi
 brief|briːf|ngắn gọn
 broad|brɔːd|rộng
@@ -3888,7 +3888,7 @@ current|ˈkʌrənt|hiện tại, dòng chảy
 deficiency|dɪˈfɪʃənsi|sự thiếu hụt
 delicate|ˈdelɪkət|mỏng manh, tinh tế
 dependent|dɪˈpendənt|phụ thuộc
-disastrous|dɪˈsæstrəs|thảm khốc
+disastrous|dɪˈzɑːstrəs|thảm khốc
 distant|ˈdɪstənt|xa xôi (khoảng cách)
 drunk|drʌŋk|say rượu
 effective|ɪˈfektɪv|hiệu quả
@@ -3897,7 +3897,7 @@ emotional|ɪˈməʊʃənəl|dễ xúc động, thuộc cảm xúc
 endless|ˈendləs|bất tận
 essential|ɪˈsenʃl|thiết yếu
 exceptional|ɪkˈsepʃənəl|ngoại lệ, xuất sắc
-exclusive|eksˈkluːsɪv|độc quyền
+exclusive|ɪkˈskluːsɪv|độc quyền
 extraordinary|ɪkˈstrɔːdɪnəri|phi thường
 fatal|ˈfeɪtl|chết người
 favorable|ˈfeɪvərəbl|thuận lợi
@@ -3909,7 +3909,7 @@ forth|fɔːθ|ra phía trước
 fragile|ˈfrædʒaɪl|dễ vỡ
 fundamental|ˌfʌndəˈmentl|cơ bản, nền tảng`],
   [3, "Tính từ 2: G–P", '🔅', `giant|ˈdʒaɪənt|khổng lồ, người khổng lồ
-handmade|ˈhændmeɪd|làm bằng tay
+handmade|ˌhændˈmeɪd|làm bằng tay
 hazard|ˈhæzəd|mối nguy
 hidden|ˈhɪdn|bị giấu
 horrible|ˈhɒrɪbl|kinh khủng
@@ -3918,8 +3918,8 @@ immediate|ɪˈmiːdiət|ngay lập tức
 immense|ɪˈmens|mênh mông
 impressive|ɪmˈpresɪv|ấn tượng
 improper|ɪmˈprɒpə|không đúng cách
-inconvenient|ɪnkənˈviːniənt|bất tiện
-indirect|ɪndaɪˈrekt|gián tiếp
+inconvenient|ˌɪnkənˈviːniənt|bất tiện
+indirect|ˌɪndaɪˈrekt|gián tiếp
 informative|ɪnˈfɔːmətɪv|nhiều thông tin
 initial|ɪˈnɪʃl|ban đầu
 intense|ɪnˈtens|mãnh liệt
@@ -3960,7 +3960,7 @@ practical|ˈpræktɪkl|thực tế, thiết thực
 precious|ˈpreʃəs|quý giá
 previous|ˈpriːviəs|trước đó
 prominent|ˈprɒmɪnənt|nổi bật, có tiếng
-pure|pjɔː|tinh khiết
+pure|pjʊə|tinh khiết
 particular|pəˈtɪkjʊlə|cụ thể, đặc biệt
 typical|ˈtɪpɪkl|điển hình`],
   [3, "Tính từ 3: R–Z", '🌈', `random|ˈrændəm|ngẫu nhiên
@@ -3970,7 +3970,7 @@ related|rɪˈleɪtɪd|có liên quan
 remarkable|rɪˈmɑːkəbl|đáng chú ý (xuất sắc)
 ridiculous|rɪˈdɪkjʊləs|lố bịch
 rough|rʌf|gồ ghề, thô
-rural|ˈrɔːrəl|thuộc nông thôn
+rural|ˈrʊərəl|thuộc nông thôn
 severe|sɪˈvɪə|khắc nghiệt
 shallow|ˈʃæləʊ|nông cạn, nông
 sharp|ʃɑːp|sắc, nhọn
@@ -3989,7 +3989,7 @@ ultimate|ˈʌltɪmət|cuối cùng, tối thượng
 unable|ʌˈneɪbl|không thể
 unbelievable|ˌʌnbɪˈliːvəbl|khó tin nổi
 unclear|ˌʌnˈklɪə|không rõ ràng
-unexpected|ˌʌnekˈspektɪd|bất ngờ
+unexpected|ˌʌnɪkˈspektɪd|bất ngờ
 unfortunate|ˌʌnˈfɔːtʃənət|không may
 unique|juːˈniːk|độc nhất
 universal|ˌjuːnɪˈvɜːsl|phổ quát
@@ -4008,7 +4008,7 @@ visible|ˈvɪzəbl|có thể nhìn thấy
 vital|ˈvaɪtl|sống còn
 vivid|ˈvɪvɪd|sống động
 wasteful|ˈweɪstfl|lãng phí (tính từ)
-worthwhile|ˈwɜːθwaɪl|đáng làm
+worthwhile|ˌwɜːθˈwaɪl|đáng làm
 worthy|ˈwɜːði|xứng đáng (tính từ)
 wicked|ˈwɪkɪd|xấu xa, độc ác`],
   [3, "Danh từ trừu tượng", '💭', `acceptance|əkˈseptəns|sự chấp nhận
@@ -4022,7 +4022,7 @@ appreciation|əˌpriːʃɪˈeɪʃn|sự trân trọng
 burden|ˈbɜːdn|gánh nặng
 certainty|ˈsɜːtənti|sự chắc chắn
 chaos|ˈkeɪɒs|sự hỗn loạn
-circumstance|ˈsɜːkəmstæns|hoàn cảnh
+circumstance|ˈsɜːkəmstəns|hoàn cảnh
 component|kəmˈpəʊnənt|thành phần
 compromise|ˈkɒmprəmaɪz|sự thỏa hiệp
 core|kɔː|cốt lõi
@@ -4051,7 +4051,7 @@ lap|læp|lòng, vòng đua
 mischief|ˈmɪstʃɪf|trò tinh nghịch
 mode|məʊd|chế độ
 motto|ˈmɒtəʊ|phương châm
-objection|ɒbˈdʒekʃn|sự phản đối
+objection|əbˈdʒekʃn|sự phản đối
 obstacle|ˈɒbstəkl|chướng ngại vật
 occasion|əˈkeɪʒn|dịp
 opposition|ˌɒpəˈzɪʃn|sự phản đối, phe đối lập
@@ -4065,7 +4065,7 @@ preference|ˈprefrəns|sở thích, sự ưu tiên
 preparation|ˌprepəˈreɪʃn|sự chuẩn bị
 presence|ˈprezəns|sự hiện diện
 probability|ˌprɒbəˈbɪləti|xác suất
-procrastination|ˌprɒkrɑːstɪˈneɪʃn|sự trì hoãn
+procrastination|prəˌkræstɪˈneɪʃn|sự trì hoãn
 profit|ˈprɒfɪt|lợi nhuận
 queue|kjuː|hàng người chờ
 rank|ræŋk|thứ hạng
@@ -4109,22 +4109,22 @@ determination|dɪˌtɜːmɪˈneɪʃn|sự quyết tâm
 diameter|daɪˈæmɪtə|đường kính
 downward|ˈdaʊnwəd|hướng xuống
 dozen|ˈdʌzn|một tá
-face-to-face|feɪs tə feɪs|trực tiếp, mặt đối mặt
+face-to-face|ˌfeɪs tə ˈfeɪs|trực tiếp, mặt đối mặt
 faraway|ˌfɑːrəˈweɪ|xa xăm
 farther|ˈfɑːðə|xa hơn
 friendliness|ˈfrendlinəs|sự thân thiện
 geographical|ˌdʒiəˈɡræfɪkl|thuộc địa lý
 hasty|ˈheɪsti|vội vã, hấp tấp
-indoors|ɪnˈdɔːz|ở trong nhà (trạng từ)
+indoors|ˌɪnˈdɔːz|ở trong nhà (trạng từ)
 outdoors|aʊtˈdɔːz|ở ngoài trời (trạng từ)
 inject|ɪnˈdʒekt|tiêm
-interviewee|ˈɪntəvjuːiː|người được phỏng vấn
+interviewee|ˌɪntəvjuˈiː|người được phỏng vấn
 lessen|ˈlesn|làm giảm bớt
-loudspeaker|ˈlaʊdspiːkə|loa phóng thanh
+loudspeaker|ˌlaʊdˈspiːkə|loa phóng thanh
 mile|maɪl|dặm
 motor|ˈməʊtə|động cơ điện
-next-door|nekst dɔː|nhà bên cạnh
-onstage|ˈɒnsteɪdʒ|trên sân khấu
+next-door|ˌnekst ˈdɔː|nhà bên cạnh
+onstage|ˌɒnˈsteɪdʒ|trên sân khấu
 outward|ˈaʊtwəd|hướng ra ngoài
 package|ˈpækɪdʒ|gói hàng
 paid|peɪd|được trả lương
@@ -4133,7 +4133,7 @@ press|pres|ấn, báo chí
 rail|reɪl|đường ray, tay vịn
 reflection|rɪˈflekʃn|sự phản chiếu, suy ngẫm
 remainder|rɪˈmeɪndə|phần còn lại
-retell|rɪˈtel|kể lại
+retell|ˌriːˈtel|kể lại
 rid|rɪd|loại bỏ, thoát khỏi
 self-service|self ˈsɜːvɪs|tự phục vụ
 server|ˈsɜːvə|máy chủ, người phục vụ
@@ -4161,15 +4161,15 @@ amongst|əˈmʌŋst|ở giữa, trong số
 alongside|əˈlɒŋsaɪd|bên cạnh, cùng với
 backward|ˈbækwəd|về phía sau
 likewise|ˈlaɪkwaɪz|tương tự như vậy
-whereas|ˈweərəz|trong khi đó (đối lập)
+whereas|ˌweərˈæz|trong khi đó (đối lập)
 regardless|rɪˈɡɑːdləs|bất kể
 thereafter|ðeəˈrɑːftə|kể từ đó
 undoubtedly|ˌʌnˈdaʊtɪdli|không nghi ngờ gì
 presumably|prɪˈzjuːməbli|có lẽ là
 seldom|ˈseldəm|hiếm khi
 somewhat|ˈsʌmwɒt|phần nào
-nationwide|ˈneɪʃənwaɪd|trên toàn quốc
-countrywide|ˈkʌntrɪwaɪd|khắp cả nước
+nationwide|ˌneɪʃnˈwaɪd|trên toàn quốc
+countrywide|ˌkʌntriˈwaɪd|khắp cả nước
 overall|ˌəʊvərˈɔːl|nhìn chung
 overboard|ˌəʊvəˈbɔːd|qua mạn tàu
 northward|ˈnɔːθwəd|về phía bắc
@@ -4184,7 +4184,7 @@ lest|lest|kẻo
 ironically|aɪˈrɒnɪkli|trớ trêu thay
 regrettably|rɪˈɡretəbli|đáng tiếc là
 emphatically|ɪmˈfætɪkli|một cách dứt khoát
-frantically|ˈfrɑːntɪkli|cuống cuồng
+frantically|ˈfræntɪkli|cuống cuồng
 forcefully|ˈfɔːsfəli|mạnh mẽ (trạng từ)
 knowingly|ˈnəʊɪŋli|cố ý, biết rõ
 reluctantly|rɪˈlʌktəntli|miễn cưỡng
@@ -4231,7 +4231,7 @@ distort|dɪˈstɔːt|bóp méo
 distortion|dɪˈstɔːʃn|sự bóp méo
 evaluate|ɪˈvæljueɪt|đánh giá, thẩm định
 evaluation|ɪˌvæljuːˈeɪʃn|sự thẩm định
-expectation|ekspɪkˈteɪʃn|sự kỳ vọng
+expectation|ˌekspekˈteɪʃn|sự kỳ vọng
 generalization|ˌdʒenrəlaɪˈzeɪʃn|sự khái quát hóa
 generalize|ˈdʒenərəlaɪz|khái quát hóa
 guideline|ˈɡaɪdlaɪn|hướng dẫn (chung)
@@ -4245,7 +4245,7 @@ investigate|ɪnˈvestɪɡeɪt|điều tra
 investigator|ɪnˈvestɪɡeɪtə|điều tra viên
 irrational|ɪˈræʃənəl|phi lý
 metric|ˈmetrɪk|thước đo
-misconception|mɪskənˈsepʃn|quan niệm sai lầm
+misconception|ˌmɪskənˈsepʃn|quan niệm sai lầm
 paradox|ˈpærədɒks|nghịch lý
 paradigm|ˈpærədaɪm|mô hình, khuôn mẫu
 perception|pəˈsepʃn|sự nhận thức (cảm nhận)
@@ -4264,7 +4264,7 @@ theorist|ˈθɪərɪst|nhà lý luận
 valid|ˈvælɪd|hợp lệ
 variation|ˌveərɪˈeɪʃn|sự biến thiên
 exaggerate|ɪɡˈzædʒəreɪt|phóng đại
-exaggeration|eɡˌzædʒəˈreɪʃn|sự phóng đại
+exaggeration|ɪɡˌzædʒəˈreɪʃn|sự phóng đại
 justify|ˈdʒʌstɪfaɪ|biện minh
 refute|rɪˈfjuːt|bác bỏ (bằng lý lẽ)
 speculate|ˈspekjʊleɪt|suy đoán`],
@@ -4284,7 +4284,7 @@ expansion|ɪkˈspænʃn|sự mở rộng
 gradual|ˈɡrædʒuəl|dần dần
 heap|hiːp|đống
 increment|ˈɪnkrɪmənt|mức tăng
-insufficient|ɪnsəˈfɪʃənt|không đủ
+insufficient|ˌɪnsəˈfɪʃənt|không đủ
 inadequate|ɪˈnædɪkwət|không thỏa đáng
 lengthen|ˈleŋθən|kéo dài ra
 lengthy|ˈleŋθi|dài dòng
@@ -4292,7 +4292,7 @@ magnify|ˈmæɡnɪfaɪ|phóng to
 margin|ˈmɑːdʒɪn|lề, biên độ
 meager|ˈmiːɡə|ít ỏi
 micro|ˈmaɪkrəʊ|vi mô
-micrometer|ˈmaɪkrəʊˌmiːtə|mi-crô-mét
+micrometer|maɪˈkrɒmɪtə|mi-crô-mét
 millimeter|ˈmɪlɪmiːtə|mi-li-mét
 numerical|njuːˈmerɪkl|bằng số
 pi|paɪ|số pi
@@ -4300,7 +4300,7 @@ plunge|plʌndʒ|lao xuống
 portion|ˈpɔːʃn|phần, khẩu phần
 quota|ˈkwəʊtə|hạn ngạch
 ratio|ˈreɪʃiəʊ|tỉ số
-rectangular|rekˈtænɡjʊlə|hình chữ nhật
+rectangular|rekˈtæŋɡjələ|hình chữ nhật
 scarce|skeəs|khan hiếm
 segment|ˈseɡmənt|đoạn, phân khúc
 shrink|ʃrɪŋk|co lại
@@ -4308,7 +4308,7 @@ soar|sɔː|tăng vọt
 stagger|ˈstæɡə|lảo đảo
 stagnant|ˈstæɡnənt|trì trệ
 subside|səbˈsaɪd|lắng xuống
-subtract|sʌbˈtrækt|trừ (phép tính)
+subtract|səbˈtrækt|trừ (phép tính)
 surge|sɜːdʒ|tăng đột biến
 symmetry|ˈsɪmətri|sự đối xứng
 tenfold|ˈtenfəʊld|gấp mười
@@ -4332,7 +4332,7 @@ disciple|dɪˈsaɪpl|môn đệ
 discipline|ˈdɪsɪplɪn|kỷ luật, ngành học
 dormitory|ˈdɔːmɪtəri|ký túc xá
 dorm|dɔːm|ký túc xá (thân mật)
-educator|ˈedʒuːkeɪtə|nhà giáo dục
+educator|ˈedʒukeɪtə|nhà giáo dục
 elective|ɪˈlektɪv|môn tự chọn
 enroll|ɪnˈrəʊl|ghi danh
 enrollment|ɪnˈrəʊlmənt|sự ghi danh
@@ -4340,7 +4340,7 @@ eligible|ˈelɪdʒəbl|đủ điều kiện
 exemplary|ɪɡˈzempləri|mẫu mực
 faculty|ˈfækəlti|khoa, đội ngũ giảng viên
 handout|ˈhændaʊt|tài liệu phát tay
-higher education|ˈhaɪə ˌedʒuːˈkeɪʃn|giáo dục đại học
+higher education|ˌhaɪər ˌedʒuˈkeɪʃn|giáo dục đại học
 intellectual|ˌɪntəˈlektʃuəl|thuộc trí tuệ
 intellect|ˈɪntəlekt|trí tuệ
 lecturer|ˈlektʃərə|giảng viên
@@ -4349,20 +4349,20 @@ master|ˈmɑːstə|bậc thầy, thạc sĩ
 mastery|ˈmɑːstəri|sự thành thạo
 mentor|ˈmentɔː|người cố vấn
 nursery|ˈnɜːsəri|nhà trẻ
-prerequisite|ˌpriːˈrekwɪsɪt|điều kiện tiên quyết
+prerequisite|ˌpriːˈrekwəzɪt|điều kiện tiên quyết
 prior|ˈpraɪə|trước, ưu tiên
 proficiency|prəˈfɪʃənsi|sự thông thạo
 qualification|ˌkwɒlɪfɪˈkeɪʃn|bằng cấp, trình độ
 recollect|ˌrekəˈlekt|hồi tưởng
-recollection|rɪkəˈlekʃn|sự hồi tưởng
+recollection|ˌrekəˈlekʃn|sự hồi tưởng
 seminar|ˈsemɪnɑː|hội thảo chuyên đề
-syllabus|ˈsɪlæbəs|đề cương môn học
+syllabus|ˈsɪləbəs|đề cương môn học
 transcript|ˈtrænskrɪpt|bảng điểm, bản ghi lời
 tuition|tjuːˈɪʃn|học phí
 tutor|ˈtjuːtə|gia sư
 tutorial|tjuːˈtɔːriəl|buổi hướng dẫn
-undergraduate|ˌʌndəˈɡrædjuət|sinh viên đại học
-postgraduate|ˈpəʊstɡrədjueɪt|sau đại học
+undergraduate|ˌʌndəˈɡrædʒuət|sinh viên đại học
+postgraduate|ˌpəʊstˈɡrædʒuət|sau đại học
 dropout|ˈdrɒpaʊt|người bỏ học
 vocational|vəʊˈkeɪʃənəl|thuộc dạy nghề
 prefect|ˈpriːfekt|lớp trưởng
@@ -4395,10 +4395,10 @@ edit|ˈedɪt|chỉnh sửa, biên tập
 eloquence|ˈeləkwəns|tài hùng biện
 eloquent|ˈeləkwənt|hùng hồn
 essayist|ˈeseɪɪst|nhà viết tiểu luận
-exclaim|eksˈkleɪm|kêu lên
+exclaim|ɪkˈskleɪm|kêu lên
 exclamation mark|ekskləˈmeɪʃn mɑːk|dấu chấm than
 fictional|ˈfɪkʃənəl|hư cấu
-figurative|ˈfɪɡjʊreɪtɪv|theo nghĩa bóng
+figurative|ˈfɪɡərətɪv|theo nghĩa bóng
 first person|fɜːst ˈpɜːsn|ngôi thứ nhất
 second person|ˌsekənd ˈpɜːsn|ngôi thứ hai
 third person|θɜːd ˈpɜːsn|ngôi thứ ba
@@ -4410,8 +4410,8 @@ imagery|ˈɪmɪdʒri|hình ảnh (văn học)
 imperative|ɪmˈperətɪv|câu mệnh lệnh, cấp bách
 indent|ɪnˈdent|thụt đầu dòng
 inverted commas|ɪnˈvɜːtɪd ˈkɒməz|dấu ngoặc kép
-intransitive|ɪnˈtrænsɪtɪv|nội động từ
-transitive|ˈtrænsɪtɪv|ngoại động từ
+intransitive|ɪnˈtrænzətɪv|nội động từ
+transitive|ˈtrænzətɪv|ngoại động từ
 italicize|ɪˈtælɪsaɪz|in nghiêng
 leaflet|ˈliːflət|tờ rơi
 literal|ˈlɪtərəl|theo nghĩa đen
@@ -4420,8 +4420,8 @@ mumble|ˈmʌmbl|nói lầm bầm
 murmur|ˈmɜːmə|thì thầm, rì rào
 native speaker|ˈneɪtɪv ˈspiːkə|người bản xứ
 orator|ˈɒrətə|diễn giả
-personify|pɜːˈsɒnɪfaɪ|nhân cách hóa
-personification|pɜːˌsɒnɪfɪˈkeɪʃn|phép nhân cách hóa
+personify|pəˈsɒnɪfaɪ|nhân cách hóa
+personification|pəˌsɒnɪfɪˈkeɪʃn|phép nhân cách hóa
 predicate|ˈpredɪkət|vị ngữ
 prose|prəʊz|văn xuôi
 quotation|kwəʊˈteɪʃn|trích dẫn
@@ -4431,7 +4431,7 @@ soliloquy|səˈlɪləkwi|độc thoại
 sonnet|ˈsɒnɪt|bài thơ sonnet
 stammer|ˈstæmə|nói lắp
 stanza|ˈstænzə|khổ thơ
-subjunctive|ˈsʌbdʒəŋktɪv|thể giả định
+subjunctive|səbˈdʒʌŋktɪv|thể giả định
 subtitle|ˈsʌbtaɪtl|phụ đề
 syllable|ˈsɪləbl|âm tiết
 translator|trænˈsleɪtə|biên dịch viên
@@ -4463,7 +4463,7 @@ cybercrime|ˈsaɪbəkraɪm|tội phạm mạng
 cyberspace|ˈsaɪbəspeɪs|không gian mạng
 desktop|ˈdesktɒp|máy tính để bàn
 laptop|ˈlæptɒp|máy tính xách tay
-hard drive|hɑːd draɪv|ổ cứng
+hard drive|ˈhɑːd draɪv|ổ cứng
 hardware|ˈhɑːdweə|phần cứng
 high-tech|ˌhaɪ ˈtek|công nghệ cao
 icon|ˈaɪkɒn|biểu tượng (trên màn hình)
@@ -4474,13 +4474,13 @@ interface|ˈɪntəfeɪs|giao diện
 keystroke|ˈkiːstrəʊk|lần gõ phím
 microphone|ˈmaɪkrəfəʊn|mi-crô
 multimedia|ˌmʌltɪˈmiːdiə|đa phương tiện
-news anchor|njuːz ˈænkə|người dẫn bản tin
+news anchor|njuːz ˈæŋkə|người dẫn bản tin
 newscaster|ˈnjuːzkɑːstə|phát thanh viên thời sự
 newsworthy|ˈnjuːzwɜːði|đáng đưa tin
 overload|ˌəʊvəˈləʊd|quá tải
 press conference|pres ˈkɒnfrəns|họp báo
 programmer|ˈprəʊɡræmə|lập trình viên
-prototype|ˈprəʊtəʊtaɪp|nguyên mẫu
+prototype|ˈprəʊtətaɪp|nguyên mẫu
 publication|ˌpʌblɪˈkeɪʃn|ấn phẩm
 publicity|pʌˈblɪsəti|sự quảng bá
 publicize|ˈpʌblɪsaɪz|công khai, quảng bá
@@ -4491,8 +4491,8 @@ surveillance|səˈveɪləns|sự giám sát
 tabloid|ˈtæblɔɪd|báo lá cải
 telescope|ˈtelɪskəʊp|kính viễn vọng
 transistor|trænˈzɪstə|bóng bán dẫn
-transmit|trænˈsmɪt|truyền, phát
-transmission|trænˈsmɪʃn|sự truyền
+transmit|trænzˈmɪt|truyền, phát
+transmission|trænzˈmɪʃn|sự truyền
 upgrade|ˌʌpˈɡreɪd|nâng cấp
 user|ˈjuːzə|người dùng
 utility|juːˈtɪləti|tiện ích
@@ -4506,22 +4506,22 @@ coverage|ˈkʌvərɪdʒ|phạm vi đưa tin, phủ sóng
 censorship|ˈsensəʃɪp|sự kiểm duyệt`],
   [4, "Khoa học tự nhiên", '🧪', `acid|ˈæsɪd|a-xít
 aluminum|əˈluːmɪnəm|nhôm
-ammonia|æˈməʊniə|a-mô-ni-ắc
+ammonia|əˈməʊniə|a-mô-ni-ắc
 biological|ˌbaɪəˈlɒdʒɪkl|thuộc sinh học
 bacterium|bækˈtɪəriəm|vi khuẩn
 bacteria|bækˈtɪəriə|vi khuẩn (số nhiều)
 antibacterial|ˌæntɪbækˈtɪəriəl|kháng khuẩn
 carbon|ˈkɑːbən|các-bon
 carbon dioxide|ˈkɑːbən daɪˈɒksaɪd|khí CO2
-carbon monoxide|ˈkɑːbən mʌˈnɒksaɪd|khí CO
+carbon monoxide|ˈkɑːbən məˈnɒksaɪd|khí CO
 concrete|ˈkɒŋkriːt|bê tông, cụ thể
 crystallize|ˈkrɪstəlaɪz|kết tinh
 crystal|ˈkrɪstl|tinh thể, pha lê
 decomposition|ˌdiːkɒmpəˈzɪʃn|sự phân hủy
 dynamic|daɪˈnæmɪk|năng động, động lực
 elemental|ˌelɪˈmentl|thuộc nguyên tố
-evolution|ɪvəˈluːʃn|sự tiến hóa
-experimental|ekˌsperɪˈmentl|mang tính thí nghiệm
+evolution|ˌiːvəˈluːʃn|sự tiến hóa
+experimental|ɪkˌsperɪˈmentl|mang tính thí nghiệm
 explode|ɪkˈspləʊd|nổ
 explosive|ɪkˈspləʊsɪv|dễ nổ, chất nổ
 fiber|ˈfaɪbə|chất xơ, sợi
@@ -4548,18 +4548,18 @@ physicist|ˈfɪzɪsɪst|nhà vật lý
 pulse|pʌls|mạch đập, xung
 radiate|ˈreɪdɪeɪt|tỏa ra
 radium|ˈreɪdiəm|ra-đi
-relativity|rɪləˈtɪvəti|thuyết tương đối
+relativity|ˌreləˈtɪvəti|thuyết tương đối
 rotate|rəʊˈteɪt|quay, xoay
 revolve|rɪˈvɒlv|quay quanh
 solidity|səˈlɪdəti|độ rắn chắc
 solvent|ˈsɒlvənt|dung môi
 spectrum|ˈspektrəm|quang phổ, phạm vi
 sulfur|ˈsʌlfɜː|lưu huỳnh
-thermometer|θɜːˈmɒmɪtə|nhiệt kế
+thermometer|θəˈmɒmɪtə|nhiệt kế
 toxic|ˈtɒksɪk|độc hại
 transparent|trænˈspærənt|trong suốt
 transparency|trænˈspærənsi|sự minh bạch
-ultraviolet|ˌʊltrəˈvaɪələt|tia cực tím
+ultraviolet|ˌʌltrəˈvaɪələt|tia cực tím
 vacuum|ˈvækjuːm|chân không
 velocity|vəˈlɒsəti|vận tốc
 vibrate|vaɪˈbreɪt|rung
@@ -4578,20 +4578,20 @@ carbon footprint|ˈkɑːbən ˈfʊtprɪnt|dấu chân các-bon
 catastrophe|kəˈtæstrəfi|thảm họa (lớn)
 catastrophic|ˌkætəˈstrɒfɪk|thảm khốc
 climate change|ˈklaɪmət tʃeɪndʒ|biến đổi khí hậu
-coastline|ˈkəʊslaɪn|đường bờ biển
+coastline|ˈkəʊstlaɪn|đường bờ biển
 contaminate|kənˈtæmɪneɪt|làm ô nhiễm
 contamination|kənˌtæmɪˈneɪʃn|sự ô nhiễm
 coral|ˈkɒrəl|san hô
 crater|ˈkreɪtə|miệng núi lửa
 dawn|dɔːn|bình minh
 decay|dɪˈkeɪ|phân rã, mục nát
-deforestation|dɪˌfɒrɪˈsteɪʃn|nạn phá rừng
+deforestation|ˌdiːˌfɒrɪˈsteɪʃn|nạn phá rừng
 disposal|dɪˈspəʊzl|sự xử lý (rác)
 drain|dreɪn|thoát nước, cống
-ecologist|eˈkɒlədʒɪst|nhà sinh thái học
+ecologist|iˈkɒlədʒɪst|nhà sinh thái học
 emission|ɪˈmɪʃn|khí thải, sự phát thải
 emit|ɪˈmɪt|phát ra, thải ra
-environmentally friendly|enˌvaɪrənˈmentəli ˈfrendli|thân thiện với môi trường
+environmentally friendly|ɪnˌvaɪrənˈmentəli ˈfrendli|thân thiện với môi trường
 erosion|ɪˈrəʊʒn|sự xói mòn
 erupt|ɪˈrʌpt|phun trào
 eruption|ɪˈrʌpʃn|sự phun trào
@@ -4605,7 +4605,7 @@ fossil|ˈfɒsl|hóa thạch
 fume|fjuːm|khói độc
 gale|ɡeɪl|gió mạnh
 geographic|ˌdʒiəˈɡræfɪk|thuộc địa lý
-glacier|ˈɡleɪʃə|sông băng
+glacier|ˈɡlæsiə|sông băng
 global warming|ˈɡləʊbl ˈwɔːmɪŋ|sự nóng lên toàn cầu
 gorge|ɡɔːdʒ|hẻm núi
 hail|heɪl|mưa đá
@@ -4618,14 +4618,14 @@ lava|ˈlɑːvə|dung nham
 litter|ˈlɪtə|rác vứt bừa
 lowland|ˈləʊlənd|vùng đất thấp
 lush|lʌʃ|xanh tốt
-monsoon|mənˈsuːn|gió mùa
+monsoon|ˌmɒnˈsuːn|gió mùa
 moonlight|ˈmuːnlaɪt|ánh trăng
 outback|ˈaʊtbæk|vùng hẻo lánh nước Úc
 ozone|ˈəʊzəʊn|khí ô-zôn
 pebble|ˈpebl|viên sỏi
 pesticide|ˈpestɪsaɪd|thuốc trừ sâu
 pollination|ˌpɒlɪˈneɪʃn|sự thụ phấn
-purity|ˈpjʊrəti|độ tinh khiết
+purity|ˈpjʊərəti|độ tinh khiết
 rainbow|ˈreɪnbəʊ|cầu vồng
 rainstorm|ˈreɪnstɔːm|mưa bão
 ravage|ˈrævɪdʒ|tàn phá (nặng nề)
@@ -4651,7 +4651,7 @@ tremor|ˈtremə|rung chấn
 tropic|ˈtrɒpɪk|vùng nhiệt đới
 undersea|ˌʌndəˈsiː|dưới biển
 vegetation|ˌvedʒɪˈteɪʃn|thảm thực vật
-wasteland|ˈweɪstlənd|vùng đất hoang
+wasteland|ˈweɪstlænd|vùng đất hoang
 wilderness|ˈwɪldənəs|vùng hoang dã
 polar bear|ˈpəʊlə beə|gấu Bắc Cực`],
   [4, "Động vật & thực vật", '🦌', `barley|ˈbɑːli|lúa mạch
@@ -4672,7 +4672,7 @@ fox|fɒks|con cáo
 hay|heɪ|cỏ khô
 hedge|hedʒ|hàng rào cây
 hemp|hemp|cây gai dầu
-kangaroo|ˈkæŋɡəruː|chuột túi
+kangaroo|ˌkæŋɡəˈruː|chuột túi
 lark|lɑːk|chim sơn ca
 lawn|lɔːn|bãi cỏ
 leopard|ˈlepəd|con báo
@@ -4709,7 +4709,7 @@ herb|hɜːb|thảo mộc
 berry|ˈberi|quả mọng
 migrate|maɪˈɡreɪt|di cư
 migration|maɪˈɡreɪʃn|sự di cư`],
-  [4, "Kinh tế & kinh doanh", '💼', `acquisition|əkwɪˈsɪʃn|sự mua lại, tiếp thu
+  [4, "Kinh tế & kinh doanh", '💼', `acquisition|ˌækwɪˈzɪʃn|sự mua lại, tiếp thu
 affordable|əˈfɔːdəbl|giá phải chăng
 asset|ˈæset|tài sản (có giá)
 auction|ˈɔːkʃn|cuộc đấu giá
@@ -4718,7 +4718,7 @@ bankruptcy|ˈbæŋkrʌptsi|sự phá sản
 banker|ˈbæŋkə|chủ ngân hàng
 bid|bɪd|đấu thầu, trả giá
 boost|buːst|thúc đẩy
-bureaucracy|bjɔːˈrɒkrəsi|bộ máy quan liêu
+bureaucracy|bjʊəˈrɒkrəsi|bộ máy quan liêu
 client|ˈklaɪənt|khách hàng (dịch vụ)
 commerce|ˈkɒmɜːs|thương mại
 commodity|kəˈmɒdəti|hàng hóa (thô)
@@ -4743,7 +4743,7 @@ expenditure|ɪkˈspendɪtʃə|khoản chi tiêu
 export|ɪkˈspɔːt|xuất khẩu
 import|ɪmˈpɔːt|nhập khẩu
 fiscal|ˈfɪskl|thuộc tài khóa
-franchise|ˈfrɑːntʃaɪz|nhượng quyền
+franchise|ˈfræntʃaɪz|nhượng quyền
 frugal|ˈfruːɡl|tằn tiện
 industrialize|ɪnˈdʌstriəlaɪz|công nghiệp hóa
 inflation|ɪnˈfleɪʃn|lạm phát
@@ -4785,18 +4785,18 @@ supplier|səˈplaɪə|nhà cung cấp
 surplus|ˈsɜːpləs|thặng dư
 tariff|ˈtærɪf|thuế quan
 trader|ˈtreɪdə|thương nhân
-transaction|trænˈsækʃn|giao dịch
+transaction|trænˈzækʃn|giao dịch
 venture|ˈventʃə|dự án mạo hiểm
 wage|weɪdʒ|tiền công
 wealthy|ˈwelθi|giàu có
 wholesale|ˈhəʊlseɪl|bán buôn
 financial crisis|faɪˈnænʃl ˈkraɪsɪs|khủng hoảng tài chính
-price tag|praɪs tæɡ|nhãn giá
+price tag|ˈpraɪs tæɡ|nhãn giá
 turnover|ˈtɜːnəʊvə|doanh số, tỉ lệ thay nhân sự
 overtime|ˈəʊvətaɪm|làm thêm giờ`],
   [4, "Nghề nghiệp & nơi làm việc", '🧑‍💻', `administrative|ədˈmɪnɪstrətɪv|thuộc hành chính
-ambassador|əmˈbæsədə|đại sứ
-anchorman|ˈænkəmən|người dẫn bản tin nam
+ambassador|æmˈbæsədə|đại sứ
+anchorman|ˈæŋkəmæn|người dẫn bản tin nam
 bartender|ˈbɑːtendə|người pha chế
 carpenter|ˈkɑːpəntə|thợ mộc
 clerical|ˈklerɪkl|thuộc văn phòng
@@ -4806,9 +4806,9 @@ crew|kruː|đội, phi hành đoàn
 delegate|ˈdelɪɡət|đại biểu, ủy quyền
 dismiss|dɪˈsmɪs|sa thải, gạt bỏ
 distributor|dɪˈstrɪbjuːtə|nhà phân phối
-electrician|ɪlɪkˈtrɪʃn|thợ điện
+electrician|ɪˌlekˈtrɪʃn|thợ điện
 employ|ɪmˈplɔɪ|tuyển dụng
-employee|ɪmˈplɔɪiː|nhân viên (người làm)
+employee|ˌɪmˈplɔɪiː|nhân viên (người làm)
 employer|ɪmˈplɔɪə|người sử dụng lao động
 executive|ɪɡˈzekjuːtɪv|giám đốc điều hành
 flexibility|ˌfleksɪˈbɪləti|sự linh hoạt
@@ -4821,7 +4821,7 @@ housewife|ˈhaʊswaɪf|bà nội trợ
 inspector|ɪnˈspektə|thanh tra
 inventor|ɪnˈventə|nhà phát minh
 jeweler|ˈdʒuələ|thợ kim hoàn
-laborer|ˈleɪbɜːrə|người lao động chân tay
+laborer|ˈleɪbərə|người lao động chân tay
 layoff|ˈleɪɒf|sự sa thải hàng loạt
 manpower|ˈmænpaʊə|nhân lực
 manual|ˈmænjuəl|thủ công, sách hướng dẫn
@@ -4836,16 +4836,16 @@ personnel|ˌpɜːsəˈnel|nhân sự
 plumber|ˈplʌmə|thợ sửa ống nước
 presenter|prɪˈzentə|người dẫn chương trình
 prime minister|praɪm ˈmɪnɪstə|thủ tướng
-probation|prəʊˈbeɪʃn|thời gian thử việc
+probation|prəˈbeɪʃn|thời gian thử việc
 recruit|rɪˈkruːt|tuyển mộ
 recruitment|rɪˈkruːtmənt|sự tuyển dụng
 resign|rɪˈzaɪn|từ chức
-resignation|rɪzɪɡˈneɪʃn|sự từ chức
-retiree|rɪˈtaɪəriː|người về hưu
+resignation|ˌrezɪɡˈneɪʃn|sự từ chức
+retiree|rɪˌtaɪəˈriː|người về hưu
 retirement|rɪˈtaɪəmənt|sự nghỉ hưu
 resume|rɪˈzjuːm|tiếp tục lại, sơ yếu lý lịch
-salesperson|ˈseɪlspəsn|nhân viên bán hàng (chung)
-saleswoman|ˈseɪlswʊmən|nhân viên bán hàng nữ
+salesperson|ˈseɪlzpɜːsn|nhân viên bán hàng (chung)
+saleswoman|ˈseɪlzwʊmən|nhân viên bán hàng nữ
 servant|ˈsɜːvənt|người hầu
 shopkeeper|ˈʃɒpkiːpə|chủ cửa hàng
 spokesman|ˈspəʊksmən|người phát ngôn (nam)
@@ -4853,11 +4853,11 @@ spokeswoman|ˈspəʊkswʊmən|người phát ngôn (nữ)
 stylist|ˈstaɪlɪst|nhà tạo mẫu
 superintendent|ˌsuːpərɪnˈtendənt|giám sát trưởng
 supervise|ˈsuːpəvaɪz|giám sát
-supervision|suːpəˈvɪʒn|sự giám sát (công việc)
+supervision|ˌsuːpəˈvɪʒn|sự giám sát (công việc)
 supervisor|ˈsuːpəvaɪzə|người giám sát
 usher|ˈʌʃə|người dẫn chỗ
 welder|ˈweldə|thợ hàn
-well-paid|wel peɪd|lương cao
+well-paid|ˌwel ˈpeɪd|lương cao
 workaholic|ˌwɜːkəˈhɒlɪk|người nghiện việc
 workforce|ˈwɜːkfɔːs|lực lượng lao động
 workload|ˈwɜːkləʊd|khối lượng công việc
@@ -4871,7 +4871,7 @@ addict|ˈædɪkt|người nghiện
 addiction|əˈdɪkʃn|sự nghiện
 addictive|əˈdɪktɪv|gây nghiện
 agony|ˈæɡəni|nỗi đau đớn tột cùng
-alcoholism|ˈælkəhəʊlɪzəm|chứng nghiện rượu
+alcoholism|ˈælkəhɒlɪzəm|chứng nghiện rượu
 allergy|ˈælədʒi|chứng dị ứng
 antibiotic|ˌæntɪbaɪˈɒtɪk|thuốc kháng sinh
 artery|ˈɑːtəri|động mạch
@@ -4897,35 +4897,35 @@ dose|dəʊs|liều lượng
 epidemic|ˌepɪˈdemɪk|dịch bệnh
 flesh|fleʃ|thịt, da thịt
 fracture|ˈfræktʃə|gãy xương
-health care|helθ keə|chăm sóc sức khỏe
+health care|ˈhelθ keə|chăm sóc sức khỏe
 hospice|ˈhɒspɪs|nhà an dưỡng cuối đời
 hospitalize|ˈhɒspɪtəlaɪz|cho nhập viện
 hygiene|ˈhaɪdʒiːn|vệ sinh
 immune|ɪˈmjuːn|miễn dịch
 immunity|ɪˈmjuːnəti|sự miễn dịch
-incurable|ɪnˈkjɔːrəbl|không chữa được
+incurable|ɪnˈkjʊərəbl|không chữa được
 infect|ɪnˈfekt|lây nhiễm
 infectious|ɪnˈfekʃəs|truyền nhiễm
-inflammation|ɪnflæˈmeɪʃn|chứng viêm
+inflammation|ˌɪnfləˈmeɪʃn|chứng viêm
 influenza|ˌɪnfluːˈenzə|cúm (thuật ngữ)
 insomnia|ɪnˈsɒmniə|chứng mất ngủ
-intravenous|ˈɪntrəvənəs|qua tĩnh mạch
+intravenous|ˌɪntrəˈviːnəs|qua tĩnh mạch
 itch|ɪtʃ|ngứa
 lame|leɪm|què, dở tệ
-malaria|mæˈleəriə|sốt rét
+malaria|məˈleəriə|sốt rét
 massage|ˈmæsɑːʒ|xoa bóp
 medication|ˌmedɪˈkeɪʃn|thuốc điều trị
 miscarriage|mɪˈskærɪdʒ|sảy thai
 neurosis|njuːˈrəʊsɪs|chứng loạn thần kinh
 nourish|ˈnʌrɪʃ|nuôi dưỡng
 nourishment|ˈnʌrɪʃmənt|chất bổ dưỡng
-obese|əʊˈbiːz|béo phì
+obese|əʊˈbiːs|béo phì
 ointment|ˈɔɪntmənt|thuốc mỡ
 outpatient|aʊtˈpeɪʃənt|bệnh nhân ngoại trú
 pandemic|pænˈdemɪk|đại dịch
 paralysis|pəˈræləsɪs|chứng liệt
 paramedic|ˌpærəˈmedɪk|nhân viên cấp cứu
-penicillin|ˈpenɪsɪlɪn|thuốc penicillin
+penicillin|ˌpenɪˈsɪlɪn|thuốc penicillin
 pharmacist|ˈfɑːməsɪst|dược sĩ
 physician|fɪˈzɪʃn|bác sĩ (nội khoa)
 pneumonia|njuːˈməʊniə|viêm phổi
@@ -4933,9 +4933,9 @@ polio|ˈpəʊliəʊ|bệnh bại liệt
 prescribe|prɪˈskraɪb|kê đơn
 preventive|prɪˈventɪv|mang tính phòng ngừa
 prevention|prɪˈvenʃn|sự phòng ngừa
-quarantine|ˈkwɒrɑːntiːn|cách ly
+quarantine|ˈkwɒrəntiːn|cách ly
 rash|ræʃ|phát ban, hấp tấp
-rehabilitation|rɪhəˌbɪlɪˈteɪʃn|sự phục hồi chức năng
+rehabilitation|ˌriːəˌbɪlɪˈteɪʃn|sự phục hồi chức năng
 relapse|rɪˈlæps|tái phát
 respiration|ˌrespɪˈreɪʃn|sự hô hấp
 respiratory|rɪˈspɪrətəri|thuộc hô hấp
@@ -4952,24 +4952,24 @@ therapist|ˈθerəpɪst|nhà trị liệu
 therapy|ˈθerəpi|liệu pháp
 transfusion|trænsˈfjuːʒn|sự truyền máu
 transplant|trænsˈplɑːnt|cấy ghép
-tuberculosis|ˌtjuːbəkjʊˈləʊsɪs|bệnh lao
+tuberculosis|tjuːˌbɜːkjuˈləʊsɪs|bệnh lao
 tumor|ˈtjuːmə|khối u
 typhoid|ˈtaɪfɔɪd|thương hàn
 unconscious|ˌʌnˈkɒnʃəs|bất tỉnh
-vaccine|vækˈsiːn|vắc-xin
+vaccine|ˈvæksiːn|vắc-xin
 vaccination|ˌvæksɪˈneɪʃn|sự tiêm chủng
 vitamin|ˈvɪtəmɪn|vi-ta-min
 vomit|ˈvɒmɪt|nôn
 life expectancy|laɪf ɪkˈspektənsi|tuổi thọ trung bình
 outbreak|ˈaʊtbreɪk|sự bùng phát
-endurance|ɪnˈdjɔːrəns|sức bền
+endurance|ɪnˈdjʊərəns|sức bền
 fitness|ˈfɪtnəs|thể lực
 stamina|ˈstæmɪnə|sức chịu đựng
 health-conscious|helθ ˈkɒnʃəs|chú ý đến sức khỏe`],
   [4, "Cơ thể & cử động", '🚶', `barefoot|ˈbeəfʊt|chân trần
 blink|blɪŋk|chớp mắt
 bony|ˈbəʊni|gầy trơ xương
-chew|tʃjuː|nhai
+chew|tʃuː|nhai
 clap|klæp|vỗ tay (vỗ)
 complexion|kəmˈplekʃn|nước da
 crawl|krɔːl|bò
@@ -4996,7 +4996,7 @@ mustache|məˈstɑːʃ|ria mép
 nerve|nɜːv|dây thần kinh, dũng khí
 nostril|ˈnɒstrəl|lỗ mũi
 peep|piːp|nhìn trộm
-perspiration|pəspəˈreɪʃn|mồ hôi (trang trọng)
+perspiration|ˌpɜːspəˈreɪʃn|mồ hôi (trang trọng)
 pinch|pɪntʃ|véo
 posture|ˈpɒstʃə|tư thế
 punch|pʌntʃ|đấm
@@ -5034,7 +5034,7 @@ tug|tʌɡ|giật, kéo mạnh
 wounded|ˈwuːndɪd|bị thương
 spit|spɪt|nhổ (nước bọt)`],
   [4, "Ẩm thực", '🍽️', `aubergine|ˈəʊbəʒiːn|cà tím (Anh-Anh)
-eggplant|ˈeɡplænt|cà tím (Anh-Mỹ)
+eggplant|ˈeɡplɑːnt|cà tím (Anh-Mỹ)
 beverage|ˈbevərɪdʒ|đồ uống (trang trọng)
 bourbon|ˈbɜːbən|rượu bourbon
 brewery|ˈbruəri|nhà máy bia
@@ -5046,12 +5046,12 @@ cocoa|ˈkəʊkəʊ|ca-cao
 coconut|ˈkəʊkənʌt|quả dừa
 corkscrew|ˈkɔːkskruː|cái mở nút chai
 cuisine|kwɪˈziːn|ẩm thực
-culinary|ˈkjʊlɪnəri|thuộc nấu nướng
+culinary|ˈkʌlɪnəri|thuộc nấu nướng
 delicacy|ˈdelɪkəsi|món ngon hiếm
 dairy|ˈdeəri|sản phẩm từ sữa
 drinkable|ˈdrɪŋkəbl|uống được
 edible|ˈedəbl|ăn được
-junk food|dʒʌŋk fuːd|đồ ăn vặt không tốt
+junk food|ˈdʒʌŋk fuːd|đồ ăn vặt không tốt
 mango|ˈmæŋɡəʊ|quả xoài
 mint|mɪnt|bạc hà
 mutton|ˈmʌtn|thịt cừu
@@ -5064,14 +5064,14 @@ pudding|ˈpʊdɪŋ|bánh pudding
 pumpkin|ˈpʌmpkɪn|bí ngô
 refreshing|rɪˈfreʃɪŋ|sảng khoái
 salty|ˈsɒlti|mặn
-sparerib|ˌspeəˈrɪb|sườn non
+sparerib|ˈspeərɪb|sườn non
 soybean|ˈsɔɪbiːn|đậu nành
 stew|stjuː|món hầm
 teaspoon|ˈtiːspuːn|thìa cà phê
 tray|treɪ|cái khay
 tablecloth|ˈteɪbəlklɒθ|khăn trải bàn
 vinegar|ˈvɪnɪɡə|giấm
-walnut|ˈwɒlnʌt|quả óc chó
+walnut|ˈwɔːlnʌt|quả óc chó
 whiskey|ˈwɪski|rượu uýt-ki
 yummy|ˈjʌmi|ngon tuyệt (thân mật)
 leftover|ˈleftəʊvə|đồ ăn thừa
@@ -5090,11 +5090,11 @@ tender|ˈtendə|mềm, dịu dàng`],
 adorn|əˈdɔːn|tô điểm
 appliance|əˈplaɪəns|thiết bị gia dụng
 attic|ˈætɪk|gác mái
-backyard|ˈbækjɑːd|sân sau
+backyard|ˌbækˈjɑːd|sân sau
 barn|bɑːn|chuồng, kho thóc
 blade|bleɪd|lưỡi dao
 bolt|bəʊlt|then cửa, bu-lông
-booth|buːθ|quầy, buồng nhỏ
+booth|buːð|quầy, buồng nhỏ
 bungalow|ˈbʌŋɡələʊ|nhà một tầng
 cabinet|ˈkæbɪnət|tủ, nội các
 cable|ˈkeɪbl|dây cáp
@@ -5181,9 +5181,9 @@ pearl|pɜːl|ngọc trai
 scent|sent|mùi hương
 fragrance|ˈfreɪɡrəns|hương thơm
 shabby|ˈʃæbi|tồi tàn
-tattoo|tæˈtuː|hình xăm
+tattoo|təˈtuː|hình xăm
 trendy|ˈtrendi|hợp mốt
-underwear|ˌʌndəˈweə|đồ lót
+underwear|ˈʌndəweə|đồ lót
 vest|vest|áo gi-lê
 waistcoat|ˈweɪstkəʊt|áo gi-lê (Anh-Anh)
 wig|wɪɡ|tóc giả
@@ -5198,7 +5198,7 @@ beautify|ˈbjuːtɪfaɪ|làm đẹp
 coastguard|ˈkəʊstɡɑːd|lực lượng tuần duyên`],
   [4, "Giao thông & du lịch", '🛫', `aircraft|ˈeəkrɑːft|máy bay (nói chung)
 aircrew|ˈeəkruː|phi hành đoàn
-anchor|ˈænkə|mỏ neo
+anchor|ˈæŋkə|mỏ neo
 boarding pass|ˈbɔːdɪŋ pɑːs|thẻ lên máy bay
 breakdown|ˈbreɪkdaʊn|sự hỏng hóc
 bumper|ˈbʌmpə|cản xe
@@ -5211,7 +5211,7 @@ commute|kəˈmjuːt|đi làm hằng ngày
 commuter|kəˈmjuːtə|người đi làm xa
 congestion|kənˈdʒestʃn|sự tắc nghẽn
 cyclist|ˈsaɪklɪst|người đi xe đạp
-detour|ˈdiːtɔː|đường vòng
+detour|ˈdiːtʊə|đường vòng
 embark|ɪmˈbɑːk|lên tàu, bắt đầu
 excursion|ɪkˈskɜːʃn|chuyến tham quan ngắn
 exotic|ɪɡˈzɒtɪk|kỳ lạ, ngoại lai
@@ -5232,14 +5232,14 @@ monorail|ˈmɒnəʊreɪl|tàu một ray
 navigate|ˈnævɪɡeɪt|định hướng
 navigation|ˌnævɪˈɡeɪʃn|sự định hướng
 off-season|ɒf ˈsiːzn|mùa thấp điểm
-offshore|ˈɒfʃɔː|ngoài khơi
+offshore|ˌɒfˈʃɔː|ngoài khơi
 outskirts|ˈaʊtskɜːts|vùng ngoại vi
 overtake|ˌəʊvəˈteɪk|vượt (xe)
 pedestrian|pəˈdestriən|người đi bộ
 picturesque|ˌpɪktʃəˈresk|đẹp như tranh
 raft|rɑːft|bè
 rocket|ˈrɒkɪt|tên lửa
-runner-up|ˈrʌnə ʌp|người về nhì
+runner-up|ˌrʌnər ˈʌp|người về nhì
 rush hour|rʌʃ ˈaʊə|giờ cao điểm
 sail|seɪl|đi thuyền buồm
 scooter|ˈskuːtə|xe tay ga
@@ -5252,7 +5252,7 @@ stopover|ˈstɒpəʊvə|điểm dừng chân
 suburban|səˈbɜːbən|thuộc ngoại ô
 toll|təʊl|phí cầu đường
 tow|təʊ|kéo xe
-transit|ˈtrænsɪt|quá cảnh, vận chuyển
+transit|ˈtrænzɪt|quá cảnh, vận chuyển
 tunnel|ˈtʌnəl|đường hầm
 trolley|ˈtrɒli|xe đẩy
 vacant|ˈveɪkənt|trống, chưa có người
@@ -5275,7 +5275,7 @@ contestant|kənˈtestənt|thí sinh (cuộc thi)
 crossword|ˈkrɒswɜːd|ô chữ
 gambling|ˈɡæmblɪŋ|cờ bạc
 gamble|ˈɡæmbl|đánh bạc
-gymnastic|dʒɪmˈnɑːstɪk|thuộc thể dục dụng cụ
+gymnastic|dʒɪmˈnæstɪk|thuộc thể dục dụng cụ
 judo|ˈdʒuːdəʊ|võ judo
 karaoke|ˌkærɪˈəʊki|hát karaoke
 kayak|ˈkaɪæk|thuyền kayak
@@ -5304,8 +5304,8 @@ vigorous|ˈvɪɡərəs|mạnh mẽ, sôi nổi
 playmate|ˈpleɪmeɪt|bạn chơi cùng
 seesaw|ˈsiːsɔː|bập bênh
 sketch|sketʃ|phác họa
-agility|æˈdʒɪləti|sự nhanh nhẹn
-fan base|fæn beɪs|lượng người hâm mộ`],
+agility|əˈdʒɪləti|sự nhanh nhẹn
+fan base|ˈfæn beɪs|lượng người hâm mộ`],
   [4, "Nghệ thuật", '🎨', `acoustic|əˈkuːstɪk|thuộc âm thanh, mộc
 artistry|ˈɑːtɪstri|tài nghệ
 audition|ɔːˈdɪʃn|buổi thử vai
@@ -5313,14 +5313,14 @@ bestseller|bestˈselə|sách bán chạy
 carve|kɑːv|chạm khắc
 catchy|ˈkætʃi|bắt tai
 cast|kɑːst|dàn diễn viên
-cellist|ˈselɪst|nghệ sĩ xen-lô
+cellist|ˈtʃelɪst|nghệ sĩ xen-lô
 cello|ˈtʃeləʊ|đàn xen-lô
 chord|kɔːd|hợp âm
 cinematic|ˌsɪnɪˈmætɪk|thuộc điện ảnh
 contemporary|kənˈtempərəri|đương đại
 cubism|ˈkjuːbɪzəm|trường phái lập thể
 exhibit|ɪɡˈzɪbɪt|trưng bày, hiện vật
-exquisite|ɪkˈskwɪsɪt|tinh xảo
+exquisite|ɪkˈskwɪzɪt|tinh xảo
 funk|fʌŋk|nhạc funk
 illustrate|ˈɪləstreɪt|minh họa
 illustration|ˌɪləˈstreɪʃn|hình minh họa
@@ -5332,15 +5332,15 @@ maestro|ˈmaɪstrəʊ|nhạc trưởng bậc thầy
 melody|ˈmelədi|giai điệu (du dương)
 mimic|ˈmɪmɪk|bắt chước (nhại)
 mold|məʊld|khuôn, nấm mốc
-monologue|ˈmɒnəʊlɒɡ|độc thoại (sân khấu)
-mural|ˈmjʊrəl|tranh tường
+monologue|ˈmɒnəlɒɡ|độc thoại (sân khấu)
+mural|ˈmjʊərəl|tranh tường
 narrator|nəˈreɪtə|người kể chuyện (dẫn truyện)
 orchestral|ɔːˈkestrəl|thuộc dàn nhạc
 playwright|ˈpleɪraɪt|nhà soạn kịch
 premiere|ˌpremiˈeə|buổi công chiếu
 protagonist|prəʊˈtæɡənɪst|nhân vật chính
 realism|ˈrɪəlɪzəm|chủ nghĩa hiện thực
-reggae|rɪˈɡiː|nhạc reggae
+reggae|ˈreɡeɪ|nhạc reggae
 rehearsal|rɪˈhɜːsl|buổi diễn tập
 rehearse|rɪˈhɜːs|diễn tập
 repertoire|ˈrepətwɑː|danh mục tiết mục
@@ -5348,7 +5348,7 @@ rhythmic|ˈrɪðmɪk|có nhịp điệu
 solo|ˈsəʊləʊ|đơn ca, một mình
 soundtrack|ˈsaʊndtræk|nhạc phim
 theatrical|θiːˈætrɪkl|thuộc sân khấu
-trio|ˈtrɪəʊ|nhóm ba người
+trio|ˈtriːəʊ|nhóm ba người
 violinist|ˈvaɪəlɪnɪst|nghệ sĩ vi-ô-lông
 vocalist|ˈvəʊkəlɪst|ca sĩ (ban nhạc)
 woodcarving|ˈwʊdkɑːvɪŋ|tác phẩm khắc gỗ
@@ -5357,7 +5357,7 @@ replica|ˈreplɪkə|bản sao (phục chế)
 portrayal|pɔːˈtreɪəl|sự khắc họa
 aesthetic|iːsˈθetɪk|thuộc thẩm mỹ
 appreciative|əˈpriːʃiətɪv|biết thưởng thức, cảm kích
-choreography|ˌkɔːrɪˈɒɡrəfi|biên đạo múa
+choreography|ˌkɒriˈɒɡrəfi|biên đạo múa
 costume design|ˈkɒstjuːm dɪˈzaɪn|thiết kế phục trang
 showcase|ˈʃəʊkeɪs|trưng bày, giới thiệu`],
   [4, "Lịch sử & di sản", '🏛️', `ancestry|ˈænsestri|tổ tiên, dòng dõi
@@ -5371,13 +5371,13 @@ chariot|ˈtʃæriət|xe ngựa chiến
 chronicle|ˈkrɒnɪkl|biên niên sử
 colonial|kəˈləʊniəl|thuộc thực dân
 commemorate|kəˈmeməreɪt|tưởng niệm
-conquest|ˈkɒnkwest|cuộc chinh phục
+conquest|ˈkɒŋkwest|cuộc chinh phục
 dwarf|dwɔːf|người lùn
 excavate|ˈekskəveɪt|khai quật
 feudal|ˈfjuːdl|phong kiến
 frontier|ˈfrʌntiə|biên cương
 gravestone|ˈɡreɪvstəʊn|bia mộ
-guerrilla|ɡeˈrɪlə|du kích
+guerrilla|ɡəˈrɪlə|du kích
 heir|eə|người thừa kế
 holocaust|ˈhɒləkɔːst|cuộc thảm sát lớn
 inherit|ɪnˈherɪt|thừa kế
@@ -5387,10 +5387,10 @@ legacy|ˈleɡəsi|di sản để lại
 legendary|ˈledʒəndəri|huyền thoại (tính từ)
 mausoleum|ˌmɔːsəˈlɪəm|lăng
 massacre|ˈmæsəkə|cuộc thảm sát
-medieval|ˈmedɪiːvl|thuộc trung cổ
+medieval|ˌmediˈiːvl|thuộc trung cổ
 memorial|məˈmɔːriəl|đài tưởng niệm
 monarchy|ˈmɒnəki|chế độ quân chủ
-monastery|ˈmɒnɑːstəri|tu viện
+monastery|ˈmɒnəstəri|tu viện
 mummy|ˈmʌmi|xác ướp
 nobility|nəʊˈbɪləti|giới quý tộc
 noble|ˈnəʊbl|cao quý, quý tộc
@@ -5411,7 +5411,7 @@ ritual|ˈrɪtʃuəl|nghi thức
 rite|raɪt|nghi lễ (tôn giáo)
 royalty|ˈrɔɪəlti|hoàng tộc
 ruins|ˈruːɪnz|tàn tích
-scholasticism|skəˈlɑːstɪsɪzəm|triết học kinh viện
+scholasticism|skəˈlæstɪsɪzəm|triết học kinh viện
 statesman|ˈsteɪtsmən|chính khách
 throne|θrəʊn|ngai vàng
 tomb|tuːm|lăng mộ
@@ -5424,12 +5424,12 @@ weaponry|ˈwepənri|vũ khí (nói chung)
 archive|ˈɑːkaɪv|kho lưu trữ
 aboriginal|ˌæbəˈrɪdʒɪnəl|thuộc thổ dân
 descendant|dɪˈsendənt|hậu duệ
-prehistory|ˈpriːhɪstəri|thời tiền sử (danh từ)`],
+prehistory|ˌpriːˈhɪstəri|thời tiền sử (danh từ)`],
   [4, "Luật pháp & an ninh", '🧑‍⚖️', `abolish|əˈbɒlɪʃ|bãi bỏ
 abuse|əˈbjuːz|lạm dụng
 accusation|ˌækjuːˈzeɪʃn|lời buộc tội
 allegation|ˌælɪˈɡeɪʃn|lời cáo buộc
-authorize|ˈɔːθɔːraɪz|cho phép (chính thức)
+authorize|ˈɔːθəraɪz|cho phép (chính thức)
 ban|bæn|cấm
 bribe|braɪb|hối lộ
 burglary|ˈbɜːɡləri|vụ trộm đột nhập
@@ -5450,7 +5450,7 @@ enforcement|ɪnˈfɔːsmənt|việc thực thi
 evacuate|ɪˈvækjueɪt|sơ tán
 evacuation|ɪˌvækjuːˈeɪʃn|sự sơ tán
 execution|ˌeksɪˈkjuːʃn|sự hành hình, thực hiện
-exile|ˈeɡzaɪl|lưu đày
+exile|ˈeksaɪl|lưu đày
 firearm|ˈfaɪərɑːm|súng
 fraud|frɔːd|sự gian lận
 gang|ɡæŋ|băng nhóm
@@ -5463,8 +5463,8 @@ infringement|ɪnˈfrɪndʒmənt|sự xâm phạm
 injustice|ɪnˈdʒʌstɪs|sự bất công
 intrude|ɪnˈtruːd|xâm nhập
 intruder|ɪnˈtruːdə|kẻ đột nhập
-juror|ˈdʒjʊrə|bồi thẩm viên
-jury|ˈdʒɔːri|bồi thẩm đoàn
+juror|ˈdʒʊərə|bồi thẩm viên
+jury|ˈdʒʊəri|bồi thẩm đoàn
 kidnap|ˈkɪdnæp|bắt cóc
 lawmaker|ˈlɔːmeɪkə|nhà lập pháp
 lawsuit|ˈlɔːsuːt|vụ kiện
@@ -5481,7 +5481,7 @@ oath|əʊθ|lời thề
 obligation|ˌɒblɪˈɡeɪʃn|nghĩa vụ (bắt buộc)
 offender|əˈfendə|người phạm tội
 offend|əˈfend|xúc phạm (động từ)
-penalize|ˈpenəlaɪz|xử phạt
+penalize|ˈpiːnəlaɪz|xử phạt
 penalty|ˈpenəlti|hình phạt
 prohibit|prəˈhɪbɪt|nghiêm cấm
 prosecute|ˈprɒsɪkjuːt|truy tố
@@ -5500,7 +5500,7 @@ verdict|ˈvɜːdɪkt|phán quyết
 violate|ˈvaɪəleɪt|vi phạm
 violation|vaɪəˈleɪʃn|sự vi phạm
 warrant|ˈwɒrənt|lệnh (khám, bắt)
-unauthorized|ʌˈnɔːθɔːraɪzd|trái phép
+unauthorized|ʌnˈɔːθəraɪzd|trái phép
 deceptive|dɪˈseptɪv|lừa dối (tính từ)
 juvenile|ˈdʒuːvənaɪl|vị thành niên
 vandalism|ˈvændəlɪzəm|hành vi phá hoại
@@ -5512,12 +5512,12 @@ ally|ˈælaɪ|đồng minh
 assault|əˈsɒlt|tấn công (hành hung)
 autonomy|ɔːˈtɒnəmi|quyền tự trị
 ballot|ˈbælət|lá phiếu
-bombard|bəmˈbɑːd|oanh tạc
+bombard|bɒmˈbɑːd|oanh tạc
 bomber|ˈbɒmə|máy bay ném bom
 campaign|kæmˈpeɪn|chiến dịch
 candidate|ˈkændɪdeɪt|ứng cử viên
 cannon|ˈkænən|đại bác
-chancellor|ˈtʃɑːnselə|thủ tướng (Đức), hiệu trưởng danh dự
+chancellor|ˈtʃɑːnsələ|thủ tướng (Đức), hiệu trưởng danh dự
 coalition|ˌkəʊəˈlɪʃn|liên minh (chính phủ)
 commander|kəˈmɑːndə|chỉ huy
 commission|kəˈmɪʃn|hoa hồng, ủy ban
@@ -5544,9 +5544,9 @@ missile|ˈmɪsaɪl|tên lửa (quân sự)
 naval|ˈneɪvl|thuộc hải quân
 nominate|ˈnɒmɪneɪt|đề cử
 nomination|ˌnɒmɪˈneɪʃn|sự đề cử
-nominee|ˈnɒmɪniː|người được đề cử
+nominee|ˌnɒmɪˈniː|người được đề cử
 parliament|ˈpɑːləmənt|nghị viện
-partisan|ˈpɑːtɪsn|người ủng hộ đảng phái
+partisan|ˌpɑːtɪˈzæn|người ủng hộ đảng phái
 patriot|ˈpætriət|người yêu nước
 patriotic|ˌpætrɪˈɒtɪk|yêu nước
 patriotism|ˈpætriətɪzəm|lòng yêu nước
@@ -5580,15 +5580,15 @@ ageing|ˈeɪdʒɪŋ|sự lão hóa
 anonymous|əˈnɒnəməs|ẩn danh
 barrier|ˈbæriə|rào cản
 birthplace|ˈbɜːθpleɪs|nơi sinh
-citywide|ˈsɪtɪwaɪd|toàn thành phố
-communal|kəˈmjuːnəl|chung (cộng đồng)
+citywide|ˌsɪtiˈwaɪd|toàn thành phố
+communal|ˈkɒmjʊnəl|chung (cộng đồng)
 conference|ˈkɒnfrəns|hội nghị
 conform|kənˈfɔːm|tuân theo
 convention|kənˈvenʃn|hội nghị lớn, quy ước
 conventional|kənˈvenʃənəl|thông thường, truyền thống
 counterpart|ˈkaʊntəpɑːt|người đồng cấp
 demographic|ˌdeməˈɡræfɪk|thuộc nhân khẩu
-dowry|ˈdaʊri|của hồi môn
+dowry|ˈdaʊəri|của hồi môn
 elite|ɪˈliːt|giới tinh hoa
 equity|ˈekwəti|sự công bằng
 ethic|ˈeθɪk|đạo đức nghề
@@ -5597,8 +5597,8 @@ etiquette|ˈetɪket|phép lịch sự
 feminist|ˈfemɪnɪst|người ủng hộ nữ quyền
 ghetto|ˈɡetəʊ|khu ổ chuột
 handicap|ˈhændɪkæp|bất lợi, khuyết tật
-humanitarian|ˌhjuːmənɪˈteəriən|nhân đạo
-inequality|ɪniːˈkwɒləti|sự bất bình đẳng
+humanitarian|hjuːˌmænɪˈteəriən|nhân đạo
+inequality|ˌɪnɪˈkwɒləti|sự bất bình đẳng
 inhabit|ɪnˈhæbɪt|cư trú
 integrate|ˈɪntɪɡreɪt|hội nhập, tích hợp
 integration|ˌɪntɪˈɡreɪʃn|sự hội nhập
@@ -5618,26 +5618,26 @@ righteousness|ˈraɪtʃəsnəs|sự chính trực
 segregation|ˌseɡrɪˈɡeɪʃn|sự tách biệt
 slum|slʌm|khu ổ chuột (nghèo)
 socialize|ˈsəʊʃəlaɪz|giao lưu
-so-called|səʊ kɔːld|cái gọi là
+so-called|ˌsəʊ ˈkɔːld|cái gọi là
 stereotype|ˈsteriəʊtaɪp|khuôn mẫu định kiến
 subculture|ˈsʌbkʌltʃə|tiểu văn hóa
-taboo|tæˈbuː|điều cấm kỵ
+taboo|təˈbuː|điều cấm kỵ
 underprivileged|ˌʌndəˈprɪvɪlɪdʒd|thiệt thòi
-upbringing|ʌpˈbrɪŋɪŋ|sự nuôi dạy
+upbringing|ˈʌpbrɪŋɪŋ|sự nuôi dạy
 urbanization|ˌɜːbənaɪˈzeɪʃn|đô thị hóa
 villager|ˈvɪlɪdʒə|dân làng
-well-off|wel ɒf|khá giả
+well-off|ˌwel ˈɒf|khá giả
 charitable|ˈtʃærɪtəbl|từ thiện (tính từ)
 patron|ˈpeɪtrən|khách quen, người bảo trợ
 philanthropy|fɪˈlænθrəpi|lòng nhân ái, từ thiện
 homelessness|ˈhəʊmləsnəs|tình trạng vô gia cư
 census|ˈsensəs|điều tra dân số`],
-  [4, "Gia đình & quan hệ", '💞', `brother-in-law|ˈbrʌðə ɪn lɔː|anh/em rể, anh/em chồng (vợ)
-sister-in-law|ˈsɪstə ɪn lɔː|chị/em dâu, chị/em chồng (vợ)
-father-in-law|ˈfɑːðə ɪn lɔː|bố chồng, bố vợ
+  [4, "Gia đình & quan hệ", '💞', `brother-in-law|ˈbrʌðər ɪn lɔː|anh/em rể, anh/em chồng (vợ)
+sister-in-law|ˈsɪstər ɪn lɔː|chị/em dâu, chị/em chồng (vợ)
+father-in-law|ˈfɑːðər ɪn lɔː|bố chồng, bố vợ
 mother-in-law|ˈmʌðər ɪn lɔː|mẹ chồng, mẹ vợ
-son-in-law|sʌn ɪn lɔː|con rể
-daughter-in-law|ˈdɔːtə ɪn lɔː|con dâu
+son-in-law|ˈsʌn ɪn lɔː|con rể
+daughter-in-law|ˈdɔːtər ɪn lɔː|con dâu
 stepfather|ˈstepfɑːðə|cha dượng
 stepmother|ˈstepmʌðə|mẹ kế
 affectionate|əˈfekʃənət|trìu mến
@@ -5648,7 +5648,7 @@ divorce|dɪˈvɔːs|ly hôn
 embrace|ɪmˈbreɪs|ôm lấy, đón nhận
 engagement|ɪnˈɡeɪdʒmənt|sự đính hôn, sự tham gia
 filial|ˈfɪliəl|thuộc đạo làm con
-grown-up|ɡrəʊn ʌp|người lớn (trẻ em gọi)
+grown-up|ˈɡrəʊn ʌp|người lớn (trẻ em gọi)
 guardian|ˈɡɑːdiən|người giám hộ
 infant|ˈɪnfənt|trẻ sơ sinh (nhỏ)
 intimacy|ˈɪntɪməsi|sự thân mật
@@ -5711,12 +5711,12 @@ serenity|seˈrenəti|sự thanh thản
 sympathetic|ˌsɪmpəˈθetɪk|thông cảm (tính từ)
 sympathize|ˈsɪmpəθaɪz|thông cảm (động từ)
 thrill|θrɪl|sự hồi hộp vui sướng
-tranquil|ˈtrænkwɪl|yên ả
+tranquil|ˈtræŋkwɪl|yên ả
 zeal|ziːl|lòng hăng hái
 fame|feɪm|danh tiếng (nổi tiếng)
 self-confidence|self ˈkɒnfɪdəns|sự tự tin (vào bản thân)
 self-confident|self ˈkɒnfɪdənt|tự tin (vào bản thân)
-self-esteem|self eˈstiːm|lòng tự trọng
+self-esteem|ˌself ɪˈstiːm|lòng tự trọng
 admirable|ˈædmərəbl|đáng ngưỡng mộ
 keen|kiːn|say mê, ham thích
 refresh|rɪˈfreʃ|làm mới, làm tỉnh táo
@@ -5740,7 +5740,7 @@ disgrace|dɪsˈɡreɪs|sự ô nhục
 disgust|dɪsˈɡʌst|sự ghê tởm
 dismay|dɪˈsmeɪ|sự mất tinh thần
 displeasure|dɪˈspleʒə|sự không hài lòng
-dissatisfaction|dɪˌsætɪsˈfækʃn|sự bất mãn
+dissatisfaction|ˌdɪsˌsætɪsˈfækʃn|sự bất mãn
 dissatisfied|dɪˈsætɪsfaɪd|bất mãn
 distress|dɪˈstres|nỗi đau khổ
 distressing|dɪˈstresɪŋ|gây đau khổ
@@ -5752,16 +5752,16 @@ enraged|ɪnˈreɪdʒd|nổi điên
 exhaustion|ɪɡˈzɔːstʃn|sự kiệt sức
 exhaust|ɪɡˈzɔːst|làm kiệt sức, khí thải
 fearsome|ˈfɪəsəm|đáng sợ (dữ)
-fed up|fed ʌp|chán ngấy
-furious|ˈfjɔːriəs|giận dữ
-fury|ˈfjɔːri|cơn giận dữ
+fed up|ˌfed ˈʌp|chán ngấy
+furious|ˈfjʊəriəs|giận dữ
+fury|ˈfjʊəri|cơn giận dữ
 gloomy|ˈɡluːmi|u ám
 grieve|ɡriːv|đau buồn
 grim|ɡrɪm|ảm đạm
 heartbreaking|ˈhɑːtbreɪkɪŋ|đau lòng
-hostility|həˈstɪləti|sự thù địch
+hostility|hɒˈstɪləti|sự thù địch
 humiliate|hjuːˈmɪlɪeɪt|làm nhục
-humiliation|ˌhjuːmɪlɪˈeɪʃn|sự sỉ nhục
+humiliation|hjuːˌmɪliˈeɪʃn|sự sỉ nhục
 hysterical|hɪˈsterɪkl|kích động mạnh
 indifferent|ɪnˈdɪfrənt|thờ ơ
 indignity|ɪnˈdɪɡnəti|sự sỉ nhục (mất phẩm giá)
@@ -5769,11 +5769,11 @@ irritable|ˈɪrɪtəbl|dễ cáu
 irritation|ˌɪrɪˈteɪʃn|sự bực tức
 jealousy|ˈdʒeləsi|sự ghen tuông
 loneliness|ˈləʊnlinəs|nỗi cô đơn
-melancholy|ˈmelənkɒli|nỗi u sầu
-misfortune|mɪsˈfɔːtʃuːn|sự bất hạnh
+melancholy|ˈmelənkəli|nỗi u sầu
+misfortune|ˌmɪsˈfɔːtʃuːn|sự bất hạnh
 mournful|ˈmɔːnfl|sầu thảm
 nightmare|ˈnaɪtmeə|ác mộng
-nostalgia|nəˈstældʒə|nỗi hoài niệm
+nostalgia|nɒˈstældʒə|nỗi hoài niệm
 outrage|ˈaʊtreɪdʒ|sự phẫn nộ
 outrageous|aʊˈtreɪdʒəs|thái quá, gây phẫn nộ
 pathetic|pəˈθetɪk|thảm hại
@@ -5782,7 +5782,7 @@ pessimist|ˈpesɪmɪst|người bi quan
 pessimistic|ˌpesɪˈmɪstɪk|bi quan
 petrified|ˈpetrɪfaɪd|sợ chết khiếp
 remorse|rɪˈmɔːs|sự hối hận
-resentment|rɪˈsentmənt|sự oán giận
+resentment|rɪˈzentmənt|sự oán giận
 restless|ˈrestləs|bồn chồn, không yên
 revenge|rɪˈvendʒ|sự trả thù
 self-conscious|self ˈkɒnʃəs|ngại ngùng
@@ -5802,16 +5802,16 @@ burdensome|ˈbɜːdənsəm|nặng nề, phiền toái`],
   [4, "Tính cách tốt", '👍', `adaptable|əˈdæptəbl|dễ thích nghi
 adventurous|ədˈventʃərəs|thích phiêu lưu
 assertive|əˈsɜːtɪv|quyết đoán
-assurance|əʃˈjɔːrəns|sự cam đoan
+assurance|əˈʃʊərəns|sự cam đoan
 attentive|əˈtentɪv|chăm chú
 benevolence|bəˈnevələns|lòng nhân từ
 benevolent|bəˈnevələnt|nhân từ (rộng lượng)
 bravery|ˈbreɪvəri|lòng dũng cảm
 brainy|ˈbreɪni|thông minh (thân mật)
 broad-minded|brɔːd ˈmaɪndɪd|có tư tưởng thoáng
-charismatic|ˌkærɪˈsmætɪk|có sức hút
+charismatic|ˌkærɪzˈmætɪk|có sức hút
 cheeky|ˈtʃiːki|hỗn xược, tinh nghịch
-conscientious|ˌkɒnsɪˈenʃəs|tận tâm
+conscientious|ˌkɒnʃiˈenʃəs|tận tâm
 cooperative|kəʊˈɒpərətɪv|có tinh thần hợp tác
 courtesy|ˈkɜːtəsi|sự lịch thiệp
 decent|ˈdiːsənt|tử tế, đàng hoàng
@@ -5822,13 +5822,13 @@ devoted|dɪˈvəʊtɪd|tận tâm (hết lòng)
 diplomacy|dɪˈpləʊməsi|ngoại giao
 dignity|ˈdɪɡnəti|phẩm giá
 disciplined|ˈdɪsɪplɪnd|có kỷ luật
-down-to-earth|daʊn tə ɜːθ|thực tế, giản dị
+down-to-earth|ˌdaʊn tu ˈɜːθ|thực tế, giản dị
 empathy|ˈempəθi|sự đồng cảm
 extrovert|ˈekstrəvɜːt|người hướng ngoại
 introvert|ˈɪntrəvɜːt|người hướng nội
 generosity|ˌdʒenəˈrɒsəti|sự hào phóng
 genuine|ˈdʒenjuːɪn|thật, chân thật
-goodwill|ˈɡʊdwɪl|thiện chí
+goodwill|ˌɡʊdˈwɪl|thiện chí
 honorable|ˈɒnərəbl|đáng kính trọng
 humane|hjuːˈmeɪn|nhân đạo (tính từ)
 humble|ˈhʌmbl|khiêm tốn
@@ -5836,9 +5836,9 @@ humility|hjuːˈmɪləti|sự khiêm nhường
 impartial|ɪmˈpɑːʃl|vô tư, công minh
 innovative|ˈɪnəveɪtɪv|đổi mới, sáng tạo
 integrity|ɪnˈteɡrəti|sự chính trực (liêm chính)
-intuition|ɪntjuːˈɪʃn|trực giác
+intuition|ˌɪntjuˈɪʃn|trực giác
 knowledgeable|ˈnɒlɪdʒəbl|hiểu biết rộng
-methodical|meˈθɒdɪkl|có phương pháp
+methodical|məˈθɒdɪkl|có phương pháp
 modest|ˈmɒdəst|khiêm tốn (giản dị)
 modesty|ˈmɒdəsti|sự khiêm tốn
 obedience|əʊˈbiːdiəns|sự vâng lời
@@ -5863,7 +5863,7 @@ skillful|ˈskɪlfl|khéo léo
 sociable|ˈsəʊʃiəbl|hòa đồng
 spontaneous|spɒnˈteɪniəs|tự phát, ngẫu hứng
 straightforward|streɪtˈfɔːwəd|thẳng thắn, đơn giản
-strong-willed|strɒŋ wɪld|ý chí mạnh mẽ
+strong-willed|ˌstrɒŋ ˈwɪld|ý chí mạnh mẽ
 tactful|ˈtæktfl|khéo léo tế nhị
 tolerance|ˈtɒlərəns|sự khoan dung
 tolerant|ˈtɒlərənt|khoan dung
@@ -5872,7 +5872,7 @@ trusty|ˈtrʌsti|đáng tin (lâu năm)
 truthful|ˈtruːθfl|nói thật
 unselfish|ˌʌnˈselfɪʃ|không ích kỷ
 versatile|ˈvɜːsətaɪl|đa năng
-witty|ˈwəti|dí dỏm
+witty|ˈwɪti|dí dỏm
 wit|wɪt|sự dí dỏm
 youthful|ˈjuːθfl|trẻ trung
 capability|ˌkeɪpəˈbɪləti|năng lực
@@ -5892,7 +5892,7 @@ coward|ˈkaʊəd|kẻ hèn nhát
 cowardly|ˈkaʊədli|hèn nhát
 cruelty|ˈkruəlti|sự độc ác
 cynical|ˈsɪnɪkl|hoài nghi, bất cần
-disobedient|ˌdɪsəʊˈbiːdiənt|không vâng lời
+disobedient|ˌdɪsəˈbiːdiənt|không vâng lời
 disorganized|dɪˈsɔːɡənaɪzd|thiếu tổ chức
 disrespectful|ˌdɪsrɪˈspektfl|vô lễ
 dumb|dʌm|ngu, câm
@@ -5903,25 +5903,25 @@ hypocrite|ˈhɪpəkrɪt|kẻ đạo đức giả
 idle|ˈaɪdl|nhàn rỗi, lười
 ignorance|ˈɪɡnərəns|sự thiếu hiểu biết
 ignorant|ˈɪɡnərənt|ngu dốt
-immature|ˌɪməˈtʃɔː|non nớt
+immature|ˌɪməˈtʃʊə|non nớt
 immoral|ɪˈmɒrəl|vô đạo đức
 impulsive|ɪmˈpʌlsɪv|bốc đồng
 impulse|ˈɪmpʌls|sự thôi thúc
-inconsiderate|ɪnkənˈsɪdərət|thiếu quan tâm
+inconsiderate|ˌɪnkənˈsɪdərət|thiếu quan tâm
 indulgent|ɪnˈdʌldʒənt|nuông chiều
-inexperienced|ˌɪnekˈspɪəriənst|thiếu kinh nghiệm
-insecure|ˌɪnsɪˈkjɔː|thiếu tự tin
+inexperienced|ˌɪnɪkˈspɪəriənst|thiếu kinh nghiệm
+insecure|ˌɪnsɪˈkjʊə|thiếu tự tin
 insensitive|ɪnˈsensɪtɪv|vô tâm
 insult|ɪnˈsʌlt|xúc phạm (lời nói)
 intolerant|ɪnˈtɒlərənt|thiếu khoan dung
-irresponsible|ɪrɪˈspɒnsəbl|vô trách nhiệm
+irresponsible|ˌɪrɪˈspɒnsəbl|vô trách nhiệm
 malicious|məˈlɪʃəs|ác ý
 mischievous|ˈmɪstʃɪvəs|tinh quái
 moody|ˈmuːdi|hay thay đổi tâm trạng
 narcissistic|ˌnɑːsɪˈsɪstɪk|ái kỷ
 narrow-minded|ˈnærəʊ ˈmaɪndɪd|thiển cận
 negligence|ˈneɡlɪdʒəns|sự sơ suất
-obsessive|ɒbˈsesɪv|ám ảnh (tính từ)
+obsessive|əbˈsesɪv|ám ảnh (tính từ)
 petty|ˈpeti|nhỏ nhen
 picky|ˈpɪki|kén chọn
 pretentious|prɪˈtenʃəs|phô trương
@@ -5960,8 +5960,8 @@ conviction|kənˈvɪkʃn|niềm tin vững chắc, sự kết án
 creed|kriːd|tín điều
 deliberate|dɪˈlɪbərət|cố ý
 destiny|ˈdestɪni|định mệnh
-dilemma|daɪˈlemə|thế tiến thoái lưỡng nan
-disillusion|dɪsɪˈluːʒn|làm vỡ mộng
+dilemma|dɪˈlemə|thế tiến thoái lưỡng nan
+disillusion|ˌdɪsɪˈluːʒn|làm vỡ mộng
 distract|dɪˈstrækt|làm xao nhãng
 distraction|dɪˈstrækʃn|sự xao nhãng
 doom|duːm|sự diệt vong
@@ -5973,19 +5973,19 @@ hint|hɪnt|gợi ý nhỏ
 hypnosis|hɪpˈnəʊsɪs|thôi miên
 illusion|ɪˈluːʒn|ảo giác
 immortal|ɪˈmɔːtl|bất tử
-immortality|ɪmɔːˈtæləti|sự bất tử
-inclination|ɪnklɪˈneɪʃn|khuynh hướng
+immortality|ˌɪmɔːˈtæləti|sự bất tử
+inclination|ˌɪnklɪˈneɪʃn|khuynh hướng
 instinct|ˈɪnstɪŋkt|bản năng
 instinctive|ɪnˈstɪŋktɪv|theo bản năng
 intent|ɪnˈtent|ý định, mục đích
 mindset|ˈmaɪndset|tư duy
-morality|mɒˈræləti|đạo đức
-obsess|ɒbˈses|ám ảnh (động từ)
-obsession|ɒbˈseʃn|nỗi ám ảnh
+morality|məˈræləti|đạo đức
+obsess|əbˈses|ám ảnh (động từ)
+obsession|əbˈseʃn|nỗi ám ảnh
 outlook|ˈaʊtlʊk|quan điểm, triển vọng
 preoccupy|prɪˈɒkjʊpaɪ|làm bận tâm
 ponder|ˈpɒndə|cân nhắc kỹ
-premonition|prɪməˈnɪʃn|linh cảm
+premonition|ˌpreməˈnɪʃn|linh cảm
 realization|ˌrɪəlaɪˈzeɪʃn|sự nhận ra
 reconsider|ˌriːkənˈsɪdə|xem xét lại
 relevance|ˈrelɪvəns|sự liên quan
@@ -6055,7 +6055,7 @@ concede|kənˈsiːd|thừa nhận (nhượng bộ)
 concession|kənˈseʃn|sự nhượng bộ
 confine|kənˈfaɪn|giới hạn, giam giữ
 confront|kənˈfrʌnt|đối mặt
-confrontation|kɒnfrənˈteɪʃn|sự đối đầu
+confrontation|ˌkɒnfrʌnˈteɪʃn|sự đối đầu
 consolidate|kənˈsɒlɪdeɪt|củng cố (hợp nhất)
 constrain|kənˈstreɪn|hạn chế (ép buộc)
 constraint|kənˈstreɪnt|sự ràng buộc
@@ -6076,7 +6076,7 @@ clarification|ˌklærɪfɪˈkeɪʃn|sự làm rõ
 closure|ˈkləʊʒə|sự đóng cửa
 completion|kəmˈpliːʃn|sự hoàn thành
 cooperation|kəʊˌɒpəˈreɪʃn|sự hợp tác
-crack down|kræk daʊn|trấn áp
+crack down|ˌkræk ˈdaʊn|trấn áp
 culminate|ˈkʌlmɪneɪt|lên đến đỉnh điểm`],
   [4, "Động từ học thuật D–F", '🅳', `deem|diːm|cho là, coi là
 deduct|dɪˈdʌkt|khấu trừ
@@ -6091,7 +6091,7 @@ deplore|dɪˈplɔː|lấy làm tiếc, lên án
 descend|dɪˈsend|đi xuống
 designate|ˈdezɪɡneɪt|chỉ định
 detach|dɪˈtætʃ|tách rời
-deterioration|dɪˌtiəriəˈreɪʃn|sự xuống cấp
+deterioration|dɪˌtɪəriəˈreɪʃn|sự xuống cấp
 deviate|ˈdiːvieɪt|đi lệch
 devise|dɪˈvaɪz|nghĩ ra
 differentiate|ˌdɪfəˈrenʃɪeɪt|phân biệt (làm khác)
@@ -6136,8 +6136,8 @@ equip|ɪˈkwɪp|trang bị
 evade|ɪˈveɪd|trốn tránh
 evoke|ɪˈvəʊk|gợi lên
 excel|ɪkˈsel|xuất sắc (động từ)
-exclude|eksˈkluːd|loại trừ
-exclusion|eksˈkluːʒn|sự loại trừ
+exclude|ɪkˈskluːd|loại trừ
+exclusion|ɪkˈskluːʒn|sự loại trừ
 exemplify|ɪɡˈzemplɪfaɪ|là ví dụ điển hình
 exert|ɪɡˈzɜːt|dùng, gây (áp lực)
 exploit|ɪkˈsplɔɪt|khai thác, bóc lột
@@ -6190,7 +6190,7 @@ manipulation|məˌnɪpjʊˈleɪʃn|sự thao túng
 mediate|ˈmiːdɪeɪt|hòa giải (trung gian)
 merit|ˈmerɪt|công trạng, đáng
 misinterpret|ˌmɪsɪnˈtɜːprɪt|hiểu sai
-misunderstand|mɪˌsʌndəˈstænd|hiểu lầm
+misunderstand|ˌmɪsʌndəˈstænd|hiểu lầm
 mock|mɒk|chế nhạo
 mobilize|ˈməʊbəlaɪz|huy động
 modernize|ˈmɒdənaɪz|hiện đại hóa
@@ -6202,8 +6202,8 @@ narrow down|ˈnærəʊ daʊn|thu hẹp
 necessitate|nəˈsesɪteɪt|đòi hỏi, bắt buộc phải
 neglect|nɪˈɡlekt|bỏ bê
 oblige|əˈblaɪdʒ|bắt buộc
-obscure|ɒbˈskjɔː|che khuất, tối nghĩa
-obstruct|ɒbˈstrʌkt|cản đường
+obscure|əbˈskjʊə|che khuất, tối nghĩa
+obstruct|əbˈstrʌkt|cản đường
 offset|ˈɒfset|bù đắp
 omit|əʊˈmɪt|bỏ sót (không ghi)
 opt|ɒpt|chọn
@@ -6235,13 +6235,13 @@ presume|prɪˈzjuːm|cho rằng (đoán chừng)
 prevail|prɪˈveɪl|chiếm ưu thế
 prioritize|praɪˈɒrɪtaɪz|ưu tiên
 probe|prəʊb|thăm dò
-procure|prəˈkjɔː|mua sắm (kiếm được)
+procure|prəˈkjʊə|mua sắm (kiếm được)
 prolong|prəˈlɒŋ|kéo dài thêm
 prompt|prɒmpt|nhanh chóng, thúc giục
 propel|prəˈpel|đẩy đi
 provoke|prəˈvəʊk|khiêu khích
 rattle|ˈrætl|lạch cạch
-reassure|ˌriəʃˈjɔː|trấn an
+reassure|ˌriːəˈʃʊə|trấn an
 recede|rɪˈsiːd|lùi dần
 reconstruct|ˌriːkənˈstrʌkt|tái dựng
 rectify|ˈrektɪfaɪ|khắc phục, sửa
@@ -6271,7 +6271,7 @@ replacement|rɪˈpleɪsmənt|sự thay thế
 repetition|ˌrepəˈtɪʃn|sự lặp lại
 resonant|ˈrezənənt|vang dội
 retard|rɪˈtɑːd|làm chậm lại
-reproduction|rɪprəˈdʌkʃn|sự sinh sản, tái tạo`],
+reproduction|ˌriːprəˈdʌkʃn|sự sinh sản, tái tạo`],
   [4, "Động từ học thuật S–Z", '🆂', `scrutinize|ˈskruːtɪnaɪz|xem xét kỹ
 shatter|ˈʃætə|đập vỡ tan
 signify|ˈsɪɡnɪfaɪ|có nghĩa là, biểu thị
@@ -6306,7 +6306,7 @@ taunt|tɔːnt|chế giễu
 terminate|ˈtɜːmɪneɪt|chấm dứt
 thrive|θraɪv|phát triển mạnh
 toil|tɔɪl|làm việc vất vả
-trample|ˈtrɑːmpl|giẫm đạp
+trample|ˈtræmpl|giẫm đạp
 transcend|trænˈsend|vượt lên trên
 traverse|trəˈvɜːs|đi ngang qua
 undertake|ˌʌndəˈteɪk|đảm nhận
@@ -6331,7 +6331,7 @@ twinkle|ˈtwɪŋkl|lấp lánh (sao)
 tack|tæk|đinh đầu to, đính`],
   [4, "Tính từ học thuật A–D", '🔷', `absurd|əbˈsɜːd|vô lý
 achievable|əˈtʃiːvəbl|có thể đạt được
-adverse|ædˈvɜːs|bất lợi (có hại)
+adverse|ˈædvɜːs|bất lợi (có hại)
 ageless|ˈeɪdʒləs|không tuổi
 alert|əˈlɜːt|cảnh giác
 arbitrary|ˈɑːbɪtrəri|tùy tiện
@@ -6369,14 +6369,14 @@ disproportionate|ˌdɪsprəˈpɔːʃənət|không cân xứng
 distinctive|dɪˈstɪŋktɪv|đặc trưng riêng
 divisive|dɪˈvaɪsɪv|gây chia rẽ
 dominant|ˈdɒmɪnənt|chiếm ưu thế
-drastic|ˈdrɑːstɪk|quyết liệt, mạnh tay
+drastic|ˈdræstɪk|quyết liệt, mạnh tay
 dreary|ˈdrɪəri|buồn tẻ
-durable|ˈdjɔːrəbl|bền
+durable|ˈdjʊərəbl|bền
 dying|ˈdaɪɪŋ|sắp chết`],
   [4, "Tính từ học thuật E–L", '🔶', `elusive|ɪˈluːsɪv|khó nắm bắt
 eminent|ˈemɪnənt|lỗi lạc
 equivalent|ɪˈkwɪvələnt|tương đương
-erratic|eˈrætɪk|thất thường
+erratic|ɪˈrætɪk|thất thường
 ethical|ˈeθɪkl|thuộc đạo đức
 everlasting|ˌevəˈlɑːstɪŋ|vĩnh cửu
 explicit|ɪkˈsplɪsɪt|rõ ràng, tường minh
@@ -6389,7 +6389,7 @@ flawed|flɔːd|có thiếu sót
 flawless|ˈflɔːləs|hoàn mỹ
 foremost|ˈfɔːməʊst|hàng đầu
 formidable|fɔːˈmɪdəbl|ghê gớm
-forthcoming|ˈfɔːθkʌmɪŋ|sắp tới
+forthcoming|ˌfɔːθˈkʌmɪŋ|sắp tới
 foul|faʊl|hôi, phạm lỗi
 fruitful|ˈfruːtfl|hiệu quả, có kết quả
 fulfilling|fʊlˈfɪlɪŋ|thỏa mãn
@@ -6401,7 +6401,7 @@ gross|ɡrəʊs|tổng (chưa trừ), thô
 harmless|ˈhɑːmləs|vô hại
 harsh|hɑːʃ|khắc nghiệt (gay gắt)
 hectic|ˈhektɪk|bận rộn, hối hả
-idealistic|aɪˌdiəˈlɪstɪk|duy tâm, lý tưởng hóa
+idealistic|ˌaɪdiəˈlɪstɪk|duy tâm, lý tưởng hóa
 imminent|ˈɪmɪnənt|sắp xảy ra
 impermanent|ɪmˈpɜːmənənt|không lâu bền
 implicit|ɪmˈplɪsɪt|ngầm hiểu
@@ -6409,19 +6409,19 @@ impractical|ɪmˈpræktɪkl|không thực tế
 improbable|ɪmˈprɒbəbl|khó xảy ra
 inaccurate|ɪˈnækjʊrət|không chính xác
 inanimate|ɪˈnænɪmət|vô tri
-inborn|ˈɪnbɔːn|bẩm sinh
+inborn|ˌɪnˈbɔːn|bẩm sinh
 incidental|ˌɪnsɪˈdentl|ngẫu nhiên, phụ
 inclusive|ɪnˈkluːsɪv|bao gồm tất cả, hòa nhập
-incompatible|ɪnkəmˈpætəbl|không tương thích
-incomplete|ɪnkəmˈpliːt|chưa hoàn chỉnh
+incompatible|ˌɪnkəmˈpætəbl|không tương thích
+incomplete|ˌɪnkəmˈpliːt|chưa hoàn chỉnh
 indescribable|ˌɪndɪˈskraɪbəbl|không tả nổi
 indispensable|ˌɪndɪˈspensəbl|không thể thiếu
-ineffective|ɪnɪˈfektɪv|không hiệu quả
-inefficient|ɪnɪˈfɪʃənt|kém hiệu quả
+ineffective|ˌɪnɪˈfektɪv|không hiệu quả
+inefficient|ˌɪnɪˈfɪʃənt|kém hiệu quả
 inert|ɪˈnɜːt|trơ
 influential|ˌɪnfluːˈenʃl|có ảnh hưởng
 informal|ɪnˈfɔːməl|thân mật, không trang trọng
-innate|ɪnˈneɪt|thiên bẩm
+innate|ɪˈneɪt|thiên bẩm
 inseparable|ɪnˈsepərəbl|không thể tách rời
 insignificant|ˌɪnsɪɡˈnɪfɪkənt|không đáng kể
 insightful|ɪnˈsaɪtfl|sâu sắc (hiểu biết)
@@ -6431,17 +6431,17 @@ interior|ɪnˈtɪəriə|nội thất, bên trong
 intricate|ˈɪntrɪkət|phức tạp, cầu kỳ
 invariable|ɪnˈveəriəbl|bất biến
 irrelevant|ɪˈrelɪvənt|không liên quan
-irresistible|ɪrɪˈsɪstəbl|không cưỡng nổi
-irreversible|ɪrɪˈvɜːsəbl|không thể đảo ngược
+irresistible|ˌɪrɪˈzɪstəbl|không cưỡng nổi
+irreversible|ˌɪrɪˈvɜːsəbl|không thể đảo ngược
 labor-intensive|ˈleɪbə ɪnˈtensɪv|tốn nhiều nhân công
 lifeless|ˈlaɪfləs|vô hồn
-lousy|ˈlaʊsi|tồi tệ (thân mật)
-luxurious|lʌɡʒˈjʊriəs|sang trọng`],
+lousy|ˈlaʊzi|tồi tệ (thân mật)
+luxurious|lʌɡˈʒʊəriəs|sang trọng`],
   [4, "Tính từ học thuật M–R", '🔸', `mandatory|ˈmændətəri|bắt buộc (theo quy định)
 marginal|ˈmɑːdʒɪnəl|ngoài lề, nhỏ
 mathematical|ˌmæθɪˈmætɪkl|thuộc toán học
 mediocre|ˌmiːdɪˈəʊkə|tầm thường
-mighty|ˈmaəti|hùng mạnh
+mighty|ˈmaɪti|hùng mạnh
 miniature|ˈmɪnɪtʃə|thu nhỏ
 momentary|ˈməʊməntəri|nhất thời
 monotonous|məˈnɒtənəs|đơn điệu
@@ -6458,15 +6458,15 @@ optional|ˈɒpʃənəl|tùy chọn
 overdue|ˌəʊvəˈdjuː|quá hạn
 overt|əʊˈvɜːt|công khai
 parallel|ˈpærəlel|song song
-pedantic|peˈdɑːntɪk|câu nệ tiểu tiết
+pedantic|pɪˈdæntɪk|câu nệ tiểu tiết
 pending|ˈpendɪŋ|đang chờ
 pointless|ˈpɔɪntləs|vô nghĩa
 portable|ˈpɔːtəbl|dễ mang theo
 posh|pɒʃ|sang chảnh
 potent|ˈpəʊtənt|mạnh (hiệu lực)
 predominant|prɪˈdɒmɪnənt|chủ yếu, trội
-preferable|prɪˈfɜːrəbl|đáng ưa hơn
-premature|prɪməˈtʃɔː|quá sớm
+preferable|ˈprefərəbl|đáng ưa hơn
+premature|ˈpremətʃə|quá sớm
 priceless|ˈpraɪsləs|vô giá
 primary|ˈpraɪməri|chính, sơ cấp
 prime|praɪm|hàng đầu, chủ yếu
@@ -6494,8 +6494,8 @@ rudimentary|ˌruːdɪˈmentəri|sơ đẳng`],
 secondary|ˈsekəndəri|thứ yếu, trung học
 sexual|ˈsekʃuəl|thuộc giới tính, tình dục
 shaky|ˈʃeɪki|lung lay
-short-term|ʃɔːt tɜːm|ngắn hạn
-long-term|lɒŋ tɜːm|dài hạn
+short-term|ˌʃɔːt ˈtɜːm|ngắn hạn
+long-term|ˌlɒŋ ˈtɜːm|dài hạn
 simultaneous|ˌsɪməlˈteɪniəs|xảy ra đồng thời
 skeptical|ˈskeptɪkl|hoài nghi (chưa tin)
 sole|səʊl|duy nhất
@@ -6504,13 +6504,13 @@ sophisticated|səˈfɪstɪkeɪtɪd|tinh vi, sành điệu
 sparse|spɑːs|thưa thớt
 spatial|ˈspeɪʃl|thuộc không gian
 splendid|ˈsplendɪd|lộng lẫy, tuyệt vời
-sporadic|spɔːˈrædɪk|lác đác
+sporadic|spəˈrædɪk|lác đác
 static|ˈstætɪk|tĩnh
 state-of-the-art|ˌsteɪt əv ði ˈɑːt|hiện đại nhất
-statewide|ˈsteɪtwaɪd|toàn bang
+statewide|ˌsteɪtˈwaɪd|toàn bang
 strenuous|ˈstrenjuəs|vất vả
 striking|ˈstraɪkɪŋ|nổi bật, ấn tượng
-subjective|sʌbˈdʒektɪv|chủ quan
+subjective|səbˈdʒektɪv|chủ quan
 subordinate|səˈbɔːdɪnət|cấp dưới, phụ thuộc
 subsequent|ˈsʌbsɪkwənt|tiếp theo sau
 subtle|ˈsʌtl|tinh tế, khó nhận ra
@@ -6520,10 +6520,10 @@ susceptible|səˈseptəbl|dễ bị ảnh hưởng
 sweeping|ˈswiːpɪŋ|sâu rộng, bao quát
 tentative|ˈtentətɪv|tạm thời, thăm dò
 thought-provoking|θɔːt prəˈvəʊkɪŋ|gợi suy nghĩ
-time-consuming|taɪm kənˈsuːmɪŋ|tốn thời gian
+time-consuming|ˈtaɪm kənˌsjuːmɪŋ|tốn thời gian
 timeless|ˈtaɪmləs|vượt thời gian
 tough|tʌf|khó khăn, cứng rắn
-transient|ˈtrænsiənt|thoáng qua
+transient|ˈtrænziənt|thoáng qua
 tricky|ˈtrɪki|khó nhằn
 trivial|ˈtrɪviəl|tầm thường, vặt vãnh
 troublesome|ˈtrʌbəlsəm|gây rắc rối
@@ -6550,7 +6550,7 @@ unsatisfactory|ˌʌnˌsætɪsˈfæktəri|không đạt yêu cầu
 unstable|ˌʌnˈsteɪbl|không ổn định
 unsuccessful|ˌʌnsəkˈsesfl|không thành công
 unsuitable|ˌʌnˈsuːtəbl|không phù hợp
-unsure|ˌʌnˈʃɔː|không chắc
+unsure|ˌʌnˈʃʊə|không chắc
 upright|ˈʌpraɪt|thẳng đứng, ngay thẳng
 user-friendly|ˈjuːzə ˈfrendli|dễ sử dụng
 viable|ˈvaɪəbl|khả thi (tồn tại được)
@@ -6565,11 +6565,11 @@ self-sufficient|self səˈfɪʃənt|tự cung tự cấp
 second-rate|ˌsekənd ˈreɪt|hạng hai`],
   [4, "Danh từ học thuật A–D", '📘', `abstraction|əbˈstrækʃn|sự trừu tượng
 adjustment|əˈdʒʌstmənt|sự điều chỉnh
-advancement|ədˈvænsmənt|sự tiến bộ (thăng tiến)
+advancement|ədˈvɑːnsmənt|sự tiến bộ (thăng tiến)
 advent|ˈædvent|sự ra đời (xuất hiện)
-adversity|ædˈvəsəti|nghịch cảnh
+adversity|ədˈvɜːsəti|nghịch cảnh
 aftermath|ˈɑːftəmæθ|hậu quả (sau biến cố)
-amenity|əˈmenəti|tiện nghi
+amenity|əˈmiːnəti|tiện nghi
 availability|əˌveɪləˈbɪləti|sự có sẵn
 backlash|ˈbæklæʃ|phản ứng dữ dội
 benchmark|ˈbentʃmɑːk|tiêu chuẩn so sánh
@@ -6577,17 +6577,17 @@ blast|blɑːst|vụ nổ (luồng)
 boundary|ˈbaʊndəri|ranh giới
 breach|briːtʃ|sự vi phạm (hợp đồng)
 bulk|bʌlk|phần lớn, số lượng lớn
-cascade|kəˈskeɪd|thác nhỏ, dây chuyền
+cascade|kæˈskeɪd|thác nhỏ, dây chuyền
 checklist|ˈtʃeklɪst|danh sách kiểm tra
 circulation|ˌsɜːkjʊˈleɪʃn|sự tuần hoàn, lưu hành
 clutter|ˈklʌtə|sự bừa bộn
 commotion|kəˈməʊʃn|sự náo động
 complexity|kəmˈpleksəti|sự phức tạp
-connotation|kɒnəʊˈteɪʃn|nghĩa hàm ẩn
+connotation|ˌkɒnəˈteɪʃn|nghĩa hàm ẩn
 continuity|kɒntɪˈnjuːəti|sự liên tục
 contributor|kənˈtrɪbjuːtə|người đóng góp
 cornerstone|ˈkɔːnəstəʊn|nền tảng (đá góc)
-counterargument|ˈkaʊntərɑːɡjuːmənt|lập luận phản bác
+counterargument|ˈkaʊntərˌɑːɡjumənt|lập luận phản bác
 cue|kjuː|tín hiệu, gợi ý
 culprit|ˈkʌlprɪt|thủ phạm
 deck|dek|boong tàu, bộ bài
@@ -6598,7 +6598,7 @@ detachment|dɪˈtætʃmənt|sự tách rời
 devastation|ˌdevəˈsteɪʃn|sự tàn phá
 diffusion|dɪˈfjuːʒn|sự khuếch tán
 disappearance|ˌdɪsəˈpɪərəns|sự biến mất
-disaster relief|dɪˈsɑːstə rɪˈliːf|cứu trợ thảm họa
+disaster relief|dɪˈzɑːstə rɪˈliːf|cứu trợ thảm họa
 discharge|dɪsˈtʃɑːdʒ|xả thải, cho xuất viện
 discourse|ˈdɪskɔːs|diễn ngôn
 discrepancy|dɪˈskrepənsi|sự chênh lệch
@@ -6608,13 +6608,13 @@ domain|dəˈmeɪn|lĩnh vực, miền
 downfall|ˈdaʊnfɔːl|sự sụp đổ
 drawback|ˈdrɔːbæk|nhược điểm
 driving force|ˈdraɪvɪŋ fɔːs|động lực chính
-duration|djɔːˈreɪʃn|khoảng thời gian (kéo dài)
+duration|djʊˈreɪʃn|khoảng thời gian (kéo dài)
 downside|ˈdaʊnsaɪd|mặt trái
 dash|dæʃ|lao nhanh, dấu gạch ngang`],
   [4, "Danh từ học thuật E–O", '📗', `enhancement|ɪnˈhɑːnsmənt|sự nâng cao
-ethos|ˈiːθəʊz|tinh thần đặc trưng
+ethos|ˈiːθɒs|tinh thần đặc trưng
 exception|ɪkˈsepʃn|ngoại lệ
-excerpt|ɪkˈsɜːpt|đoạn trích
+excerpt|ˈeksɜːpt|đoạn trích
 exposure|ɪkˈspəʊʒə|sự tiếp xúc, phơi bày
 fallacy|ˈfæləsi|sự ngụy biện
 feat|fiːt|kỳ công
@@ -6629,24 +6629,24 @@ fringe|frɪndʒ|rìa, tóc mái
 fulfillment|fʊlˈfɪlmənt|sự thỏa nguyện
 functionality|ˌfʌŋkʃəˈnæləti|tính năng
 globalization|ˌɡləʊbəlaɪˈzeɪʃn|toàn cầu hóa
-growth rate|ɡrəʊθ reɪt|tỉ lệ tăng trưởng
+growth rate|ˈɡrəʊθ reɪt|tỉ lệ tăng trưởng
 hallmark|ˈhɔːlmɑːk|dấu ấn đặc trưng
 haste|heɪst|sự vội vã
 hierarchy|ˈhaɪərɑːki|hệ thống cấp bậc
 hindrance|ˈhɪndrəns|trở ngại
 hub|hʌb|trung tâm (đầu mối)
 hypothesis|haɪˈpɒθəsɪs|giả thuyết
-impetus|ˈɪmpetəs|động lực thúc đẩy
+impetus|ˈɪmpɪtəs|động lực thúc đẩy
 incidence|ˈɪnsɪdəns|tỉ lệ mắc, xảy ra
 indicator|ˈɪndɪkeɪtə|chỉ số, dấu hiệu
 influx|ˈɪnflʌks|dòng đổ vào
 ingenuity|ˌɪndʒɪˈnjuːəti|sự khéo léo sáng tạo
 intake|ˈɪnteɪk|lượng hấp thụ
 intensity|ɪnˈtensəti|cường độ
-interplay|ˌɪntəˈpleɪ|sự tác động qua lại
+interplay|ˈɪntəpleɪ|sự tác động qua lại
 involvement|ɪnˈvɒlvmənt|sự tham gia
 livelihood|ˈlaɪvlihʊd|sinh kế
-longevity|lənˈdʒevəti|tuổi thọ, sự trường thọ
+longevity|lɒnˈdʒevəti|tuổi thọ, sự trường thọ
 magnitude|ˈmæɡnɪtjuːd|độ lớn
 mainstay|ˈmeɪnsteɪ|trụ cột
 means|miːnz|phương tiện, cách thức
@@ -6656,15 +6656,15 @@ misuse|ˌmɪsˈjuːs|sự lạm dụng, dùng sai
 mobility|məʊˈbɪləti|tính di động
 necessity|nəˈsesəti|sự cần thiết
 niche|niːʃ|thị trường ngách
-notoriety|ˌnəʊtɔːˈraɪəti|tai tiếng
+notoriety|ˌnəʊtəˈraɪəti|tai tiếng
 novelty|ˈnɒvəlti|sự mới lạ
-nuance|ˈnjuəns|sắc thái
+nuance|ˈnjuːɑːns|sắc thái
 nuisance|ˈnjuːsəns|sự phiền toái
-occurrence|əˈkɜːrəns|sự việc, sự xảy ra
+occurrence|əˈkʌrəns|sự việc, sự xảy ra
 onset|ˈɒnset|sự khởi phát
 originality|əˌrɪdʒɪˈnæləti|tính độc đáo
 overview|ˈəʊvəvjuː|tổng quan
-ordeal|ɔːˈdɪəl|thử thách gian nan`],
+ordeal|ɔːˈdiːl|thử thách gian nan`],
   [4, "Danh từ học thuật P–Z", '📕', `panel|ˈpænəl|ban chuyên gia, tấm
 parameter|pəˈræmɪtə|tham số
 participation|pɑːˌtɪsɪˈpeɪʃn|sự tham gia (tham dự)
@@ -6683,14 +6683,14 @@ profile|ˈprəʊfaɪl|hồ sơ, tiểu sử
 prominence|ˈprɒmɪnəns|sự nổi bật
 prospect|ˈprɒspekt|triển vọng
 proximity|prɒkˈsɪməti|sự gần gũi (khoảng cách)
-pursuit|pəˈsuːt|sự theo đuổi
+pursuit|pəˈsjuːt|sự theo đuổi
 query|ˈkwɪəri|thắc mắc
-rationale|ˌræʃəˈnæl|cơ sở lý luận
+rationale|ˌræʃəˈnɑːl|cơ sở lý luận
 recognition|ˌrekəɡˈnɪʃn|sự công nhận
 reliance|rɪˈlaɪəns|sự phụ thuộc (dựa vào)
-repercussion|rɪpəˈkʌʃn|hậu quả (lâu dài)
-resemblance|rɪˈsembləns|sự giống nhau
-resistance|rɪˈsɪstəns|sự kháng cự
+repercussion|ˌriːpəˈkʌʃn|hậu quả (lâu dài)
+resemblance|rɪˈzembləns|sự giống nhau
+resistance|rɪˈzɪstəns|sự kháng cự
 restraint|rɪˈstreɪnt|sự kiềm chế
 resurgence|rɪˈsɜːdʒəns|sự trỗi dậy
 revelation|ˌrevɪˈleɪʃn|sự tiết lộ
@@ -6718,16 +6718,16 @@ succession|səkˈseʃn|sự kế tiếp
 successor|səkˈsesə|người kế nhiệm
 susceptibility|səˌseptɪˈbɪləti|sự dễ bị ảnh hưởng
 synthesis|ˈsɪnθəsɪs|sự tổng hợp
-threshold|ˈθreʃəʊld|ngưỡng
+threshold|ˈθreʃhəʊld|ngưỡng
 timeframe|ˈtaɪmfreɪm|khung thời gian
-trade-off|treɪd ɒf|sự đánh đổi
-transition|trænˈsɪʃn|sự chuyển tiếp
+trade-off|ˈtreɪd ɒf|sự đánh đổi
+transition|trænˈzɪʃn|sự chuyển tiếp
 turning point|ˈtɜːnɪŋ pɔɪnt|bước ngoặt
 undertaking|ˌʌndəˈteɪkɪŋ|công việc đảm nhận
 uniformity|ˌjuːnɪˈfɔːməti|sự đồng nhất
 upheaval|ʌpˈhiːvl|biến động lớn
 uptake|ˈʌpteɪk|sự tiếp nhận
-validity|væˈlɪdəti|tính hợp lệ
+validity|vəˈlɪdəti|tính hợp lệ
 variable|ˈveəriəbl|biến số
 vicious circle|ˈvɪʃəs ˈsɜːkl|vòng luẩn quẩn
 vigor|ˈvɪɡə|sức sống mạnh mẽ
@@ -6735,7 +6735,7 @@ vulnerability|ˌvʌlnərəˈbɪləti|tính dễ tổn thương
 workspace|ˈwɜːkspeɪs|không gian làm việc
 yardstick|ˈjɑːdstɪk|thước đo (so sánh)
 dynamics|daɪˈnæmɪks|động lực, sự vận động
-circumstances|ˈsɜːkəmstænsɪz|hoàn cảnh (số nhiều)`],
+circumstances|ˈsɜːkəmstənsɪz|hoàn cảnh (số nhiều)`],
   [4, "Từ B2 còn lại 1", '🧷', `absentee|ˌæbsənˈtiː|người vắng mặt
 amplifier|ˈæmplɪfaɪə|bộ khuếch đại
 arch|ɑːtʃ|vòm
@@ -6779,8 +6779,8 @@ mask|mɑːsk|mặt nạ, khẩu trang
 mist|mɪst|màn sương
 mixture|ˈmɪkstʃə|hỗn hợp
 mover|ˈmuːvə|người chuyển nhà
-muse|mjuːs|nàng thơ
-observer|ɒbˈzɜːvə|người quan sát
+muse|mjuːz|nàng thơ
+observer|əbˈzɜːvə|người quan sát
 outdated|aʊtˈdeɪtɪd|lỗi thời (cũ)
 outsider|aʊtˈsaɪdə|người ngoài cuộc
 pad|pæd|tập giấy, miếng đệm
@@ -6795,7 +6795,7 @@ refreshment|rɪˈfreʃmənt|đồ ăn nhẹ
 reminder|rɪˈmaɪndə|lời nhắc
 remains|rɪˈmeɪnz|phần còn lại, di tích
 rear|rɪə|phía sau, nuôi
-resistant|rɪˈsɪstənt|có sức đề kháng
+resistant|rɪˈzɪstənt|có sức đề kháng
 rim|rɪm|vành, mép
 rubble|ˈrʌbl|đống đổ nát
 sensor|ˈsensə|cảm biến
@@ -6809,7 +6809,7 @@ belongings|bɪˈlɒŋɪŋz|đồ đạc cá nhân
 dedication|ˌdedɪˈkeɪʃn|sự cống hiến
 dishonesty|dɪˈsɒnɪsti|sự không trung thực
 dreamy|ˈdriːmi|mơ màng
-electronics|ˌelɪkˈtrɒnɪks|điện tử học, đồ điện tử
+electronics|ɪˌlekˈtrɒnɪks|điện tử học, đồ điện tử
 erect|ɪˈrekt|dựng lên, thẳng đứng
 expressive|ɪkˈspresɪv|giàu biểu cảm
 facilities|fəˈsɪlɪtiz|cơ sở vật chất (tiện nghi)
@@ -6826,13 +6826,13 @@ lower|ˈləʊə|hạ xuống, thấp hơn
 manifestation|ˌmænɪfɪˈsteɪʃn|sự biểu hiện
 mechanize|ˈmekənaɪz|cơ giới hóa
 mill|mɪl|nhà máy xay
-mistreat|mɪˈstriːt|ngược đãi
+mistreat|ˌmɪsˈtriːt|ngược đãi
 mystify|ˈmɪstɪfaɪ|làm khó hiểu
 needy|ˈniːdi|túng thiếu
 neither|ˈnaɪðə|không cái nào (trong hai)
 non-smoking|nɒn ˈsməʊkɪŋ|cấm hút thuốc
-obituary|ɒˈbɪtʃɔːri|cáo phó
-offhand|ˈɒfhænd|ứng khẩu, sỗ sàng
+obituary|əˈbɪtʃuəri|cáo phó
+offhand|ˌɒfˈhænd|ứng khẩu, sỗ sàng
 ounce|aʊns|ao-xơ (28 g)
 oversize|ˌəʊvəˈsaɪz|quá khổ
 overstep|ˌəʊvəˈstep|vượt quá giới hạn
@@ -6859,7 +6859,7 @@ specify|ˈspesɪfaɪ|chỉ rõ
 spite|spaɪt|sự hằn học
 stake|steɪk|cọc, tiền cược
 standby|ˈstændbaɪ|sự dự phòng, chờ sẵn
-subcontinent|ˈsʌbkəntɪnənt|tiểu lục địa
+subcontinent|ˌsʌbˈkɒntɪnənt|tiểu lục địa
 tactile|ˈtæktaɪl|thuộc xúc giác
 tightrope|ˈtaɪtrəʊp|dây xiếc
 traitor|ˈtreɪtə|kẻ phản bội
@@ -6869,7 +6869,7 @@ unfashionable|ˌʌnˈfæʃənəbl|không hợp mốt
 unmistakable|ˌʌnmɪˈsteɪkəbl|không thể nhầm lẫn
 unstoppable|ˌʌnˈstɒpəbl|không thể ngăn cản
 untreated|ˌʌnˈtriːtɪd|chưa được xử lý, điều trị
-well-built|wel bɪlt|vạm vỡ, xây chắc
+well-built|ˌwel ˈbɪlt|vạm vỡ, xây chắc
 withdrawal|wɪðˈdrɔːl|sự rút lui, rút tiền
 wondrous|ˈwʌndrəs|kỳ diệu
 zip|zɪp|khóa kéo
@@ -6883,7 +6883,7 @@ ascribe|əˈskraɪb|quy cho (nguyên nhân)
 augment|ɔːɡˈment|gia tăng, bổ sung thêm
 avert|əˈvɜːt|ngăn chặn, tránh được
 bolster|ˈbəʊlstə|củng cố, tiếp thêm sức
-circumvent|ˈsɜːkəmvent|lách, tránh né
+circumvent|ˌsɜːkəmˈvent|lách, tránh né
 coerce|ˌkəʊˈɜːs|ép buộc
 commence|kəˈmens|bắt đầu (trang trọng)
 compensate for|ˈkɒmpənseɪt fɔː|bù đắp cho
@@ -6891,7 +6891,7 @@ conjecture|kənˈdʒektʃə|phỏng đoán
 contend with|kənˈtend wɪð|đối phó với
 corroborate|kəˈrɒbəreɪt|chứng thực
 counteract|ˌkaʊntəˈrækt|chống lại tác động
-delineate|dɪˈlɪniːt|phác rõ, vạch ra
+delineate|dɪˈlɪnieɪt|phác rõ, vạch ra
 deploy|dɪˈplɔɪ|triển khai
 detract from|dɪˈtrækt frɒm|làm giảm giá trị
 discern|dɪˈsɜːn|nhận ra, phân biệt được
@@ -6905,9 +6905,9 @@ emulate|ˈemjʊleɪt|noi gương
 encroach|ɪnˈkrəʊtʃ|lấn chiếm
 engender|ɪnˈdʒendə|sinh ra, gây ra`],
   [5, "Từ học thuật C1: động từ 2", '🧭', `ensue|ɪnˈsjuː|xảy ra sau đó
-envisage|ɪnˈvɪsɪdʒ|hình dung, dự tính
-epitomize|eˈpɪtəmaɪz|là hình ảnh thu nhỏ của
-espouse|eˈspaʊs|tán thành (tư tưởng)
+envisage|ɪnˈvɪzɪdʒ|hình dung, dự tính
+epitomize|ɪˈpɪtəmaɪz|là hình ảnh thu nhỏ của
+espouse|ɪˈspaʊz|tán thành (tư tưởng)
 exonerate|ɪɡˈzɒnəreɪt|minh oan
 expedite|ˈekspədaɪt|đẩy nhanh tiến độ
 extrapolate|ɪkˈstræpəleɪt|ngoại suy
@@ -6923,7 +6923,7 @@ nullify|ˈnʌlɪfaɪ|vô hiệu hóa
 overhaul|ˌəʊvəˈhɔːl|đại tu, cải tổ
 override|ˌəʊvəˈraɪd|gạt bỏ, có quyền cao hơn
 pervade|pəˈveɪd|lan tỏa khắp
-posit|ˈpɒsɪt|đưa ra giả định
+posit|ˈpɒzɪt|đưa ra giả định
 precipitate|prɪˈsɪpɪteɪt|thúc đẩy xảy ra sớm
 proliferate|prəˈlɪfəreɪt|sinh sôi nhanh
 propagate|ˈprɒpəɡeɪt|lan truyền, nhân giống
@@ -6933,28 +6933,28 @@ revitalize|rɪˈvaɪtəlaɪz|tiếp thêm sức sống
 scrap|skræp|bỏ đi, mảnh vụn
 stifle|ˈstaɪfl|bóp nghẹt, kìm hãm
 substantiate|səbˈstænʃɪeɪt|chứng minh bằng bằng chứng
-supersede|ˈsuːpəsiːd|thay thế (cái cũ)
+supersede|ˌsuːpəˈsiːd|thay thế (cái cũ)
 underscore|ˌʌndəˈskɔː|nhấn mạnh (làm rõ)
 undergird|ˌʌndəˈɡɜːd|làm nền tảng cho
 waver|ˈweɪvə|dao động, do dự`],
   [5, "Từ học thuật C1: tính từ 1", '💠', `adept|əˈdept|thành thạo
 akin|əˈkɪn|tương tự, gần giống
-anecdotal|ˈænɪkdəʊtl|dựa trên giai thoại
+anecdotal|ˌænɪkˈdəʊtl|dựa trên giai thoại
 apt|æpt|thích hợp, dễ có xu hướng
 astute|əˈstjuːt|sắc sảo, tinh khôn
 austere|ɔːˈstɪə|khắc khổ, giản dị
 cogent|ˈkəʊdʒənt|chặt chẽ, thuyết phục
 commonplace|ˈkɒmənpleɪs|thường thấy
-congruent|ˈkɒnɡruənt|phù hợp, tương đẳng
+congruent|ˈkɒŋɡruənt|phù hợp, tương đẳng
 conspicuous|kənˈspɪkjuəs|dễ thấy, nổi bật
 contingent|kənˈtɪndʒənt|phụ thuộc vào
-convoluted|ˌkɒnvəˈluːtɪd|rối rắm
+convoluted|ˈkɒnvəluːtɪd|rối rắm
 cumbersome|ˈkʌmbəsəm|cồng kềnh
 cumulative|ˈkjuːmjʊlətɪv|tích lũy dần
 cursory|ˈkɜːsəri|qua loa
 daunting|ˈdɔːntɪŋ|làm nản lòng
 debatable|dɪˈbeɪtəbl|còn phải bàn
-deep-rooted|diːp ˈruːtɪd|ăn sâu bám rễ
+deep-rooted|ˌdiːp ˈruːtɪd|ăn sâu bám rễ
 disparate|ˈdɪspərət|khác hẳn nhau
 dormant|ˈdɔːmənt|ngủ yên, chưa hoạt động
 egalitarian|ɪˌɡælɪˈteəriən|theo chủ nghĩa bình đẳng
@@ -6966,23 +6966,23 @@ exorbitant|ɪɡˈzɔːbɪtənt|đắt cắt cổ
 exponential|ˌekspəˈnenʃl|theo cấp số nhân
 extraneous|ɪkˈstreɪniəs|không liên quan, bên ngoài
 fallible|ˈfæləbl|có thể sai lầm
-far-fetched|fɑː fetʃt|gượng gạo, khó tin`],
+far-fetched|ˌfɑː ˈfetʃt|gượng gạo, khó tin`],
   [5, "Từ học thuật C1: tính từ 2", '🔮', `hypothetical|ˌhaɪpəˈθetɪkl|mang tính giả thuyết
-imperceptible|ɪmpəˈseptəbl|khó nhận thấy
+imperceptible|ˌɪmpəˈseptəbl|khó nhận thấy
 impeccable|ɪmˈpekəbl|không chê vào đâu được
-inadvertent|ɪnədˈvɜːtənt|vô tình, không cố ý
+inadvertent|ˌɪnədˈvɜːtənt|vô tình, không cố ý
 incessant|ɪnˈsesənt|không ngớt
-inconclusive|ɪnkənˈkluːsɪv|chưa đi đến kết luận
+inconclusive|ˌɪnkənˈkluːsɪv|chưa đi đến kết luận
 incremental|ˌɪnkrɪˈmentl|tăng dần từng bước
 ingrained|ɪnˈɡreɪnd|thâm căn cố đế
 insatiable|ɪnˈseɪʃiəbl|không bao giờ thỏa mãn
 insidious|ɪnˈsɪdiəs|âm thầm gây hại
 intangible|ɪnˈtændʒəbl|vô hình
 intermittent|ˌɪntəˈmɪtənt|ngắt quãng
-irrefutable|ɪrɪˈfjuːtəbl|không thể bác bỏ
+irrefutable|ˌɪrɪˈfjuːtəbl|không thể bác bỏ
 lingering|ˈlɪŋɡərɪŋ|dai dẳng
-multifaceted|ˌmʌltɪˈfæsetɪd|nhiều mặt
-myriad|ˈmɪrɪæd|vô số
+multifaceted|ˌmʌltiˈfæsɪtɪd|nhiều mặt
+myriad|ˈmɪriəd|vô số
 nascent|ˈneɪsənt|mới hình thành
 onerous|ˈəʊnərəs|nặng nề (nghĩa vụ)
 ostensible|ɒˈstensəbl|bề ngoài là
@@ -6991,7 +6991,7 @@ palpable|ˈpælpəbl|có thể cảm nhận rõ
 pertinent|ˈpɜːtɪnənt|thích đáng
 perennial|pəˈreniəl|lâu năm, tái diễn
 pivotal|ˈpɪvətl|then chốt
-scant|skɑːnt|ít ỏi, thiếu
+scant|skænt|ít ỏi, thiếu
 seminal|ˈsemɪnəl|có ảnh hưởng mở đường
 stark|stɑːk|rõ rệt, khắc nghiệt
 staunch|stɔːntʃ|trung kiên
@@ -6999,7 +6999,7 @@ tenuous|ˈtenjuəs|mong manh, yếu
 unfounded|ˌʌnˈfaʊndɪd|vô căn cứ
 unparalleled|ˌʌnˈpærəleld|vô song
 unwarranted|ˌʌnˈwɒrəntɪd|không chính đáng
-versed|vɜːsd|am hiểu
+versed|vɜːst|am hiểu
 wary|ˈweəri|thận trọng, dè chừng`],
   [5, "Từ học thuật C1: danh từ", '🗝️', `accolade|ˈækəleɪd|lời khen ngợi, giải thưởng
 adherence|ədˈhɪərəns|sự tuân thủ
@@ -7020,21 +7020,21 @@ corollary|kəˈrɒləri|hệ quả tất yếu
 crux|krʌks|điểm mấu chốt
 dearth|dɜːθ|sự khan hiếm (thiếu)
 demise|dɪˈmaɪz|sự sụp đổ, cái chết
-deterrent|dɪˈtɜːrənt|biện pháp răn đe
+deterrent|dɪˈterənt|biện pháp răn đe
 discretion|dɪˈskreʃn|sự thận trọng, quyền tự quyết
 efficacy|ˈefɪkəsi|hiệu lực
 endeavour|ɪnˈdevə|sự nỗ lực
 epitome|ɪˈpɪtəmi|hình mẫu tiêu biểu
 exodus|ˈeksədəs|cuộc di cư ồ ạt
-facet|ˈfæset|khía cạnh
+facet|ˈfæsɪt|khía cạnh
 foothold|ˈfʊthəʊld|chỗ đứng
-hegemony|ˈhedʒɪməni|quyền bá chủ
+hegemony|hɪˈɡeməni|quyền bá chủ
 impediment|ɪmˈpedɪmənt|vật cản trở
 inception|ɪnˈsepʃn|sự khởi đầu (tổ chức)
 inertia|ɪˈnɜːʃə|quán tính, sức ì
 juncture|ˈdʒʌŋktʃə|thời điểm (quan trọng)
 leeway|ˈliːweɪ|khoảng linh động
-malaise|mæˈleɪz|tình trạng bất ổn, uể oải
+malaise|məˈleɪz|tình trạng bất ổn, uể oải
 nexus|ˈneksəs|mối liên kết
 offshoot|ˈɒfʃuːt|nhánh phát sinh
 paucity|ˈpɔːsəti|sự ít ỏi
@@ -7049,7 +7049,7 @@ trajectory|trəˈdʒektəri|quỹ đạo
 underpinning|ˌʌndəˈpɪnɪŋ|nền tảng (hỗ trợ)
 vicinity|vɪˈsɪnəti|vùng lân cận
 zenith|ˈzenɪθ|đỉnh điểm`],
-  [5, "C1: Khoa học & công nghệ", '🛰️', `algorithm|ˈælɡərɪθəm|thuật toán
+  [5, "C1: Khoa học & công nghệ", '🛰️', `algorithm|ˈælɡərɪðəm|thuật toán
 artificial intelligence|ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns|trí tuệ nhân tạo
 cutting-edge|ˈkʌtɪŋ edʒ|tiên tiến nhất
 cybersecurity|ˌsaɪbəsɪˈkjʊərəti|an ninh mạng
@@ -7059,7 +7059,7 @@ gene editing|dʒiːn ˈedɪtɪŋ|chỉnh sửa gen
 genome|ˈdʒiːnəʊm|bộ gen
 machine learning|məˈʃiːn ˈlɜːnɪŋ|học máy
 nanotechnology|ˌnænəʊtekˈnɒlədʒi|công nghệ nano
-neuroscience|ˈnjuːrəsaɪəns|khoa học thần kinh
+neuroscience|ˈnjʊərəʊsaɪəns|khoa học thần kinh
 obsolescence|ˌɒbsəˈlesəns|sự lỗi thời
 peer review|pɪə rɪˈvjuː|bình duyệt
 placebo|pləˈsiːbəʊ|giả dược
@@ -7069,9 +7069,9 @@ state of the art|ˌsteɪt əv ði ˈɑːt|trình độ hiện đại nhất
 technophobe|ˈteknəfəʊb|người sợ công nghệ
 autonomous|ɔːˈtɒnəməs|tự hành, tự chủ
 digital divide|ˈdɪdʒɪtl dɪˈvaɪd|khoảng cách số
-connectivity|kɒnɪkˈtɪvəti|khả năng kết nối
+connectivity|ˌkɒnekˈtɪvəti|khả năng kết nối
 misinformation|ˌmɪsɪnfəˈmeɪʃn|thông tin sai lệch
-disinformation|ˌdɪˌsɪnfəˈmeɪʃn|tin giả có chủ đích
+disinformation|ˌdɪsˌɪnfəˈmeɪʃn|tin giả có chủ đích
 synthesize|ˈsɪnθəsaɪz|tổng hợp
 stem cell|ˈstem sel|tế bào gốc
 clinical trial|ˈklɪnɪkl ˈtraɪəl|thử nghiệm lâm sàng
@@ -7085,25 +7085,25 @@ biodegradable|ˌbaɪəʊdɪˈɡreɪdəbl|phân hủy sinh học
 carbon neutral|ˈkɑːbən ˈnjuːtrəl|trung hòa các-bon
 carbon tax|ˈkɑːbən tæks|thuế các-bon
 conservationist|ˌkɒnsəˈveɪʃənɪst|nhà bảo tồn
-desalination|dɪˌsælɪˈneɪʃn|khử muối
+desalination|ˌdiːˌsælɪˈneɪʃn|khử muối
 desertification|dɪˌzɜːtɪfɪˈkeɪʃn|sa mạc hóa
-ecological balance|ˌekəˈlɒdʒɪkl ˈbæləns|cân bằng sinh thái
-food security|fuːd sɪˈkjɔːrəti|an ninh lương thực
+ecological balance|ˌiːkəˈlɒdʒɪkl ˈbæləns|cân bằng sinh thái
+food security|ˈfuːd sɪˌkjʊərəti|an ninh lương thực
 gentrification|ˌdʒentrɪfɪˈkeɪʃn|chỉnh trang làm đổi thành phần dân cư
 green belt|ˈɡriːn belt|vành đai xanh
 greenhouse effect|ˈɡriːnhaʊs ɪˈfekt|hiệu ứng nhà kính
 groundwater|ˈɡraʊndwɔːtə|nước ngầm
 habitable|ˈhæbɪtəbl|ở được
-invasive species|ɪnˈveɪsɪv ˈspiːsiːz|loài xâm lấn
+invasive species|ɪnˈveɪsɪv ˈspiːʃiːz|loài xâm lấn
 irrigate|ˈɪrɪɡeɪt|tưới (ruộng)
 microplastics|ˌmaɪkrəʊˈplæstɪks|vi nhựa
 natural resources|ˈnætʃərəl rɪˈzɔːsɪz|tài nguyên thiên nhiên
 overfishing|ˌəʊvəˈfɪʃɪŋ|đánh bắt quá mức
 poaching|ˈpəʊtʃɪŋ|săn trộm
-reforestation|rɪˌfɒrɪˈsteɪʃn|tái trồng rừng
+reforestation|ˌriːˌfɒrɪˈsteɪʃn|tái trồng rừng
 runoff|ˈrʌnɒf|nước chảy tràn
-smart city|smɑːt ˈsəti|thành phố thông minh
-subsidence|ˈsʌbsɪdəns|sụt lún
+smart city|ˌsmɑːt ˈsɪti|thành phố thông minh
+subsidence|səbˈsaɪdəns|sụt lún
 urban sprawl|ˈɜːbən sprɔːl|đô thị mở rộng tràn lan
 water scarcity|ˈwɔːtə ˈskeəsəti|khan hiếm nước
 wildlife corridor|ˈwaɪldlaɪf ˈkɒrɪdɔː|hành lang động vật hoang dã
@@ -7111,11 +7111,11 @@ zero waste|ˈzɪərəʊ weɪst|không rác thải`],
   [5, "C1: Kinh tế & xã hội", '🌐', `austerity|ɔːˈsterəti|chính sách thắt lưng buộc bụng
 brain drain|ˈbreɪn dreɪn|chảy máu chất xám
 civic duty|ˈsɪvɪk ˈdjuːti|nghĩa vụ công dân
-consumerism|kənˈsuːmərɪzəm|chủ nghĩa tiêu dùng
+consumerism|kənˈsjuːmərɪzəm|chủ nghĩa tiêu dùng
 cost of living|ˌkɒst əv ˈlɪvɪŋ|chi phí sinh hoạt
 cultural diversity|ˈkʌltʃərəl daɪˈvɜːsəti|đa dạng văn hóa
 disposable income|dɪˈspəʊzəbl ˈɪnkʌm|thu nhập khả dụng
-disenfranchised|ˌdɪsenˈfrɑːntʃaɪzd|bị tước quyền
+disenfranchised|ˌdɪsɪnˈfræntʃaɪzd|bị tước quyền
 emerging economy|ɪˈmɜːdʒɪŋ ɪˈkɒnəmi|nền kinh tế mới nổi
 entrepreneurship|ˌɒntrɪprɪˈnɜːʃɪp|tinh thần khởi nghiệp
 equal opportunity|ˈiːkwəl ɒpəˈtjuːnəti|cơ hội bình đẳng
@@ -7123,11 +7123,11 @@ gig economy|ɡɪɡ ɪˈkɒnəmi|kinh tế việc làm tự do
 glass ceiling|ɡlɑːs ˈsiːlɪŋ|rào cản vô hình
 gross domestic product|ɡrəʊs dəˈmestɪk ˈprɒdʌkt|tổng sản phẩm quốc nội
 income gap|ˈɪnkʌm ɡæp|chênh lệch thu nhập
-job security|dʒɒb sɪˈkjɔːrəti|sự ổn định việc làm
-juvenile delinquency|ˈdʒuːvənaɪl dɪˈlɪnkwənsi|tội phạm vị thành niên
+job security|ˈdʒɒb sɪˌkjʊərəti|sự ổn định việc làm
+juvenile delinquency|ˈdʒuːvənaɪl dɪˈlɪŋkwənsi|tội phạm vị thành niên
 meritocracy|ˌmerɪˈtɒkrəsi|chế độ trọng nhân tài
 microfinance|ˈmaɪkrəʊfaɪnæns|tài chính vi mô
-outsourcing|aʊtˈsɔːsɪŋ|thuê ngoài
+outsourcing|ˈaʊtsɔːsɪŋ|thuê ngoài
 philanthropist|fɪˈlænθrəpɪst|nhà từ thiện
 public sector|ˈpʌblɪk ˈsektə|khu vực công
 private sector|ˈpraɪvət ˈsektə|khu vực tư nhân
@@ -7145,23 +7145,23 @@ ageing population|ˈeɪdʒɪŋ ˌpɒpjʊˈleɪʃn|dân số già hóa
 birth rate|ˈbɜːθ reɪt|tỉ lệ sinh`],
   [5, "C1: Giáo dục & sức khỏe", '🩺', `academic integrity|ˌækəˈdemɪk ɪnˈteɡrəti|liêm chính học thuật
 critical thinking|ˈkrɪtɪkl ˈθɪŋkɪŋ|tư duy phản biện
-curricular|kʌˈrɪkjʊlə|thuộc chương trình học
+curricular|kəˈrɪkjələ|thuộc chương trình học
 extracurricular|ˌekstrəkəˈrɪkjʊlə|ngoại khóa
 holistic|həˈlɪstɪk|toàn diện (tổng thể)
 lifelong learning|ˈlaɪflɒŋ ˈlɜːnɪŋ|học tập suốt đời
-pedagogy|ˈpedəɡɒɡi|sư phạm
+pedagogy|ˈpedəɡɒdʒi|sư phạm
 plagiarism|ˈpleɪdʒərɪzəm|đạo văn
 rote learning|rəʊt ˈlɜːnɪŋ|học vẹt
-soft skill|sɒft skɪl|kỹ năng mềm
-tertiary education|ˈtɜːʃjəri ˌedʒuːˈkeɪʃn|giáo dục sau phổ thông
+soft skill|ˌsɒft ˈskɪl|kỹ năng mềm
+tertiary education|ˈtɜːʃəri ˌedʒuˈkeɪʃn|giáo dục sau phổ thông
 tuition fee|tjuːˈɪʃn fiː|học phí (khoản phí)
 burnout|ˈbɜːnaʊt|kiệt sức vì công việc
 cardiovascular|ˌkɑːdiəʊˈvæskjʊlə|thuộc tim mạch
 chronic disease|ˈkrɒnɪk dɪˈziːz|bệnh mãn tính
 comorbidity|ˌkəʊmɔːˈbɪdəti|bệnh đi kèm
 dementia|dɪˈmenʃə|chứng sa sút trí tuệ
-epidemiology|ˌepɪˌdemɪˈɒlədʒi|dịch tễ học
-genetic predisposition|dʒeˈnetɪk priːˌdɪspəˈzɪʃn|khuynh hướng di truyền
+epidemiology|ˌepɪˌdiːmiˈɒlədʒi|dịch tễ học
+genetic predisposition|dʒəˈnetɪk ˌpriːdɪspəˈzɪʃn|khuynh hướng di truyền
 herd immunity|hɜːd ɪˈmjuːnəti|miễn dịch cộng đồng
 life-threatening|laɪf ˈθretənɪŋ|đe dọa tính mạng
 malnutrition|ˌmælnjuːˈtrɪʃn|suy dinh dưỡng
@@ -7186,17 +7186,17 @@ raise awareness of|ˌreɪz əˈweənəs əv|nâng cao nhận thức về
 shed light on|ˌʃed ˈlaɪt ɒn|làm sáng tỏ (vấn đề)
 take into account|ˌteɪk ˌɪntu əˈkaʊnt|tính đến
 to a large extent|tu ə ˌlɑːdʒ ɪkˈstent|ở mức độ lớn
-hitherto|ˈhɪðətuː|cho đến nay
-insofar as|ˈɪnsəfɑː æz|trong chừng mực mà
-inasmuch as|ɪnəˈsmʌtʃ æz|bởi vì, xét rằng
-henceforth|ˈhensfɔːθ|từ nay về sau
+hitherto|ˌhɪðəˈtuː|cho đến nay
+insofar as|ˌɪnsəˈfɑːr æz|trong chừng mực mà
+inasmuch as|ˌɪnəzˈmʌtʃ æz|bởi vì, xét rằng
+henceforth|ˌhensˈfɔːθ|từ nay về sau
 arguably|ˈɑːɡjuəbli|có thể cho là
 ostensibly|ɒˈstensəbli|bề ngoài thì
 predominantly|prɪˈdɒmɪnəntli|phần lớn là
-inextricably|ˌɪnekˈstrɪkəbli|không thể tách rời (trạng từ)
+inextricably|ˌɪnɪkˈstrɪkəbli|không thể tách rời (trạng từ)
 disproportionately|ˌdɪsprəˈpɔːʃənətli|không cân xứng (trạng từ)
 tentatively|ˈtentətɪvli|một cách tạm thời
-inherently|ɪnˈhɪərəntli|về bản chất
+inherently|ɪnˈherəntli|về bản chất
 markedly|ˈmɑːkɪdli|một cách rõ rệt`]
 ];
 /* Câu ví dụ: cấp|từ|câu tiếng Anh|nghĩa */

@@ -244,6 +244,8 @@
       b.className = `gm-card ${up ? 'up' : ''} ${c.done ? 'ok' : ''} ${c.bad ? 'bad' : ''}`;
       b.setAttribute('aria-label', up ? (c.zh ? c.w.zh : c.w.vi) : 'Thẻ úp ' + (i + 1));
       b.innerHTML = !up ? '<span>🐼</span>' : c.zh ? `<b class="font-zh len${c.w.zh.length}">${esc(c.w.zh)}</b>${py ? `<small>${py}</small>` : ''}` : `<i>${c.w.ico}</i><em>${esc(c.w.vi)}</em>`;
+      const em = up && b.querySelector('em');   // nghĩa dài: thu nhỏ chữ cho vừa thẻ
+      for (let z = 12; em && z >= 8 && (b.scrollWidth > b.clientWidth || b.scrollHeight > b.clientHeight); z -= .5) { em.style.fontSize = z + 'px'; if (z < 10) em.style.overflowWrap = 'anywhere'; }
     });
     $('#gmN').textContent = `${G.ok}/${G.n} cặp`; $('#gmPt').textContent = G.score;
   }
