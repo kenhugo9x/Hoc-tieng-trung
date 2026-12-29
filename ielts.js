@@ -76,8 +76,8 @@
     });
   };
   /* Từ vựng, IPA, câu SVO, câu hỏi Speaking: audio/en/w/<mã từ>-gb|us.mp3 (danh sách IE_WORDS). Từ chưa có MP3, mạng chậm quá 2,5 giây hoặc lỗi thì dùng giọng của máy. */
-  const wHas = new Set((window.IE_WORDS || '').split(' '));
-  const wSrc = (t, accent) => { const c = H._voice.code(t); return wHas.has(c) ? 'audio/en/w/' + c + ((accent || ST.accent) === 'en-US' ? '-us' : '-gb') + '.mp3' : ''; };
+  const wHas = new Set((window.IE_WORDS || '').split(' ')), wGb = new Set((window.IE_WORDS_GB || '').split(' '));   // IE_WORDS_GB: từ chỉ có giọng Anh-Anh, chọn giọng Mỹ thì đọc bằng giọng của máy
+  const wSrc = (t, accent) => { const c = H._voice.code(t); return wHas.has(c) || (wGb.has(c) && (accent || ST.accent) !== 'en-US') ? 'audio/en/w/' + c + ((accent || ST.accent) === 'en-US' ? '-us' : '-gb') + '.mp3' : ''; };
   const say = (t, accent, rate) => {
     stopSpeak(); const s = wSrc(t, accent), k = mpT; let used = false;
     if (!s && mpSrc(t, accent || ST.accent)) return playText(t, accent || ST.accent, rate || ST.rate);   // bài mẫu Writing/Speaking
