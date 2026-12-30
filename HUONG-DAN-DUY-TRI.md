@@ -176,7 +176,7 @@ Chỉ cập nhật khi chủ app gửi PDF, không tự soạn nội dung thay t
 **PDF "4 Kỹ Năng" (từ 28/12/2026):** sửa `bantin.js` (cách thêm ghi ở đầu file). Từ và câu mới thành chặng theo trình độ: Sơ cấp ở cuối HSK 3, Trung cấp ở cuối HSK 4, Cao cấp ở cuối HSK 7–9. Bài tập Nghe/Nói/Đọc/Viết thành mục đầu tiên của `BANTIN`. Lần làm đầu 10 XP, làm lại 3 XP, mỗi bài 1 lần mỗi ngày. Tiến độ và bản nháp bài viết lưu ở `S.skill`.
 
 **Tiếng Anh (thứ 7):** sửa `ielts-data.js`.
-1. Chọn Stage theo band ghi trong PDF, rồi chia vào đúng mục: `vocab`, `listening`, `reading`, `writing`, `speaking`. Id không trùng trong cùng chặng (đã có l3, r2, w5, s2 ở Stage 3).
+1. Chọn Stage theo band ghi trong PDF, rồi chia vào đúng mục: `vocab`, `listening`, `reading`, `writing`, `speaking`. Id không trùng trong cùng chặng (đã có đến l4, r3, w9, s3 ở Stage 3).
 2. Bỏ từ vựng đã có ở bất kỳ Stage nào.
 3. Bài thêm mới phải có `extra: 1` để không làm tăng điều kiện mở chặng sau (tránh khóa lại chặng người dùng đã mở). Tên bài ghi ngày, ví dụ `(27/12)`.
 4. Trường tùy chọn: `note` (ô "Từ vựng & gợi ý"), `why` (giải thích đáp án), `mini: 1` (bài viết ngắn, không chấm band), `title` cho Speaking.

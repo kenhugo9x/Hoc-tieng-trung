@@ -172,7 +172,33 @@ window.IELTS_DATA = { stages: [
       { w: 'steep learning curve', p: 'ˌstiːp ˈlɜːnɪŋ kɜːv', vi: 'khó học ở giai đoạn đầu', ex: '' },
       { w: 'hands-on practice', p: 'ˌhændz ɒn ˈpræktɪs', vi: 'thực hành trực tiếp', ex: '' },
       { w: 'streamline my daily routine', p: 'ˌstriːmlaɪn maɪ ˌdeɪli ruːˈtiːn', vi: 'tối ưu hóa thói quen hàng ngày', ex: '' },
-      { w: 'boost my confidence', p: 'ˌbuːst maɪ ˈkɒnfɪdəns', vi: 'tăng sự tự tin', ex: '' }
+      { w: 'boost my confidence', p: 'ˌbuːst maɪ ˈkɒnfɪdəns', vi: 'tăng sự tự tin', ex: '' },
+      // Bộ tài liệu cập nhật IELTS 29/12/2026 (peer review, erosion, navigate, vulnerable, refreshments, social cohesion, stabilise, correlate đã có sẵn nên không lặp lại)
+      { w: 'tenancy agreement', p: 'ˈtenənsi əˌɡriːmənt', vi: 'hợp đồng thuê nhà', ex: 'Paraphrase: rental contract / lease' },
+      { w: 'lost property', p: 'ˌlɒst ˈprɒpəti', vi: 'tài sản thất lạc', ex: 'Paraphrase: misplaced belongings' },
+      { w: 'utility bills', p: 'juːˈtɪləti bɪlz', vi: 'hóa đơn điện nước, tiện ích', ex: 'Paraphrase: gas, water and electricity charges' },
+      { w: 'venue capacity', p: 'ˈvenjuː kəˌpæsəti', vi: 'sức chứa của địa điểm', ex: 'Paraphrase: maximum number of attendees' },
+      { w: 'registration desk', p: 'ˌredʒɪˈstreɪʃn desk', vi: 'bàn đăng ký, lễ tân', ex: 'Paraphrase: sign-in counter / reception' },
+      { w: 'literature review', p: 'ˈlɪtrətʃə rɪˌvjuː', vi: 'tổng quan tài liệu nghiên cứu', ex: 'Paraphrase: summary of previous studies' },
+      { w: 'conservation effort', p: 'ˌkɒnsəˈveɪʃn ˌefət', vi: 'nỗ lực bảo tồn', ex: 'Paraphrase: protection initiative' },
+      { w: 'habitat fragmentation', p: 'ˈhæbɪtæt ˌfræɡmenˌteɪʃn', vi: 'sự chia cắt môi trường sống', ex: 'Paraphrase: splitting up natural areas' },
+      { w: 'nocturnal', p: 'nɒkˈtɜːnl', vi: 'hoạt động về đêm', ex: 'Owls are nocturnal birds that hunt after dark.' },
+      { w: 'topography', p: 'təˈpɒɡrəfi', vi: 'địa hình', ex: 'The topography of the region affects where birds rest.' },
+      { w: 'bleaching', p: 'ˈbliːtʃɪŋ', vi: 'sự tẩy trắng (san hô)', ex: 'Prolonged thermal stress leads to widespread coral bleaching.' },
+      { w: 'symbiosis', p: 'ˌsɪmbaɪˈəʊsɪs', vi: 'mối quan hệ cộng sinh', ex: 'Corals live in symbiosis with microscopic algae.' },
+      { w: 'thermal stress', p: 'ˌθɜːml ˈstres', vi: 'căng thẳng nhiệt độ', ex: 'Thermal stress makes corals expel their algae.' },
+      { w: 'encroachment', p: 'ɪnˈkrəʊtʃmənt', vi: 'sự xâm lấn', ex: 'Planting grass can slow the encroachment of the desert.' },
+      { w: 'well-rounded development', p: 'ˌwel ˌraʊndɪd dɪˈveləpmənt', vi: 'phát triển toàn diện', ex: 'Sport and music support the well-rounded development of students.' },
+      { w: 'strike a balance', p: 'ˌstraɪk ə ˈbæləns', vi: 'cân bằng (giữa A và B)', ex: 'Students must strike a balance between study and rest.' },
+      { w: 'communal green spaces', p: 'ˌkɒmjʊnl ˌɡriːn ˈspeɪsɪz', vi: 'không gian xanh cộng đồng', ex: 'Every district needs communal green spaces.' },
+      { w: 'declutter my workspace', p: 'diːˌklʌtə maɪ ˈwɜːkspeɪs', vi: 'dọn gọn nơi làm việc', ex: 'I declutter my workspace every Friday.' },
+      { w: 'boost my concentration', p: 'ˌbuːst maɪ ˌkɒnsnˈtreɪʃn', vi: 'tăng sự tập trung', ex: 'A tidy desk helps to boost my concentration.' },
+      { w: 'neat freak', p: 'ˈniːt friːk', vi: 'người sạch sẽ thái quá', ex: 'My sister is a neat freak and cleans her room twice a day.' },
+      { w: 'hold sentimental value', p: 'ˌhəʊld ˌsentɪˌmentl ˈvæljuː', vi: 'mang giá trị kỷ niệm', ex: 'These old letters hold sentimental value for me.' },
+      { w: 'pass down through generations', p: 'ˌpɑːs ˌdaʊn θruː ˌdʒenəˈreɪʃnz', vi: 'truyền qua nhiều thế hệ', ex: 'It is a recipe passed down through generations.' },
+      { w: 'meticulous planner', p: 'məˌtɪkjələs ˈplænə', vi: 'người lập kế hoạch tỉ mỉ', ex: 'My manager is a meticulous planner.' },
+      { w: 'keep track of deadlines', p: 'kiːp ˌtræk əv ˈdedlaɪnz', vi: 'theo dõi hạn chót', ex: 'I use a calendar to keep track of deadlines.' },
+      { w: 'prioritise tasks', p: 'praɪˌɒrɪtaɪz ˈtɑːsks', vi: 'ưu tiên công việc', ex: 'Good managers know how to prioritise tasks.' }
     ],
     listening: [
       { id: 'l1', title: 'Thảo luận nhóm về nhà ở', accent: 'en-GB', text: 'Anna: So, for our urban planning project, should we compare housing costs or transport links? Ben: I think transport is more interesting. Housing data is widely available, but nobody has really examined how commuting times affect wages. Anna: True, although we would need survey data, and that might take weeks. Ben: Then let us combine both. We can use the census for housing and interview about twenty commuters. Anna: Fine. I will draft the questionnaire by Thursday, and you can contact the council about the census figures.',
@@ -186,7 +212,15 @@ window.IELTS_DATA = { stages: [
           { h: 'Part 3 (Thảo luận học thuật)', r: [['methodology', '(n) phương pháp nghiên cứu ≈ approach to the study'], ['empirical evidence', '(n phr) bằng chứng thực nghiệm ≈ real-world data'], ['skew the results', '(v phr) làm sai lệch kết quả ≈ distort the findings']] },
           { h: 'Part 4 (Bài giảng học thuật)', r: [['mitigate', '(v) giảm thiểu tác động xấu ≈ reduce the severity of'], ['biodiversity loss', '(n phr) sự suy giảm đa dạng sinh học ≈ decline in species variety'], ['longitudinal study', '(n phr) nghiên cứu theo chiều dọc ≈ research over several years']] }
         ],
-        qs: [{ t: 'gap', q: '[Part 1 - Đặt phòng] Guests must pay a ___ fee of $50 when booking the community hall, which is returned if the room is left clean.', a: 'refundable' }, { t: 'gap', q: '[Part 2 - Tham quan bảo tàng] During the ___ of the East Wing, visitors should use the temporary entrance near the gift shop.', a: 'refurbishment' }, { t: 'gap', q: '[Part 3 - Đồ án sinh viên] Dr. Patel warned that using a very small sample size could ___ of the entire survey. (cụm 3 từ)', a: 'skew the results' }, { t: 'gap', q: '[Part 4 - Bài giảng môi trường] Urban green roofs help to ___ the urban heat island effect during summer months.', a: 'mitigate' }] }
+        qs: [{ t: 'gap', q: '[Part 1 - Đặt phòng] Guests must pay a ___ fee of $50 when booking the community hall, which is returned if the room is left clean.', a: 'refundable' }, { t: 'gap', q: '[Part 2 - Tham quan bảo tàng] During the ___ of the East Wing, visitors should use the temporary entrance near the gift shop.', a: 'refurbishment' }, { t: 'gap', q: '[Part 3 - Đồ án sinh viên] Dr. Patel warned that using a very small sample size could ___ of the entire survey. (cụm 3 từ)', a: 'skew the results' }, { t: 'gap', q: '[Part 4 - Bài giảng môi trường] Urban green roofs help to ___ the urban heat island effect during summer months.', a: 'mitigate' }] },
+      { id: 'l4', extra: 1, title: 'Điền từ & Paraphrase Part 1–4 (29/12)', accent: 'en-GB', text: 'Part 1. Before moving in, tenants must sign a twelve-month tenancy agreement and pay the first month’s rent. Part 2. All attendees are requested to collect their name badges at the registration desk near the main lobby. Part 3. The tutor suggested expanding the literature review by including at least five journals published after 2020. Part 4. Planting coastal vegetation is an effective way to prevent severe beach erosion during winter storms.',
+        note: [
+          { h: 'Part 1 (Thuê nhà & Đặt chỗ)', r: [['tenancy agreement', '(n phr) hợp đồng thuê nhà ≈ rental contract / lease'], ['lost property', '(n phr) tài sản thất lạc ≈ misplaced belongings'], ['utility bills', '(n phr) hóa đơn điện nước, tiện ích ≈ gas, water and electricity charges']] },
+          { h: 'Part 2 (Sự kiện & Cơ sở vật chất)', r: [['venue capacity', '(n phr) sức chứa địa điểm ≈ maximum number of attendees'], ['registration desk', '(n phr) bàn đăng ký, lễ tân ≈ sign-in counter / reception'], ['refreshments', '(n) đồ ăn nhẹ và nước uống ≈ light snacks and beverages']] },
+          { h: 'Part 3 (Thảo luận học thuật)', r: [['peer review', '(n phr) đánh giá ngang hàng ≈ feedback from classmates'], ['literature review', '(n phr) tổng quan tài liệu nghiên cứu ≈ summary of previous studies'], ['correlate with', '(v phr) tương quan, có liên hệ với ≈ be closely linked to']] },
+          { h: 'Part 4 (Bài giảng môi trường)', r: [['erosion', '(n) sự xói mòn ≈ wearing away of soil/coast'], ['conservation effort', '(n phr) nỗ lực bảo tồn ≈ protection initiative'], ['habitat fragmentation', '(n phr) sự chia cắt môi trường sống ≈ splitting up natural areas']] }
+        ],
+        qs: [{ t: 'gap', q: '[Part 1 - Thuê căn hộ] Before moving in, tenants must sign a twelve-month ___ and pay the first month’s rent. (tối đa 2 từ)', a: 'tenancy agreement' }, { t: 'gap', q: '[Part 2 - Hội thảo] All attendees are requested to collect their name badges at the ___ near the main lobby. (tối đa 2 từ)', a: 'registration desk' }, { t: 'gap', q: '[Part 3 - Thảo luận đề tài] The tutor suggested expanding the ___ by including at least five journals published after 2020. (tối đa 2 từ)', a: 'literature review' }, { t: 'gap', q: '[Part 4 - Sinh thái biển] Planting coastal vegetation is an effective way to prevent severe beach ___ during winter storms. (tối đa 2 từ)', a: 'erosion' }] }
     ],
     reading: [
       { id: 'r1', title: 'Green spaces and the city', text: 'Urban planners have long argued that parks are more than decoration. A growing body of research indicates that access to green space is associated with lower stress, better physical health and stronger community ties. A decade-long study in Northbridge found that residents living within five hundred metres of a park reported fewer symptoms of anxiety than those living further away. Critics, however, point out that such studies cannot prove causation: healthier, wealthier people may simply choose to live near parks. To address this, a recent experiment converted twenty vacant lots into small gardens in one neighbourhood while leaving similar lots untouched in another. After eighteen months, residents near the new gardens reported feeling safer, and local crime fell by nine per cent. Nevertheless, the authors warn that green projects can raise property prices, which may force lower-income families to move away, undermining the very communities the projects were meant to help. They recommend that cities combine new parks with measures to keep housing affordable.',
@@ -199,7 +233,15 @@ window.IELTS_DATA = { stages: [
           { h: 'Passage 3 (Lập luận trừu tượng)', r: [['cognitive bias', '(n phr) thiên kiến nhận thức'], ['paradigm shift', '(n phr) sự thay đổi hệ hình/tư duy'], ['unequivocal', '(adj) rõ ràng, không thể chối cãi'], ['Ví dụ:', 'The discovery triggered a paradigm shift in modern neuroscience.']] }
         ],
         gloss: { urban: 'thuộc đô thị', highlight: 'nêu bật', adopting: 'áp dụng', vertical: 'thẳng đứng', modest: 'khiêm tốn, không lớn', reduction: 'sự giảm', emissions: 'khí thải', critics: 'người chỉ trích', substantial: 'đáng kể', artificial: 'nhân tạo', offsets: 'bù trừ, triệt tiêu', facilities: 'cơ sở', entirely: 'hoàn toàn', renewable: 'tái tạo' },
-        qs: [{ t: 'tfng', q: 'Vertical farming has completely eliminated food transportation emissions in major cities.', a: 'F', why: 'Bài chỉ nói “modest reduction”, không phải “completely eliminated”.' }, { t: 'tfng', q: 'Critics believe artificial lighting consumes a significant amount of electrical power.', a: 'T', why: '“substantial electricity required”.' }, { t: 'tfng', q: 'Most vertical farms in Europe are currently powered by wind energy.', a: 'NG', why: 'Bài không nhắc đến châu Âu hay điện gió.' }] }
+        qs: [{ t: 'tfng', q: 'Vertical farming has completely eliminated food transportation emissions in major cities.', a: 'F', why: 'Bài chỉ nói “modest reduction”, không phải “completely eliminated”.' }, { t: 'tfng', q: 'Critics believe artificial lighting consumes a significant amount of electrical power.', a: 'T', why: '“substantial electricity required”.' }, { t: 'tfng', q: 'Most vertical farms in Europe are currently powered by wind energy.', a: 'NG', why: 'Bài không nhắc đến châu Âu hay điện gió.' }] },
+      { id: 'r3', extra: 1, title: 'Coral reef ecosystems (29/12)', text: 'Coral reefs depend on a delicate symbiosis with microscopic algae that supply up to 90% of their energy. When ocean temperatures remain elevated for weeks, corals expel these algae, causing bleaching. While bleached corals are not immediately dead, they become far more vulnerable to disease and starvation if water temperatures fail to drop promptly.',
+        note: [
+          { h: 'Passage 1 (Di cư & Địa lý)', r: [['navigate', '(v) định hướng, di chuyển'], ['nocturnal', '(adj) hoạt động về đêm'], ['topography', '(n) địa hình'], ['Ví dụ:', 'Many migratory birds navigate using the Earth’s magnetic field.']] },
+          { h: 'Passage 2 (Rạn san hô & Khí hậu)', r: [['bleaching', '(n) sự tẩy trắng (san hô)'], ['symbiosis', '(n) mối quan hệ cộng sinh'], ['thermal stress', '(n phr) căng thẳng nhiệt độ'], ['Ví dụ:', 'Prolonged thermal stress leads to widespread coral bleaching.']] },
+          { h: 'Passage 3 (Cồn cát & Sinh thái)', r: [['encroachment', '(n) sự xâm lấn'], ['stabilise', '(v) làm ổn định'], ['vulnerable', '(adj) dễ bị tổn thương'], ['Ví dụ:', 'Deep-rooted grasses help stabilise shifting desert sand dunes.']] }
+        ],
+        gloss: { coral: 'san hô', reefs: 'rạn (san hô)', delicate: 'mong manh', symbiosis: 'sự cộng sinh', microscopic: 'rất nhỏ, chỉ thấy qua kính hiển vi', algae: 'tảo', supply: 'cung cấp', elevated: 'tăng cao', expel: 'đẩy ra', bleaching: 'sự tẩy trắng', bleached: 'bị tẩy trắng', immediately: 'ngay lập tức', vulnerable: 'dễ bị tổn thương', starvation: 'sự chết đói', promptly: 'nhanh chóng, kịp thời' },
+        qs: [{ t: 'tfng', q: 'Microscopic algae provide the majority of energy required by coral reefs.', a: 'T', why: '“supply up to 90% of their energy”.' }, { t: 'tfng', q: 'Coral bleaching always results in the instant death of the entire reef.', a: 'F', why: 'Bài nói san hô bị tẩy trắng “not immediately dead”.' }, { t: 'tfng', q: 'Scientists have developed artificial algae to replace those lost during bleaching.', a: 'NG', why: 'Bài không nhắc đến tảo nhân tạo.' }] }
     ],
     writing: [
       { id: 'w1', task: 1, title: 'Task 1: So sánh nhiều quốc gia', prompt: 'The table shows the share of electricity from renewable sources in four countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.', data: ['Country | 2010 (%) | 2020 (%)', 'Norway | 96 | 98', 'Germany | 17 | 46', 'Japan | 10 | 20', 'Australia | 8 | 27'], min: 150, minutes: 20, kw: ['whereas', 'while', 'highest', 'rose', 'compared', 'overall'] },
@@ -219,6 +261,28 @@ window.IELTS_DATA = { stages: [
         note: [
           { h: 'Từ vựng chủ đề (Collocations)', r: [['automate routine tasks', 'tự động hóa tác vụ lặp lại'], ['reskill the workforce', 'đào tạo lại lực lượng lao động'], ['emotional intelligence', 'trí tuệ cảm xúc'], ['irreplaceable human judgment', 'phán đoán không thể thay thế của con người']] },
           { h: 'Cấu trúc câu nâng cao (Đảo ngữ / Nhượng bộ)', r: [['Mẫu:', 'While AI undeniably enhances operational efficiency across various sectors, it remains incapable of replicating genuine human empathy and ethical reasoning.']] }
+        ] },
+      { id: 'w6', extra: 1, mini: 1, task: 1, title: 'Task 1: Overview quy trình lọc nước (29/12)', prompt: 'The diagram below shows how a simple water filter produces clean drinking water. Hãy viết 2 câu cho phần Overview nêu tổng số lớp lọc và nguyên lý hoạt động chính. (Tài liệu không kèm sơ đồ: hãy tự giả định số lớp lọc.)', min: 25, minutes: 5, kw: ['overall', 'layers', 'impurities'],
+        note: [
+          { h: 'Quy trình (Process)', r: [['pass through multiple layers of...', ''], ['sedimentation chamber / filter out impurities', ''], ['Ví dụ:', 'Raw water passes through multiple layers of sand and charcoal to filter out impurities.']] },
+          { h: 'Thay đổi bản đồ (Map)', r: [['be demolished to make way for', ''], ['undergo significant redevelopment', ''], ['Ví dụ:', 'The old factory will be demolished to make way for a modern pedestrian zone.']] },
+          { h: 'So sánh biểu đồ', r: [['fluctuate noticeably over the period', ''], ['peak at / constitute the smallest share', ''], ['Ví dụ:', 'Snow depth fluctuated noticeably over the period, peaking at nearly 450 cm in March.']] },
+          { h: 'Câu mẫu mở bài Task 1 (Process)', r: [['Mẫu:', 'The diagram illustrates the multi-stage mechanism through which contaminated water is converted into clean drinking water.']] }
+        ] },
+      { id: 'w7', extra: 1, mini: 1, task: 2, title: 'Task 2: Topic Sentence về hoạt động ngoại khóa (29/12)', prompt: 'Full-time university students spend a lot of time studying. Some say they should do other activities too. To what extent do you agree or disagree? Viết 1 câu Topic Sentence ủng hộ quan điểm sinh viên nên tham gia hoạt động ngoại khóa bên cạnh việc học.', min: 15, minutes: 5, kw: ['extracurricular', 'well-rounded'],
+        note: [
+          { h: 'Từ vựng chủ đề (Collocations)', r: [['well-rounded development', 'phát triển toàn diện'], ['strike a balance between A and B', 'cân bằng giữa A và B'], ['communal green spaces', 'không gian xanh cộng đồng'], ['social cohesion', 'sự gắn kết xã hội']] },
+          { h: 'Cấu trúc câu nâng cao', r: [['Mẫu:', 'While dedicating ample time to academic pursuits is paramount, engaging in extracurricular activities is equally indispensable for fostering well-rounded development.']] }
+        ] },
+      { id: 'w8', extra: 1, task: 2, title: 'Task 2: Sinh viên & hoạt động ngoại khóa (29/12)', prompt: 'Full-time university students spend a lot of time studying. Some say they should do other activities too. To what extent do you agree or disagree? Write at least 250 words.', min: 250, minutes: 40, kw: ['extracurricular', 'well-rounded', 'balance', 'while', 'for example', 'in conclusion'],
+        note: [
+          { h: 'Từ vựng chủ đề (Collocations)', r: [['well-rounded development', 'phát triển toàn diện'], ['strike a balance between A and B', 'cân bằng giữa A và B'], ['communal green spaces', 'không gian xanh cộng đồng'], ['social cohesion', 'sự gắn kết xã hội']] },
+          { h: 'Cấu trúc câu nâng cao', r: [['Mẫu:', 'While dedicating ample time to academic pursuits is paramount, engaging in extracurricular activities is equally indispensable for fostering well-rounded development.']] }
+        ] },
+      { id: 'w9', extra: 1, task: 2, title: 'Task 2: Quảng trường & công viên trong thành phố (29/12)', prompt: 'It is important for all towns and cities to have large public outdoor places like squares and parks. To what extent do you agree or disagree? Write at least 250 words.', min: 250, minutes: 40, kw: ['green spaces', 'social cohesion', 'residents', 'while', 'for example', 'in conclusion'],
+        note: [
+          { h: 'Từ vựng chủ đề (Collocations)', r: [['well-rounded development', 'phát triển toàn diện'], ['strike a balance between A and B', 'cân bằng giữa A và B'], ['communal green spaces', 'không gian xanh cộng đồng'], ['social cohesion', 'sự gắn kết xã hội']] },
+          { h: 'Cấu trúc câu nâng cao', r: [['Mẫu:', 'While dedicating ample time to academic pursuits is paramount, engaging in extracurricular activities is equally indispensable for fostering well-rounded development.']] }
         ] }
     ],
     speaking: [
@@ -233,6 +297,15 @@ window.IELTS_DATA = { stages: [
           { h: 'Part 2: Giá trị thực tế', r: [['streamline my daily routine', 'tối ưu hóa thói quen hàng ngày'], ['boost my confidence', 'tăng sự tự tin']] },
           { h: 'Part 3: Câu 1 (adults learning new skills)', r: [['Dẫn dắt:', 'From my perspective, a major factor is... / On top of that, adults often juggle...'], ['Từ vựng Band 7.0+:', 'time constraints, fear of failure, cognitive flexibility']] },
           { h: 'Part 3: Câu 2 (online courses)', r: [['Dẫn dắt:', 'It is true that digital learning offers... / Nevertheless, face-to-face interaction...'], ['Từ vựng Band 7.0+:', 'self-paced learning, peer collaboration, hands-on mentorship']] }
+        ] },
+      { id: 's3', extra: 1, title: 'Ngăn nắp & đồ cũ (29/12)', p1: ['Do you usually tidy up your workspace before studying or working?', 'How do you feel when other people are messy?', 'Do you prefer to keep old things or throw them away?', 'What is the oldest thing your family still keeps?'],
+        cue: { topic: 'Describe a person who is very well organised.', points: ['Who this person is', 'How you know him/her', 'How he/she stays organised', 'Explain how you feel about this person'] }, p3: ['How can parents teach their children to be more organised and work well in a team?', 'Why do some people find it difficult to manage their time effectively?'], prep: 60, talk: 120,
+        note: [
+          { h: 'Part 1: Being Tidy (Sự ngăn nắp)', r: [['declutter my workspace', 'dọn gọn nơi làm việc'], ['boost my concentration', 'tăng sự tập trung'], ['neat freak', 'người sạch sẽ thái quá']] },
+          { h: 'Part 1: Keeping Old Things (Giữ đồ cũ)', r: [['hold sentimental value', 'mang giá trị kỷ niệm'], ['pass down through generations', 'truyền qua nhiều thế hệ']] },
+          { h: 'Part 2: Mở đầu & Từ vựng', r: [['meticulous planner', 'người lập kế hoạch tỉ mỉ'], ['keep track of deadlines', 'theo dõi hạn chót'], ['prioritise tasks', 'ưu tiên công việc'], ['Cấu trúc ghi điểm:', 'What sets her apart from others is her ability to stay calm and stick to a clear daily schedule.']] },
+          { h: 'Part 3: Câu 1 (dạy con ngăn nắp, làm việc nhóm)', r: [['Dẫn dắt:', 'One practical approach is to... / By setting a clear daily routine...'], ['Từ vựng Band 7.0+:', 'foster interpersonal skills, lead by example, sense of responsibility']] },
+          { h: 'Part 3: Câu 2 (quản lý thời gian)', r: [['Dẫn dắt:', 'A primary culprit nowadays is... / Without clear priorities, people tend to...'], ['Từ vựng Band 7.0+:', 'procrastination, digital distractions, unrealistic expectations']] }
         ] }
     ]
   },
