@@ -158,7 +158,7 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
   - Bài từ vựng không nằm trong `idsOf()` nên không đổi điều kiện mở chặng. XP: bài mới 12, học lại 4, ôn tập 10 (mỗi loại 1 lần/ngày); trò chơi tối đa 10 mỗi ván, lần đầu hạ trùm +20 💎.
   - Từ mới chưa có MP3, đọc bằng giọng của máy. Muốn có MP3 thì tạo file và thêm mã vào `IE_WORDS` như các từ cũ.
 - **Phiên âm `ielts-lex.js` (v3.14.1)**: đã soát 7.194 từ với từ điển phát âm Anh-Anh của misaki (Apache 2.0) và sửa bằng tay. Biến thể đúng thì giữ (fault /fɒlt/, sure /ʃɔː/). Thêm từ mới thì tự soát lại phiên âm, nguồn ipa-dict có nhiều chỗ sai.
-- **MP3 từ mới Stage 0–1 (v3.14.0)**: `audio/en/w/<mã từ>-gb.mp3`, danh sách mã ở `IE_WORDS_GB` cuối `sent-audio.js`. Nhóm này chỉ có giọng Anh-Anh; người chọn giọng Mỹ vẫn nghe bằng giọng của máy. `IE_WORDS` là nhóm có đủ 2 giọng, một mã chỉ nằm ở một danh sách.
+- **MP3 từ mới Stage 0–4 (v3.14.0, v3.15.0)**: `audio/en/w/<mã từ>-gb.mp3`, danh sách mã ở `IE_WORDS_GB` cuối `sent-audio.js`. Nhóm này chỉ có giọng Anh-Anh; người chọn giọng Mỹ vẫn nghe bằng giọng của máy. `IE_WORDS` là nhóm có đủ 2 giọng, một mã chỉ nằm ở một danh sách.
 - **Hội thoại tiếng Anh (v3.13.0)**: tự soạn, nội dung ở `ielts-dialogs.js` (cách ghi có ở đầu file). Nhân vật dùng chung hàm `person` trong `listen.js`. File giọng: `audio/en/d/<mã đoạn>/<số câu>-gb|us.mp3`; sửa chữ tiếng Anh thì phải tạo lại MP3 câu đó và tăng `AUDIO` trong `sw.js`. Thêm đoạn mới: thêm một mục vào mảng + thư mục MP3; chưa có MP3 thì app tạm đọc bằng giọng của máy. Điểm cao nhất lưu ở `S.game.ie.dl`. XP 12 lần đầu đạt 60%, làm lại 4. Không tính vào điều kiện mở chặng.
 
 ## 17. Quy trình cập nhật hằng tuần theo PDF (từ 27/12/2026)

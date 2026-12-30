@@ -2418,7 +2418,7 @@ vary|ˈveəri|thay đổi, khác nhau
 vast|vɑːst|bao la`],
   [3, "Giáo dục", '🎓', `academic|ˌækəˈdemɪk|thuộc học thuật
 academy|əˈkædəmi|học viện
-arithmetic|ˌəˈrɪθmətɪk|số học
+arithmetic|əˈrɪθmətɪk|số học
 assignment|əˈsaɪnmənt|bài tập được giao
 biology|baɪˈɒlədʒi|sinh học
 biochemistry|ˌbaɪəʊˈkemɪstri|hóa sinh
@@ -4808,7 +4808,7 @@ dismiss|dɪˈsmɪs|sa thải, gạt bỏ
 distributor|dɪˈstrɪbjuːtə|nhà phân phối
 electrician|ɪˌlekˈtrɪʃn|thợ điện
 employ|ɪmˈplɔɪ|tuyển dụng
-employee|ˌɪmˈplɔɪiː|nhân viên (người làm)
+employee|ɪmˈplɔɪiː|nhân viên (người làm)
 employer|ɪmˈplɔɪə|người sử dụng lao động
 executive|ɪɡˈzekjuːtɪv|giám đốc điều hành
 flexibility|ˌfleksɪˈbɪləti|sự linh hoạt
