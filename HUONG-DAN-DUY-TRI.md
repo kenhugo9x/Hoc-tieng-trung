@@ -25,7 +25,7 @@ Tài liệu này giúp bạn (hoặc bất kỳ ai/AI nào) tiếp tục duy tr�
 | `lb.js`, `config.js` | Bảng xếp hạng thật (Firebase) |
 | `games.js` | Trò chơi: Nghe – bắt chữ, Xếp câu đua giờ, Lật thẻ nhớ, Đấu trùm cuối cấp (tab Ôn tập). Từ và câu lấy tự động từ dữ liệu bài học |
 | `ielts-games.js` | Trò chơi tiếng Anh: Nghe – chọn từ, Nghe – xếp câu (cuối Lộ trình IELTS). Cặp từ lấy từ `IELTS_IPA`, câu lấy từ `svo` và câu hỏi Speaking trong `ielts-data.js` |
-| `ielts-lex.js` | Kho 7.194 từ tiếng Anh A1–C1 chia 162 chủ đề (từ, phiên âm, nghĩa) và 215 câu ví dụ |
+| `ielts-lex.js` | Kho 7.194 từ tiếng Anh A1–C1 chia 162 chủ đề (từ, phiên âm, nghĩa) và 2.406 câu ví dụ |
 | `ielts-words.js` | Bài học từ theo chủ đề (12 từ/bài), ôn ngắt quãng, tra cứu trong tab Từ vựng IELTS |
 | `ielts-play.js` | Trò chơi tiếng Anh: Lật thẻ nhớ, Đấu trùm cuối chặng |
 | `ielts-dialogs.js`, `audio/en/d/` | 15 đoạn hội thoại tiếng Anh (3 đoạn mỗi chặng) và MP3 từng câu, 2 giọng (`-gb`, `-us`) |
@@ -158,6 +158,7 @@ Lần đầu (PDF 05/12 – 22/12/2026): 140 từ mới (4 từ trùng đã bỏ
   - Bài từ vựng không nằm trong `idsOf()` nên không đổi điều kiện mở chặng. XP: bài mới 12, học lại 4, ôn tập 10 (mỗi loại 1 lần/ngày); trò chơi tối đa 10 mỗi ván, lần đầu hạ trùm +20 💎.
   - Từ mới chưa có MP3, đọc bằng giọng của máy. Muốn có MP3 thì tạo file và thêm mã vào `IE_WORDS` như các từ cũ.
 - **Phiên âm `ielts-lex.js` (v3.14.1)**: đã soát 7.194 từ với từ điển phát âm Anh-Anh của misaki (Apache 2.0) và sửa bằng tay. Biến thể đúng thì giữ (fault /fɒlt/, sure /ʃɔː/). Thêm từ mới thì tự soát lại phiên âm, nguồn ipa-dict có nhiều chỗ sai.
+- **Câu mẫu Stage 0–1 (v3.16.0)**: mọi từ Stage 0–1 của `ielts-lex.js` đã có câu mẫu trong `IELTS_LEX_EX`, mỗi dòng `cấp|từ|câu tiếng Anh|nghĩa tiếng Việt`, mỗi từ một câu, tự soạn. Trò Đấu trùm lấy câu từ đây để hỏi nghĩa nên trong một cấp không được có hai câu trùng nghĩa tiếng Việt. Stage 2–4 mới có một phần nhỏ.
 - **MP3 từ mới Stage 0–4 (v3.14.0, v3.15.0)**: `audio/en/w/<mã từ>-gb.mp3`, danh sách mã ở `IE_WORDS_GB` cuối `sent-audio.js`. Nhóm này chỉ có giọng Anh-Anh; người chọn giọng Mỹ vẫn nghe bằng giọng của máy. `IE_WORDS` là nhóm có đủ 2 giọng, một mã chỉ nằm ở một danh sách.
 - **Hội thoại tiếng Anh (v3.13.0)**: tự soạn, nội dung ở `ielts-dialogs.js` (cách ghi có ở đầu file). Nhân vật dùng chung hàm `person` trong `listen.js`. File giọng: `audio/en/d/<mã đoạn>/<số câu>-gb|us.mp3`; sửa chữ tiếng Anh thì phải tạo lại MP3 câu đó và tăng `AUDIO` trong `sw.js`. Thêm đoạn mới: thêm một mục vào mảng + thư mục MP3; chưa có MP3 thì app tạm đọc bằng giọng của máy. Điểm cao nhất lưu ở `S.game.ie.dl`. XP 12 lần đầu đạt 60%, làm lại 4. Không tính vào điều kiện mở chặng.
 

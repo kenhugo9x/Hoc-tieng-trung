@@ -7414,4 +7414,2195 @@ window.IELTS_LEX_EX = `1|they|They live near my house.|Họ sống gần nhà t�
 5|mental health|Exercise is good for mental health.|Tập thể dục tốt cho sức khỏe tinh thần.
 5|in the long run|Healthy food saves money in the long run.|Về lâu dài, ăn lành mạnh giúp tiết kiệm tiền.
 5|shed light on|The study sheds light on how children learn.|Nghiên cứu làm sáng tỏ cách trẻ em học.
-5|arguably|Reading is arguably the most useful skill.|Có thể nói đọc là kỹ năng hữu ích nhất.`;
+5|arguably|Reading is arguably the most useful skill.|Có thể nói đọc là kỹ năng hữu ích nhất.
+1|he|He is my teacher.|Ông ấy là thầy giáo của tôi.
+1|she|She likes music.|Cô ấy thích âm nhạc.
+1|it|It is a small cat.|Nó là một con mèo nhỏ.
+1|we|We live in Hanoi.|Chúng tôi sống ở Hà Nội.
+1|you|You are very kind.|Bạn rất tốt bụng.
+1|me|Please help me.|Làm ơn giúp tôi.
+1|him|I know him well.|Tôi biết rõ anh ấy.
+1|her|I see her every day.|Tôi gặp cô ấy mỗi ngày.
+1|us|Come with us.|Đi cùng chúng tôi nhé.
+1|them|I bought them yesterday.|Tôi đã mua chúng hôm qua.
+1|my|This is my room.|Đây là phòng của tôi.
+1|your|What is your name?|Tên của bạn là gì?
+1|his|His car is red.|Xe của anh ấy màu đỏ.
+1|its|The dog is eating its food.|Con chó đang ăn thức ăn của nó.
+1|our|Our house is near the park.|Nhà của chúng tôi gần công viên.
+1|their|Their children are at school.|Các con của họ đang ở trường.
+1|mine|This book is mine.|Quyển sách này là của tôi.
+1|yours|Is this pen yours?|Cây bút này là của bạn à?
+1|hers|The blue bag is hers.|Cái túi xanh là của cô ấy.
+1|ours|That house is ours.|Ngôi nhà kia là của chúng tôi.
+1|yourself|Did you make it yourself?|Bạn tự làm nó à?
+1|self|He is back to his old self.|Anh ấy đã trở lại là chính mình như trước.
+1|something|I want to tell you something.|Tôi muốn nói với bạn một điều.
+1|anybody|Is anybody home?|Có ai ở nhà không?
+1|anyone|I don't know anyone here.|Tôi không quen bất cứ ai ở đây.
+1|anything|Do you need anything?|Bạn có cần gì không?
+1|everybody|Everybody likes him.|Mọi người đều thích anh ấy.
+1|everyone|Everyone is ready.|Tất cả mọi người đã sẵn sàng.
+1|everything|Everything is fine.|Mọi thứ đều ổn.
+1|everywhere|I looked for my key everywhere.|Tôi đã tìm chìa khóa khắp mọi nơi.
+1|what|What do you want?|Bạn muốn cái gì?
+1|when|When does the lesson start?|Khi nào bài học bắt đầu?
+1|who|Who is that man?|Người đàn ông kia là ai?
+1|whose|Whose phone is this?|Điện thoại này của ai?
+1|how|How do you go to work?|Bạn đi làm như thế nào?
+1|this|This is my sister.|Đây là chị gái tôi.
+1|that|That is a big tree.|Kia là một cái cây to.
+1|these|These shoes are new.|Đôi giày này mới.
+1|those|Those flowers are beautiful.|Những bông hoa kia thật đẹp.
+1|here|Please sit here.|Mời ngồi ở đây.
+1|there|Put the box there.|Đặt cái hộp ở đó.
+1|another|Can I have another cup of tea?|Cho tôi thêm một tách trà nữa được không?
+1|other|The other door is open.|Cánh cửa khác đang mở.
+1|same|We go to the same school.|Chúng tôi học cùng một trường.
+1|each|Each student has a book.|Mỗi học sinh có một quyển sách.
+1|each other|They help each other.|Họ giúp đỡ lẫn nhau.
+1|every|I get up early every day.|Tôi dậy sớm mỗi ngày.
+1|all|All the shops are closed.|Tất cả các cửa hàng đều đóng cửa.
+1|both|Both of my brothers are tall.|Cả hai anh trai tôi đều cao.
+1|half|I ate half of the cake.|Tôi đã ăn một nửa cái bánh.
+1|some|I have some questions.|Tôi có một vài câu hỏi.
+1|any|Do you have any brothers?|Bạn có anh em trai nào không?
+1|more|I need more time.|Tôi cần thêm thời gian.
+1|most|Most people like ice cream.|Hầu hết mọi người thích kem.
+1|many|She has many friends.|Cô ấy có nhiều bạn.
+1|much|We don't have much time.|Chúng ta không có nhiều thời gian.
+1|lot|He has a lot of books.|Anh ấy có rất nhiều sách.
+1|little|There is a little milk in the glass.|Có một ít sữa trong cốc.
+1|enough|We have enough food.|Chúng ta có đủ thức ăn.
+1|either|You can take either bus.|Bạn có thể đi một trong hai chuyến xe buýt.
+1|about|This book is about animals.|Quyển sách này nói về động vật.
+1|above|The clock is above the door.|Đồng hồ ở phía trên cửa.
+1|after|I watch TV after dinner.|Tôi xem ti vi sau bữa tối.
+1|against|He is standing against the wall.|Anh ấy đang đứng dựa vào tường.
+1|along|We walked along the river.|Chúng tôi đi bộ dọc theo con sông.
+1|around|They sat around the table.|Họ ngồi quanh bàn.
+1|at|I start work at eight.|Tôi bắt đầu làm việc lúc tám giờ.
+1|before|Wash your hands before lunch.|Rửa tay trước bữa trưa nhé.
+1|below|My room is below hers.|Phòng tôi ở bên dưới phòng cô ấy.
+1|beside|Come and sit beside me.|Lại đây ngồi cạnh tôi.
+1|by|I go to school by bus.|Tôi đi học bằng xe buýt.
+1|for|This gift is for you.|Món quà này dành cho bạn.
+1|from|I come from Vietnam.|Tôi đến từ Việt Nam.
+1|in|The milk is in the fridge.|Sữa ở trong tủ lạnh.
+1|inside|It is warm inside the house.|Bên trong nhà ấm áp.
+1|into|She walked into the room.|Cô ấy đi vào trong phòng.
+1|near|The bank is near the station.|Ngân hàng ở gần nhà ga.
+1|of|He is a friend of mine.|Anh ấy là một người bạn của tôi.
+1|off|Please turn off the light.|Làm ơn tắt đèn.
+1|on|Your keys are on the table.|Chìa khóa của bạn ở trên bàn.
+1|out|Let's go out tonight.|Tối nay mình đi ra ngoài nhé.
+1|outside|The children are playing outside.|Bọn trẻ đang chơi bên ngoài.
+1|over|The plane flew over the city.|Máy bay bay qua thành phố.
+1|through|The train goes through a tunnel.|Tàu đi xuyên qua một đường hầm.
+1|to|She goes to work by car.|Cô ấy đi làm bằng xe hơi.
+1|under|The cat is under the bed.|Con mèo ở dưới giường.
+1|until|I will wait until five.|Tôi sẽ đợi cho đến năm giờ.
+1|up|The cat ran up the tree.|Con mèo chạy lên cây.
+1|down|Please sit down.|Mời ngồi xuống.
+1|with|I live with my parents.|Tôi sống với bố mẹ.
+1|away|The bird flew away.|Con chim bay đi mất.
+1|together|We eat dinner together.|Chúng tôi ăn tối cùng nhau.
+1|left|Turn left at the bank.|Rẽ trái ở chỗ ngân hàng.
+1|right|The shop is on the right.|Cửa hàng ở bên phải.
+1|top|Write your name at the top.|Viết tên bạn ở trên cùng.
+1|bottom|The bottom of the cup is dirty.|Đáy cốc bị bẩn.
+1|middle|There is a table in the middle of the room.|Có một cái bàn ở giữa phòng.
+1|side|He lives on the other side of the street.|Anh ấy sống ở phía bên kia đường.
+1|corner|The cafe is on the corner.|Quán cà phê ở góc đường.
+1|and|I like tea and coffee.|Tôi thích trà và cà phê.
+1|but|It is small but nice.|Nó nhỏ nhưng đẹp.
+1|or|Do you want tea or coffee?|Bạn muốn trà hay cà phê?
+1|so|I was tired, so I went to bed.|Tôi mệt nên tôi đi ngủ.
+1|if|Call me if you need help.|Gọi tôi nếu bạn cần giúp.
+1|than|She is taller than me.|Cô ấy cao hơn tôi.
+1|as|He works as a driver.|Anh ấy làm nghề lái xe.
+1|not|I am not hungry.|Tôi không đói.
+1|yes|Yes, I can swim.|Vâng, tôi biết bơi.
+1|no|No, thank you.|Không, cảm ơn bạn.
+1|also|She also speaks French.|Cô ấy cũng nói tiếng Pháp.
+1|too|This shirt is too big.|Cái áo này quá rộng.
+1|very|The food is very good.|Đồ ăn rất ngon.
+1|just|I just got home.|Tôi vừa mới về đến nhà.
+1|only|I only have one pen.|Tôi chỉ có một cây bút.
+1|really|I really like this song.|Tôi thật sự thích bài hát này.
+1|almost|Dinner is almost ready.|Bữa tối gần xong rồi.
+1|maybe|Maybe he is at work.|Có lẽ anh ấy đang ở chỗ làm.
+1|again|Please say it again.|Làm ơn nói lại lần nữa.
+1|already|I have already eaten.|Tôi đã ăn rồi.
+1|yet|He is not here yet.|Anh ấy vẫn chưa đến.
+1|still|She is still sleeping.|Cô ấy vẫn đang ngủ.
+1|soon|See you soon!|Hẹn sớm gặp lại bạn!
+1|now|I am busy now.|Bây giờ tôi đang bận.
+1|then|We had lunch, then went home.|Chúng tôi ăn trưa, sau đó về nhà.
+1|often|I often read before bed.|Tôi thường đọc sách trước khi ngủ.
+1|ever|Have you ever been to London?|Bạn đã từng đến London chưa?
+1|never|He never drinks beer.|Anh ấy không bao giờ uống bia.
+1|once|I go swimming once a week.|Tôi đi bơi một lần một tuần.
+1|quickly|She finished her work quickly.|Cô ấy làm xong việc nhanh chóng.
+1|hard|They work very hard.|Họ làm việc rất chăm chỉ.
+1|well|He plays the guitar well.|Anh ấy chơi ghi-ta giỏi.
+1|better|I feel better today.|Hôm nay tôi thấy khỏe hơn.
+1|best|This is the best cake.|Đây là cái bánh ngon nhất.
+1|else|What else do you need?|Bạn còn cần gì khác nữa?
+1|alone|She lives alone.|Cô ấy sống một mình.
+1|even|It is hot, even at night.|Trời nóng, thậm chí cả vào ban đêm.
+1|hi|Hi, how are you?|Chào, bạn khỏe không?
+1|bye|Bye! See you tomorrow.|Tạm biệt! Mai gặp nhé.
+1|goodbye|He said goodbye and left.|Anh ấy nói lời tạm biệt rồi đi.
+1|welcome|Welcome to our home!|Chào mừng đến nhà chúng tôi!
+1|good morning|Good morning, class.|Chào buổi sáng, cả lớp.
+1|good afternoon|Good afternoon, Mr Brown.|Chào buổi chiều, ông Brown.
+1|good night|Good night, sleep well.|Chúc ngủ ngon.
+1|thanks|Thanks for your help.|Cảm ơn bạn đã giúp.
+1|thank|Thank you very much.|Cảm ơn bạn rất nhiều.
+1|pardon|Pardon? I didn't hear you.|Xin nhắc lại được không? Tôi không nghe rõ.
+1|OK|Are you OK?|Bạn ổn chứ?
+1|all right|All right, let's go.|Được rồi, đi thôi.
+1|sure|I am sure about the answer.|Tôi chắc chắn về câu trả lời.
+1|of course|Of course you can come.|Tất nhiên là bạn có thể đến.
+1|dear|Dear Anna, thank you for your letter.|Anna thân mến, cảm ơn lá thư của bạn.
+1|sir|Can I help you, sir?|Tôi có thể giúp gì cho ngài ạ?
+1|miss|I miss my family.|Tôi nhớ gia đình.
+1|wish|I wish you a happy birthday.|Chúc bạn sinh nhật vui vẻ.
+1|hope|I hope you like it.|Tôi hy vọng bạn thích nó.
+1|greet|She greets us with a smile.|Cô ấy chào chúng tôi bằng một nụ cười.
+1|introduce|Let me introduce my friend.|Để tôi giới thiệu bạn tôi.
+1|two|I have two cats.|Tôi có hai con mèo.
+1|three|There are three people in my family.|Gia đình tôi có ba người.
+1|four|A dog has four legs.|Con chó có bốn chân.
+1|five|The class starts in five minutes.|Lớp học bắt đầu sau năm phút nữa.
+1|six|I get up at six.|Tôi dậy lúc sáu giờ.
+1|seven|There are seven days in a week.|Một tuần có bảy ngày.
+1|eight|We need eight chairs.|Chúng tôi cần tám cái ghế.
+1|nine|The shop opens at nine.|Cửa hàng mở lúc chín giờ.
+1|ten|Count from one to ten.|Đếm từ một đến mười.
+1|eleven|My son is eleven years old.|Con trai tôi mười một tuổi.
+1|thirteen|She is thirteen years old.|Cô bé mười ba tuổi.
+1|fourteen|There are fourteen boys in the class.|Lớp có mười bốn bạn nam.
+1|fifteen|The bus comes in fifteen minutes.|Mười lăm phút nữa xe buýt đến.
+1|sixteen|He left school at sixteen.|Anh ấy nghỉ học năm mười sáu tuổi.
+1|seventeen|I am seventeen years old.|Tôi mười bảy tuổi.
+1|eighteen|You can drive at eighteen.|Bạn được lái xe khi mười tám tuổi.
+1|nineteen|Her brother is nineteen.|Anh trai cô ấy mười chín tuổi.
+1|twenty|The ticket is twenty dollars.|Vé giá hai mươi đô la.
+1|forty|My father is forty years old.|Bố tôi bốn mươi tuổi.
+1|fifty|There are fifty states in the USA.|Nước Mỹ có năm mươi bang.
+1|sixty|An hour has sixty minutes.|Một giờ có sáu mươi phút.
+1|seventy|My grandmother is seventy.|Bà tôi bảy mươi tuổi.
+1|eighty|The hotel has eighty rooms.|Khách sạn có tám mươi phòng.
+1|ninety|A football match lasts ninety minutes.|Một trận bóng đá kéo dài chín mươi phút.
+1|first|This is my first day at work.|Đây là ngày đầu tiên tôi đi làm.
+1|second|February is the second month.|Tháng Hai là tháng thứ hai.
+1|third|We live on the third floor.|Chúng tôi sống ở tầng ba.
+1|number|What is your phone number?|Số điện thoại của bạn là gì?
+1|last|I saw her last week.|Tôi gặp cô ấy tuần trước.
+1|next|The next train is at ten.|Chuyến tàu tiếp theo là lúc mười giờ.
+1|sum|The sum of two and three is five.|Tổng của hai và ba là năm.
+1|quarter|It is a quarter past two.|Bây giờ là hai giờ mười lăm phút.
+1|pair|I need a new pair of shoes.|Tôi cần một đôi giày mới.
+1|Tuesday|I have English class on Tuesday.|Tôi có lớp tiếng Anh vào thứ Ba.
+1|Wednesday|The shop is closed on Wednesday.|Cửa hàng đóng cửa vào thứ Tư.
+1|Thursday|See you on Thursday.|Hẹn gặp bạn vào thứ Năm.
+1|Friday|We eat out every Friday.|Chúng tôi đi ăn ngoài vào mỗi thứ Sáu.
+1|Saturday|I don't work on Saturday.|Tôi không làm việc vào thứ Bảy.
+1|Sunday|They go to church on Sunday.|Họ đi nhà thờ vào Chủ nhật.
+1|January|January is the first month of the year.|Tháng Một là tháng đầu tiên của năm.
+1|February|February has twenty-eight days.|Tháng Hai có hai mươi tám ngày.
+1|March|My birthday is in March.|Sinh nhật tôi vào tháng Ba.
+1|April|It often rains in April.|Tháng Tư trời hay mưa.
+1|May|The exam is in May.|Kỳ thi diễn ra vào tháng Năm.
+1|June|School ends in June.|Năm học kết thúc vào tháng Sáu.
+1|July|July is very hot here.|Tháng Bảy ở đây rất nóng.
+1|August|We go to the beach in August.|Chúng tôi đi biển vào tháng Tám.
+1|September|School starts in September.|Trường khai giảng vào tháng Chín.
+1|October|The weather is cool in October.|Tháng Mười thời tiết mát mẻ.
+1|November|He moved here in November.|Anh ấy chuyển đến đây vào tháng Mười Một.
+1|December|Christmas is in December.|Giáng sinh vào tháng Mười Hai.
+1|week|I work five days a week.|Tôi làm việc năm ngày một tuần.
+1|month|She will come back next month.|Tháng sau cô ấy sẽ quay lại.
+1|year|Happy New Year!|Chúc mừng năm mới!
+1|date|What is the date today?|Hôm nay là ngày mấy?
+1|hour|The film is one hour long.|Bộ phim dài một tiếng.
+1|minute|Wait a minute, please.|Làm ơn đợi một phút.
+1|moment|He is busy at the moment.|Lúc này anh ấy đang bận.
+1|o'clock|It is seven o'clock.|Bây giờ là bảy giờ đúng.
+1|tonight|What are you doing tonight?|Tối nay bạn làm gì?
+1|night|It rained all night.|Trời mưa suốt đêm.
+1|afternoon|I am free this afternoon.|Chiều nay tôi rảnh.
+1|ago|I met him two years ago.|Tôi gặp anh ấy cách đây hai năm.
+1|age|What age is your son?|Con trai bạn bao nhiêu tuổi?
+1|spring|Flowers open in spring.|Hoa nở vào mùa xuân.
+1|summer|We swim a lot in summer.|Mùa hè chúng tôi bơi nhiều.
+1|autumn|The leaves turn yellow in autumn.|Lá chuyển vàng vào mùa thu.
+1|winter|It is cold in winter.|Mùa đông trời lạnh.
+1|season|My favourite season is spring.|Mùa tôi thích nhất là mùa xuân.
+1|future|What do you want to do in the future?|Tương lai bạn muốn làm gì?
+1|period|He was ill for a long period.|Anh ấy bị ốm một thời gian dài.
+1|history|We learn history at school.|Chúng tôi học lịch sử ở trường.
+1|clock|There is a clock on the wall.|Có một chiếc đồng hồ trên tường.
+1|watch|I got a new watch for my birthday.|Tôi được tặng đồng hồ đeo tay mới vào sinh nhật.
+1|everyday|This is an everyday problem.|Đây là vấn đề thường ngày.
+1|young|He is too young to drive.|Cậu ấy còn quá trẻ để lái xe.
+1|father|My father is a doctor.|Bố tôi là bác sĩ.
+1|mother|My mother cooks well.|Mẹ tôi nấu ăn ngon.
+1|dad|My dad is at work.|Bố tôi đang ở chỗ làm.
+1|mom|Mom, where are my shoes?|Mẹ ơi, giày của con đâu?
+1|daddy|Daddy, read me a story!|Bố ơi, đọc truyện cho con nghe!
+1|mommy|I love you, Mommy.|Con yêu mẹ.
+1|mum|My mum works in a bank.|Mẹ tôi làm ở ngân hàng.
+1|parent|A parent must sign this form.|Bố hoặc mẹ phải ký mẫu đơn này.
+1|brother|My brother is older than me.|Anh trai lớn tuổi hơn tôi.
+1|sister|I have one sister.|Tôi có một người chị.
+1|son|Their son is a student.|Con trai họ là sinh viên.
+1|baby|The baby is sleeping.|Em bé đang ngủ.
+1|wife|His wife is a nurse.|Vợ anh ấy là y tá.
+1|uncle|My uncle has a farm.|Chú tôi có một nông trại.
+1|aunt|My aunt lives in Hue.|Cô tôi sống ở Huế.
+1|cousin|My cousin is my best friend.|Anh họ tôi là bạn thân nhất của tôi.
+1|grandfather|My grandfather likes gardening.|Ông tôi thích làm vườn.
+1|grandmother|My grandmother tells good stories.|Bà tôi kể chuyện hay.
+1|grandpa|Grandpa is reading the newspaper.|Ông đang đọc báo.
+1|grandma|Grandma makes the best soup.|Bà nấu canh ngon nhất.
+1|grandparent|Every grandparent loves a phone call.|Ông bà nào cũng thích được gọi điện hỏi thăm.
+1|twin|She has a twin sister.|Cô ấy có một người chị em sinh đôi.
+1|person|He is a nice person.|Anh ấy là một người dễ mến.
+1|people|There are many people in the park.|Có nhiều người trong công viên.
+1|man|The man is wearing a hat.|Người đàn ông đang đội mũ.
+1|woman|That woman is my boss.|Người phụ nữ kia là sếp tôi.
+1|boy|The boy is playing football.|Cậu bé đang chơi bóng đá.
+1|girl|The girl has long hair.|Cô bé có mái tóc dài.
+1|kid|The kid wants some candy.|Đứa trẻ muốn ăn kẹo.
+1|lady|An old lady lives next door.|Một bà cụ sống ở nhà bên cạnh.
+1|guy|He is a funny guy.|Anh ấy là một anh chàng vui tính.
+1|boyfriend|Her boyfriend is from Japan.|Bạn trai cô ấy đến từ Nhật.
+1|girlfriend|He gave his girlfriend some flowers.|Anh ấy tặng hoa cho bạn gái.
+1|partner|Work with your partner.|Hãy làm cùng bạn bên cạnh.
+1|classmate|My classmate helps me with English.|Bạn cùng lớp giúp tôi học tiếng Anh.
+1|foreigner|A foreigner asked me the way.|Một người nước ngoài hỏi đường tôi.
+1|nationality|What nationality are you?|Bạn mang quốc tịch gì?
+1|last name|My last name is Nguyen.|Họ của tôi là Nguyễn.
+1|king|The king lived in a big palace.|Nhà vua sống trong một cung điện lớn.
+1|queen|The queen wore a gold crown.|Nữ hoàng đội vương miện vàng.
+1|prince|The prince rode a white horse.|Hoàng tử cưỡi ngựa trắng.
+1|princess|The princess lived in a tower.|Công chúa sống trong một tòa tháp.
+1|fan|I am a big fan of this band.|Tôi là người hâm mộ cuồng nhiệt của ban nhạc này.
+1|group|We work in a group of four.|Chúng tôi làm việc theo nhóm bốn người.
+1|team|Our team won the game.|Đội chúng tôi thắng trận.
+1|job|She is looking for a job.|Cô ấy đang tìm việc.
+1|actor|He is a famous actor.|Anh ấy là diễn viên nổi tiếng.
+1|artist|The artist paints flowers.|Người họa sĩ vẽ hoa.
+1|coach|Our coach is very strict.|Huấn luyện viên của chúng tôi rất nghiêm khắc.
+1|cook|My husband can cook.|Chồng tôi biết nấu ăn.
+1|cop|The cop stopped our car.|Viên cảnh sát chặn xe chúng tôi lại.
+1|dentist|I go to the dentist twice a year.|Tôi đi nha sĩ hai lần một năm.
+1|engineer|My brother is an engineer.|Anh trai tôi là kỹ sư.
+1|judge|The judge listened to both sides.|Thẩm phán lắng nghe cả hai bên.
+1|leader|She is a good leader.|Cô ấy là một người lãnh đạo giỏi.
+1|musician|The musician plays the violin.|Người nhạc công chơi đàn vi-ô-lông.
+1|nurse|The nurse gave me some medicine.|Y tá đưa thuốc cho tôi.
+1|officer|A police officer helped us.|Một viên cảnh sát đã giúp chúng tôi.
+1|player|He is the best player on the team.|Cậu ấy là cầu thủ giỏi nhất đội.
+1|reader|She is a fast reader.|Cô ấy là người đọc nhanh.
+1|reporter|The reporter asked many questions.|Phóng viên hỏi nhiều câu hỏi.
+1|runner|He is a very fast runner.|Anh ấy chạy rất nhanh.
+1|sailor|The sailor loves the sea.|Người thủy thủ yêu biển.
+1|scientist|The scientist studies stars.|Nhà khoa học nghiên cứu các vì sao.
+1|singer|My favourite singer is Adele.|Ca sĩ tôi thích nhất là Adele.
+1|smith|The smith made a strong knife.|Người thợ rèn làm một con dao chắc.
+1|spy|He is a spy in the film.|Trong phim, anh ấy là một điệp viên.
+1|waiter|The waiter brought our soup.|Người bồi bàn mang súp ra cho chúng tôi.
+1|waitress|The waitress was very friendly.|Cô bồi bàn rất thân thiện.
+1|worker|He is a factory worker.|Anh ấy là công nhân nhà máy.
+1|writer|She wants to be a writer.|Cô ấy muốn trở thành nhà văn.
+1|interviewer|The interviewer asked about my job.|Người phỏng vấn hỏi về công việc của tôi.
+1|owner|Who is the owner of this dog?|Ai là chủ của con chó này?
+1|office|My office is on the second floor.|Văn phòng tôi ở tầng hai.
+1|factory|This factory makes toys.|Nhà máy này làm đồ chơi.
+1|body|Water is good for your body.|Nước tốt cho cơ thể bạn.
+1|head|My head hurts.|Tôi bị đau đầu.
+1|face|Wash your face with cold water.|Rửa mặt bằng nước lạnh đi.
+1|hair|She has black hair.|Cô ấy có mái tóc đen.
+1|eye|I have something in my eye.|Có gì đó trong mắt tôi.
+1|ear|He said it in my ear.|Anh ấy nói điều đó vào tai tôi.
+1|nose|Your nose is red.|Mũi bạn đỏ kìa.
+1|mouth|Open your mouth, please.|Làm ơn há miệng ra.
+1|tooth|I have a bad tooth.|Tôi có một cái răng bị sâu.
+1|neck|A giraffe has a long neck.|Hươu cao cổ có cái cổ dài.
+1|arm|He broke his arm.|Anh ấy bị gãy tay.
+1|hand|Put up your hand.|Giơ tay lên.
+1|leg|My left leg hurts.|Chân trái tôi bị đau.
+1|knee|She fell and hurt her knee.|Cô ấy ngã và bị đau đầu gối.
+1|foot|My foot is too big for this shoe.|Bàn chân tôi quá to so với chiếc giày này.
+1|back|My back hurts after work.|Tôi bị đau lưng sau khi làm việc.
+1|heart|My heart is beating fast.|Tim tôi đang đập nhanh.
+1|bone|The dog is eating a bone.|Con chó đang gặm một khúc xương.
+1|brain|Reading is good for the brain.|Đọc sách tốt cho não.
+1|haircut|You need a haircut.|Bạn cần cắt tóc rồi.
+1|health|Smoking is bad for your health.|Hút thuốc có hại cho sức khỏe.
+1|sick|She is sick today.|Hôm nay cô ấy bị ốm.
+1|hurt|Does your hand hurt?|Tay bạn có đau không?
+1|pain|I have a pain in my back.|Tôi bị đau ở lưng.
+1|fever|The baby has a fever.|Em bé bị sốt.
+1|hospital|He is in hospital.|Anh ấy đang nằm viện.
+1|rest|You need to rest.|Bạn cần nghỉ ngơi.
+1|smoke|Do not smoke here.|Không hút thuốc ở đây.
+1|breathe|I can't breathe in this room.|Tôi không thở được trong căn phòng này.
+1|strong|He is strong enough to lift it.|Anh ấy đủ khỏe để nhấc nó lên.
+1|weak|I feel weak after being ill.|Tôi thấy yếu sau khi bị ốm.
+1|fat|Our cat is very fat.|Con mèo nhà tôi rất béo.
+1|thin|She is tall and thin.|Cô ấy cao và gầy.
+1|tall|My brother is very tall.|Anh trai tôi rất cao.
+1|short|He has short hair.|Anh ấy có mái tóc ngắn.
+1|blind|The blind man has a dog.|Người đàn ông mù có một con chó.
+1|afraid|I am afraid of snakes.|Tôi sợ rắn.
+1|angry|Why are you angry with me?|Sao bạn lại giận tôi?
+1|bored|I am bored at home.|Tôi ở nhà thấy chán.
+1|glad|I am glad to see you.|Tôi vui được gặp bạn.
+1|lonely|He feels lonely in the big city.|Anh ấy thấy cô đơn ở thành phố lớn.
+1|merry|Merry Christmas!|Chúc Giáng sinh vui vẻ!
+1|proud|We are proud of you.|Chúng tôi tự hào về bạn.
+1|sad|The end of the film is sad.|Cái kết của phim thật buồn.
+1|shy|My daughter is a little shy.|Con gái tôi hơi nhút nhát.
+1|surprise|What a nice surprise!|Thật là một bất ngờ thú vị!
+1|crazy|You are crazy to swim in winter.|Bạn thật điên khi đi bơi vào mùa đông.
+1|fun|The party was fun.|Bữa tiệc rất vui.
+1|funny|He told a funny story.|Anh ấy kể một câu chuyện buồn cười.
+1|feel|How do you feel today?|Hôm nay bạn cảm thấy thế nào?
+1|cry|Please don't cry.|Đừng khóc mà.
+1|laugh|His stories make me laugh.|Những câu chuyện của anh ấy làm tôi cười.
+1|smile|She has a lovely smile.|Cô ấy có nụ cười đáng yêu.
+1|love|I love my family.|Tôi yêu gia đình mình.
+1|hate|I hate getting up early.|Tôi ghét dậy sớm.
+1|enjoy|Did you enjoy the meal?|Bạn ăn có thấy ngon không?
+1|worry|Don't worry about it.|Đừng lo về chuyện đó.
+1|pleasure|It was a pleasure to help you.|Giúp bạn là niềm vinh hạnh của tôi.
+1|brave|The brave boy saved his sister.|Cậu bé dũng cảm đã cứu em gái.
+1|careful|Be careful! The floor is wet.|Cẩn thận! Sàn ướt đấy.
+1|clever|She is a clever student.|Cô ấy là một học sinh thông minh.
+1|cool|It is cool in the evening.|Buổi tối trời mát.
+1|cute|What a cute baby!|Em bé dễ thương quá!
+1|friendly|The people here are friendly.|Người dân ở đây thân thiện.
+1|kind|He is kind to animals.|Anh ấy tử tế với động vật.
+1|lazy|My cat is fat and lazy.|Con mèo của tôi béo và lười.
+1|nice|Have a nice day!|Chúc một ngày tốt lành!
+1|rude|It is rude to shout.|La hét là thô lỗ.
+1|smart|Dogs are smart animals.|Chó là loài vật thông minh.
+1|lucky|You are lucky to have this job.|Bạn may mắn có được công việc này.
+1|luck|Good luck with your exam!|Chúc bạn thi may mắn!
+1|handsome|Her husband is handsome.|Chồng cô ấy đẹp trai.
+1|pretty|That is a pretty dress.|Đó là một chiếc váy xinh.
+1|beautiful|The beach is beautiful.|Bãi biển thật đẹp.
+1|ugly|I think this building is ugly.|Tôi thấy tòa nhà này xấu xí.
+1|good|This is a good book.|Đây là một quyển sách hay.
+1|bad|The weather is bad today.|Hôm nay thời tiết xấu.
+1|great|We had a great time.|Chúng tôi đã có khoảng thời gian tuyệt vời.
+1|excellent|Your English is excellent.|Tiếng Anh của bạn rất xuất sắc.
+1|wonderful|It was a wonderful trip.|Đó là một chuyến đi tuyệt diệu.
+1|terrible|The food was terrible.|Đồ ăn thật kinh khủng.
+1|super|We had a super holiday.|Chúng tôi đã có một kỳ nghỉ siêu tuyệt.
+1|fine|I am fine, thank you.|Tôi khỏe, cảm ơn bạn.
+1|perfect|This is a perfect day for a picnic.|Hôm nay là ngày hoàn hảo để đi dã ngoại.
+1|special|Today is a special day.|Hôm nay là một ngày đặc biệt.
+1|large|They have a large house.|Họ có một ngôi nhà rộng lớn.
+1|tiny|Look at the baby's tiny hands.|Nhìn đôi tay bé xíu của em bé kìa.
+1|long|This is a long street.|Đây là một con phố dài.
+1|high|The wall is two metres high.|Bức tường cao hai mét.
+1|low|The table is too low.|Cái bàn thấp quá.
+1|deep|The lake is very deep.|Hồ này rất sâu.
+1|wide|The river is wide here.|Đoạn sông này rộng.
+1|thick|This is a thick book.|Đây là một quyển sách dày.
+1|fast|He drives too fast.|Anh ấy lái xe quá nhanh.
+1|slow|This computer is slow.|Cái máy tính này chậm.
+1|easy|The test was easy.|Bài kiểm tra dễ.
+1|simple|It is a simple question.|Đó là một câu hỏi đơn giản.
+1|heavy|This bag is heavy.|Cái túi này nặng.
+1|light|My new laptop is very light.|Máy tính xách tay mới của tôi rất nhẹ.
+1|full|The bus is full.|Xe buýt đã đầy.
+1|empty|The bottle is empty.|Cái chai trống rỗng.
+1|new|I have a new phone.|Tôi có điện thoại mới.
+1|old|This is an old house.|Đây là một ngôi nhà cũ.
+1|clean|Your room is very clean.|Phòng bạn rất sạch.
+1|dirty|My shoes are dirty.|Giày tôi bị bẩn.
+1|dry|Are the clothes dry?|Quần áo khô chưa?
+1|wet|My hair is still wet.|Tóc tôi vẫn còn ướt.
+1|warm|It is warm today.|Hôm nay trời ấm.
+1|soft|This bed is very soft.|Cái giường này rất mềm.
+1|tight|These jeans are too tight.|Chiếc quần bò này chật quá.
+1|flat|The land here is flat.|Đất ở đây bằng phẳng.
+1|straight|Go straight, then turn right.|Đi thẳng rồi rẽ phải.
+1|bright|The room is big and bright.|Căn phòng rộng và sáng.
+1|dark|It is dark outside.|Bên ngoài trời tối.
+1|loud|The music is too loud.|Nhạc to quá.
+1|free|Are you free tomorrow?|Ngày mai bạn rảnh không?
+1|rich|He is rich but not happy.|Ông ấy giàu nhưng không hạnh phúc.
+1|poor|Her family was very poor.|Gia đình cô ấy từng rất nghèo.
+1|real|Is this a real flower?|Đây có phải hoa thật không?
+1|true|It is a true story.|Đó là một câu chuyện có thật.
+1|false|Is the sentence true or false?|Câu này đúng hay sai?
+1|wrong|I got on the wrong bus.|Tôi lên nhầm xe buýt.
+1|correct|Your answer is correct.|Câu trả lời của bạn đúng.
+1|different|My sister and I are very different.|Chị tôi và tôi rất khác nhau.
+1|strange|I heard a strange sound.|Tôi nghe thấy một âm thanh lạ.
+1|famous|Paris is famous for its food.|Paris nổi tiếng về ẩm thực.
+1|ready|Are you ready to go?|Bạn sẵn sàng đi chưa?
+1|able|I am able to come on Sunday.|Tôi có thể đến vào Chủ nhật.
+1|main|What is the main idea?|Ý chính là gì?
+1|own|I want my own room.|Tôi muốn có phòng riêng của mình.
+1|awake|Is the baby awake?|Em bé dậy chưa?
+1|color|What color is your car?|Xe của bạn màu gì?
+1|black|He always wears black shoes.|Anh ấy luôn đi giày đen.
+1|white|The walls are white.|Những bức tường màu trắng.
+1|red|She is wearing a red dress.|Cô ấy đang mặc váy đỏ.
+1|blue|The sky is blue.|Bầu trời xanh.
+1|green|Turn on the green light.|Bật cái đèn xanh lá lên.
+1|brown|He has brown eyes.|Anh ấy có đôi mắt nâu.
+1|pink|My daughter loves pink.|Con gái tôi rất thích màu hồng.
+1|purple|These purple flowers are pretty.|Những bông hoa tím này xinh.
+1|orange|I eat an orange every day.|Tôi ăn một quả cam mỗi ngày.
+1|gray|He is wearing a gray suit.|Anh ấy đang mặc bộ com lê xám.
+1|gold|This ring is made of gold.|Chiếc nhẫn này làm bằng vàng.
+1|blank|Write your name on the blank line.|Viết tên bạn vào dòng trống.
+1|home|I am at home now.|Bây giờ tôi đang ở nhà.
+1|bedroom|The house has three bedrooms.|Ngôi nhà có ba phòng ngủ.
+1|bathroom|Where is the bathroom?|Phòng tắm ở đâu?
+1|living room|We watch TV in the living room.|Chúng tôi xem ti vi trong phòng khách.
+1|dining room|The dining room is next to the kitchen.|Phòng ăn ở cạnh nhà bếp.
+1|garden|There are many roses in the garden.|Có nhiều hoa hồng trong vườn.
+1|yard|The kids are playing in the yard.|Bọn trẻ đang chơi ngoài sân.
+1|door|Please close the door.|Làm ơn đóng cửa lại.
+1|window|Can you open the window?|Bạn mở cửa sổ được không?
+1|wall|There is a picture on the wall.|Có một bức tranh trên tường.
+1|floor|The dog sleeps on the floor.|Con chó ngủ trên sàn nhà.
+1|roof|The house has a red roof.|Ngôi nhà có mái đỏ.
+1|gate|I will meet you at the school gate.|Tôi sẽ gặp bạn ở cổng trường.
+1|bed|I go to bed at eleven.|Tôi đi ngủ lúc mười một giờ.
+1|chair|This chair is broken.|Cái ghế này bị hỏng.
+1|table|The food is on the table.|Đồ ăn ở trên bàn.
+1|desk|My desk is near the window.|Bàn làm việc của tôi ở gần cửa sổ.
+1|sofa|He is sleeping on the sofa.|Anh ấy đang ngủ trên ghế sofa.
+1|couch|Let's sit on the couch.|Ngồi lên ghế dài đi.
+1|lamp|There is a lamp on my desk.|Có một cái đèn trên bàn tôi.
+1|shelf|Put the books on the shelf.|Đặt sách lên kệ.
+1|bath|I have a bath every evening.|Tối nào tôi cũng tắm bồn.
+1|shower|He is in the shower.|Anh ấy đang tắm vòi sen.
+1|towel|Can I have a clean towel?|Cho tôi một cái khăn tắm sạch được không?
+1|key|I can't find my key.|Tôi không tìm thấy chìa khóa.
+1|bell|The bell rings at eight.|Chuông reo lúc tám giờ.
+1|tube|The water goes through this tube.|Nước chảy qua cái ống này.
+1|bag|Your bag is on the chair.|Túi của bạn ở trên ghế.
+1|ball|Throw the ball to me.|Ném quả bóng cho tôi.
+1|basket|She put the eggs in a basket.|Cô ấy để trứng vào giỏ.
+1|box|What is in the box?|Trong hộp có gì?
+1|brush|I need a brush to clean the floor.|Tôi cần bàn chải để cọ sàn.
+1|bucket|Fill the bucket with water.|Đổ đầy nước vào xô.
+1|button|Press this button to start.|Nhấn nút này để bắt đầu.
+1|camera|I took this photo with my new camera.|Tôi chụp bức ảnh này bằng máy ảnh mới.
+1|card|He gave me his card.|Anh ấy đưa tôi tấm thẻ của anh ấy.
+1|cup|I would like a cup of coffee.|Tôi muốn một tách cà phê.
+1|glass|Can I have a glass of water?|Cho tôi một ly nước được không?
+1|glasses|I need glasses to read.|Tôi cần đeo kính để đọc.
+1|bottle|She bought a bottle of milk.|Cô ấy mua một chai sữa.
+1|bowl|He ate two bowls of rice.|Anh ấy ăn hai bát cơm.
+1|dish|This dish is very spicy.|Món này rất cay.
+1|fork|I eat pasta with a fork.|Tôi ăn mì bằng nĩa.
+1|knife|Be careful with that knife.|Cẩn thận con dao đó.
+1|spoon|I need a spoon for my soup.|Tôi cần một cái thìa để ăn súp.
+1|doll|The girl is playing with her doll.|Cô bé đang chơi với búp bê.
+1|toy|This toy is for my son.|Đồ chơi này cho con trai tôi.
+1|kite|The boy is flying a kite.|Cậu bé đang thả diều.
+1|gift|Thank you for the gift.|Cảm ơn bạn về món quà.
+1|present|I bought a present for my mother.|Tôi mua một món quà cho mẹ.
+1|vase|She put the roses in a vase.|Cô ấy cắm hoa hồng vào lọ.
+1|machine|This machine makes coffee.|Cái máy này pha cà phê.
+1|battery|My phone battery is low.|Điện thoại tôi sắp hết pin.
+1|line|Draw a line under the title.|Kẻ một đường dưới tiêu đề.
+1|paint|We need some white paint.|Chúng tôi cần một ít sơn trắng.
+1|piece|I would like a piece of cake.|Tôi muốn một miếng bánh.
+1|ring|She is wearing a gold ring.|Cô ấy đang đeo một chiếc nhẫn vàng.
+1|ribbon|There is a red ribbon in her hair.|Có một dải ruy băng đỏ trên tóc cô bé.
+1|thing|What is that thing on the floor?|Cái thứ trên sàn kia là gì vậy?
+1|pocket|My keys are in my pocket.|Chìa khóa ở trong túi áo tôi.
+1|block|The bank is two blocks away.|Ngân hàng cách đây hai dãy nhà.
+1|clothes|I wash my clothes on Sunday.|Tôi giặt quần áo vào Chủ nhật.
+1|cloth|Clean the table with a cloth.|Lau bàn bằng một miếng vải.
+1|shirt|He is wearing a white shirt.|Anh ấy đang mặc áo sơ mi trắng.
+1|T-shirt|I bought a cheap T-shirt.|Tôi mua một cái áo thun rẻ.
+1|coat|Take your coat, it is cold.|Mang áo khoác đi, trời lạnh đấy.
+1|dress|Her new dress is beautiful.|Chiếc váy mới của cô ấy đẹp quá.
+1|skirt|This skirt is too short.|Chân váy này ngắn quá.
+1|trousers|These trousers are too long.|Chiếc quần này dài quá.
+1|pants|He is wearing black pants.|Anh ấy đang mặc quần đen.
+1|jeans|I wear jeans at the weekend.|Tôi mặc quần bò vào cuối tuần.
+1|shoe|I lost one shoe.|Tôi bị mất một chiếc giày.
+1|sock|There is a hole in my sock.|Tất của tôi bị thủng một lỗ.
+1|hat|Wear a hat in the sun.|Hãy đội mũ khi ra nắng.
+1|cap|He has a blue baseball cap.|Cậu ấy có một cái mũ bóng chày màu xanh.
+1|apron|She wears an apron in the kitchen.|Cô ấy đeo tạp dề trong bếp.
+1|jewelry|She keeps her jewelry in a box.|Cô ấy cất trang sức trong hộp.
+1|size|What size are your shoes?|Giày bạn cỡ bao nhiêu?
+1|wear|I wear a uniform at work.|Tôi mặc đồng phục khi đi làm.
+1|rice|We eat rice every day.|Chúng tôi ăn cơm mỗi ngày.
+1|egg|I have an egg for breakfast.|Tôi ăn một quả trứng vào bữa sáng.
+1|meat|She doesn't eat meat.|Cô ấy không ăn thịt.
+1|beef|I like beef noodle soup.|Tôi thích phở bò.
+1|chicken|We had chicken for dinner.|Chúng tôi ăn thịt gà vào bữa tối.
+1|fish|The fish is very fresh.|Cá rất tươi.
+1|soup|This soup is too hot.|Món súp này nóng quá.
+1|salad|I would like a salad, please.|Cho tôi một phần rau trộn.
+1|sandwich|He made a cheese sandwich.|Anh ấy làm một cái bánh kẹp phô mai.
+1|hamburger|I ate a hamburger for lunch.|Tôi ăn bánh hamburger vào bữa trưa.
+1|burger|A burger and a coke, please.|Cho tôi một bánh kẹp thịt và một lon coca.
+1|pizza|Let's order a pizza.|Mình gọi pizza đi.
+1|cheese|Do you like cheese?|Bạn có thích phô mai không?
+1|butter|I put butter on my bread.|Tôi phết bơ lên bánh mì.
+1|cream|I like coffee with cream.|Tôi thích cà phê với kem.
+1|ice cream|Children love ice cream.|Trẻ con rất thích kem.
+1|cake|She made a birthday cake.|Cô ấy làm một cái bánh sinh nhật.
+1|biscuit|Have a biscuit with your tea.|Ăn một cái bánh quy với trà nhé.
+1|cookie|Grandma makes great cookies.|Bà làm bánh quy rất ngon.
+1|chocolate|He gave her a box of chocolates.|Anh ấy tặng cô ấy một hộp sô-cô-la.
+1|candy|Too much candy is bad for you.|Ăn quá nhiều kẹo không tốt cho bạn.
+1|sugar|No sugar in my coffee, please.|Cà phê của tôi không cho đường nhé.
+1|salt|Can you pass me the salt?|Bạn đưa tôi lọ muối được không?
+1|yogurt|I eat yogurt every morning.|Tôi ăn sữa chua mỗi sáng.
+1|meal|Breakfast is an important meal.|Bữa sáng là một bữa ăn quan trọng.
+1|lunch|What did you have for lunch?|Bữa trưa bạn ăn gì?
+1|dinner|Dinner is at seven.|Bữa tối lúc bảy giờ.
+1|menu|Can I see the menu, please?|Cho tôi xem thực đơn được không?
+1|sweet|This tea is too sweet.|Trà này ngọt quá.
+1|turkey|They eat turkey at Christmas.|Họ ăn gà tây vào Giáng sinh.
+1|fruit|Eat more fruit and vegetables.|Hãy ăn nhiều trái cây và rau hơn.
+1|apple|He is eating a green apple.|Cậu ấy đang ăn một quả táo xanh.
+1|banana|Monkeys love bananas.|Khỉ rất thích chuối.
+1|grape|These grapes are very sweet.|Nho này rất ngọt.
+1|lemon|I drink hot water with lemon.|Tôi uống nước nóng với chanh.
+1|peach|This peach is soft.|Quả đào này mềm.
+1|pineapple|She cut the pineapple into pieces.|Cô ấy cắt quả dứa thành từng miếng.
+1|strawberry|I love strawberry ice cream.|Tôi rất thích kem dâu tây.
+1|tomato|Put some tomato in the salad.|Cho ít cà chua vào món rau trộn.
+1|potato|We had meat and potatoes.|Chúng tôi ăn thịt với khoai tây.
+1|corn|The farmer grows corn.|Người nông dân trồng ngô.
+1|bean|These beans are good with rice.|Đậu này ăn với cơm rất ngon.
+1|onion|Onions make me cry.|Hành làm tôi chảy nước mắt.
+1|tea|Would you like some tea?|Bạn uống chút trà nhé?
+1|coffee|I drink coffee in the morning.|Tôi uống cà phê vào buổi sáng.
+1|coke|Can I have a coke?|Cho tôi một lon coca được không?
+1|milk|The baby is drinking milk.|Em bé đang uống sữa.
+1|ice|I want some ice in my drink.|Tôi muốn thêm ít đá vào đồ uống.
+1|animal|The elephant is a big animal.|Voi là một loài động vật to lớn.
+1|pet|Do you have a pet?|Bạn có nuôi thú cưng không?
+1|dog|I walk my dog every morning.|Tôi dắt chó đi dạo mỗi sáng.
+1|cat|The cat is drinking milk.|Con mèo đang uống sữa.
+1|bird|A bird is singing in the tree.|Một con chim đang hót trên cây.
+1|mouse|The cat caught a mouse.|Con mèo bắt được một con chuột.
+1|horse|She can ride a horse.|Cô ấy biết cưỡi ngựa.
+1|cow|The cow gives us milk.|Con bò cho chúng ta sữa.
+1|pig|There are ten pigs on the farm.|Có mười con lợn trong trang trại.
+1|sheep|The sheep are eating grass.|Đàn cừu đang ăn cỏ.
+1|duck|The ducks are on the lake.|Đàn vịt ở trên hồ.
+1|bear|A bear lives in the forest.|Gấu sống trong rừng.
+1|lion|The lion is sleeping.|Con sư tử đang ngủ.
+1|tiger|I saw a tiger at the zoo.|Tôi thấy một con hổ ở sở thú.
+1|monkey|The monkey is in the tree.|Con khỉ ở trên cây.
+1|elephant|The elephant has a long nose.|Con voi có cái mũi dài.
+1|snake|There is a snake in the grass.|Có một con rắn trong bãi cỏ.
+1|frog|The frog jumped into the water.|Con ếch nhảy xuống nước.
+1|bee|A bee is on the flower.|Một con ong đậu trên bông hoa.
+1|ant|Ants are very small.|Kiến rất nhỏ.
+1|butterfly|The butterfly has blue wings.|Con bướm có đôi cánh xanh.
+1|fly|Birds can fly.|Chim biết bay.
+1|zoo|We went to the zoo last Sunday.|Chủ nhật trước chúng tôi đi sở thú.
+1|sun|The sun is hot today.|Hôm nay mặt trời nóng gắt.
+1|moon|The moon is bright tonight.|Đêm nay trăng sáng.
+1|star|I can see one star in the sky.|Tôi thấy một ngôi sao trên bầu trời.
+1|sky|There are no clouds in the sky.|Trên bầu trời không có mây.
+1|cloud|Look at that black cloud.|Nhìn đám mây đen kia kìa.
+1|rain|I don't like the rain.|Tôi không thích mưa.
+1|snow|Children love playing in the snow.|Trẻ con thích chơi trong tuyết.
+1|wind|The wind is very cold.|Gió rất lạnh.
+1|air|The air is clean in the mountains.|Không khí trên núi trong lành.
+1|sunny|It is sunny today.|Hôm nay trời nắng.
+1|cloudy|Tomorrow will be cloudy.|Ngày mai trời sẽ nhiều mây.
+1|rainy|I stay home on rainy days.|Tôi ở nhà vào những ngày mưa.
+1|snowy|It was a cold and snowy night.|Đó là một đêm lạnh có tuyết.
+1|foggy|Drive slowly when it is foggy.|Hãy lái chậm khi có sương mù.
+1|windy|It is too windy to play tennis.|Gió quá to nên không chơi quần vợt được.
+1|sunshine|We sat in the sunshine.|Chúng tôi ngồi dưới ánh nắng.
+1|sea|They live near the sea.|Họ sống gần biển.
+1|beach|The children are playing on the beach.|Bọn trẻ đang chơi trên bãi biển.
+1|river|There is a bridge over the river.|Có một cây cầu bắc qua sông.
+1|lake|We had a picnic by the lake.|Chúng tôi dã ngoại bên hồ.
+1|hill|The house is on a hill.|Ngôi nhà nằm trên một ngọn đồi.
+1|island|Phu Quoc is a beautiful island.|Phú Quốc là một hòn đảo đẹp.
+1|field|The cows are in the field.|Đàn bò ở ngoài đồng.
+1|tree|There is a tall tree in the garden.|Có một cái cây cao trong vườn.
+1|flower|She picked a yellow flower.|Cô ấy hái một bông hoa vàng.
+1|leaf|A leaf fell on my book.|Một chiếc lá rơi lên sách của tôi.
+1|grass|Don't walk on the grass.|Đừng đi trên cỏ.
+1|rose|He gave me a red rose.|Anh ấy tặng tôi một bông hồng đỏ.
+1|lily|There is a white lily in the vase.|Có một bông loa kèn trắng trong lọ.
+1|plant|This plant needs water.|Cái cây này cần nước.
+1|ground|The ground is wet.|Mặt đất bị ướt.
+1|stone|He threw a stone into the river.|Anh ấy ném một hòn đá xuống sông.
+1|fire|They sat around the fire.|Họ ngồi quanh đống lửa.
+1|world|She wants to travel around the world.|Cô ấy muốn đi du lịch vòng quanh thế giới.
+1|class|There are thirty students in my class.|Lớp tôi có ba mươi học sinh.
+1|classroom|Our classroom is on the first floor.|Phòng học của chúng tôi ở tầng một.
+1|student|He is a student at this school.|Cậu ấy là học sinh trường này.
+1|elementary|My son goes to elementary school.|Con trai tôi học trường tiểu học.
+1|lesson|Today's lesson is about food.|Bài học hôm nay nói về đồ ăn.
+1|course|I am taking an English course.|Tôi đang học một khóa tiếng Anh.
+1|test|We have a math test tomorrow.|Ngày mai chúng tôi có bài kiểm tra toán.
+1|grade|She got a good grade.|Cô ấy được điểm tốt.
+1|question|Can I ask a question?|Tôi hỏi một câu được không?
+1|answer|I don't know the answer.|Tôi không biết câu trả lời.
+1|problem|We have a small problem.|Chúng ta có một vấn đề nhỏ.
+1|subject|English is my favourite subject.|Tiếng Anh là môn tôi thích nhất.
+1|math|He is good at math.|Cậu ấy giỏi toán.
+1|science|We have science on Mondays.|Chúng tôi học môn khoa học vào thứ Hai.
+1|art|She studies art in Paris.|Cô ấy học nghệ thuật ở Paris.
+1|music|I listen to music every day.|Tôi nghe nhạc mỗi ngày.
+1|grammar|English grammar is not easy.|Ngữ pháp tiếng Anh không dễ.
+1|word|What does this word mean?|Từ này nghĩa là gì?
+1|sentence|Write a short sentence.|Hãy viết một câu ngắn.
+1|letter|I wrote a letter to my friend.|Tôi viết một lá thư cho bạn tôi.
+1|paragraph|Read the first paragraph.|Đọc đoạn văn đầu tiên.
+1|page|Open your books at page ten.|Mở sách trang mười.
+1|dictionary|Look up the word in a dictionary.|Tra từ đó trong từ điển.
+1|notebook|Write the new words in your notebook.|Ghi từ mới vào vở của bạn.
+1|note|I left a note on the table.|Tôi để lại một tờ ghi chú trên bàn.
+1|paper|I need a piece of paper.|Tôi cần một tờ giấy.
+1|pen|Can I use your pen?|Tôi dùng bút của bạn được không?
+1|pencil|She draws with a pencil.|Cô ấy vẽ bằng bút chì.
+1|eraser|Do you have an eraser?|Bạn có cục tẩy không?
+1|map|We need a map of the city.|Chúng ta cần một tấm bản đồ thành phố.
+1|teach|She teaches English.|Cô ấy dạy tiếng Anh.
+1|learn|I want to learn to drive.|Tôi muốn học lái xe.
+1|study|He studies at night.|Cậu ấy học bài vào buổi tối.
+1|language|How many languages do you speak?|Bạn nói được bao nhiêu ngôn ngữ?
+1|reading|Reading helps you learn new words.|Việc đọc giúp bạn học từ mới.
+1|writing|Her writing is very good.|Bài viết của cô ấy rất tốt.
+1|sport|What sport do you play?|Bạn chơi môn thể thao nào?
+1|game|Let's play a game.|Mình chơi trò chơi đi.
+1|football|We play football after school.|Chúng tôi chơi bóng đá sau giờ học.
+1|soccer|Soccer is popular all over the world.|Bóng đá được yêu thích khắp thế giới.
+1|basketball|He is tall and good at basketball.|Cậu ấy cao và giỏi bóng rổ.
+1|baseball|Baseball is popular in Japan.|Bóng chày phổ biến ở Nhật.
+1|tennis|She plays tennis twice a week.|Cô ấy chơi quần vợt hai lần một tuần.
+1|volleyball|They play volleyball on the beach.|Họ chơi bóng chuyền trên bãi biển.
+1|bat|He hit the ball with the bat.|Cậu ấy đánh bóng bằng gậy.
+1|Olympics|The Olympics are every four years.|Thế vận hội diễn ra bốn năm một lần.
+1|swimming pool|The hotel has a swimming pool.|Khách sạn có bể bơi.
+1|pool|The pool is open until nine.|Bể bơi mở cửa đến chín giờ.
+1|goal|He scored a goal.|Anh ấy đã ghi một bàn thắng.
+1|race|She won the race.|Cô ấy thắng cuộc đua.
+1|contest|I won a singing contest.|Tôi đã thắng một cuộc thi hát.
+1|club|He joined a chess club.|Cậu ấy tham gia câu lạc bộ cờ vua.
+1|band|My brother plays in a band.|Anh trai tôi chơi trong một ban nhạc.
+1|run|I can run five kilometres.|Tôi chạy được năm cây số.
+1|walk|I walk to school.|Tôi đi bộ đến trường.
+1|jump|How high can you jump?|Bạn nhảy cao được bao nhiêu?
+1|kick|Kick the ball to me!|Đá bóng cho tôi!
+1|throw|Don't throw stones.|Đừng ném đá.
+1|catch|Can you catch the ball?|Bạn bắt được bóng không?
+1|hit|The ball hit the window.|Quả bóng đập vào cửa sổ.
+1|climb|The boy can climb trees.|Cậu bé biết leo cây.
+1|dance|She dances very well.|Cô ấy nhảy rất đẹp.
+1|surf|I learned to surf in Bali.|Tôi học lướt sóng ở Bali.
+1|ride|I ride my bike to work.|Tôi đạp xe đi làm.
+1|win|I hope we win the match.|Tôi hy vọng chúng ta thắng trận.
+1|lose|Don't lose your ticket.|Đừng làm mất vé.
+1|play|The children play in the garden.|Bọn trẻ chơi trong vườn.
+1|movie|We watched a movie last night.|Tối qua chúng tôi xem một bộ phim.
+1|cinema|Let's go to the cinema tonight.|Tối nay đi xem phim ở rạp nhé.
+1|theater|We saw a play at the theater.|Chúng tôi xem một vở kịch ở nhà hát.
+1|opera|My grandmother loves opera.|Bà tôi rất thích nhạc kịch.
+1|song|This is my favourite song.|Đây là bài hát tôi thích nhất.
+1|sing|She sings in the shower.|Cô ấy hát trong khi tắm.
+1|guitar|He is learning the guitar.|Anh ấy đang học đàn ghi-ta.
+1|piano|There is a piano in the living room.|Có một cây đàn piano trong phòng khách.
+1|drum|My son has a small drum.|Con trai tôi có một cái trống nhỏ.
+1|violin|She has played the violin for five years.|Cô ấy đã chơi vi-ô-lông được năm năm.
+1|pop|Do you like pop music?|Bạn có thích nhạc pop không?
+1|cartoon|The kids are watching a cartoon.|Bọn trẻ đang xem phim hoạt hình.
+1|drama|She studies drama at college.|Cô ấy học kịch ở trường cao đẳng.
+1|photo|Can you take a photo of us?|Bạn chụp cho chúng tôi một tấm ảnh được không?
+1|picture|She drew a picture of a cat.|Cô bé vẽ một bức tranh con mèo.
+1|album|This is their new album.|Đây là album mới của họ.
+1|poem|He wrote a poem for his wife.|Ông ấy viết một bài thơ tặng vợ.
+1|story|Tell me a story.|Kể cho tôi nghe một câu chuyện đi.
+1|magazine|I read a magazine on the train.|Tôi đọc tạp chí trên tàu.
+1|newspaper|My father reads the newspaper every morning.|Bố tôi đọc báo mỗi sáng.
+1|news|I have good news for you.|Tôi có tin vui cho bạn.
+1|party|Are you coming to my party?|Bạn có đến dự tiệc của tôi không?
+1|celebration|We had a big celebration at home.|Chúng tôi tổ chức một lễ mừng lớn ở nhà.
+1|festival|There is a music festival in July.|Có một lễ hội âm nhạc vào tháng Bảy.
+1|picnic|We had a picnic in the park.|Chúng tôi dã ngoại trong công viên.
+1|camp|The boys went to a summer camp.|Các cậu bé đi trại hè.
+1|fairy|The fairy has small wings.|Nàng tiên có đôi cánh nhỏ.
+1|ghost|Do you believe in ghosts?|Bạn có tin vào ma không?
+1|show|Show me your new phone.|Cho tôi xem điện thoại mới của bạn đi.
+1|draw|He can draw animals well.|Cậu ấy vẽ động vật đẹp.
+1|town|I live in a small town.|Tôi sống ở một thị trấn nhỏ.
+1|hometown|My hometown is near the sea.|Quê tôi ở gần biển.
+1|street|Our street is quiet at night.|Phố nhà tôi yên tĩnh về đêm.
+1|road|This road goes to the airport.|Con đường này đi đến sân bay.
+1|park|I run in the park.|Tôi chạy bộ trong công viên.
+1|bank|The bank closes at four.|Ngân hàng đóng cửa lúc bốn giờ.
+1|shop|There is a shoe shop on this street.|Có một cửa hàng giày trên phố này.
+1|store|The store sells fresh fruit.|Cửa hàng bán trái cây tươi.
+1|supermarket|I go to the supermarket on Saturday.|Tôi đi siêu thị vào thứ Bảy.
+1|bookstore|I bought this at the bookstore.|Tôi mua cái này ở hiệu sách.
+1|market|My mother buys fish at the market.|Mẹ tôi mua cá ở chợ.
+1|cafe|Let's meet at the cafe.|Gặp nhau ở quán cà phê nhé.
+1|bar|They had a drink at the bar.|Họ uống nước ở quán bar.
+1|hotel|We stayed at a cheap hotel.|Chúng tôi ở một khách sạn rẻ.
+1|museum|The museum is free on Sundays.|Bảo tàng miễn phí vào Chủ nhật.
+1|church|There is an old church in the village.|Có một nhà thờ cổ trong làng.
+1|temple|We visited a temple in Kyoto.|Chúng tôi thăm một ngôi chùa ở Kyoto.
+1|tower|You can see the tower from here.|Từ đây bạn có thể thấy tòa tháp.
+1|palace|The palace has a hundred rooms.|Cung điện có một trăm phòng.
+1|bridge|Go over the bridge and turn left.|Đi qua cầu rồi rẽ trái.
+1|farm|My grandparents live on a farm.|Ông bà tôi sống ở nông trại.
+1|place|This is a good place to eat.|Đây là một chỗ ăn ngon.
+1|post office|The post office is next to the bank.|Bưu điện ở cạnh ngân hàng.
+1|center|The hotel is in the center of the city.|Khách sạn ở trung tâm thành phố.
+1|way|Can you tell me the way to the station?|Bạn chỉ tôi đường đến nhà ga được không?
+1|address|What is your address?|Địa chỉ của bạn là gì?
+1|foreign|She speaks two foreign languages.|Cô ấy nói được hai thứ tiếng nước ngoài.
+1|car|My car is in front of the house.|Xe hơi của tôi ở trước nhà.
+1|taxi|Let's take a taxi.|Mình đi tắc-xi đi.
+1|train|The train is late again.|Tàu lại trễ rồi.
+1|subway|I take the subway to work.|Tôi đi tàu điện ngầm đi làm.
+1|airplane|The airplane is flying very high.|Chiếc máy bay đang bay rất cao.
+1|plane|Our plane leaves at six.|Máy bay của chúng tôi cất cánh lúc sáu giờ.
+1|jet|He has his own jet.|Ông ấy có máy bay phản lực riêng.
+1|bicycle|She rides her bicycle to school.|Cô ấy đạp xe đến trường.
+1|bike|My bike is old but good.|Xe đạp của tôi cũ nhưng còn tốt.
+1|truck|He drives a big truck.|Anh ấy lái một chiếc xe tải lớn.
+1|boat|We went to the island by boat.|Chúng tôi ra đảo bằng thuyền.
+1|ship|The ship is in the port.|Con tàu đang ở cảng.
+1|wheel|A bicycle has two wheels.|Xe đạp có hai bánh.
+1|drive|Can you drive?|Bạn biết lái xe không?
+1|trip|Have a good trip!|Chúc chuyến đi tốt đẹp!
+1|vacation|We are on vacation in Da Nang.|Chúng tôi đang đi nghỉ ở Đà Nẵng.
+1|visit|I visit my grandparents every month.|Tôi thăm ông bà mỗi tháng.
+1|pack|I need to pack my bag.|Tôi cần xếp đồ vào túi.
+1|passport|Can I see your passport, please?|Cho tôi xem hộ chiếu của bạn được không?
+1|seat|Is this seat free?|Chỗ này còn trống không?
+1|stop|The bus stops near my house.|Xe buýt dừng gần nhà tôi.
+1|turn|Turn right at the corner.|Rẽ phải ở góc đường.
+1|far|Is the station far from here?|Nhà ga có xa đây không?
+1|fair|That is not fair!|Như thế không công bằng!
+1|computer|I use a computer at work.|Tôi dùng máy tính ở chỗ làm.
+1|Internet|I found it on the Internet.|Tôi tìm thấy nó trên mạng Internet.
+1|email|Send me an email.|Gửi thư điện tử cho tôi nhé.
+1|telephone|The telephone is ringing.|Điện thoại bàn đang reo.
+1|mobile phone|Please turn off your mobile phone.|Vui lòng tắt điện thoại di động.
+1|mobile|What is your mobile number?|Số di động của bạn là gì?
+1|television|We don't have a television.|Nhà chúng tôi không có vô tuyến.
+1|TV|He is watching TV.|Anh ấy đang xem ti vi.
+1|radio|I listen to the radio in the car.|Tôi nghe đài trong xe.
+1|video|I made a short video.|Tôi làm một đoạn video ngắn.
+1|DVD|We have this film on DVD.|Chúng tôi có đĩa DVD phim này.
+1|CD|She bought his new CD.|Cô ấy mua đĩa CD mới của anh ấy.
+1|CD player|My old CD player still works.|Máy nghe CD cũ của tôi vẫn chạy.
+1|call|I will call you tomorrow.|Ngày mai tôi sẽ gọi cho bạn.
+1|mail|Is there any mail for me?|Có thư cho tôi không?
+1|post|I need to post this letter.|Tôi cần gửi lá thư này.
+1|file|Open the file on your computer.|Mở tập tin trên máy tính của bạn.
+1|code|What is the code for the door?|Mã mở cửa là gì?
+1|program|This program is easy to use.|Chương trình này dễ dùng.
+1|information|I need more information.|Tôi cần thêm thông tin.
+1|screen|Look at the screen.|Nhìn vào màn hình đi.
+1|dollar|This hat costs ten dollars.|Cái mũ này giá mười đô la.
+1|pay|Can I pay by card?|Tôi trả bằng thẻ được không?
+1|cost|How much does it cost?|Cái này giá bao nhiêu?
+1|sell|They sell fresh bread.|Họ bán bánh mì tươi.
+1|sale|These shoes were in the sale.|Đôi giày này mua lúc giảm giá.
+1|save|I want to save money for a car.|Tôi muốn tiết kiệm tiền mua xe.
+1|spend|I spend too much on clothes.|Tôi tiêu quá nhiều tiền vào quần áo.
+1|credit card|Can I use my credit card?|Tôi dùng thẻ tín dụng được không?
+1|order|Are you ready to order?|Anh chị gọi món được chưa ạ?
+1|choose|Choose the correct answer.|Chọn đáp án đúng.
+1|change|I want to change my hair color.|Tôi muốn đổi màu tóc.
+1|due|The homework is due on Friday.|Bài tập phải nộp vào thứ Sáu.
+1|carry|Can you carry this bag for me?|Bạn mang giúp tôi cái túi này được không?
+1|share|I share a room with my sister.|Tôi ở chung phòng với chị gái.
+1|collect|He collects old coins.|Anh ấy sưu tập tiền xu cổ.
+1|collection|She has a large collection of dolls.|Cô ấy có một bộ sưu tập búp bê lớn.
+1|garbage|Please take out the garbage.|Làm ơn mang rác ra ngoài.
+1|be|I want to be a doctor.|Tôi muốn làm bác sĩ.
+1|do|I do my homework at night.|Tôi làm bài tập vào buổi tối.
+1|have|I have a big family.|Tôi có một gia đình đông người.
+1|have to|I have to go now.|Tôi phải đi bây giờ.
+1|come|Come here, please.|Lại đây nào.
+1|get|I get many emails every day.|Tôi nhận nhiều thư điện tử mỗi ngày.
+1|give|Give me your hand.|Đưa tay cho tôi.
+1|take|Take this medicine to your father.|Cầm thuốc này đến cho bố bạn.
+1|make|I make breakfast for my family.|Tôi làm bữa sáng cho cả nhà.
+1|put|Put your bag on the chair.|Đặt túi lên ghế đi.
+1|keep|You can keep this book.|Bạn có thể giữ quyển sách này.
+1|let|Let me help you.|Để tôi giúp bạn.
+1|can|She can speak English.|Cô ấy nói được tiếng Anh.
+1|will|It will rain tomorrow.|Ngày mai trời sẽ mưa.
+1|must|You must wear a helmet.|Bạn phải đội mũ bảo hiểm.
+1|should|You should see a doctor.|Bạn nên đi khám bác sĩ.
+1|may|It may snow tonight.|Tối nay có thể có tuyết.
+1|could|He could swim when he was five.|Lên năm tuổi cậu ấy đã biết bơi.
+1|would|I would like some water.|Tôi muốn chút nước.
+1|might|We might be late.|Chúng ta có thể bị muộn.
+1|see|I can see the sea from my room.|Tôi nhìn thấy biển từ phòng mình.
+1|look|Look at that big dog!|Nhìn con chó to kia kìa!
+1|hear|Can you hear me?|Bạn nghe thấy tôi không?
+1|listen|Listen to the teacher.|Hãy lắng nghe cô giáo.
+1|say|What did you say?|Bạn nói gì cơ?
+1|tell|Tell me your name.|Cho tôi biết tên bạn.
+1|talk|They talk on the phone every night.|Tối nào họ cũng nói chuyện điện thoại.
+1|ask|Ask your teacher for help.|Hãy nhờ giáo viên giúp.
+1|know|I don't know his name.|Tôi không biết tên anh ấy.
+1|think|I think it is a good idea.|Tôi nghĩ đó là ý hay.
+1|believe|I believe you.|Tôi tin bạn.
+1|try|Try this cake, it is delicious.|Thử bánh này đi, ngon lắm.
+1|use|Can I use your phone?|Tôi dùng điện thoại của bạn được không?
+1|find|I can't find my glasses.|Tôi không tìm thấy kính của mình.
+1|begin|The film begins at eight.|Bộ phim bắt đầu lúc tám giờ.
+1|start|Children start school at six.|Trẻ em bắt đầu đi học lúc sáu tuổi.
+1|finish|What time do you finish work?|Mấy giờ bạn làm xong việc?
+1|end|The class ends at noon.|Lớp học kết thúc lúc mười hai giờ trưa.
+1|stay|I stayed at home all day.|Tôi ở nhà cả ngày.
+1|die|Plants die without water.|Cây chết nếu không có nước.
+1|kill|The cold killed my flowers.|Trời lạnh làm chết hoa của tôi.
+1|sleep|I sleep eight hours a night.|Tôi ngủ tám tiếng mỗi đêm.
+1|wake|I wake at six every day.|Tôi thức dậy lúc sáu giờ mỗi ngày.
+1|sit|You can sit next to me.|Bạn có thể ngồi cạnh tôi.
+1|stand|Please stand in line.|Vui lòng đứng xếp hàng.
+1|lie|I like to lie on the beach.|Tôi thích nằm trên bãi biển.
+1|fall|Be careful, don't fall!|Cẩn thận, đừng ngã!
+1|move|Don't move!|Đừng cử động!
+1|follow|Follow me, please.|Mời đi theo tôi.
+1|hold|Hold my hand.|Nắm tay tôi nhé.
+1|pick|Pick a number from one to ten.|Chọn một số từ một đến mười.
+1|drop|Don't drop the glass.|Đừng làm rơi cái ly.
+1|push|Push the door to open it.|Đẩy cửa để mở.
+1|pull|The horse is pulling a cart.|Con ngựa đang kéo xe.
+1|cut|Cut the apple in half.|Cắt đôi quả táo.
+1|break|Don't break the window.|Đừng làm vỡ cửa sổ.
+1|fill|Fill the glass with water.|Rót đầy nước vào ly.
+1|dig|The dog is digging in the garden.|Con chó đang đào bới trong vườn.
+1|blow|The wind is blowing hard.|Gió đang thổi mạnh.
+1|touch|Don't touch the hot pan.|Đừng chạm vào cái chảo nóng.
+1|kiss|She kissed her son goodnight.|Cô ấy hôn con trai chúc ngủ ngon.
+1|shake|Shake the bottle first.|Lắc cái chai trước đã.
+1|hide|The cat is hiding under the bed.|Con mèo đang trốn dưới giường.
+1|fight|The two boys had a fight.|Hai cậu bé đánh nhau.
+1|hurry|Hurry up, we are late!|Nhanh lên, chúng ta muộn rồi!
+1|wash|Wash your hands first.|Rửa tay trước đã.
+1|fix|Can you fix my bike?|Bạn sửa xe đạp cho tôi được không?
+1|build|They are building a new school.|Họ đang xây một trường học mới.
+1|grow|We grow vegetables in our garden.|Chúng tôi trồng rau trong vườn.
+1|set|She set the plates on the table.|Cô ấy đặt đĩa lên bàn.
+1|cover|Snow covered the ground.|Tuyết phủ kín mặt đất.
+1|act|We must act now.|Chúng ta phải hành động ngay.
+1|join|Do you want to join us?|Bạn muốn tham gia cùng chúng tôi không?
+1|count|The boy can count to twenty.|Cậu bé đếm được đến hai mươi.
+1|understand|I don't understand this word.|Tôi không hiểu từ này.
+1|guess|Can you guess my age?|Bạn đoán được tuổi tôi không?
+1|imagine|Imagine you are on a beach.|Hãy tưởng tượng bạn đang ở bãi biển.
+1|dream|I had a strange dream last night.|Đêm qua tôi có một giấc mơ lạ.
+1|agree|I agree with you.|Tôi đồng ý với bạn.
+1|decide|I can't decide what to wear.|Tôi không quyết định được mặc gì.
+1|describe|Describe your best friend.|Hãy miêu tả bạn thân nhất của bạn.
+1|explain|Can you explain this to me?|Bạn giải thích điều này cho tôi được không?
+1|discuss|Let's discuss the plan.|Hãy thảo luận về kế hoạch.
+1|repeat|Please repeat the question.|Vui lòng nhắc lại câu hỏi.
+1|practice|I practice English every day.|Tôi luyện tiếng Anh mỗi ngày.
+1|read|I read a book every week.|Mỗi tuần tôi đọc một quyển sách.
+1|write|Write your name here.|Viết tên bạn vào đây.
+1|spell|How do you spell your name?|Tên bạn đánh vần thế nào?
+1|copy|Copy the words from the board.|Chép các từ trên bảng.
+1|check|Check your answers again.|Kiểm tra lại đáp án của bạn.
+1|match|Match the words with the pictures.|Ghép từ với tranh.
+1|solve|I can't solve this problem.|Tôi không giải được bài toán này.
+1|prepare|She is preparing dinner.|Cô ấy đang chuẩn bị bữa tối.
+1|celebrate|We celebrate Tet with our family.|Chúng tôi đón Tết cùng gia đình.
+1|become|He wants to become a pilot.|Cậu ấy muốn trở thành phi công.
+1|happen|What happened to your car?|Chuyện gì đã xảy ra với xe của bạn?
+1|seem|You seem tired today.|Hôm nay bạn có vẻ mệt.
+1|add|Add some salt to the soup.|Thêm ít muối vào súp.
+1|focus|Focus on your work.|Tập trung vào công việc đi.
+1|pray|They pray before meals.|Họ cầu nguyện trước bữa ăn.
+1|design|She designs clothes.|Cô ấy thiết kế quần áo.
+1|vote|You can vote at eighteen.|Bạn được bỏ phiếu khi mười tám tuổi.
+1|interview|I have a job interview tomorrow.|Mai tôi có buổi phỏng vấn xin việc.
+1|rule|The first rule is to be on time.|Quy tắc đầu tiên là đúng giờ.
+1|underline|Underline the new words.|Gạch chân các từ mới.
+1|idea|That is a great idea!|Ý tưởng hay đấy!
+1|life|Life in the city is busy.|Cuộc sống ở thành phố bận rộn.
+1|mind|I have a lot on my mind.|Tôi có nhiều điều phải suy nghĩ trong đầu.
+1|memory|She has a good memory.|Cô ấy có trí nhớ tốt.
+1|reason|What is the reason for your visit?|Lý do bạn đến thăm là gì?
+1|result|I am happy with the result.|Tôi hài lòng với kết quả.
+1|example|Can you give me an example?|Bạn cho tôi một ví dụ được không?
+1|matter|What is the matter?|Có chuyện gì vậy?
+1|point|That is a good point.|Đó là một ý hay.
+1|part|This is the best part of the film.|Đây là phần hay nhất của phim.
+1|type|What type of music do you like?|Bạn thích loại nhạc nào?
+1|section|Read the next section.|Đọc phần tiếp theo.
+1|stage|The singer is on the stage.|Ca sĩ đang ở trên sân khấu.
+1|step|The first step is easy.|Bước đầu tiên thì dễ.
+1|action|We need action, not words.|Chúng ta cần hành động, không phải lời nói.
+1|activity|Swimming is a fun activity.|Bơi là một hoạt động vui.
+1|event|This is a big event for our school.|Đây là sự kiện lớn của trường chúng tôi.
+1|experience|She has five years of experience.|Cô ấy có năm năm kinh nghiệm.
+1|skill|Cooking is a useful skill.|Nấu ăn là một kỹ năng hữu ích.
+1|role|He has a small role in the film.|Anh ấy có một vai nhỏ trong phim.
+1|topic|Today's topic is travel.|Chủ đề hôm nay là du lịch.
+1|title|What is the title of the book?|Tiêu đề quyển sách là gì?
+1|sign|The sign says "No parking".|Biển báo ghi "Cấm đỗ xe".
+1|sight|My grandmother is losing her sight.|Bà tôi đang mất dần thị lực.
+1|sound|I like the sound of rain.|Tôi thích âm thanh của mưa.
+1|smell|I love the smell of coffee.|Tôi rất thích mùi cà phê.
+1|noise|Don't make so much noise.|Đừng làm ồn quá.
+1|voice|She has a beautiful voice.|Cô ấy có giọng nói hay.
+1|speech|He gave a short speech.|Ông ấy có một bài phát biểu ngắn.
+1|conversation|We had a long conversation.|Chúng tôi đã trò chuyện rất lâu.
+1|article|I read an article about sleep.|Tôi đọc một bài báo về giấc ngủ.
+1|review|The film got good reviews.|Bộ phim nhận được đánh giá tốt.
+1|summary|Write a short summary of the story.|Viết một bản tóm tắt ngắn của câu chuyện.
+1|suggestion|Do you have any suggestions?|Bạn có gợi ý nào không?
+1|survey|We did a survey about food.|Chúng tôi làm một khảo sát về đồ ăn.
+1|difference|What is the difference between them?|Sự khác biệt giữa chúng là gì?
+1|chance|Give me one more chance.|Cho tôi thêm một cơ hội.
+1|culture|I am interested in Japanese culture.|Tôi quan tâm đến văn hóa Nhật Bản.
+1|peace|We all want peace.|Tất cả chúng ta đều muốn hòa bình.
+1|war|Many people died in the war.|Nhiều người đã chết trong chiến tranh.
+1|birth|What is your date of birth?|Ngày sinh của bạn là ngày nào?
+1|dead|The old tree is dead.|Cái cây già đã chết.
+1|form|Please fill in this form.|Vui lòng điền vào mẫu đơn này.
+1|model|She is a fashion model.|Cô ấy là người mẫu thời trang.
+1|product|This is our newest product.|Đây là sản phẩm mới nhất của chúng tôi.
+1|project|We are working on a school project.|Chúng tôi đang làm một dự án ở trường.
+1|meeting|The meeting starts at two.|Cuộc họp bắt đầu lúc hai giờ.
+1|spot|There is a red spot on your shirt.|Có một vết đỏ trên áo bạn.
+1|circle|Sit in a circle, please.|Hãy ngồi thành vòng tròn.
+1|ruler|I need a ruler to draw a line.|Tôi cần thước để kẻ một đường.
+1|case|In that case, I will stay home.|Trong trường hợp đó, tôi sẽ ở nhà.
+1|public|This is a public park.|Đây là công viên công cộng.
+1|personal|This is a personal letter.|Đây là một lá thư cá nhân.
+1|social|She has a busy social life.|Cô ấy có nhiều hoạt động xã hội.
+1|successful|He is a successful singer.|Anh ấy là một ca sĩ thành công.
+1|interesting|This book is very interesting.|Quyển sách này rất thú vị.
+1|exciting|It was an exciting game.|Đó là một trận đấu hấp dẫn.
+1|boring|The film was long and boring.|Bộ phim dài và nhàm chán.
+1|care|I don't care about money.|Tôi không quan tâm đến tiền.
+1|college|My sister is at college.|Chị tôi đang học cao đẳng.
+1|flag|The flag is red and yellow.|Lá cờ có màu đỏ và vàng.
+1|front|I like to sit at the front of the bus.|Tôi thích ngồi phía trước xe buýt.
+1|hole|There is a hole in the wall.|Có một cái lỗ trên tường.
+1|interested|I am interested in history.|Tôi thích lịch sử.
+1|later|See you later!|Gặp lại sau nhé!
+1|mean|What do you mean?|Ý bạn là gì?
+1|past|He never talks about his past.|Ông ấy không bao giờ nói về quá khứ.
+1|plan|What is your plan for the weekend?|Kế hoạch cuối tuần của bạn là gì?
+1|poster|There is a film poster in his room.|Có một tấm áp phích phim trong phòng cậu ấy.
+1|rat|A rat ran across the kitchen.|Một con chuột cống chạy ngang qua bếp.
+1|row|We sat in the front row.|Chúng tôi ngồi ở hàng đầu.
+1|site|This is a good site for a hotel.|Đây là địa điểm tốt để xây khách sạn.
+1|strict|My parents are very strict.|Bố mẹ tôi rất nghiêm khắc.
+1|broken|My phone is broken.|Điện thoại tôi bị hỏng.
+1|board|The teacher writes on the board.|Cô giáo viết lên bảng.
+1|following|Answer the following questions.|Trả lời các câu hỏi sau đây.
+1|storybook|My mother gave me a storybook.|Mẹ cho tôi một quyển sách truyện.
+2|though|Though it was late, she kept working.|Dù đã muộn, cô ấy vẫn làm việc tiếp.
+2|however|The hotel is old. However, it is very clean.|Khách sạn cũ. Tuy nhiên, nó rất sạch.
+2|while|He cooked while I set the table.|Anh ấy nấu ăn trong khi tôi dọn bàn.
+2|since|I have lived here since 2015.|Tôi sống ở đây từ năm 2015.
+2|instead|There was no tea, so I had coffee instead.|Không có trà nên tôi uống cà phê thay thế.
+2|besides|Besides English, she speaks Korean.|Ngoài tiếng Anh, cô ấy còn nói tiếng Hàn.
+2|except|The shop is open every day except Monday.|Cửa hàng mở mỗi ngày ngoại trừ thứ Hai.
+2|without|I can't read without my glasses.|Tôi không đọc được nếu không có kính.
+2|within|They will reply within two days.|Họ sẽ trả lời trong vòng hai ngày.
+2|during|Please don't talk during the film.|Xin đừng nói chuyện trong lúc xem phim.
+2|among|She found her photo among some old letters.|Cô ấy tìm thấy bức ảnh giữa mấy lá thư cũ.
+2|across|We swam across the lake.|Chúng tôi bơi ngang qua hồ.
+2|toward|The dog ran toward me.|Con chó chạy về phía tôi.
+2|upon|Please call us upon arrival.|Vui lòng gọi cho chúng tôi ngay khi đến nơi.
+2|per|The room costs fifty dollars per night.|Phòng giá năm mươi đô la mỗi đêm.
+2|plus|Two plus three is five.|Hai cộng ba là năm.
+2|beyond|The village is beyond those hills.|Ngôi làng ở phía bên kia những ngọn đồi đó.
+2|out of|He got out of the car.|Anh ấy bước ra khỏi xe.
+2|next to|The pharmacy is next to the bank.|Hiệu thuốc ở ngay cạnh ngân hàng.
+2|via|We flew to London via Dubai.|Chúng tôi bay đến London qua Dubai.
+2|nor|He doesn't smoke, nor does he drink.|Anh ấy không hút thuốc, cũng không uống rượu.
+2|rather|It is rather cold today.|Hôm nay trời khá lạnh.
+2|quite|The exam was quite difficult.|Kỳ thi khá khó.
+2|especially|I love fruit, especially mangoes.|Tôi thích trái cây, đặc biệt là xoài.
+2|exactly|That is exactly what I need.|Đó chính xác là thứ tôi cần.
+2|actually|Actually, I have never been to Paris.|Thực ra tôi chưa từng đến Paris.
+2|probably|She will probably be late.|Có lẽ cô ấy sẽ đến muộn.
+2|perhaps|Perhaps we should ask someone.|Có lẽ chúng ta nên hỏi ai đó.
+2|certainly|He is certainly the best player here.|Chắc chắn anh ấy là cầu thủ giỏi nhất ở đây.
+2|fortunately|Fortunately, nobody was hurt.|May thay, không ai bị thương.
+2|unfortunately|Unfortunately, the tickets are sold out.|Không may là vé đã bán hết.
+2|apparently|Apparently, he has a new job.|Có vẻ như anh ấy có công việc mới.
+2|ahead|There is heavy traffic ahead.|Phía trước đang kẹt xe.
+2|forward|Please move forward a little.|Vui lòng tiến lên phía trước một chút.
+2|overseas|My cousin works overseas.|Anh họ tôi làm việc ở nước ngoài.
+2|upstairs|The bedrooms are upstairs.|Các phòng ngủ ở trên lầu.
+2|downstairs|She ran downstairs to open the door.|Cô ấy chạy xuống lầu mở cửa.
+2|downtown|He works in an office downtown.|Anh ấy làm ở một văn phòng tại trung tâm thành phố.
+2|indoor|The hotel has an indoor pool.|Khách sạn có bể bơi trong nhà.
+2|anywhere|You can sit anywhere you like.|Bạn có thể ngồi bất cứ đâu bạn thích.
+2|somewhere|I left my umbrella somewhere.|Tôi để quên ô ở đâu đó.
+2|elsewhere|This shop is expensive, so let's look elsewhere.|Cửa hàng này đắt, mình tìm nơi khác đi.
+2|someday|I hope to visit Egypt someday.|Tôi hy vọng một ngày nào đó sẽ đến Ai Cập.
+2|forever|I will remember this day forever.|Tôi sẽ nhớ ngày này mãi mãi.
+2|twice|I brush my teeth twice a day.|Tôi đánh răng hai lần một ngày.
+2|anymore|He doesn't live here anymore.|Anh ấy không còn sống ở đây nữa.
+2|anyway|It was raining, but we went out anyway.|Trời mưa nhưng dù sao chúng tôi vẫn ra ngoài.
+2|extremely|The water is extremely cold.|Nước cực kỳ lạnh.
+2|fully|The hotel is fully booked.|Khách sạn đã kín phòng hoàn toàn.
+2|mainly|The class is mainly for beginners.|Lớp học chủ yếu dành cho người mới bắt đầu.
+2|roughly|It takes roughly an hour to get there.|Mất khoảng một tiếng để đến đó.
+2|seriously|Are you seriously thinking of leaving?|Bạn đang nghiêm túc nghĩ đến việc rời đi à?
+2|loudly|The baby cried loudly all night.|Em bé khóc ầm ĩ suốt đêm.
+2|silently|She sat silently in the corner.|Cô ấy lặng lẽ ngồi ở góc phòng.
+2|indeed|Thank you very much indeed.|Quả thực cảm ơn bạn rất nhiều.
+2|further|I can't walk any further.|Tôi không thể đi xa hơn nữa.
+2|less|You should eat less sugar.|Bạn nên ăn ít đường hơn.
+2|least|This is the least expensive room.|Đây là phòng ít tốn tiền nhất.
+2|several|I have called him several times.|Tôi đã gọi cho anh ấy vài lần.
+2|single|I would like a single room, please.|Tôi muốn một phòng đơn.
+2|double|The new price is double the old one.|Giá mới gấp đôi giá cũ.
+2|whole|He ate the whole pizza.|Anh ấy ăn hết toàn bộ cái pizza.
+2|certain|I am certain that he is right.|Tôi chắc rằng anh ấy đúng.
+2|such|I have never seen such a big fish.|Tôi chưa từng thấy con cá nào to như vậy.
+2|marry|She wants to marry a kind man.|Cô ấy muốn kết hôn với một người đàn ông tử tế.
+2|bride|The bride wore a long white dress.|Cô dâu mặc váy trắng dài.
+2|couple|The young couple bought their first home.|Cặp đôi trẻ mua căn nhà đầu tiên.
+2|relationship|She has a good relationship with her boss.|Cô ấy có mối quan hệ tốt với sếp.
+2|friendship|Their friendship has lasted twenty years.|Tình bạn của họ đã kéo dài hai mươi năm.
+2|romance|The film is about a summer romance.|Bộ phim kể về một chuyện tình mùa hè.
+2|romantic|They had a romantic dinner by the sea.|Họ có một bữa tối lãng mạn bên bờ biển.
+2|sweetheart|He married his high school sweetheart.|Anh ấy cưới người yêu thời trung học.
+2|lover|In the story, the lovers cannot be together.|Trong truyện, đôi tình nhân không thể ở bên nhau.
+2|grandson|Her grandson visits her every week.|Cháu trai bà ấy đến thăm bà mỗi tuần.
+2|granddaughter|My granddaughter is learning to walk.|Cháu gái tôi đang tập đi.
+2|grandchild|Their first grandchild was born in May.|Đứa cháu đầu tiên của họ sinh vào tháng Năm.
+2|granny|Granny is baking a cake for us.|Bà đang nướng bánh cho chúng tôi.
+2|adult|Tickets for adults cost ten dollars.|Vé người lớn giá mười đô la.
+2|teenager|Most teenagers use social media.|Hầu hết thiếu niên dùng mạng xã hội.
+2|teenage|They have two teenage sons.|Họ có hai con trai tuổi thiếu niên.
+2|youth|He was a good swimmer in his youth.|Thời trẻ ông ấy bơi giỏi.
+2|childhood|I had a happy childhood.|Tôi có một tuổi thơ hạnh phúc.
+2|elderly|She helps elderly people in her area.|Cô ấy giúp những người cao tuổi trong khu mình ở.
+2|orphan|He became an orphan at the age of six.|Cậu bé mồ côi từ năm sáu tuổi.
+2|ancestor|My ancestors came from a small village.|Tổ tiên tôi đến từ một ngôi làng nhỏ.
+2|generation|Three generations live in this house.|Ba thế hệ sống trong ngôi nhà này.
+2|gender|Please write your name, age and gender.|Vui lòng ghi tên, tuổi và giới tính.
+2|female|This is a female cat.|Đây là một con mèo cái.
+2|male|Male birds are often more colourful.|Chim trống thường sặc sỡ hơn.
+2|human|Humans need clean water to live.|Con người cần nước sạch để sống.
+2|stranger|Don't open the door to strangers.|Đừng mở cửa cho người lạ.
+2|pal|He is an old pal of mine.|Anh ấy là bạn thân lâu năm của tôi.
+2|penfriend|My penfriend writes to me every month.|Bạn qua thư viết cho tôi mỗi tháng.
+2|first name|His first name is David.|Tên của anh ấy là David.
+2|surname|How do you spell your surname?|Họ của bạn viết thế nào?
+2|anniversary|Today is my parents' wedding anniversary.|Hôm nay là ngày kỷ niệm cưới của bố mẹ tôi.
+2|reunion|We have a family reunion every New Year.|Mỗi dịp năm mới gia đình tôi lại đoàn tụ.
+2|grandchildren|She has five grandchildren.|Bà ấy có năm đứa cháu.
+2|astronaut|The astronaut spent six months in space.|Phi hành gia ở trong vũ trụ sáu tháng.
+2|athlete|The athlete trains every morning.|Vận động viên tập luyện mỗi sáng.
+2|author|Who is the author of this book?|Tác giả quyển sách này là ai?
+2|barber|The barber cut his hair too short.|Thợ cắt tóc cắt tóc anh ấy quá ngắn.
+2|businessman|The businessman owns three hotels.|Vị doanh nhân sở hữu ba khách sạn.
+2|businesswoman|She is a successful businesswoman.|Cô ấy là một nữ doanh nhân thành đạt.
+2|chef|The chef has his own restaurant.|Bếp trưởng có nhà hàng riêng.
+2|cleaner|The cleaner comes twice a week.|Người dọn dẹp đến hai lần một tuần.
+2|clerk|The clerk put the papers in a file.|Nhân viên văn phòng cất giấy tờ vào hồ sơ.
+2|composer|Mozart was a great composer.|Mozart là một nhà soạn nhạc vĩ đại.
+2|dancer|The dancer practises six hours a day.|Vũ công tập sáu tiếng một ngày.
+2|director|The director of the film is only thirty.|Đạo diễn bộ phim mới ba mươi tuổi.
+2|editor|The editor changed the title of my story.|Biên tập viên đổi tiêu đề truyện của tôi.
+2|expert|She is an expert on Asian food.|Cô ấy là chuyên gia về ẩm thực châu Á.
+2|fisherman|The fisherman goes out before sunrise.|Người ngư dân ra khơi trước khi mặt trời mọc.
+2|footballer|He dreams of being a famous footballer.|Cậu ấy mơ thành cầu thủ bóng đá nổi tiếng.
+2|hunter|The hunter followed the deer into the forest.|Người thợ săn theo con hươu vào rừng.
+2|maker|This company is a well-known car maker.|Công ty này là nhà sản xuất xe hơi nổi tiếng.
+2|manager|I would like to speak to the manager.|Tôi muốn nói chuyện với quản lý.
+2|painter|The painter sold his first picture.|Người họa sĩ bán được bức tranh đầu tiên.
+2|photographer|The photographer took pictures of the wedding.|Nhiếp ảnh gia chụp ảnh đám cưới.
+2|pilot|The pilot landed the plane safely.|Phi công hạ cánh máy bay an toàn.
+2|policeman|A policeman told us to slow down.|Một cảnh sát bảo chúng tôi đi chậm lại.
+2|policewoman|The policewoman helped the lost child.|Nữ cảnh sát giúp đứa trẻ bị lạc.
+2|police officer|The police officer asked to see my licence.|Viên cảnh sát yêu cầu xem bằng lái của tôi.
+2|principal|The principal spoke to all the students.|Hiệu trưởng nói chuyện với toàn thể học sinh.
+2|headteacher|Our headteacher knows every pupil's name.|Hiệu trưởng nhớ tên mọi học sinh.
+2|producer|The producer paid for the whole film.|Nhà sản xuất chi tiền cho cả bộ phim.
+2|professional|He is a professional tennis player.|Anh ấy là tay vợt chuyên nghiệp.
+2|psychologist|The psychologist helps people with stress.|Nhà tâm lý học giúp những người bị căng thẳng.
+2|receptionist|The receptionist gave me the room key.|Lễ tân đưa tôi chìa khóa phòng.
+2|secretary|His secretary answers all his calls.|Thư ký của ông ấy nhận mọi cuộc gọi.
+2|shop assistant|The shop assistant helped me find my size.|Nhân viên bán hàng giúp tôi tìm đúng cỡ.
+2|soldier|The soldier came home after two years.|Người lính trở về nhà sau hai năm.
+2|superstar|She became a superstar at nineteen.|Cô ấy trở thành siêu sao năm mười chín tuổi.
+2|tour guide|Our tour guide spoke four languages.|Hướng dẫn viên của chúng tôi nói bốn thứ tiếng.
+2|trainer|My trainer shows me new exercises.|Huấn luyện viên chỉ tôi các bài tập mới.
+2|assistant|He works as an assistant to the director.|Anh ấy làm trợ lý cho giám đốc.
+2|boss|My boss lets me work from home.|Sếp cho tôi làm việc ở nhà.
+2|chairman|The chairman opened the meeting.|Chủ tịch khai mạc cuộc họp.
+2|captain|The captain was the last to leave the ship.|Thuyền trưởng là người cuối cùng rời tàu.
+2|clown|The clown made all the children laugh.|Chú hề làm bọn trẻ cười vang.
+2|business|They started a small business together.|Họ cùng mở một việc kinh doanh nhỏ.
+2|company|She works for a big company.|Cô ấy làm cho một công ty lớn.
+2|department|He moved to the sales department.|Anh ấy chuyển sang phòng kinh doanh.
+2|agency|I booked the trip through a travel agency.|Tôi đặt chuyến đi qua một đại lý du lịch.
+2|agent|The agent showed us three flats.|Người môi giới cho chúng tôi xem ba căn hộ.
+2|branch|The bank has a branch in our town.|Ngân hàng có một chi nhánh ở thị trấn tôi.
+2|industry|Tourism is an important industry here.|Du lịch là ngành công nghiệp quan trọng ở đây.
+2|trade|Trade between the two countries is growing.|Việc buôn bán giữa hai nước đang tăng.
+2|career|She started her career as a nurse.|Cô ấy bắt đầu sự nghiệp là một y tá.
+2|occupation|Please write your name and occupation.|Vui lòng ghi tên và nghề nghiệp của bạn.
+2|profession|Teaching is a hard profession.|Dạy học là một nghề vất vả.
+2|staff|The hotel staff were very helpful.|Nhân viên khách sạn rất nhiệt tình.
+2|senior|He is a senior engineer at the company.|Anh ấy là kỹ sư cấp cao ở công ty.
+2|junior|She began as a junior doctor.|Cô ấy bắt đầu là một bác sĩ trẻ cấp dưới.
+2|hire|We need to hire two more people.|Chúng tôi cần thuê thêm hai người.
+2|retire|My father will retire next year.|Bố tôi sẽ nghỉ hưu năm tới.
+2|earn|How much do you earn a month?|Một tháng bạn kiếm được bao nhiêu?
+2|manage|She manages a team of ten people.|Cô ấy quản lý một nhóm mười người.
+2|organize|They organize a book fair every spring.|Họ tổ chức hội sách mỗi mùa xuân.
+2|operate|It is easy to operate this machine.|Vận hành cái máy này rất dễ.
+2|produce|The farm produces milk and cheese.|Nông trại sản xuất sữa và phô mai.
+2|production|Car production fell last year.|Sản lượng xe hơi giảm năm ngoái.
+2|labor|Building a house takes a lot of labor.|Xây một ngôi nhà tốn nhiều công lao động.
+2|task|My first task is to check the emails.|Nhiệm vụ đầu tiên của tôi là kiểm tra thư.
+2|calendar|I marked the date on my calendar.|Tôi đánh dấu ngày đó trên lịch.
+2|deal|The two companies made a deal.|Hai công ty đã đạt một thỏa thuận.
+2|account|I want to open a bank account.|Tôi muốn mở tài khoản ngân hàng.
+2|commitment|Learning a language needs commitment.|Học một ngôn ngữ cần sự cam kết.
+2|committee|The committee meets once a month.|Ủy ban họp mỗi tháng một lần.
+2|association|He is a member of the teachers' association.|Ông ấy là thành viên hiệp hội giáo viên.
+2|document|Please sign both documents.|Vui lòng ký cả hai tài liệu.
+2|print|Can you print this page for me?|Bạn in trang này cho tôi được không?
+2|printer|The printer is out of paper.|Máy in hết giấy rồi.
+2|chart|The chart shows our sales this year.|Biểu đồ cho thấy doanh số năm nay của chúng tôi.
+2|record|She broke the world record.|Cô ấy phá kỷ lục thế giới.
+2|report|I have to finish this report today.|Tôi phải hoàn thành báo cáo này hôm nay.
+2|budget|We planned the holiday on a small budget.|Chúng tôi lên kế hoạch kỳ nghỉ với ngân sách nhỏ.
+2|bill|Could we have the bill, please?|Cho chúng tôi xin hóa đơn được không?
+2|cash|Do you want to pay in cash?|Bạn muốn trả bằng tiền mặt không?
+2|coin|I found an old coin in the garden.|Tôi tìm thấy một đồng xu cổ trong vườn.
+2|cent|This candy costs fifty cents.|Cái kẹo này giá năm mươi xu.
+2|euro|The ticket costs twelve euros.|Vé giá mười hai euro.
+2|pound|The coat was eighty pounds.|Cái áo khoác giá tám mươi bảng.
+2|fee|The school fee is quite high.|Học phí khá cao.
+2|fare|The bus fare went up last month.|Giá vé xe buýt tăng hồi tháng trước.
+2|tip|We left the waiter a tip.|Chúng tôi để lại tiền boa cho bồi bàn.
+2|bonus|All the workers got a bonus at Tet.|Mọi công nhân đều được thưởng Tết.
+2|credit|You can buy the car on credit.|Bạn có thể mua chiếc xe này trả góp.
+2|debt|He worked hard to pay his debts.|Anh ấy làm việc vất vả để trả nợ.
+2|lend|Can you lend me some money?|Bạn cho tôi mượn ít tiền được không?
+2|rent|The rent is due on the first of the month.|Tiền thuê nhà phải trả vào ngày đầu tháng.
+2|return|I must return these books to the library.|Tôi phải trả mấy quyển sách này cho thư viện.
+2|refund|The shop gave me a full refund.|Cửa hàng hoàn lại cho tôi toàn bộ tiền.
+2|bargain|This jacket was a real bargain.|Cái áo khoác này đúng là món hời.
+2|half-price|Children can get half-price tickets.|Trẻ em được mua vé nửa giá.
+2|inexpensive|We found an inexpensive place to eat.|Chúng tôi tìm được một chỗ ăn không đắt.
+2|value|The value of the house has doubled.|Giá trị ngôi nhà đã tăng gấp đôi.
+2|wealth|His wealth did not make him happy.|Sự giàu có không làm ông ấy hạnh phúc.
+2|worth|This old book is worth a lot of money.|Quyển sách cũ này đáng giá nhiều tiền.
+2|fortune|She made a fortune selling shoes.|Bà ấy gây dựng cả gia tài nhờ bán giày.
+2|tax|The price includes tax.|Giá đã bao gồm thuế.
+2|charge|The hotel does not charge for breakfast.|Khách sạn không tính tiền bữa sáng.
+2|exchange|I need to exchange some dollars.|Tôi cần đổi ít đô la.
+2|cheque|Can I pay by cheque?|Tôi trả bằng séc được không?
+2|wallet|He left his wallet at home.|Anh ấy để quên ví ở nhà.
+2|purse|Her purse was stolen on the bus.|Ví của cô ấy bị lấy cắp trên xe buýt.
+2|treasure|The pirates hid their treasure on an island.|Cướp biển giấu kho báu trên một hòn đảo.
+2|bookshop|There is a small bookshop near my office.|Có một hiệu sách nhỏ gần văn phòng tôi.
+2|department store|The department store has six floors.|Trung tâm bách hóa có sáu tầng.
+2|grocery store|I bought some eggs at the grocery store.|Tôi mua ít trứng ở tiệm tạp hóa.
+2|drugstore|The drugstore is open all night.|Hiệu thuốc mở cả đêm.
+2|mall|We spent the afternoon at the mall.|Chúng tôi dành cả buổi chiều ở trung tâm mua sắm.
+2|stall|She has a fruit stall at the market.|Bà ấy có một quầy trái cây ở chợ.
+2|brand|What brand of phone do you use?|Bạn dùng điện thoại thương hiệu nào?
+2|quality|The quality of this shirt is good.|Chất lượng cái áo này tốt.
+2|sample|They gave me a free sample of the soap.|Họ tặng tôi một mẫu xà phòng dùng thử.
+2|label|Read the label before you wash it.|Đọc nhãn trước khi giặt.
+2|choice|You made the right choice.|Bạn đã lựa chọn đúng.
+2|goods|The shop sells sports goods.|Cửa hàng bán đồ thể thao.
+2|item|There are ten items on the list.|Có mười món trong danh sách.
+2|list|I made a shopping list.|Tôi lập một danh sách mua sắm.
+2|advertising|She works in advertising.|Cô ấy làm trong ngành quảng cáo.
+2|cigarette|He smoked his last cigarette ten years ago.|Ông ấy hút điếu thuốc cuối cùng mười năm trước.
+2|envelope|Put the letter in an envelope.|Cho lá thư vào phong bì.
+2|stamp|You need a stamp for this letter.|Bạn cần một con tem cho lá thư này.
+2|handbag|She keeps a pen in her handbag.|Cô ấy để một cây bút trong túi xách tay.
+2|napkin|Put a napkin next to each plate.|Đặt khăn ăn cạnh mỗi cái đĩa.
+2|perfume|He bought his wife some perfume.|Anh ấy mua nước hoa cho vợ.
+2|shampoo|This shampoo smells of apples.|Dầu gội này có mùi táo.
+2|soap|Wash your hands with soap.|Rửa tay bằng xà phòng.
+2|make-up|She never wears make-up at work.|Cô ấy không bao giờ trang điểm khi đi làm.
+2|tape|Close the box with some tape.|Dán hộp lại bằng băng dính.
+2|apartment|They live in a two-bedroom apartment.|Họ sống trong căn hộ hai phòng ngủ.
+2|balcony|I grow flowers on my balcony.|Tôi trồng hoa ngoài ban công.
+2|garage|The car is in the garage.|Xe hơi ở trong nhà để xe.
+2|hall|Leave your shoes in the hall.|Để giày ở sảnh nhé.
+2|stair|The child sat on the bottom stair.|Đứa trẻ ngồi ở bậc thang dưới cùng.
+2|fence|The dog jumped over the fence.|Con chó nhảy qua hàng rào.
+2|armchair|Grandpa fell asleep in his armchair.|Ông ngủ quên trên ghế bành.
+2|bench|We sat on a bench in the park.|Chúng tôi ngồi trên ghế băng trong công viên.
+2|bookcase|The bookcase is full of old books.|Tủ sách đầy sách cũ.
+2|bookshelf|He built a bookshelf for his room.|Anh ấy đóng một cái giá sách cho phòng mình.
+2|cupboard|The cups are in the cupboard.|Mấy cái tách ở trong tủ chén.
+2|drawer|Your socks are in the top drawer.|Tất của bạn ở ngăn kéo trên cùng.
+2|blanket|I need another blanket tonight.|Đêm nay tôi cần thêm một cái chăn.
+2|pillow|This pillow is too hard.|Cái gối này cứng quá.
+2|curtain|Please close the curtains.|Làm ơn kéo rèm lại.
+2|carpet|There is a red carpet in the hall.|Có một tấm thảm đỏ ở sảnh.
+2|mirror|She looked at herself in the mirror.|Cô ấy nhìn mình trong gương.
+2|bulb|The bulb in the kitchen is broken.|Bóng đèn trong bếp bị hỏng.
+2|sink|The sink is full of dirty dishes.|Bồn rửa đầy bát đĩa bẩn.
+2|tap|Don't forget to turn off the tap.|Đừng quên khóa vòi nước.
+2|fridge|There is some juice in the fridge.|Có ít nước ép trong tủ lạnh.
+2|refrigerator|We bought a new refrigerator.|Chúng tôi mua một cái tủ lạnh mới.
+2|oven|The cake is still in the oven.|Bánh vẫn còn trong lò nướng.
+2|stove|There is a pot of soup on the stove.|Có một nồi súp trên bếp lò.
+2|cooker|Our cooker has four rings.|Bếp nhà tôi có bốn vòng nấu.
+2|cooler|Put the drinks in the cooler.|Cho đồ uống vào thùng giữ lạnh.
+2|pan|Heat some oil in a pan.|Đun nóng ít dầu trong chảo.
+2|pot|Cook the beans in a large pot.|Nấu đậu trong một cái nồi lớn.
+2|plate|He put some rice on his plate.|Anh ấy xới ít cơm vào đĩa.
+2|mug|I drink tea from a big mug.|Tôi uống trà bằng một cái cốc to.
+2|tablespoon|Add a tablespoon of sugar.|Thêm một thìa canh đường.
+2|washing machine|The washing machine makes a strange noise.|Máy giặt phát ra tiếng kêu lạ.
+2|washing-up|It is your turn to do the washing-up.|Đến lượt bạn rửa bát.
+2|sitting room|The guests are in the sitting room.|Khách đang ở trong phòng khách.
+2|alarm clock|I set my alarm clock for six.|Tôi đặt đồng hồ báo thức lúc sáu giờ.
+2|alarm|The fire alarm rang at midnight.|Chuông báo cháy kêu lúc nửa đêm.
+2|lock|Did you lock the front door?|Bạn đã khóa cửa trước chưa?
+2|shade|Let's sit in the shade of that tree.|Mình ngồi dưới bóng râm của cái cây kia đi.
+2|tool|You need the right tool for this job.|Bạn cần đúng dụng cụ cho việc này.
+2|drill|He used a drill to make a hole.|Anh ấy dùng máy khoan để tạo một cái lỗ.
+2|hammer|Hit the nail with a hammer.|Đóng cái đinh bằng búa.
+2|saw|He cut the branch with a saw.|Anh ấy cắt cành cây bằng cưa.
+2|screw|One of the screws is missing.|Thiếu mất một con ốc vít.
+2|scissors|Cut the paper with these scissors.|Cắt giấy bằng cái kéo này.
+2|rope|They tied the boat with a rope.|Họ buộc con thuyền bằng dây thừng.
+2|string|She tied the box with string.|Cô ấy buộc cái hộp bằng sợi dây.
+2|chain|I put a chain on my bike.|Tôi khóa dây xích vào xe đạp.
+2|sewing|My aunt is good at sewing.|Cô tôi khéo việc khâu vá.
+2|sew|Can you sew this button on for me?|Bạn khâu cái cúc này giúp tôi được không?
+2|glue|Use some glue to fix the cup.|Dùng ít keo để dán lại cái tách.
+2|comb|He always has a comb in his pocket.|Anh ấy luôn có một cái lược trong túi.
+2|stick|The dog ran after the stick.|Con chó chạy theo cái que.
+2|wood|This table is made of wood.|Cái bàn này làm bằng gỗ.
+2|wooden|They live in a small wooden house.|Họ sống trong một ngôi nhà gỗ nhỏ.
+2|metal|The door is made of metal.|Cánh cửa làm bằng kim loại.
+2|silver|She wore silver earrings.|Cô ấy đeo bông tai bạc.
+2|golden|The king sat on a golden chair.|Nhà vua ngồi trên chiếc ghế bằng vàng.
+2|diamond|He gave her a diamond ring.|Anh ấy tặng cô ấy một chiếc nhẫn kim cương.
+2|leather|These leather shoes will last for years.|Đôi giày da này sẽ dùng được nhiều năm.
+2|wool|This hat is made of wool.|Cái mũ này làm bằng len.
+2|cotton|Cotton shirts are cool in summer.|Áo vải bông mặc mát vào mùa hè.
+2|material|What material is this bag made of?|Cái túi này làm bằng vật liệu gì?
+2|stuff|Whose stuff is this on the floor?|Đồ đạc của ai trên sàn thế này?
+2|oil|Add a little oil to the pan.|Cho một ít dầu vào chảo.
+2|gas|We cook with gas at home.|Ở nhà chúng tôi nấu bằng ga.
+2|petrol|The car needs some petrol.|Xe cần đổ thêm xăng.
+2|equipment|The gym has new equipment.|Phòng tập có thiết bị mới.
+2|kit|Keep a first-aid kit in your car.|Hãy để một bộ sơ cứu trong xe.
+2|junk|The garage is full of old junk.|Nhà để xe đầy đồ bỏ đi.
+2|pile|There is a pile of books on the desk.|Có một chồng sách trên bàn.
+2|container|Keep the biscuits in a closed container.|Cất bánh quy trong hộp đựng kín.
+2|packet|I bought a packet of sweets.|Tôi mua một gói kẹo nhỏ.
+2|fashion|She is interested in fashion.|Cô ấy quan tâm đến thời trang.
+2|style|I like your style of writing.|Tôi thích phong cách viết của bạn.
+2|suit|He wore a dark suit to the wedding.|Anh ấy mặc bộ com lê tối màu đi đám cưới.
+2|sweater|My grandmother made this sweater.|Bà tôi đan cái áo len này.
+2|raincoat|Take your raincoat, it may rain.|Mang áo mưa đi, trời có thể mưa.
+2|scarf|She has a red scarf around her neck.|Cô ấy quàng khăn đỏ quanh cổ.
+2|glove|I lost a glove on the train.|Tôi làm mất một chiếc găng tay trên tàu.
+2|belt|These trousers need a belt.|Chiếc quần này cần thắt lưng.
+2|boot|Wear your boots, it is snowing.|Đi ủng vào, tuyết đang rơi.
+2|tie|He wears a tie to work.|Anh ấy đeo cà vạt đi làm.
+2|tights|She is wearing black tights under her skirt.|Cô ấy mặc quần tất đen dưới chân váy.
+2|bra|She bought a new sports bra for running.|Cô ấy mua áo ngực thể thao mới để chạy bộ.
+2|swimsuit|Don't forget to pack your swimsuit.|Đừng quên mang theo đồ bơi.
+2|swimming costume|Her swimming costume is still wet.|Đồ bơi của cô ấy vẫn còn ướt.
+2|costume|The actors wore old costumes.|Các diễn viên mặc trang phục cổ.
+2|sunglasses|I wear sunglasses when I drive.|Tôi đeo kính râm khi lái xe.
+2|pattern|The curtains have a flower pattern.|Rèm cửa có hoa văn hình hoa.
+2|loose|I like loose clothes in hot weather.|Trời nóng tôi thích mặc đồ rộng.
+2|fancy|They ate at a fancy restaurant.|Họ ăn ở một nhà hàng sang trọng.
+2|colorful|The market is full of colorful fruit.|Khu chợ đầy trái cây nhiều màu sắc.
+2|blonde|The girl with blonde hair is my cousin.|Cô gái tóc vàng là em họ tôi.
+2|good-looking|Her brother is tall and good-looking.|Anh trai cô ấy cao và ưa nhìn.
+2|slim|He stays slim by running every day.|Anh ấy giữ dáng mảnh mai nhờ chạy bộ mỗi ngày.
+2|attractive|It is an attractive city with many parks.|Đó là một thành phố hấp dẫn có nhiều công viên.
+2|beauty|The island is famous for its beauty.|Hòn đảo nổi tiếng vì vẻ đẹp của nó.
+2|appearance|He cares a lot about his appearance.|Anh ấy rất để ý vẻ ngoài của mình.
+2|fit|These shoes don't fit me.|Đôi giày này không vừa chân tôi.
+2|sausage|We had sausages and eggs for breakfast.|Chúng tôi ăn xúc xích và trứng vào bữa sáng.
+2|ham|I made a ham sandwich.|Tôi làm một cái bánh kẹp giăm bông.
+2|steak|How would you like your steak?|Bạn muốn bít tết chín thế nào?
+2|bacon|The smell of bacon woke me up.|Mùi thịt xông khói làm tôi thức giấc.
+2|seafood|Da Nang has very good seafood.|Đà Nẵng có hải sản rất ngon.
+2|spaghetti|He cooked spaghetti for his friends.|Anh ấy nấu mì Ý cho bạn bè.
+2|pasta|Boil the pasta for ten minutes.|Luộc mì ống trong mười phút.
+2|omelet|I had a cheese omelet this morning.|Sáng nay tôi ăn trứng tráng phô mai.
+2|curry|This curry is too hot for me.|Món cà ri này quá cay với tôi.
+2|sauce|The fish comes with a lemon sauce.|Món cá ăn kèm nước xốt chanh.
+2|cereal|My kids eat cereal with milk.|Các con tôi ăn ngũ cốc với sữa.
+2|flour|You need flour and eggs to make a cake.|Bạn cần bột mì và trứng để làm bánh.
+2|honey|I put honey in my tea.|Tôi cho mật ong vào trà.
+2|jam|She made some strawberry jam.|Cô ấy làm ít mứt dâu tây.
+2|jelly|The children had jelly and ice cream.|Bọn trẻ ăn thạch và kem.
+2|crisp|I bought a bag of crisps.|Tôi mua một gói khoai lát.
+2|snack|I usually have a snack at four.|Tôi thường ăn vặt lúc bốn giờ.
+2|main course|I had fish for my main course.|Tôi ăn cá cho món chính.
+2|fast food|Eating fast food every day is unhealthy.|Ăn đồ ăn nhanh mỗi ngày không tốt cho sức khỏe.
+2|supper|We had a light supper and went to bed.|Chúng tôi ăn tối nhẹ rồi đi ngủ.
+2|toast|I have toast and jam for breakfast.|Tôi ăn bánh mì nướng với mứt vào bữa sáng.
+2|barbecue|We are having a barbecue in the garden.|Chúng tôi đang làm tiệc nướng trong vườn.
+2|recipe|Can you give me the recipe for this soup?|Cho tôi công thức món súp này được không?
+2|bake|She bakes bread every Sunday.|Cô ấy nướng bánh mì mỗi Chủ nhật.
+2|boil|Boil the water before you drink it.|Đun sôi nước trước khi uống.
+2|fry|Fry the onions until they are brown.|Phi hành cho đến khi vàng.
+2|roast|We roast a chicken every Christmas.|Giáng sinh nào chúng tôi cũng quay gà.
+2|grilled|I ordered grilled fish with rice.|Tôi gọi cá nướng với cơm.
+2|mix|Mix the eggs with the sugar.|Trộn trứng với đường.
+2|pour|Pour the milk into the glass.|Rót sữa vào ly.
+2|slice|Would you like a slice of cake?|Bạn muốn một lát bánh không?
+2|raw|Sushi is often made with raw fish.|Sushi thường làm từ cá sống.
+2|fresh|The bread is fresh this morning.|Bánh mì mới ra lò sáng nay còn tươi.
+2|taste|I don't like the taste of beer.|Tôi không thích vị bia.
+2|bite|Take a bite of this apple.|Cắn thử một miếng táo này đi.
+2|swallow|It hurts when I swallow.|Tôi bị đau khi nuốt.
+2|feed|I feed the cat twice a day.|Tôi cho mèo ăn hai lần một ngày.
+2|serve|They serve dinner until ten.|Họ phục vụ bữa tối đến mười giờ.
+2|cafeteria|We have lunch in the school cafeteria.|Chúng tôi ăn trưa ở nhà ăn của trường.
+2|vegetarian|She became a vegetarian last year.|Cô ấy bắt đầu ăn chay từ năm ngoái.
+2|carrot|Rabbits like carrots.|Thỏ thích cà rốt.
+2|garlic|This dish has a lot of garlic.|Món này có nhiều tỏi.
+2|pepper|Add some salt and pepper.|Thêm ít muối và hạt tiêu.
+2|chili|Thai food often has chili in it.|Món Thái thường có ớt.
+2|pea|My son doesn't like peas.|Con trai tôi không thích đậu Hà Lan.
+2|melon|We ate cold melon after lunch.|Chúng tôi ăn dưa lạnh sau bữa trưa.
+2|pear|This pear is not ripe yet.|Quả lê này chưa chín.
+2|olive oil|Put some olive oil on the salad.|Rưới ít dầu ô liu lên món rau trộn.
+2|nut|I can't eat nuts.|Tôi không ăn được các loại hạt.
+2|cola|He drinks too much cola.|Cậu ấy uống quá nhiều nước cola.
+2|soda|A soda with ice, please.|Cho tôi một nước ngọt có ga thêm đá.
+2|lemonade|She made fresh lemonade for us.|Cô ấy pha nước chanh tươi cho chúng tôi.
+2|mineral water|I would like a bottle of mineral water.|Tôi muốn một chai nước khoáng.
+2|soft drink|Soft drinks have a lot of sugar.|Nước ngọt có nhiều đường.
+2|beer|He had a cold beer after work.|Anh ấy uống một cốc bia lạnh sau giờ làm.
+2|wine|This wine comes from France.|Rượu vang này đến từ Pháp.
+2|champagne|They opened a bottle of champagne.|Họ mở một chai sâm panh.
+2|thirsty|Playing football makes me thirsty.|Chơi bóng đá làm tôi khát.
+2|liter|Drink two liters of water a day.|Hãy uống hai lít nước mỗi ngày.
+2|gram|Add two hundred grams of flour.|Thêm hai trăm gam bột mì.
+2|kilogram|The box weighs one kilogram.|Cái hộp nặng một ki-lô-gam.
+2|kilo|I bought a kilo of apples.|Tôi mua một ký táo.
+2|bit|I am a bit tired.|Tôi hơi mệt một chút.
+2|plenty|We have plenty of time.|Chúng ta có nhiều thời gian.
+2|ankle|She hurt her ankle while running.|Cô ấy bị đau mắt cá chân khi chạy.
+2|belly|The baby was lying on his belly.|Em bé đang nằm sấp trên bụng.
+2|blood|There was blood on his shirt.|Có máu trên áo anh ấy.
+2|cheek|She kissed me on the cheek.|Cô ấy hôn lên má tôi.
+2|chest|He felt a pain in his chest.|Ông ấy thấy đau ở ngực.
+2|chin|He has a small beard on his chin.|Anh ấy có chòm râu nhỏ ở cằm.
+2|finger|I cut my finger with a knife.|Tôi bị dao cắt vào ngón tay.
+2|lip|My lips get dry in winter.|Mùa đông môi tôi bị khô.
+2|throat|I have a sore throat.|Tôi bị đau họng.
+2|toe|Someone stepped on my toe.|Ai đó giẫm lên ngón chân tôi.
+2|tear|There were tears in her eyes.|Có nước mắt trong mắt cô ấy.
+2|sweat|Sweat was running down his face.|Mồ hôi chảy xuống mặt anh ấy.
+2|weight|He is trying to lose weight.|Anh ấy đang cố giảm cân.
+2|weigh|How much does the baby weigh?|Em bé nặng bao nhiêu?
+2|overweight|The doctor said I was overweight.|Bác sĩ nói tôi bị thừa cân.
+2|diet|A healthy diet includes a lot of fruit.|Chế độ ăn lành mạnh gồm nhiều trái cây.
+2|ill|She has been ill for a week.|Cô ấy bị ốm một tuần nay.
+2|patient|The nurse is talking to a patient.|Y tá đang nói chuyện với một bệnh nhân.
+2|pill|Take one pill after each meal.|Uống một viên thuốc sau mỗi bữa ăn.
+2|drug|This drug helps people sleep.|Thuốc này giúp người ta ngủ.
+2|medical|He needs medical help quickly.|Anh ấy cần trợ giúp y tế gấp.
+2|clinic|There is a small clinic in the village.|Có một phòng khám nhỏ trong làng.
+2|emergency|Call this number in an emergency.|Gọi số này trong trường hợp khẩn cấp.
+2|accident|He had an accident on his way home.|Anh ấy gặp tai nạn trên đường về nhà.
+2|injure|Two people were injured in the crash.|Hai người bị thương trong vụ va chạm.
+2|burn|Be careful not to burn your hand.|Cẩn thận kẻo bỏng tay.
+2|stomachache|I have a stomachache from eating too much.|Tôi bị đau bụng vì ăn quá nhiều.
+2|toothache|A bad toothache kept me awake.|Cơn đau răng dữ dội làm tôi không ngủ được.
+2|dizzy|I feel dizzy when I stand up.|Tôi thấy chóng mặt khi đứng dậy.
+2|unhealthy|Sitting all day is unhealthy.|Ngồi cả ngày không lành mạnh.
+2|alive|Are your grandparents still alive?|Ông bà bạn còn sống không?
+2|death|His death was a shock to everyone.|Cái chết của ông ấy là cú sốc với mọi người.
+2|handicapped|This toilet is for handicapped people.|Nhà vệ sinh này dành cho người khuyết tật.
+2|wheelchair|She has used a wheelchair since the accident.|Cô ấy phải dùng xe lăn từ sau vụ tai nạn.
+2|suffer|He suffers from headaches.|Anh ấy bị những cơn đau đầu hành hạ.
+2|toothbrush|I need a new toothbrush.|Tôi cần một cái bàn chải đánh răng mới.
+2|weep|She began to weep when she heard the news.|Cô ấy bật khóc khi nghe tin.
+2|anxious|I always feel anxious before exams.|Tôi luôn thấy lo âu trước kỳ thi.
+2|amused|He was amused by the child's question.|Anh ấy thấy buồn cười vì câu hỏi của đứa trẻ.
+2|annoy|That noise really annoys me.|Tiếng ồn đó thật sự làm tôi khó chịu.
+2|awful|The weather was awful last weekend.|Cuối tuần trước thời tiết thật tồi tệ.
+2|calm|Stay calm and call for help.|Hãy bình tĩnh và gọi người giúp.
+2|embarrassing|Forgetting his name was embarrassing.|Quên tên anh ấy thật là ngượng.
+2|envy|I envy people who can sing.|Tôi ghen tị với những người biết hát.
+2|fear|He has a fear of flying.|Anh ấy có nỗi sợ đi máy bay.
+2|frighten|Loud noises frighten the baby.|Tiếng ồn lớn làm em bé hoảng sợ.
+2|grateful|I am grateful for your help.|Tôi biết ơn sự giúp đỡ của bạn.
+2|horror|She watched the fire in horror.|Cô ấy kinh hoàng nhìn đám cháy.
+2|impatient|Don't be so impatient, wait your turn.|Đừng thiếu kiên nhẫn thế, đợi đến lượt mình.
+2|joy|Her children bring her great joy.|Các con mang lại cho cô ấy niềm vui lớn.
+2|mad|My mother was mad at me for being late.|Mẹ tức điên vì tôi về muộn.
+2|mood|He is in a good mood today.|Hôm nay tâm trạng anh ấy tốt.
+2|panic|People began to panic when the lights went out.|Mọi người bắt đầu hoảng loạn khi đèn tắt.
+2|pity|What a pity you can't come!|Tiếc quá, bạn không đến được!
+2|pride|She spoke about her son with pride.|Cô ấy nói về con trai với niềm tự hào.
+2|regret|I regret selling my old guitar.|Tôi hối tiếc vì đã bán cây ghi-ta cũ.
+2|relax|I like to relax with a good book.|Tôi thích thư giãn với một quyển sách hay.
+2|scream|She screamed when she saw the snake.|Cô ấy hét lên khi thấy con rắn.
+2|shock|The price was a shock to us.|Mức giá là một cú sốc với chúng tôi.
+2|shout|You don't need to shout, I can hear you.|Không cần hét đâu, tôi nghe thấy mà.
+2|sleepy|I always feel sleepy after lunch.|Tôi luôn buồn ngủ sau bữa trưa.
+2|stress|Too much stress can make you ill.|Căng thẳng quá mức có thể làm bạn ốm.
+2|uneasy|I felt uneasy walking home alone.|Tôi thấy bồn chồn khi đi bộ về nhà một mình.
+2|unhappy|She was unhappy in her old job.|Cô ấy không vui ở công việc cũ.
+2|upset|He was upset about losing the game.|Anh ấy buồn bực vì thua trận.
+2|wonder|I wonder where she is now.|Tôi tự hỏi giờ cô ấy ở đâu.
+2|cheer|The fans cheered for their team.|Người hâm mộ reo hò cổ vũ đội mình.
+2|emotion|He tried to hide his emotions.|Anh ấy cố giấu cảm xúc.
+2|sense|Dogs have a good sense of smell.|Chó có khứu giác nhạy.
+2|admire|I admire people who help others.|Tôi ngưỡng mộ những người giúp đỡ người khác.
+2|respect|We should respect other cultures.|Chúng ta nên tôn trọng các nền văn hóa khác.
+2|curious|Children are curious about everything.|Trẻ con tò mò về mọi thứ.
+2|dishonest|It is dishonest to copy in an exam.|Chép bài trong kỳ thi là không trung thực.
+2|energetic|She is young and energetic.|Cô ấy trẻ và năng động.
+2|frank|To be frank, I don't like the plan.|Thẳng thắn mà nói, tôi không thích kế hoạch này.
+2|gentle|He is very gentle with the baby.|Anh ấy rất dịu dàng với em bé.
+2|greedy|Don't be greedy, leave some for me.|Đừng tham lam, để phần cho tôi với.
+2|honest|Please give me an honest answer.|Hãy cho tôi một câu trả lời trung thực.
+2|independent|She is independent and lives alone.|Cô ấy độc lập và sống một mình.
+2|intelligent|Dolphins are intelligent animals.|Cá heo là loài vật thông minh.
+2|intelligence|He is a man of great intelligence.|Ông ấy là người có trí thông minh tuyệt vời.
+2|wise|My grandfather was a wise man.|Ông tôi là người khôn ngoan.
+2|wisdom|People come to her for her wisdom.|Mọi người tìm đến bà vì sự khôn ngoan của bà.
+2|playful|The kitten is very playful.|Chú mèo con rất tinh nghịch.
+2|silly|I made a silly mistake.|Tôi mắc một lỗi ngớ ngẩn.
+2|violent|The film is too violent for children.|Bộ phim quá bạo lực với trẻ em.
+2|responsible|You are responsible for your own work.|Bạn có trách nhiệm với công việc của mình.
+2|reliable|I need a reliable car.|Tôi cần một chiếc xe đáng tin cậy.
+2|helpful|The staff here are very helpful.|Nhân viên ở đây rất hay giúp đỡ.
+2|personality|She has a warm personality.|Cô ấy có tính cách ấm áp.
+2|character|Who is the main character in the story?|Nhân vật chính trong truyện là ai?
+2|manner|He spoke in a friendly manner.|Anh ấy nói chuyện với cách cư xử thân thiện.
+2|attitude|She has a positive attitude to work.|Cô ấy có thái độ tích cực với công việc.
+2|ambition|His ambition is to open a restaurant.|Tham vọng của anh ấy là mở một nhà hàng.
+2|talent|She has a talent for drawing.|Cô ấy có tài vẽ.
+2|ability|He has the ability to learn quickly.|Cậu ấy có khả năng học nhanh.
+2|strength|I don't have the strength to move this table.|Tôi không đủ sức dời cái bàn này.
+2|courage|It takes courage to say sorry.|Cần lòng can đảm để nói lời xin lỗi.
+2|hero|The firefighter became a local hero.|Người lính cứu hỏa trở thành người hùng của vùng.
+2|fool|Only a fool would believe that story.|Chỉ kẻ ngốc mới tin chuyện đó.
+2|genius|Einstein was a genius.|Einstein là một thiên tài.
+2|brilliant|She had a brilliant idea.|Cô ấy có một ý tưởng xuất chúng.
+2|creature|Strange creatures live deep in the sea.|Những sinh vật lạ sống sâu dưới biển.
+2|bug|There is a bug on your shoulder.|Có một con bọ trên vai bạn.
+2|chimpanzee|The chimpanzee used a stick to get food.|Con tinh tinh dùng que để lấy thức ăn.
+2|dinosaur|My son knows the name of every dinosaur.|Con trai tôi biết tên mọi loài khủng long.
+2|camel|We rode camels in the desert.|Chúng tôi cưỡi lạc đà trong sa mạc.
+2|dolphin|A dolphin swam next to our boat.|Một con cá heo bơi cạnh thuyền chúng tôi.
+2|goat|The goat ate my hat.|Con dê ăn mất mũ của tôi.
+2|hen|The hen laid two eggs today.|Hôm nay con gà mái đẻ hai quả trứng.
+2|feather|I found a blue feather on the ground.|Tôi tìm thấy một chiếc lông vũ xanh dưới đất.
+2|tail|The dog moved its tail happily.|Con chó vui vẻ vẫy đuôi.
+2|wild|These horses are wild.|Những con ngựa này là ngựa hoang.
+2|bush|The rabbit ran behind a bush.|Con thỏ chạy ra sau bụi cây.
+2|oak|There is an old oak in front of the house.|Có một cây sồi già trước nhà.
+2|pine|The hill is covered with pine trees.|Ngọn đồi phủ đầy cây thông.
+2|root|The roots of this tree are very deep.|Rễ của cái cây này rất sâu.
+2|seed|Plant the seeds in spring.|Hãy gieo hạt vào mùa xuân.
+2|shell|She picked up shells on the beach.|Cô ấy nhặt vỏ sò trên bãi biển.
+2|sunflower|Sunflowers turn toward the sun.|Hoa hướng dương quay về phía mặt trời.
+2|robin|A robin comes to our garden every winter.|Mùa đông nào cũng có một con chim cổ đỏ đến vườn.
+2|flea|Our dog has fleas.|Con chó nhà tôi có bọ chét.
+2|chirp|Birds chirp outside my window every morning.|Sáng nào chim cũng kêu chiêm chiếp ngoài cửa sổ.
+2|hunt|Lions hunt at night.|Sư tử săn mồi vào ban đêm.
+2|endangered|The panda was once an endangered animal.|Gấu trúc từng là loài có nguy cơ tuyệt chủng.
+2|species|There are many species of birds here.|Ở đây có nhiều loài chim.
+2|harvest|The farmers harvest rice in October.|Nông dân thu hoạch lúa vào tháng Mười.
+2|crop|Heavy rain destroyed the crops.|Mưa lớn phá hỏng mùa màng.
+2|nature|I love walking in nature.|Tôi thích đi dạo giữa thiên nhiên.
+2|natural|This drink has only natural colours.|Đồ uống này chỉ có màu tự nhiên.
+2|degree|It is thirty-five degrees today.|Hôm nay ba mươi lăm độ.
+2|climate|Vietnam has a hot climate.|Việt Nam có khí hậu nóng.
+2|breeze|A cool breeze came from the sea.|Một làn gió nhẹ mát rượi thổi từ biển vào.
+2|storm|The storm lasted all night.|Cơn bão kéo dài cả đêm.
+2|thunderstorm|We stayed inside during the thunderstorm.|Chúng tôi ở trong nhà suốt cơn giông bão.
+2|thunder|The dog is afraid of thunder.|Con chó sợ sấm.
+2|fog|The fog was so thick that we stopped driving.|Sương mù dày đến mức chúng tôi phải dừng xe.
+2|heat|I can't sleep in this heat.|Tôi không ngủ được trong cái nóng này.
+2|freeze|Water freezes at zero degrees.|Nước đóng băng ở không độ.
+2|flood|The flood damaged many houses.|Trận lũ làm hư hại nhiều ngôi nhà.
+2|earthquake|The earthquake shook the whole city.|Trận động đất làm rung chuyển cả thành phố.
+2|disaster|The fire was a disaster for the village.|Đám cháy là một thảm họa với ngôi làng.
+2|sunlight|Plants need sunlight to grow.|Cây cần ánh mặt trời để lớn.
+2|ray|A ray of light came through the window.|Một tia sáng chiếu qua cửa sổ.
+2|shadow|The tree makes a long shadow in the evening.|Cái cây đổ bóng dài vào buổi chiều tối.
+2|shine|The sun is shining today.|Hôm nay mặt trời tỏa nắng.
+2|sunset|We watched the sunset from the beach.|Chúng tôi ngắm hoàng hôn từ bãi biển.
+2|dust|There is dust on the shelf.|Có bụi trên kệ.
+2|sand|The children are playing in the sand.|Bọn trẻ đang nghịch cát.
+2|sandy|The island has long sandy beaches.|Hòn đảo có những bãi cát dài.
+2|rock|He sat on a rock by the river.|Anh ấy ngồi trên một tảng đá bên sông.
+2|earth|The earth moves around the sun.|Trái đất quay quanh mặt trời.
+2|planet|Mars is a red planet.|Sao Hỏa là một hành tinh đỏ.
+2|space|I would love to travel into space.|Tôi rất muốn bay vào vũ trụ.
+2|spaceship|The spaceship landed on the moon.|Tàu vũ trụ đáp xuống mặt trăng.
+2|coast|We drove along the coast.|Chúng tôi lái xe dọc bờ biển.
+2|seaside|They spent a week at the seaside.|Họ nghỉ một tuần ở vùng ven biển.
+2|shore|The boat is close to the shore.|Con thuyền ở gần bờ.
+2|bay|Ha Long Bay is beautiful in autumn.|Vịnh Hạ Long đẹp vào mùa thu.
+2|wave|The waves are very high today.|Hôm nay sóng rất cao.
+2|ocean|The Pacific is the largest ocean.|Thái Bình Dương là đại dương lớn nhất.
+2|underwater|She took some underwater photos.|Cô ấy chụp vài tấm ảnh dưới nước.
+2|valley|A river runs through the valley.|Một con sông chảy qua thung lũng.
+2|desert|It almost never rains in the desert.|Sa mạc gần như không bao giờ có mưa.
+2|forest|We got lost in the forest.|Chúng tôi bị lạc trong rừng.
+2|jungle|Many kinds of monkeys live in the jungle.|Nhiều loài khỉ sống trong rừng rậm.
+2|dam|They built a dam across the river.|Họ xây một con đập ngang sông.
+2|waterfall|The waterfall is fifty metres high.|Thác nước cao năm mươi mét.
+2|land|This land is good for growing rice.|Đất này trồng lúa tốt.
+2|landscape|The landscape here is green and quiet.|Phong cảnh ở đây xanh tươi và yên tĩnh.
+2|scenery|We stopped to enjoy the scenery.|Chúng tôi dừng lại ngắm cảnh vật.
+2|view|Our room has a view of the mountains.|Phòng chúng tôi có quang cảnh nhìn ra núi.
+2|zone|This is a no-parking zone.|Đây là khu vực cấm đỗ xe.
+2|north|Sapa is in the north of Vietnam.|Sa Pa ở phía bắc Việt Nam.
+2|south|Birds fly south in winter.|Chim bay về phía nam vào mùa đông.
+2|east|The sun rises in the east.|Mặt trời mọc ở phía đông.
+2|west|The wind is coming from the west.|Gió thổi từ phía tây.
+2|direction|We are going in the wrong direction.|Chúng ta đang đi sai hướng.
+2|continent|Asia is the largest continent.|Châu Á là lục địa lớn nhất.
+2|country|I have visited ten countries.|Tôi đã đến thăm mười đất nước.
+2|nation|The whole nation watched the match.|Cả quốc gia cùng xem trận đấu.
+2|national|Today is a national holiday.|Hôm nay là ngày lễ quốc gia.
+2|international|He works for an international company.|Anh ấy làm cho một công ty quốc tế.
+2|worldwide|The song was a worldwide success.|Bài hát thành công trên toàn thế giới.
+2|border|We crossed the border at night.|Chúng tôi qua biên giới vào ban đêm.
+2|capital|Tokyo is the capital of Japan.|Tokyo là thủ đô của Nhật Bản.
+2|area|There are no shops in this area.|Khu vực này không có cửa hàng nào.
+2|region|This region is known for its coffee.|Vùng này nổi tiếng về cà phê.
+2|village|About two hundred people live in the village.|Khoảng hai trăm người sống trong làng.
+2|population|What is the population of your country?|Dân số nước bạn là bao nhiêu?
+2|pacific|Japan is in the Pacific Ocean.|Nhật Bản nằm trên Thái Bình Dương.
+2|kingdom|The king gave half of his kingdom to his son.|Nhà vua trao nửa vương quốc cho con trai.
+2|native|Her native language is Spanish.|Tiếng mẹ đẻ của cô ấy là tiếng Tây Ban Nha.
+2|local|We ate at a local restaurant.|Chúng tôi ăn ở một nhà hàng địa phương.
+2|distance|The distance between the two towns is short.|Khoảng cách giữa hai thị trấn ngắn.
+2|kilometer|My school is one kilometer from my house.|Trường cách nhà tôi một ki-lô-mét.
+2|meter|The pool is fifty meters long.|Bể bơi dài năm mươi mét.
+2|centimeter|This pencil is ten centimeters long.|Cây bút chì này dài mười xen-ti-mét.
+2|inch|The screen is thirteen inches wide.|Màn hình rộng mười ba in-sơ.
+2|square|There is a market in the main square.|Có một khu chợ ở quảng trường chính.
+2|round|We bought a round table.|Chúng tôi mua một cái bàn tròn.
+2|narrow|The street is too narrow for cars.|Con phố quá hẹp cho xe hơi.
+2|direct|Is there a direct train to Hue?|Có tàu chạy thẳng đến Huế không?
+2|opposite|The bank is opposite the post office.|Ngân hàng đối diện bưu điện.
+2|remote|They live in a remote village.|Họ sống ở một ngôi làng xa xôi.
+2|edge|Don't stand near the edge.|Đừng đứng gần mép.
+2|crowd|I lost my friend in the crowd.|Tôi lạc bạn mình trong đám đông.
+2|path|This path goes to the lake.|Lối đi này dẫn ra hồ.
+2|route|What is the best route to the airport?|Tuyến đường nào đến sân bay tốt nhất?
+2|transport|Public transport here is cheap.|Phương tiện vận tải công cộng ở đây rẻ.
+2|vehicle|No vehicles can enter this street.|Không phương tiện nào được vào phố này.
+2|ambulance|Call an ambulance!|Gọi xe cứu thương đi!
+2|tram|You can take a tram to the city center.|Bạn có thể đi tàu điện vào trung tâm.
+2|cab|It was late, so we took a cab.|Trời đã khuya nên chúng tôi đi taxi.
+2|motorbike|Many people in Hanoi ride motorbikes.|Nhiều người Hà Nội đi xe máy.
+2|ferry|The ferry leaves every thirty minutes.|Cứ ba mươi phút có một chuyến phà.
+2|flight|Our flight was two hours late.|Chuyến bay của chúng tôi trễ hai tiếng.
+2|platform|The train leaves from platform four.|Tàu khởi hành từ sân ga số bốn.
+2|bus stop|There is a bus stop in front of my house.|Có một trạm xe buýt trước nhà tôi.
+2|bus station|I will meet you at the bus station.|Tôi sẽ gặp bạn ở bến xe buýt.
+2|car park|The car park is full.|Bãi đỗ xe đã kín chỗ.
+2|petrol station|Is there a petrol station near here?|Gần đây có trạm xăng nào không?
+2|traffic light|Turn left at the traffic light.|Rẽ trái ở chỗ đèn giao thông.
+2|highway|The highway is closed because of snow.|Quốc lộ bị đóng vì tuyết.
+2|motorway|He was driving too fast on the motorway.|Anh ấy lái quá nhanh trên đường cao tốc.
+2|roundabout|Take the second exit at the roundabout.|Đến vòng xoay, đi ra ở lối thứ hai.
+2|lane|This lane is for buses only.|Làn đường này chỉ dành cho xe buýt.
+2|aisle|I would like an aisle seat, please.|Tôi muốn ghế cạnh lối đi.
+2|track|The runners are on the track.|Các vận động viên đang ở trên đường đua.
+2|brake|The brakes on my bike don't work.|Phanh xe đạp của tôi không ăn.
+2|engine|The car has a small engine.|Chiếc xe có động cơ nhỏ.
+2|tire|We had a flat tire on the way.|Trên đường đi chúng tôi bị xịt lốp.
+2|license|You need a license to fish here.|Bạn cần giấy phép để câu cá ở đây.
+2|driver's license|He got his driver's license last week.|Tuần trước cậu ấy lấy được bằng lái xe.
+2|cycling|Cycling is good exercise.|Đạp xe là bài tập tốt.
+2|speed|The speed limit is fifty here.|Giới hạn tốc độ ở đây là năm mươi.
+2|delay|There is a delay of twenty minutes.|Có sự chậm trễ hai mươi phút.
+2|crash|Nobody was hurt in the car crash.|Không ai bị thương trong vụ đâm xe.
+2|cross|Look both ways before you cross the road.|Nhìn hai phía trước khi băng qua đường.
+2|reach|We reached the hotel at midnight.|Chúng tôi đến khách sạn lúc nửa đêm.
+2|pass|I hope I pass the exam.|Tôi hy vọng thi đỗ.
+2|escalator|Take the escalator to the third floor.|Đi thang cuốn lên tầng ba.
+2|elevator|The elevator is out of order.|Thang máy bị hỏng.
+2|tour|We went on a tour of the old city.|Chúng tôi đi tham quan khu phố cổ.
+2|tourist|Thousands of tourists visit the island.|Hàng nghìn khách du lịch đến hòn đảo.
+2|tourism|Tourism brings money to the town.|Ngành du lịch mang lại tiền cho thị trấn.
+2|traveler|The hotel is popular with young travelers.|Khách sạn được những người trẻ đi du lịch ưa thích.
+2|visitor|The museum has a million visitors a year.|Bảo tàng có một triệu khách tham quan mỗi năm.
+2|journey|The journey took nine hours.|Hành trình mất chín tiếng.
+2|adventure|Going into the jungle was a big adventure.|Đi vào rừng rậm là một cuộc phiêu lưu lớn.
+2|cruise|My parents went on a cruise last summer.|Hè năm ngoái bố mẹ tôi đi du thuyền.
+2|hike|We hiked to the top of the mountain.|Chúng tôi đi bộ lên đỉnh núi.
+2|hitchhike|They hitchhiked from Paris to Rome.|Họ đi nhờ xe từ Paris đến Rome.
+2|sightseeing|We spent the day sightseeing.|Chúng tôi dành cả ngày đi ngắm cảnh.
+2|guidebook|The guidebook has good maps.|Sách hướng dẫn du lịch có bản đồ tốt.
+2|luggage|Is this your luggage?|Đây có phải hành lý của bạn không?
+2|tent|We slept in a tent by the lake.|Chúng tôi ngủ trong lều bên hồ.
+2|sailing|They go sailing every summer.|Họ đi thuyền buồm mỗi mùa hè.
+2|explore|I want to explore the old part of the city.|Tôi muốn khám phá khu cổ của thành phố.
+2|discover|We discovered a lovely little cafe.|Chúng tôi phát hiện một quán cà phê nhỏ dễ thương.
+2|guard|A guard stands at the gate all day.|Một bảo vệ đứng ở cổng cả ngày.
+2|reservation|I have a reservation for two nights.|Tôi đã đặt chỗ cho hai đêm.
+2|reception|Please leave your key at reception.|Vui lòng gửi chìa khóa ở quầy lễ tân.
+2|arrival|The arrival time is six in the morning.|Giờ đến nơi là sáu giờ sáng.
+2|departure|Check the departure time of your flight.|Kiểm tra giờ khởi hành chuyến bay của bạn.
+2|castle|The castle is eight hundred years old.|Tòa lâu đài đã tám trăm năm tuổi.
+2|statue|There is a statue of a horse in the park.|Có một bức tượng ngựa trong công viên.
+2|gallery|The gallery shows modern paintings.|Phòng tranh trưng bày tranh hiện đại.
+2|exhibition|We went to an exhibition of old cars.|Chúng tôi đi xem triển lãm xe cổ.
+2|mosque|Take off your shoes before entering the mosque.|Hãy cởi giày trước khi vào nhà thờ Hồi giáo.
+2|theme|The theme of the party is the sea.|Chủ đề của bữa tiệc là biển.
+2|stadium|The stadium holds forty thousand people.|Sân vận động chứa được bốn mươi nghìn người.
+2|sports center|I swim at the sports center.|Tôi bơi ở trung tâm thể thao.
+2|playground|The kids are in the playground.|Bọn trẻ đang ở sân chơi.
+2|campus|There is a library on campus.|Trong khuôn viên trường có thư viện.
+2|entrance|I will wait for you at the entrance.|Tôi sẽ đợi bạn ở lối vào.
+2|exit|Where is the nearest exit?|Lối ra gần nhất ở đâu?
+2|souvenir|I bought a small souvenir for my mother.|Tôi mua một món quà lưu niệm nhỏ cho mẹ.
+2|pilgrim|Many pilgrims visit this temple in spring.|Nhiều người hành hương đến ngôi đền này vào mùa xuân.
+2|fascinating|Her stories about Africa are fascinating.|Chuyện cô ấy kể về châu Phi thật cuốn hút.
+2|high school|My sister is in high school.|Em gái tôi đang học trung học.
+2|semester|The new semester starts on Monday.|Học kỳ mới bắt đầu vào thứ Hai.
+2|schoolwork|He has a lot of schoolwork this week.|Tuần này cậu ấy có nhiều bài vở.
+2|schoolchild|Every schoolchild knows this song.|Học sinh nhỏ nào cũng biết bài hát này.
+2|educational|This is an educational game for kids.|Đây là trò chơi mang tính giáo dục cho trẻ.
+2|knowledge|He has a good knowledge of history.|Anh ấy có kiến thức tốt về lịch sử.
+2|learner|She is a quick learner.|Cô ấy là người học nhanh.
+2|beginner|This book is for beginners.|Quyển sách này dành cho người mới bắt đầu.
+2|advanced|I am in the advanced class.|Tôi học lớp nâng cao.
+2|graduate|She will graduate in June.|Cô ấy sẽ tốt nghiệp vào tháng Sáu.
+2|exam|I have three exams this week.|Tuần này tôi có ba kỳ thi.
+2|quiz|We have a short quiz every Friday.|Thứ Sáu nào chúng tôi cũng có bài kiểm tra ngắn.
+2|score|What was your score on the test?|Bạn được bao nhiêu điểm bài kiểm tra?
+2|essay|I wrote an essay about my hometown.|Tôi viết một bài luận về quê mình.
+2|textbook|Open your textbook at page twenty.|Mở sách giáo khoa trang hai mươi.
+2|text|Read the text and answer the questions.|Đọc văn bản và trả lời câu hỏi.
+2|blackboard|The teacher wrote the date on the blackboard.|Cô giáo viết ngày tháng lên bảng đen.
+2|timetable|Check the timetable for your next class.|Xem thời khóa biểu để biết tiết học tiếp theo.
+2|unit|We are studying unit five this week.|Tuần này chúng tôi học bài năm.
+2|chapter|I have read three chapters of the book.|Tôi đã đọc ba chương của quyển sách.
+2|passage|Read the passage twice.|Đọc đoạn văn hai lần.
+2|column|Write the numbers in the first column.|Viết các con số vào cột đầu tiên.
+2|gap|Fill in the gaps with the correct words.|Điền từ đúng vào chỗ trống.
+2|error|There is an error on this page.|Có một lỗi ở trang này.
+2|mistake|Everyone makes mistakes.|Ai cũng mắc sai lầm.
+2|translate|Can you translate this letter for me?|Bạn dịch lá thư này cho tôi được không?
+2|research|She is doing research on sleep.|Cô ấy đang nghiên cứu về giấc ngủ.
+2|experiment|We did an experiment with water and salt.|Chúng tôi làm thí nghiệm với nước và muối.
+2|explanation|He gave a clear explanation.|Anh ấy đưa ra lời giải thích rõ ràng.
+2|instruction|Read the instructions before you start.|Đọc hướng dẫn trước khi bắt đầu.
+2|method|This is a new method of teaching.|Đây là một phương pháp dạy mới.
+2|scientific|They made an important scientific discovery.|Họ có một khám phá khoa học quan trọng.
+2|chemical|Be careful with these chemicals.|Cẩn thận với các hóa chất này.
+2|physical|Physical exercise helps you sleep.|Tập thể chất giúp bạn ngủ ngon.
+2|atom|An atom is too small to see.|Nguyên tử quá nhỏ để nhìn thấy.
+2|arts|The city spends a lot on the arts.|Thành phố chi nhiều cho nghệ thuật.
+2|classic|This film is a classic.|Bộ phim này là một tác phẩm kinh điển.
+2|brainstorm|Let's brainstorm some ideas for the party.|Cùng động não tìm ý tưởng cho bữa tiệc nào.
+2|gather|People gathered in front of the station.|Mọi người tập hợp trước nhà ga.
+2|vocabulary|Reading helps you build your vocabulary.|Đọc sách giúp bạn tăng vốn từ vựng.
+2|pronounce|How do you pronounce this word?|Từ này phát âm thế nào?
+2|noun|The word "table" is a noun.|Từ "table" là danh từ.
+2|verb|Every English sentence needs a verb.|Câu tiếng Anh nào cũng cần động từ.
+2|adjective|The word "happy" is an adjective.|Từ "happy" là tính từ.
+2|plural|The plural of "child" is "children".|Số nhiều của "child" là "children".
+2|singular|Is this noun singular or plural?|Danh từ này là số ít hay số nhiều?
+2|comparative|"Bigger" is the comparative of "big".|"Bigger" là dạng so sánh hơn của "big".
+2|superlative|"Best" is the superlative of "good".|"Best" là dạng so sánh nhất của "good".
+2|capital letter|Start your name with a capital letter.|Hãy viết chữ hoa ở đầu tên bạn.
+2|punctuation|Check your spelling and punctuation.|Kiểm tra chính tả và dấu câu của bạn.
+2|expression|I learned a new expression today.|Hôm nay tôi học được một cách diễn đạt mới.
+2|meaning|What is the meaning of this word?|Ý nghĩa của từ này là gì?
+2|script|The actors are reading the script.|Các diễn viên đang đọc kịch bản.
+2|speaker|She is a good public speaker.|Cô ấy là người nói trước đám đông giỏi.
+2|tone|I didn't like his tone of voice.|Tôi không thích giọng điệu của anh ta.
+2|spelling|My spelling is not very good.|Chính tả của tôi không tốt lắm.
+2|badminton|We play badminton in the yard.|Chúng tôi chơi cầu lông ngoài sân.
+2|table tennis|He is very good at table tennis.|Anh ấy chơi bóng bàn rất giỏi.
+2|hockey|Hockey is a popular sport in Canada.|Khúc côn cầu là môn thể thao phổ biến ở Canada.
+2|cricket|Cricket is a big sport in India.|Cricket là môn thể thao lớn ở Ấn Độ.
+2|rugby|Rugby players are usually very strong.|Cầu thủ bóng bầu dục thường rất khỏe.
+2|golf|My boss plays golf at weekends.|Sếp tôi chơi gôn vào cuối tuần.
+2|ski|I learned to ski in Switzerland.|Tôi học trượt tuyết ở Thụy Sĩ.
+2|skate|The children skate on the frozen lake.|Bọn trẻ trượt băng trên mặt hồ đóng băng.
+2|skateboarding|Skateboarding is harder than it looks.|Trượt ván khó hơn bạn nghĩ.
+2|snowboarding|We went snowboarding last winter.|Mùa đông trước chúng tôi đi trượt ván tuyết.
+2|chess|My grandfather taught me to play chess.|Ông dạy tôi chơi cờ vua.
+2|board game|We play board games on rainy days.|Chúng tôi chơi trò chơi trên bàn vào ngày mưa.
+2|video game|He plays video games for hours.|Cậu ấy chơi trò chơi điện tử hàng giờ.
+2|puzzle|This puzzle has five hundred pieces.|Bộ ghép hình này có năm trăm mảnh.
+2|racket|I need a new tennis racket.|Tôi cần một cây vợt tennis mới.
+2|net|The ball went over the net.|Quả bóng bay qua lưới.
+2|championship|They won the national championship.|Họ thắng giải vô địch quốc gia.
+2|champion|She is the new world champion.|Cô ấy là nhà vô địch thế giới mới.
+2|competitor|He beat all the other competitors.|Anh ấy đánh bại mọi đối thủ khác.
+2|challenge|Learning Chinese is a real challenge.|Học tiếng Trung là một thử thách thật sự.
+2|final|Our team is in the final.|Đội chúng tôi vào trận chung kết.
+2|winner|The winner gets a free holiday.|Người thắng được một kỳ nghỉ miễn phí.
+2|prize|She won first prize.|Cô ấy giành giải nhất.
+2|medal|He won a gold medal in swimming.|Anh ấy giành huy chương vàng môn bơi.
+2|award|The film won an award for best music.|Bộ phim giành giải thưởng âm nhạc hay nhất.
+2|fighter|She is a strong fighter in the ring.|Cô ấy là một võ sĩ mạnh trên võ đài.
+2|attack|The dog attacked a sheep.|Con chó tấn công một con cừu.
+2|defend|You must learn to defend yourself.|Bạn phải học cách tự vệ.
+2|strike|The workers are on strike.|Công nhân đang đình công.
+2|roll|The ball rolled under the car.|Quả bóng lăn xuống gầm xe.
+2|float|Wood floats on water.|Gỗ nổi trên mặt nước.
+2|bend|Bend your knees when you lift a box.|Hãy gập đầu gối khi nhấc thùng.
+2|shoot|He learned to shoot in the army.|Anh ấy học bắn súng trong quân đội.
+2|beat|They beat us three goals to one.|Họ đánh bại chúng tôi ba một.
+2|leisure|I read in my leisure time.|Tôi đọc sách vào thời gian rảnh.
+2|amusement|We watched the monkeys with amusement.|Chúng tôi thích thú xem lũ khỉ.
+2|film|I saw a good film last night.|Tối qua tôi xem một bộ phim hay.
+2|scene|The last scene made me cry.|Cảnh cuối làm tôi khóc.
+2|performance|It was a wonderful performance.|Đó là một màn trình diễn tuyệt vời.
+2|perform|The band will perform on Saturday.|Ban nhạc sẽ biểu diễn vào thứ Bảy.
+2|entertainment|There is live entertainment every evening.|Tối nào cũng có chương trình giải trí trực tiếp.
+2|comic|My brother collects comics.|Anh trai tôi sưu tập truyện tranh.
+2|comedy|I prefer comedy to horror films.|Tôi thích hài kịch hơn phim kinh dị.
+2|fiction|She writes fiction for children.|Cô ấy viết truyện hư cấu cho trẻ em.
+2|novel|This novel is three hundred pages long.|Quyển tiểu thuyết này dài ba trăm trang.
+2|episode|I missed the last episode.|Tôi bỏ lỡ tập phim cuối.
+2|mystery|His age is a mystery.|Tuổi của ông ấy là một điều bí ẩn.
+2|magic|Do you believe in magic?|Bạn có tin vào phép thuật không?
+2|instrument|Can you play a musical instrument?|Bạn có chơi được nhạc cụ nào không?
+2|rap|My son listens to rap all day.|Con trai tôi nghe nhạc rap cả ngày.
+2|hip hop|She teaches hip hop dance.|Cô ấy dạy nhảy hip hop.
+2|classical music|Classical music helps me relax.|Nhạc cổ điển giúp tôi thư giãn.
+2|symphony|He wrote his first symphony at eight.|Ông ấy viết bản giao hưởng đầu tiên lúc tám tuổi.
+2|harmony|The two families live in harmony.|Hai gia đình sống hòa thuận.
+2|rhythm|I love the rhythm of this song.|Tôi thích nhịp điệu của bài hát này.
+2|tune|I know the tune but not the words.|Tôi biết giai điệu nhưng không thuộc lời.
+2|lyric|She wrote the lyrics to this song.|Cô ấy viết lời cho bài hát này.
+2|musical|We saw a musical in London.|Chúng tôi xem một vở nhạc kịch ở London.
+2|disco|They danced at the disco until two.|Họ nhảy ở sàn disco đến hai giờ.
+2|portrait|There is a portrait of the queen on the wall.|Có bức chân dung nữ hoàng trên tường.
+2|photograph|He took a photograph of the bridge.|Anh ấy chụp một bức ảnh cây cầu.
+2|photography|Photography is her hobby.|Nhiếp ảnh là sở thích của cô ấy.
+2|creativity|This job needs a lot of creativity.|Công việc này cần nhiều sáng tạo.
+2|imagination|Children have a great imagination.|Trẻ con có trí tưởng tượng phong phú.
+2|inspiration|Nature is the inspiration for his paintings.|Thiên nhiên là nguồn cảm hứng cho tranh của ông ấy.
+2|masterpiece|This painting is a masterpiece.|Bức tranh này là một kiệt tác.
+2|publish|They will publish her book in May.|Họ sẽ xuất bản sách của cô ấy vào tháng Năm.
+2|diary|I write in my diary every night.|Tối nào tôi cũng viết nhật ký.
+2|poetry|He reads poetry before bed.|Anh ấy đọc thơ trước khi ngủ.
+2|electric|She bought an electric car.|Cô ấy mua một chiếc xe điện.
+2|digital camera|My digital camera fits in my pocket.|Máy ảnh số của tôi bỏ vừa túi áo.
+2|software|This software helps you edit photos.|Phần mềm này giúp bạn chỉnh ảnh.
+2|download|You can download the app for free.|Bạn có thể tải ứng dụng miễn phí.
+2|click|Click here to open the file.|Nhấp chuột vào đây để mở tập tin.
+2|online|I bought this bag online.|Tôi mua cái túi này trên mạng.
+2|web|I found the answer on the web.|Tôi tìm thấy câu trả lời trên mạng.
+2|web page|This web page is very slow.|Trang web này rất chậm.
+2|chat|I chat with my friends every evening.|Tối nào tôi cũng trò chuyện với bạn bè.
+2|text message|He sent me a text message.|Anh ấy gửi cho tôi một tin nhắn.
+2|PC|I play games on my PC.|Tôi chơi trò chơi trên máy tính cá nhân.
+2|IT|She works in IT.|Cô ấy làm trong ngành công nghệ thông tin.
+2|cassette|My father still has his old cassettes.|Bố tôi vẫn giữ những cuộn băng cát-xét cũ.
+2|MP3 player|I used to run with an MP3 player.|Trước đây tôi thường chạy bộ với máy nghe nhạc MP3.
+2|headphone|Put on your headphones, please.|Vui lòng đeo tai nghe vào.
+2|system|The school has a new computer system.|Trường có hệ thống máy tính mới.
+2|automatic|The doors are automatic.|Các cửa này là cửa tự động.
+2|artificial|These are artificial flowers.|Đây là hoa nhân tạo.
+2|invent|Who invented the telephone?|Ai phát minh ra điện thoại?
+2|invention|The wheel was a great invention.|Bánh xe là một phát minh vĩ đại.
+2|powerful|This is a very powerful computer.|Đây là một máy tính rất mạnh.
+2|power|The storm cut off the power.|Cơn bão làm mất điện.
+2|audio|The audio on this video is bad.|Âm thanh của video này tệ.
+2|visual|The film has great visual effects.|Bộ phim có hiệu ứng hình ảnh tuyệt vời.
+2|develop|They are developing a new medicine.|Họ đang phát triển một loại thuốc mới.
+2|clone|Scientists cloned a sheep in 1996.|Các nhà khoa học đã nhân bản một con cừu năm 1996.
+2|connect|Connect the printer to your computer.|Kết nối máy in với máy tính của bạn.
+2|communication|Good communication is important at work.|Giao tiếp tốt rất quan trọng trong công việc.
+2|media|The media wrote a lot about the wedding.|Truyền thông viết nhiều về đám cưới đó.
+2|police|The police are looking for the driver.|Cảnh sát đang tìm người lái xe.
+2|police station|He went to the police station to ask for help.|Anh ấy đến đồn cảnh sát nhờ giúp.
+2|thief|The thief ran out of the shop.|Tên trộm chạy ra khỏi cửa hàng.
+2|rob|Two men robbed the bank yesterday.|Hai người đàn ông cướp ngân hàng hôm qua.
+2|robbery|There was a robbery on our street.|Có một vụ cướp trên phố nhà tôi.
+2|murder|The book is about a murder on a train.|Quyển sách kể về một vụ giết người trên tàu.
+2|gun|The police officer has a gun.|Viên cảnh sát có súng.
+2|illegal|It is illegal to drive without a license.|Lái xe không có bằng là bất hợp pháp.
+2|law|Everyone must follow the law.|Mọi người phải tuân theo luật.
+2|court|He has to go to court next week.|Tuần sau anh ấy phải ra tòa.
+2|arrest|The police arrested three men.|Cảnh sát bắt giữ ba người đàn ông.
+2|prison|He spent five years in prison.|Ông ấy ngồi tù năm năm.
+2|victim|The victim could not see the man's face.|Nạn nhân không thấy được mặt người đàn ông.
+2|evidence|There is no evidence that he did it.|Không có bằng chứng là anh ta làm việc đó.
+2|witness|A witness saw the accident.|Một nhân chứng đã thấy vụ tai nạn.
+2|terrorist|The police stopped a terrorist attack.|Cảnh sát chặn được một vụ tấn công khủng bố.
+2|trap|The mouse was caught in a trap.|Con chuột bị mắc bẫy.
+2|danger|The animals are in danger.|Những con vật đang gặp nguy hiểm.
+2|harm|The dog won't harm you.|Con chó sẽ không làm hại bạn đâu.
+2|harmful|Too much sun is harmful to your skin.|Nắng quá nhiều có hại cho da.
+2|destroy|The fire destroyed the whole building.|Đám cháy phá hủy cả tòa nhà.
+2|military|He joined the military at eighteen.|Anh ấy vào quân đội năm mười tám tuổi.
+2|invade|The army invaded the small country.|Đội quân xâm lược đất nước nhỏ bé đó.
+2|force|You can't force him to eat.|Bạn không thể ép cậu bé ăn.
+2|bomb|They found an old bomb under the road.|Họ tìm thấy một quả bom cũ dưới đường.
+2|escape|The bird escaped from its cage.|Con chim trốn thoát khỏi lồng.
+2|protect|Sunglasses protect your eyes.|Kính râm bảo vệ mắt bạn.
+2|rescue|They rescued a cat from the tree.|Họ giải cứu một con mèo khỏi cái cây.
+2|survive|Only two people survived the crash.|Chỉ hai người sống sót sau vụ đâm.
+2|permission|You need permission to take photos here.|Bạn cần xin phép để chụp ảnh ở đây.
+2|forbid|The school forbids smoking.|Nhà trường cấm hút thuốc.
+2|allow|They don't allow pets in the hotel.|Khách sạn không cho phép mang thú cưng.
+2|fault|It was not your fault.|Đó không phải lỗi của bạn.
+2|trouble|He is in trouble with his boss.|Anh ấy đang gặp rắc rối với sếp.
+2|slave|The film tells the story of a slave.|Bộ phim kể câu chuyện về một người nô lệ.
+2|president|The president will speak on TV tonight.|Tối nay tổng thống sẽ phát biểu trên ti vi.
+2|political|I don't talk about political matters at work.|Tôi không nói chuyện chính trị ở chỗ làm.
+2|society|Teachers are important to society.|Giáo viên quan trọng với xã hội.
+2|citizen|She became a French citizen last year.|Cô ấy trở thành công dân Pháp năm ngoái.
+2|freedom|They fought for their freedom.|Họ chiến đấu vì tự do.
+2|liberty|The country fought for its liberty.|Đất nước đã chiến đấu cho quyền tự do của mình.
+2|independence|India won its independence in 1947.|Ấn Độ giành độc lập năm 1947.
+2|century|This church was built in the last century.|Nhà thờ này được xây vào thế kỷ trước.
+2|ancient|We visited an ancient temple.|Chúng tôi thăm một ngôi đền cổ đại.
+2|modern|They live in a modern building.|Họ sống trong một tòa nhà hiện đại.
+2|traditional|She wore a traditional dress.|Cô ấy mặc trang phục truyền thống.
+2|tradition|It is a tradition to eat fish on this day.|Ăn cá vào ngày này là một truyền thống.
+2|custom|It is a local custom to take off your shoes.|Cởi giày là một phong tục địa phương.
+2|royal|The royal family lives in this palace.|Gia đình hoàng gia sống trong cung điện này.
+2|crown|The crown is made of gold.|Vương miện làm bằng vàng.
+2|official|This is the official website of the school.|Đây là trang web chính thức của trường.
+2|private|This is a private beach.|Đây là bãi biển riêng.
+2|charity|She gives money to charity every year.|Năm nào cô ấy cũng quyên tiền từ thiện.
+2|pollute|Factories pollute the river.|Các nhà máy gây ô nhiễm con sông.
+2|recycle|We recycle paper and glass.|Chúng tôi tái chế giấy và thủy tinh.
+2|energy|Turn off the lights to save energy.|Tắt đèn để tiết kiệm năng lượng.
+2|issue|Clean water is a serious issue here.|Nước sạch là vấn đề nghiêm trọng ở đây.
+2|impact|The new road had a big impact on the village.|Con đường mới tác động lớn đến ngôi làng.
+2|influence|My teacher had a great influence on me.|Thầy giáo có ảnh hưởng lớn đến tôi.
+2|situation|We are in a difficult situation.|Chúng tôi đang ở trong tình huống khó khăn.
+2|affair|That is a private affair.|Đó là việc riêng.
+2|equal|Cut the cake into two equal parts.|Cắt bánh thành hai phần bằng nhau.
+2|progressive|It is a progressive school with new ideas.|Đó là một ngôi trường tiến bộ có những ý tưởng mới.
+2|symbol|The dove is a symbol of peace.|Chim bồ câu là biểu tượng của hòa bình.
+2|angel|She sings like an angel.|Cô ấy hát như thiên thần.
+2|religion|We learned about different religions.|Chúng tôi học về các tôn giáo khác nhau.
+2|soul|Music is good for the soul.|Âm nhạc tốt cho tâm hồn.
+2|grace|She danced with grace.|Cô ấy nhảy múa thật duyên dáng.
+2|advise|The doctor advised him to stop smoking.|Bác sĩ khuyên anh ấy bỏ thuốc.
+2|advice|Let me give you some advice.|Để tôi cho bạn vài lời khuyên.
+2|admit|He admitted that he was wrong.|Anh ấy thừa nhận mình sai.
+2|announce|They announced their wedding last night.|Tối qua họ thông báo về đám cưới.
+2|argue|My brothers argue about everything.|Các anh trai tôi tranh luận về mọi thứ.
+2|argument|They had an argument about money.|Họ cãi nhau về tiền bạc.
+2|blame|Don't blame me for your mistake.|Đừng đổ lỗi cho tôi vì sai lầm của bạn.
+2|complain|The guests complained about the noise.|Khách phàn nàn về tiếng ồn.
+2|complaint|I want to make a complaint.|Tôi muốn khiếu nại.
+2|confuse|These two words always confuse me.|Hai từ này luôn làm tôi bối rối.
+2|criticize|He criticizes everything I do.|Anh ta chỉ trích mọi việc tôi làm.
+2|debate|There was a long debate about the new law.|Có một cuộc tranh luận dài về luật mới.
+2|disagree|I disagree with you on this point.|Tôi không đồng ý với bạn ở điểm này.
+2|discussion|We had a useful discussion.|Chúng tôi có một cuộc thảo luận hữu ích.
+2|express|It is hard to express my feelings.|Thật khó để bày tỏ cảm xúc của tôi.
+2|inform|Please inform us if you change your address.|Vui lòng báo cho chúng tôi nếu bạn đổi địa chỉ.
+2|mention|She mentioned your name yesterday.|Hôm qua cô ấy có nhắc đến tên bạn.
+2|persuade|I persuaded him to come with us.|Tôi thuyết phục được anh ấy đi cùng chúng tôi.
+2|promise|I promise to call you tonight.|Tôi hứa tối nay sẽ gọi cho bạn.
+2|predict|Nobody can predict the future.|Không ai dự đoán được tương lai.
+2|prediction|His prediction about the match was right.|Dự đoán của anh ấy về trận đấu đã đúng.
+2|pretend|She pretended to be asleep.|Cô ấy giả vờ ngủ.
+2|recommend|Can you recommend a good hotel?|Bạn giới thiệu một khách sạn tốt được không?
+2|remind|Remind me to buy some milk.|Nhắc tôi mua sữa nhé.
+2|reply|He didn't reply to my email.|Anh ấy không trả lời thư của tôi.
+2|request|You can request a room with a view.|Bạn có thể yêu cầu phòng có cảnh đẹp.
+2|respond|She responded to my letter quickly.|Cô ấy phản hồi thư của tôi rất nhanh.
+2|response|I am still waiting for a response.|Tôi vẫn đang chờ phản hồi.
+2|suggest|I suggest that we leave early.|Tôi gợi ý chúng ta đi sớm.
+2|warn|They warned us about the storm.|Họ cảnh báo chúng tôi về cơn bão.
+2|whisper|She whispered something in his ear.|Cô ấy thì thầm gì đó vào tai anh ấy.
+2|joke|He told us a joke at dinner.|Anh ấy kể cho chúng tôi một câu đùa trong bữa tối.
+2|rumor|There is a rumor that the school will close.|Có tin đồn trường sẽ đóng cửa.
+2|curse|People say there is a curse on the house.|Người ta nói ngôi nhà bị một lời nguyền.
+2|opinion|What is your opinion of the film?|Ý kiến của bạn về bộ phim thế nào?
+2|represent|He will represent our school at the contest.|Cậu ấy sẽ đại diện trường tôi ở cuộc thi.
+2|concern|My main concern is the cost.|Mối lo chính của tôi là chi phí.
+2|statement|The company made a short statement.|Công ty đưa ra một tuyên bố ngắn.
+2|claim|He claims he saw a ghost.|Anh ta tuyên bố đã thấy ma.
+2|refer|Please refer to page nine.|Vui lòng tham khảo trang chín.
+2|accept|I accept your offer.|Tôi chấp nhận đề nghị của bạn.
+2|achieve|She achieved her goal in two years.|Cô ấy đạt được mục tiêu sau hai năm.
+2|adjust|You can adjust the height of the chair.|Bạn có thể điều chỉnh độ cao của ghế.
+2|appear|A man appeared at the door.|Một người đàn ông xuất hiện ở cửa.
+2|disappear|The cat disappeared behind the wall.|Con mèo biến mất sau bức tường.
+2|arrange|She arranged the flowers in a vase.|Cô ấy sắp xếp hoa vào lọ.
+2|attempt|He passed on his second attempt.|Anh ấy đỗ ở lần thử thứ hai.
+2|beg|He begged her to stay.|Anh ấy cầu xin cô ấy ở lại.
+2|belong|This jacket belongs to me.|Cái áo khoác này thuộc về tôi.
+2|bother|Sorry to bother you.|Xin lỗi đã làm phiền bạn.
+2|bury|The dog buried a bone in the garden.|Con chó chôn một khúc xương trong vườn.
+2|clear|The water is so clear.|Nước thật trong.
+2|complete|It took a year to complete the bridge.|Mất một năm để hoàn thành cây cầu.
+2|consider|I am considering a new job.|Tôi đang cân nhắc một công việc mới.
+2|consist|The team consists of five people.|Nhóm bao gồm năm người.
+2|contain|This box contains old photos.|Cái hộp này chứa ảnh cũ.
+2|continue|We continued our walk after lunch.|Chúng tôi tiếp tục đi bộ sau bữa trưa.
+2|control|He can't control his dog.|Anh ấy không kiểm soát được con chó của mình.
+2|create|She created a beautiful garden.|Cô ấy tạo ra một khu vườn đẹp.
+2|depend|It depends on the weather.|Điều đó phụ thuộc vào thời tiết.
+2|deserve|You deserve a rest.|Bạn xứng đáng được nghỉ ngơi.
+2|display|The shop displays new books in the window.|Cửa hàng trưng bày sách mới ở cửa kính.
+2|disturb|Please do not disturb the baby.|Xin đừng quấy rầy em bé.
+2|divide|Divide the class into three groups.|Chia lớp thành ba nhóm.
+2|doubt|I doubt that he will come.|Tôi nghi ngờ việc anh ấy sẽ đến.
+2|drag|She dragged the heavy bag across the floor.|Cô ấy kéo lê cái túi nặng trên sàn.
+2|enter|Knock before you enter the room.|Gõ cửa trước khi vào phòng.
+2|entertain|He entertained the kids with magic tricks.|Anh ấy làm ảo thuật giải trí cho bọn trẻ.
+2|examine|The doctor examined my throat.|Bác sĩ khám họng cho tôi.
+2|exist|Do you think life exists on other planets?|Bạn nghĩ sự sống có tồn tại trên hành tinh khác không?
+2|expect|I didn't expect to see you here.|Tôi không nghĩ sẽ gặp bạn ở đây.
+2|fail|He failed his driving test.|Anh ấy trượt kỳ thi lái xe.
+2|handle|She can handle difficult customers.|Cô ấy biết xử lý những khách hàng khó tính.
+2|hang|Hang your coat behind the door.|Treo áo khoác sau cửa nhé.
+2|impress|His English impressed the teacher.|Tiếng Anh của cậu ấy gây ấn tượng với cô giáo.
+2|include|The price includes breakfast.|Giá bao gồm bữa sáng.
+2|indicate|The red light indicates danger.|Đèn đỏ chỉ ra có nguy hiểm.
+2|knock|Someone is knocking at the door.|Có ai đó đang gõ cửa.
+2|lead|This road leads to the beach.|Con đường này dẫn ra bãi biển.
+2|lay|Lay the baby on the bed.|Đặt em bé nằm lên giường.
+2|lift|Can you lift this box?|Bạn nhấc cái thùng này lên được không?
+2|load|They loaded the truck with rice.|Họ chất gạo lên xe tải.
+2|offer|He offered me a cup of tea.|Anh ấy mời tôi một tách trà.
+2|oppose|Many people oppose the new road.|Nhiều người phản đối con đường mới.
+2|prefer|I prefer tea to coffee.|Tôi thích trà hơn cà phê.
+2|pursue|She left home to pursue her dream.|Cô ấy rời nhà để theo đuổi ước mơ.
+2|quit|He quit his job last month.|Tháng trước anh ấy bỏ việc.
+2|raise|Raise your hand if you know the answer.|Hãy giơ tay nếu bạn biết câu trả lời.
+2|realize|I didn't realize it was so late.|Tôi không nhận ra đã muộn thế này.
+2|receive|She received a letter from her son.|Bà ấy nhận được thư của con trai.
+2|recognize|I didn't recognize you with short hair.|Tôi không nhận ra bạn khi để tóc ngắn.
+2|recover|He is recovering from a bad cold.|Anh ấy đang hồi phục sau trận cảm nặng.
+2|reflect|The lake reflects the blue sky.|Mặt hồ phản chiếu bầu trời xanh.
+2|release|They released the birds from the cage.|Họ thả những con chim ra khỏi lồng.
+2|remain|Only two tickets remain.|Chỉ còn lại hai vé.
+2|remove|Please remove your shoes.|Vui lòng cởi giày.
+2|replace|I need to replace the battery.|Tôi cần thay pin.
+2|reveal|He never revealed his secret.|Anh ấy không bao giờ tiết lộ bí mật của mình.
+2|rise|Prices rise every year.|Giá cả tăng lên mỗi năm.
+2|ruin|The rain ruined our picnic.|Cơn mưa phá hỏng buổi dã ngoại của chúng tôi.
+2|rush|There is no need to rush.|Không cần phải vội.
+2|satisfy|The answer did not satisfy her.|Câu trả lời không làm cô ấy hài lòng.
+2|search|They searched the whole house.|Họ tìm kiếm khắp nhà.
+2|seek|Many people come here to seek work.|Nhiều người đến đây để tìm việc.
+2|separate|Separate the white clothes from the dark ones.|Tách riêng quần áo trắng với đồ tối màu.
+2|shut|Shut the window, it is cold.|Đóng cửa sổ đi, trời lạnh.
+2|slide|The children are sliding on the ice.|Bọn trẻ đang trượt trên băng.
+2|smooth|The baby has smooth skin.|Em bé có làn da mịn.
+2|spill|I spilled coffee on my shirt.|Tôi làm đổ cà phê lên áo.
+2|splash|The car splashed water on us.|Chiếc xe làm nước bắn tóe lên chúng tôi.
+2|split|Let's split the bill.|Mình chia hóa đơn đi.
+2|spread|The fire spread quickly.|Đám cháy lan rộng nhanh chóng.
+2|stretch|Stretch your legs before you run.|Hãy duỗi giãn chân trước khi chạy.
+2|succeed|If you work hard, you will succeed.|Nếu chăm chỉ, bạn sẽ thành công.
+2|supply|This river supplies water to the city.|Con sông này cung cấp nước cho thành phố.
+2|support|My parents always support me.|Bố mẹ luôn ủng hộ tôi.
+2|swing|The monkey swings from tree to tree.|Con khỉ đu đưa từ cây này sang cây khác.
+2|terrify|Big dogs terrify my daughter.|Chó to làm con gái tôi khiếp sợ.
+2|tidy|Your desk is always tidy.|Bàn của bạn lúc nào cũng gọn gàng.
+2|trace|He disappeared without a trace.|Anh ta biến mất không để lại dấu vết.
+2|treat|She treats everyone kindly.|Cô ấy đối xử tử tế với mọi người.
+2|trick|He played a trick on his sister.|Cậu bé bày trò lừa em gái.
+2|trust|You can trust me.|Bạn có thể tin tưởng tôi.
+2|wander|We wandered around the old town.|Chúng tôi đi lang thang quanh phố cổ.
+2|wrap|Can you wrap this gift for me?|Bạn gói món quà này cho tôi được không?
+2|wake up|I wake up early on weekdays.|Tôi thức dậy sớm vào ngày thường.
+2|establish|They established the school in 1950.|Họ thành lập trường vào năm 1950.
+2|base|The film is based on a true story.|Bộ phim dựa trên một câu chuyện có thật.
+2|acceptable|This work is not acceptable.|Bài làm này không chấp nhận được.
+2|active|My grandmother is still very active.|Bà tôi vẫn rất năng động.
+2|additional|There is an additional charge for breakfast.|Bữa sáng phải trả thêm tiền.
+2|appropriate|Jeans are not appropriate for a wedding.|Quần bò không phù hợp để đi đám cưới.
+2|asleep|The baby is asleep now.|Em bé đang ngủ rồi.
+2|average|The average age of the class is twenty.|Tuổi trung bình của lớp là hai mươi.
+2|basic|I know some basic Japanese.|Tôi biết ít tiếng Nhật cơ bản.
+2|common|Nguyen is a common name in Vietnam.|Nguyễn là một họ phổ biến ở Việt Nam.
+2|daily|A daily walk is good for you.|Đi bộ hằng ngày tốt cho bạn.
+2|disappointing|The end of the book was disappointing.|Cái kết của quyển sách gây thất vọng.
+2|enormous|They live in an enormous house.|Họ sống trong một ngôi nhà khổng lồ.
+2|entire|She read the entire book in a day.|Cô ấy đọc toàn bộ quyển sách trong một ngày.
+2|exact|I don't remember the exact date.|Tôi không nhớ ngày chính xác.
+2|extra|I need an extra key.|Tôi cần thêm một chìa khóa.
+2|familiar|Your face looks familiar.|Khuôn mặt bạn trông quen quá.
+2|fantastic|The view from here is fantastic.|Quang cảnh từ đây thật tuyệt vời.
+2|huge|There is a huge tree in front of the school.|Có một cái cây to lớn trước trường.
+2|ideal|This is an ideal place for a holiday.|Đây là nơi lý tưởng để đi nghỉ.
+2|impossible|It is impossible to finish this today.|Không thể xong việc này trong hôm nay.
+2|incredible|He told us an incredible story.|Anh ấy kể một câu chuyện khó tin.
+2|latest|Have you heard their latest song?|Bạn đã nghe bài hát mới nhất của họ chưa?
+2|latter|Of tea and coffee, I prefer the latter.|Giữa trà và cà phê, tôi thích cái sau hơn.
+2|lost|We are lost, let's ask someone.|Chúng ta bị lạc rồi, hỏi ai đó đi.
+2|major|Traffic is a major problem in this city.|Giao thông là vấn đề lớn ở thành phố này.
+2|marvelous|We had a marvelous time in Greece.|Chúng tôi có khoảng thời gian kỳ diệu ở Hy Lạp.
+2|mysterious|She got a mysterious letter.|Cô ấy nhận được một lá thư bí ẩn.
+2|necessary|Is it necessary to book a table?|Có cần thiết phải đặt bàn không?
+2|negative|He always has negative thoughts.|Anh ấy luôn có những suy nghĩ tiêu cực.
+2|noisy|This restaurant is too noisy.|Nhà hàng này ồn ào quá.
+2|normal|It is normal to feel nervous.|Cảm thấy hồi hộp là bình thường.
+2|original|The original price was fifty dollars.|Giá ban đầu là năm mươi đô la.
+2|peaceful|The village is quiet and peaceful.|Ngôi làng yên tĩnh và thanh bình.
+2|pleasant|We had a pleasant evening together.|Chúng tôi có một buổi tối dễ chịu bên nhau.
+2|positive|Try to stay positive.|Hãy cố giữ tinh thần tích cực.
+2|possible|Is it possible to change my ticket?|Có thể đổi vé của tôi không?
+2|precise|I need precise measurements of the room.|Tôi cần số đo chính xác của căn phòng.
+2|proper|You need proper shoes for this walk.|Bạn cần giày phù hợp cho chuyến đi bộ này.
+2|recent|Is this a recent photo of you?|Đây có phải ảnh gần đây của bạn không?
+2|regular|Regular exercise keeps you healthy.|Tập thể dục đều đặn giúp bạn khỏe mạnh.
+2|scary|The film was really scary.|Bộ phim thật đáng sợ.
+2|secret|Can you keep a secret?|Bạn giữ bí mật được không?
+2|serious|He had a serious accident.|Anh ấy gặp một tai nạn nghiêm trọng.
+2|similar|Our houses look similar.|Nhà của chúng tôi trông tương tự nhau.
+2|slight|I have a slight headache.|Tôi hơi đau đầu nhẹ.
+2|sleepless|She had a sleepless night.|Cô ấy có một đêm mất ngủ.
+2|spare|What do you do in your spare time?|Bạn làm gì lúc rảnh?
+2|specific|Can you be more specific?|Bạn nói cụ thể hơn được không?
+2|sudden|There was a sudden noise outside.|Có một tiếng động đột ngột bên ngoài.
+2|suitable|This film is suitable for children.|Bộ phim này thích hợp với trẻ em.
+2|total|The total cost is ninety dollars.|Tổng chi phí là chín mươi đô la.
+2|useful|This is a useful book for travelers.|Đây là quyển sách hữu ích cho người đi du lịch.
+2|usual|I got up at my usual time.|Tôi dậy vào giờ thông thường.
+2|various|The shirt comes in various colours.|Cái áo có nhiều màu đa dạng.
+2|well-known|She is a well-known writer.|Cô ấy là một nhà văn nổi tiếng.
+2|worse|The weather is getting worse.|Thời tiết đang tệ hơn.
+2|worst|It was the worst day of my life.|Đó là ngày tệ nhất đời tôi.
+2|uncertain|Her future is still uncertain.|Tương lai của cô ấy vẫn chưa chắc chắn.
+2|uncomfortable|These shoes are uncomfortable.|Đôi giày này không thoải mái.
+2|unfair|It is unfair to blame only him.|Chỉ đổ lỗi cho anh ấy là bất công.
+2|unforgettable|It was an unforgettable trip.|Đó là một chuyến đi không thể quên.
+2|unimportant|Don't worry about unimportant details.|Đừng lo về những chi tiết không quan trọng.
+2|unknown|The cause of the fire is unknown.|Nguyên nhân đám cháy vẫn chưa rõ.
+2|unlike|Unlike his brother, he is quiet.|Không giống anh trai, cậu ấy ít nói.
+2|unnecessary|Don't buy unnecessary things.|Đừng mua những thứ không cần thiết.
+2|unpleasant|There is an unpleasant smell in here.|Trong này có mùi khó chịu.
+2|addition|In addition to math, he teaches music.|Thêm vào môn toán, thầy còn dạy nhạc.
+2|amount|We spent a large amount of money.|Chúng tôi đã tiêu một số tiền lớn.
+2|attention|Please pay attention to the teacher.|Hãy chú ý nghe cô giáo.
+2|background|The photo has the sea in the background.|Bức ảnh có biển làm nền.
+2|behavior|His behavior at school is good.|Hành vi của cậu bé ở trường tốt.
+2|belief|She has a strong belief in hard work.|Cô ấy có niềm tin mạnh mẽ vào sự chăm chỉ.
+2|condition|The car is in good condition.|Chiếc xe đang trong tình trạng tốt.
+2|consequence|Think about the consequences first.|Hãy nghĩ về hậu quả trước đã.
+2|contrast|I like the contrast between black and white.|Tôi thích sự tương phản giữa đen và trắng.
+2|contact|I am still in contact with my old teacher.|Tôi vẫn giữ liên lạc với cô giáo cũ.
+2|content|I like the content of this website.|Tôi thích nội dung trang web này.
+2|context|Try to guess the word from the context.|Thử đoán nghĩa của từ qua ngữ cảnh.
+2|convenience|I shop online for convenience.|Tôi mua sắm trên mạng cho tiện lợi.
+2|depth|What is the depth of the pool?|Bể bơi sâu bao nhiêu?
+2|description|She gave a description of the thief.|Cô ấy miêu tả tên trộm.
+2|detail|Tell me every detail.|Kể cho tôi từng chi tiết.
+2|difficulty|He has difficulty walking.|Ông ấy đi lại khó khăn.
+2|discovery|The discovery of gold changed the town.|Việc phát hiện ra vàng làm thay đổi thị trấn.
+2|element|Trust is an important element of friendship.|Lòng tin là yếu tố quan trọng của tình bạn.
+2|fact|It is a fact that the earth is round.|Trái đất tròn là một sự thật.
+2|favor|Can you do me a favor?|Bạn giúp tôi một việc được không?
+2|feature|The phone has many new features.|Điện thoại có nhiều đặc điểm mới.
+2|figure|The sales figures are good this month.|Con số bán hàng tháng này tốt.
+2|function|What is the function of this button?|Chức năng của nút này là gì?
+2|clue|The police found a clue in the car.|Cảnh sát tìm thấy một manh mối trong xe.
+2|growth|The city has seen fast growth.|Thành phố tăng trưởng nhanh.
+2|honor|It is an honor to meet you.|Thật vinh dự được gặp ngài.
+2|image|There are many images in this book.|Có nhiều hình ảnh trong quyển sách này.
+2|importance|He knows the importance of sleep.|Anh ấy hiểu tầm quan trọng của giấc ngủ.
+2|interest|She has an interest in old maps.|Cô ấy có sở thích về bản đồ cổ.
+2|lack|We stopped because of a lack of money.|Chúng tôi dừng lại vì thiếu tiền.
+2|length|Measure the length of the table.|Đo chiều dài cái bàn.
+2|level|What level is your English?|Tiếng Anh của bạn ở cấp độ nào?
+2|limit|There is a limit of two bags per person.|Có giới hạn hai túi mỗi người.
+2|loss|The loss of his job was hard for him.|Mất việc là điều khó khăn với anh ấy.
+2|mark|He got full marks in the test.|Cậu ấy được điểm tối đa bài kiểm tra.
+2|object|There is a strange object in the sky.|Có một vật lạ trên bầu trời.
+2|option|We have only two options.|Chúng ta chỉ có hai lựa chọn.
+2|pace|She walks at a slow pace.|Bà ấy đi với nhịp độ chậm.
+2|position|Can you find your position on the map?|Bạn tìm được vị trí của mình trên bản đồ không?
+2|pressure|He is under a lot of pressure at work.|Anh ấy chịu nhiều áp lực ở chỗ làm.
+2|process|Learning a language is a long process.|Học ngôn ngữ là một quá trình dài.
+2|purpose|What is the purpose of your trip?|Mục đích chuyến đi của bạn là gì?
+2|range|The shop has a wide range of shoes.|Cửa hàng có nhiều loại giày trong phạm vi rộng.
+2|rate|The birth rate is falling.|Tỉ lệ sinh đang giảm.
+2|relation|The relation between the two countries is good.|Mối quan hệ giữa hai nước tốt.
+2|scale|Put the fish on the scale.|Đặt con cá lên cân.
+2|series|I am watching a new TV series.|Tôi đang xem một loạt phim truyền hình mới.
+2|shape|The box is in the shape of a heart.|Cái hộp có hình dạng trái tim.
+2|silence|We ate dinner in silence.|Chúng tôi ăn tối trong im lặng.
+2|source|Milk is a good source of energy.|Sữa là nguồn năng lượng tốt.
+2|standard|The standard of the hotel is high.|Tiêu chuẩn của khách sạn cao.
+2|state|The old house is in a bad state.|Ngôi nhà cũ đang trong trạng thái tồi tàn.
+2|strategy|We need a new strategy to win.|Chúng ta cần một chiến lược mới để thắng.
+2|structure|The structure of the essay is clear.|Cấu trúc bài luận rõ ràng.
+2|success|The party was a great success.|Bữa tiệc thành công lớn.
+2|surface|The surface of the table is smooth.|Bề mặt bàn nhẵn mịn.
+2|target|Our target is one hundred sales a day.|Mục tiêu của chúng tôi là một trăm đơn mỗi ngày.
+2|thought|I had a sudden thought.|Tôi chợt có một suy nghĩ.
+2|truth|Please tell me the truth.|Hãy nói cho tôi sự thật.
+2|variety|The menu has a great variety of dishes.|Thực đơn có nhiều món đa dạng.
+2|architecture|The city is famous for its architecture.|Thành phố nổi tiếng về kiến trúc.
+2|explosion|We heard a loud explosion.|Chúng tôi nghe một tiếng nổ lớn.
+2|member|She is a member of our club.|Cô ấy là thành viên câu lạc bộ chúng tôi.
+2|membership|Membership costs ten dollars a month.|Phí thành viên là mười đô la một tháng.
+2|midnight|The last bus leaves at midnight.|Chuyến xe buýt cuối rời bến lúc nửa đêm.
+2|noon|Let's meet at noon.|Gặp nhau lúc mười hai giờ trưa nhé.
+2|midday|The sun is very strong at midday.|Nắng rất gắt vào giữa trưa.
+2|weekday|The office is open every weekday.|Văn phòng mở cửa mọi ngày trong tuần.
+2|lunchtime|The cafe is busy at lunchtime.|Quán cà phê đông khách vào giờ ăn trưa.
+2|daylight|I prefer to drive in daylight.|Tôi thích lái xe khi còn ánh sáng ban ngày.
+2|instant|The film was an instant success.|Bộ phim thành công ngay lập tức.
+2|general|I have a general idea of the plan.|Tôi nắm ý chung của kế hoạch.
+2|alright|Is everything alright?|Mọi thứ ổn chứ?
+2|apart|The two towns are ten kilometers apart.|Hai thị trấn cách nhau mười ki-lô-mét.
+2|appreciate|I really appreciate your help.|Tôi thật sự trân trọng sự giúp đỡ của bạn.
+2|balloon|The child lost his red balloon.|Đứa trẻ làm mất quả bóng bay đỏ.
+2|batch|She made a batch of cookies.|Cô ấy làm một mẻ bánh quy.
+2|bloom|The roses bloom in May.|Hoa hồng nở vào tháng Năm.
+2|concentrate|I can't concentrate with this noise.|Tôi không tập trung được với tiếng ồn này.
+2|dislike|I dislike getting up early.|Tôi không thích dậy sớm.
+2|folder|Save the file in a new folder.|Lưu tập tin vào một thư mục mới.
+2|frame|I put the photo in a wooden frame.|Tôi lồng bức ảnh vào khung gỗ.
+2|globe|There is a globe in the classroom.|Có một quả địa cầu trong lớp học.
+2|host|The host welcomed us at the door.|Chủ nhà đón chúng tôi ở cửa.
+2|hug|She gave her son a big hug.|Cô ấy ôm con trai thật chặt.
+2|ID card|Please show me your ID card.|Vui lòng cho tôi xem thẻ căn cước.
+2|inner|The inner walls are white.|Những bức tường bên trong màu trắng.
+2|killer|The police caught the killer.|Cảnh sát đã bắt được kẻ giết người.
+2|left-hand|The shop is on the left-hand side.|Cửa hàng ở phía bên tay trái.
+2|right-hand|Look at the top right-hand corner.|Nhìn vào góc trên bên tay phải.
+2|logical|That is a logical answer.|Đó là một câu trả lời hợp lý.
+2|Olympic|She won an Olympic medal.|Cô ấy giành được huy chương Olympic.
+2|quick|I had a quick shower.|Tôi tắm nhanh.
+2|send|I will send you the photos tonight.|Tối nay tôi sẽ gửi ảnh cho bạn.
+2|shot|It was a great shot, but it missed the goal.|Đó là cú sút hay nhưng không vào lưới.
+2|till|The shop is open till nine.|Cửa hàng mở đến chín giờ.`;
