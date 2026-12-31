@@ -39,6 +39,9 @@
   /* ---------- Giọng đọc (Web Speech) ---------- */
   let spT = null, spV = [];
   const loadV = () => { try { spV = speechSynthesis.getVoices() || []; } catch (e) { } };
+  /* Chọn giọng của máy: đúng giọng đã chọn → giọng chuẩn còn lại (Anh/Mỹ) → Úc, New Zealand, Canada, Ireland. Không dùng giọng Ấn Độ và các vùng khác (en-IN, en-NG, en-PH…). */
+  const vCode = x => { const m = /^en(?:g)?(?:[-_]([a-z]{2}))?/i.exec(x.lang); return m ? (m[1] || '').toLowerCase() : null; };
+  const pickV = want => { for (const c of [want.slice(3), want === 'en-us' ? 'gb' : 'us', 'au', 'nz', 'ca', 'ie']) { const v = spV.find(x => vCode(x) === c); if (v) return v; } return spV.find(x => vCode(x) === ''); };
   if ('speechSynthesis' in window) { loadV(); try { speechSynthesis.addEventListener('voiceschanged', loadV); } catch (e) { } }
   const speak = (text, accent, rate) => {
     if (!('speechSynthesis' in window)) { H.toast('Thiết bị chưa hỗ trợ đọc giọng nói.'); return; }
@@ -49,10 +52,10 @@
         try {
           if (!spV.length) loadV();
           const lang = (accent || ST.accent).replace('_', '-'), want = lang.toLowerCase();
-          const v = spV.find(x => x.lang.replace('_', '-').toLowerCase() === want) || spV.find(x => /^en[-_]/i.test(x.lang));
+          const v = pickV(want);
+          if (!v && spV.length) { H.toast('⚠️ Máy chưa có giọng Anh-Anh hoặc Anh-Mỹ nên app chưa đọc câu này. Hãy cài “English (UK)” trong cài đặt Text-to-speech.'); return; }
           const u = new SpeechSynthesisUtterance(text); u.rate = rate || ST.rate; u.volume = 1; u.lang = lang;
-          if (v) { u.voice = v; if (v.lang.replace('_', '-').toLowerCase() !== want) { u.lang = v.lang; if (!speak.warned) { speak.warned = 1; H.toast('Máy chưa có giọng ' + (want === 'en-gb' ? 'Anh-Anh' : 'Anh-Mỹ') + ', đang dùng giọng ' + v.lang.replace('_', '-')); } } }
-          else if (spV.length && !speak.warnedNo) { speak.warnedNo = 1; H.toast('⚠️ Máy chưa có giọng tiếng Anh. Hãy cài “English” trong cài đặt Text-to-speech.'); }
+          if (v) { u.voice = v; if (vCode(v) !== want.slice(3)) { u.lang = v.lang; if (!speak.warned) { speak.warned = 1; H.toast('Máy chưa có giọng ' + (want === 'en-gb' ? 'Anh-Anh' : 'Anh-Mỹ') + ', đang dùng giọng ' + v.lang.replace('_', '-')); } } }
           window.__ieUtt = u; speechSynthesis.resume(); speechSynthesis.speak(u);
         } catch (e) { }
       }, 120);
@@ -76,8 +79,8 @@
     });
   };
   /* Từ vựng, IPA, câu SVO, câu hỏi Speaking: audio/en/w/<mã từ>-gb|us.mp3 (danh sách IE_WORDS). Từ chưa có MP3, mạng chậm quá 2,5 giây hoặc lỗi thì dùng giọng của máy. */
-  const wHas = new Set((window.IE_WORDS || '').split(' ')), wGb = new Set((window.IE_WORDS_GB || '').split(' '));   // IE_WORDS_GB: từ chỉ có giọng Anh-Anh, chọn giọng Mỹ thì đọc bằng giọng của máy
-  const wSrc = (t, accent) => { const c = H._voice.code(t); return wHas.has(c) || (wGb.has(c) && (accent || ST.accent) !== 'en-US') ? 'audio/en/w/' + c + ((accent || ST.accent) === 'en-US' ? '-us' : '-gb') + '.mp3' : ''; };
+  const wHas = new Set((window.IE_WORDS || '').split(' ')), wGb = new Set((window.IE_WORDS_GB || '').split(' '));   // IE_WORDS_GB: từ chỉ có giọng Anh-Anh, chọn giọng Mỹ thì đọc bằng giọng Mỹ của máy; máy không có giọng Mỹ thì vẫn phát MP3 Anh-Anh
+  const wSrc = (t, accent) => { const c = H._voice.code(t); const us = (accent || ST.accent) === 'en-US'; if (wHas.has(c)) return 'audio/en/w/' + c + (us ? '-us' : '-gb') + '.mp3'; return wGb.has(c) && !(us && spV.some(x => vCode(x) === 'us')) ? 'audio/en/w/' + c + '-gb.mp3' : ''; };
   const say = (t, accent, rate) => {
     stopSpeak(); const s = wSrc(t, accent), k = mpT; let used = false;
     if (!s && mpSrc(t, accent || ST.accent)) return playText(t, accent || ST.accent, rate || ST.rate);   // bài mẫu Writing/Speaking
